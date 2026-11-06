@@ -1,0 +1,152 @@
+{
+  "floor": "F4",
+  "source": "F4.zip / rooms-level-04-WGS.geojson",
+  "decisions": [
+    {
+      "verification_id": "F4-001",
+      "objectids": [
+        4,
+        5,
+        6
+      ],
+      "source_name": "Geospatial Resources",
+      "owner_choice": "A",
+      "classification": "public_accessible_geospatial_resources",
+      "interpretation": "Library visitors may freely enter and use all three Geospatial Resources areas during library operating hours.",
+      "area_rule": "Do not treat entire polygons as physical obstructions; distinguish fixtures from walkable interior when geometry permits.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-002",
+      "objectids": [
+        7
+      ],
+      "source_name": "Help Desk",
+      "owner_choice": "A",
+      "classification": "public_facing_help_desk_restricted_staff_side",
+      "interpretation": "Visitors may approach the help desk for assistance; the staff working area behind the counter is restricted to authorized personnel.",
+      "area_rule": "Do not treat the entire desk polygon as either public walkable space or physical obstruction; counter and staff-side geometry require separate delineation for routing.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-003",
+      "objectids": [
+        15,
+        16,
+        20,
+        21,
+        22,
+        23
+      ],
+      "source_name": "Staff (15,20,21,22,23); Office (16)",
+      "owner_choice": "A",
+      "classification": "restricted_staff_and_office_workspace",
+      "interpretation": "All six polygons are restricted to staff and authorized personnel; no routine public access.",
+      "area_rule": "Exclude from public circulation; do not classify whole polygons as physical obstructions, since interiors may be walkable for authorized users.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-004",
+      "objectids": [
+        60,
+        61
+      ],
+      "source_name": "Library Conference 0480A",
+      "owner_choice": "B",
+      "classification": "scheduled_or_authorized_conference_room",
+      "interpretation": "Both polygons represent Library Conference Room 0480A, accessible for scheduled meetings, conferences, or approved events; not available for routine public through-circulation.",
+      "area_rule": "Exclude from routine public through-routing; do not classify entire conference-room polygons as physical obstructions.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-005",
+      "objectids": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "source_name": "Group Study 0420A (75,76); Group Study 0420B (73,74); Group Study 0420C (72,77); Group Study 0420D (69,70,71)",
+      "owner_choice": "A",
+      "classification": "public_group_study_rooms",
+      "interpretation": "All four group study rooms are available to eligible library visitors for group study, including reservations where applicable.",
+      "area_rule": "Treat as usable rooms with furniture and walkable interior; do not classify entire polygons as obstructions or unrestricted public through-routes. Wheelchair accessibility not independently verified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-006",
+      "objectids": [
+        78,
+        196
+      ],
+      "source_name": "Rest Room Male (78); Rest Room Female (196)",
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_restrooms",
+      "interpretation": "Both F4 restrooms are publicly accessible during library operating hours and wheelchair-accessible, as confirmed by the owner.",
+      "area_rule": "Each restroom includes fixtures and walkable interior; do not classify entire room polygons as physical obstructions. Fixture-level geometry is not established.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-007",
+      "objectids": [
+        206,
+        207,
+        208,
+        209
+      ],
+      "source_name": "LC Books TX To Z; LC Books TK To TX; LC Books R To TK; Map Books",
+      "owner_choice": "owner_clarification",
+      "classification": "book_shelving_with_inter_row_pedestrian_aisles",
+      "interpretation": "All four polygons represent book shelving, with pedestrian movement possible between shelf rows. Owner did not explicitly establish unrestricted public access or wheelchair-accessible aisle dimensions.",
+      "area_rule": "Do not count whole polygons as unobstructed walkable area or wholly obstructed. Shelving footprints are physical obstructions; inter-row aisles are potentially walkable. Accurate area and wheelchair routing require shelf and aisle geometries.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-008",
+      "objectids": [
+        206,
+        207,
+        208,
+        209
+      ],
+      "source_name": "LC Books TX To Z; LC Books TK To TX; LC Books R To TK; Map Books",
+      "owner_choice": "A",
+      "classification": "public_accessible_shelving_aisles",
+      "interpretation": "Ordinary library visitors can enter the aisles between shelving rows in all four collection areas to browse books during operating hours. This confirms public pedestrian access, not wheelchair-accessible aisle widths.",
+      "area_rule": "Shelf footprints obstruct movement; inter-row aisles support public pedestrian movement. Do not treat whole polygons as walkable or wholly obstructed. Separate shelf and aisle geometries required for accurate area and routing.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-009",
+      "objectids": [
+        210
+      ],
+      "source_name": "Elevator",
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_elevator_F0_F7",
+      "interpretation": "Owner confirms F4 OBJECTID 210 is part of the same public wheelchair-accessible elevator system connecting F0 through F7.",
+      "area_rule": "Treat elevator as vertical circulation, not general horizontal floor space; preserve shaft/cab footprint and routing connectivity separately.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F4-010",
+      "objectids": [
+        88,
+        141
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": "A",
+      "classification": "routine_public_circulation_and_emergency_exit_thresholds",
+      "interpretation": "Owner confirms both features are doorway thresholds used for routine public pedestrian circulation as well as emergency evacuation. Wheelchair accessibility has not been independently established.",
+      "area_rule": "Treat as passable doorway thresholds subject to geometry and connectivity checks; do not count as full rooms or automatically certify wheelchair-accessible passage.",
+      "status": "owner_confirmed"
+    }
+  ],
+  "next_pending": "F4 functional classification audit and geometric boundary validation",
+  "geometry_status": "preliminary_audit_only; no Floor polygon; gross boundary not verified"
+}

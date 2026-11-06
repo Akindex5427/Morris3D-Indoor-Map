@@ -1,0 +1,161 @@
+{
+  "floor": "F6",
+  "source": "F6.zip/F6/rooms-level-6-WGS.geojson",
+  "decisions": [
+    {
+      "verification_id": "F6-001",
+      "objectids": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_names": [
+        "Math Classroom 0654",
+        "Math Classroom 0652",
+        "Math Lab 0677",
+        "Math Lab 0680"
+      ],
+      "owner_choice": "B",
+      "classification": "scheduled_or_authorized_academic_use",
+      "interpretation": "All four mathematics classrooms and labs are used for scheduled classes, laboratories, or authorized academic activities; not unrestricted public through-routes. Interior space is not entirely a physical obstruction.",
+      "routing_rule": "Exclude room interiors from unrestricted public through-routing; authorized destination access may be represented separately.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F6-002",
+      "objectids": [
+        126
+      ],
+      "source_name": "Southern Illinois African American Heritage Center 0640A",
+      "owner_choice": "A",
+      "classification": "public_access_during_library_operating_hours",
+      "interpretation": "Owner confirms the Southern Illinois African American Heritage Center is accessible to library visitors during normal operating hours. Interior configuration and wheelchair accessibility have not been independently verified.",
+      "routing_rule": "Treat as a publicly accessible destination; do not automatically treat the room as an unrestricted through-route or its entire polygon as an obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F6-003",
+      "owner_choice": {
+        "part_1": "B",
+        "part_2": "A"
+      },
+      "parts": [
+        {
+          "objectids": [
+            127
+          ],
+          "source_names": [
+            "Classroom 0610A"
+          ],
+          "classification": "scheduled_or_authorized_academic_use",
+          "routing_rule": "Not an unrestricted public through-route; accessible for scheduled classes or authorized academic use."
+        },
+        {
+          "objectids": [
+            151,
+            152,
+            153,
+            154,
+            156
+          ],
+          "source_names": [
+            "Group Study Space",
+            "Group Study Space",
+            "Group Study Space",
+            "Group Study Space",
+            "Collaborative Space"
+          ],
+          "classification": "public_access_for_eligible_library_visitors",
+          "routing_rule": "Publicly accessible to eligible library visitors, reservations where applicable; do not assume unrestricted through-routing."
+        }
+      ],
+      "interpretation": "Owner confirmed classroom access B and group study/collaborative access A. Room interiors are not wholly physical obstructions; wheelchair accessibility and internal layout remain unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F6-004",
+      "objectids": [
+        116,
+        133
+      ],
+      "source_names": [
+        "Rest Room Female",
+        "Rest Room Male"
+      ],
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_restrooms",
+      "interpretation": "Owner confirms both F6 restrooms are publicly accessible during library operating hours and wheelchair-accessible. Interiors contain fixtures and usable space; entire room polygons are not physical obstructions.",
+      "routing_rule": "Treat as public accessible destinations, not unrestricted through-routes; model fixtures separately if geometry supports them.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F6-005",
+      "objectids": [
+        128,
+        141
+      ],
+      "source_names": [
+        "Lc Books DA To HG",
+        "Lc Books A To DA"
+      ],
+      "owner_choice": "A",
+      "classification": "public_browsing_shelving_with_walkable_aisles",
+      "interpretation": "Owner confirms both F6 collection polygons contain bookshelves and publicly accessible walkable aisles between rows during library operating hours. Shelves obstruct movement; aisles are walkable. Neither entire collection polygon is wholly obstructed or wholly walkable.",
+      "routing_rule": "Model shelving footprints as obstructions and inter-row aisles as public walkable space when detailed geometry is available; aisle width and wheelchair clearance are unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F6-006",
+      "owner_choice": {
+        "part_1": "A",
+        "part_2": "A"
+      },
+      "parts": [
+        {
+          "objectids": [
+            136,
+            142
+          ],
+          "source_names": [
+            "Elevator",
+            "Elevator"
+          ],
+          "classification": "public_wheelchair_accessible_elevators_F0_F7",
+          "interpretation": "Owner confirms both elevator polygons are public, wheelchair-accessible elevators serving floors F0–F7. Their physical shaft identity and geometry connectivity remain unverified.",
+          "routing_rule": "Represent both as accessible vertical circulation nodes; verify floor-to-floor connectivity before routing."
+        },
+        {
+          "objectids": [
+            143,
+            144
+          ],
+          "source_names": [
+            "Emergency Exit Only",
+            "Emergency Exit"
+          ],
+          "classification": "mixed_emergency_only_and_routine_public_emergency_exit",
+          "interpretation": "OBJECTID 143 is emergency-only; OBJECTID 144 permits routine public circulation and emergency evacuation.",
+          "routing_rule": "Exclude 143 from routine public pedestrian routing but include in emergency evacuation routing; include 144 in both subject to geometry connectivity."
+        }
+      ],
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F6-007",
+      "owner_choice": "A",
+      "source_names": [
+        "Stair Case",
+        "Stairs Area",
+        "Stairs Area Upper"
+      ],
+      "feature_count": 100,
+      "classification": "public_stair_circulation_routine_and_emergency",
+      "interpretation": "Owner confirms all 100 staircase-related component polygons belong to stair circulation usable for normal pedestrian movement and emergency evacuation. They are not 100 distinct staircases. Individual steps are not whole-stairwell obstructions.",
+      "routing_rule": "Include connected stairways in normal pedestrian and emergency evacuation routing; exclude stairways from wheelchair-accessible routes. Verify actual connectivity and physical geometry.",
+      "status": "owner_confirmed"
+    }
+  ],
+  "next_pending": "F6 functional access decisions complete for identified features; F6 geometry audit and PDF-based gross boundary reconstruction pending; proceed F7 verification.",
+  "geometry_status": "F6 lacks a named Floor polygon; complete floor boundary and gross area not verified against PDF."
+}

@@ -1,0 +1,222 @@
+{
+  "floor": "F3",
+  "source": "F3.zip / rooms-level-03-WGS.geojson",
+  "decisions": [
+    {
+      "verification_id": "F3-001",
+      "objectids": [
+        239
+      ],
+      "source_name": "Southern Illinois University Press (0362)",
+      "owner_choice": "B",
+      "classification": "restricted_staff_workspace",
+      "access": "staff_or_authorized_personnel_only",
+      "public_circulation": "excluded",
+      "physical_obstruction": "not_automatically_entire_polygon",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-002",
+      "objectids": [
+        259
+      ],
+      "source_name": "Family Study 0320D",
+      "owner_choice": "A",
+      "classification": "public_family_study_room",
+      "access": "eligible_library_visitors_during_operating_hours_or_by_reservation",
+      "public_circulation": "destination_access_permitted_not_assumed_through_route",
+      "physical_obstruction": "not_automatically_entire_polygon",
+      "wheelchair_accessibility": "not_yet_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-003",
+      "objectids": [
+        267,
+        268,
+        269
+      ],
+      "source_names": [
+        "Group Study 0320A",
+        "Group Study 0320B",
+        "Group Study 0320C"
+      ],
+      "owner_choice": "A",
+      "classification": "public_group_study_rooms",
+      "access": "eligible_library_visitors_for_group_study_reservations_where_applicable",
+      "public_circulation": "destination_access_permitted_not_assumed_through_route",
+      "physical_obstruction": "not_automatically_entire_polygon",
+      "wheelchair_accessibility": "not_yet_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-004",
+      "objectids": [
+        262
+      ],
+      "source_name": "Lactation Room 0323",
+      "owner_choice": "owner_clarification",
+      "classification": "key_controlled_lactation_room",
+      "intended_users": "women_feeding_their_babies_as_described_by_owner",
+      "access": "key_required_before_entry",
+      "public_circulation": "not_a_public_through_route",
+      "physical_obstruction": "not_automatically_entire_polygon",
+      "wheelchair_accessibility": "not_verified",
+      "key_issuance_procedure": "not_specified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-005",
+      "objectids": [
+        270
+      ],
+      "source_name": "Lerner Music Studio",
+      "owner_choice": "B",
+      "classification": "authorized_use_music_studio",
+      "access": "eligible_students_or_other_authorized_users_by_reservation_or_permission",
+      "public_circulation": "not_a_general_public_through_route",
+      "physical_obstruction": "not_automatically_entire_polygon",
+      "wheelchair_accessibility": "not_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-006",
+      "objectids": [
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        383
+      ],
+      "owner_choice": "A",
+      "classification": "publicly_accessible_library_collections",
+      "access": "library_visitors_may_enter_and_browse_during_operating_hours",
+      "circulation": "visitor_access_to_collections_permitted; individual shelving and fixtures not assumed walkable",
+      "physical_obstruction": "entire_collection_polygons_not_automatically_obstructions",
+      "wheelchair_accessibility": "not_individually_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-007",
+      "objectids": [
+        292,
+        293,
+        382
+      ],
+      "source_name": "Dejarnett American Heritage Room",
+      "owner_choice": "B",
+      "classification": "scheduled_or_authorized_access_room",
+      "access": "visitors_may_enter_for_events_meetings_or_other_approved_activities",
+      "public_circulation": "not_general_public_through_route",
+      "physical_obstruction": "entire_room_polygons_not_automatically_obstructions",
+      "wheelchair_accessibility": "not_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-008",
+      "objectids": [
+        291
+      ],
+      "source_name": "3Rd Floor Rotunda",
+      "owner_choice": "A",
+      "classification": "public_circulation_and_gathering_space",
+      "access": "public_during_library_operating_hours",
+      "circulation": "public_through_route_and_gathering_permitted",
+      "physical_obstruction": "entire_polygon_not_automatically_obstructed",
+      "wheelchair_accessibility": "not_separately_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-009",
+      "objectids": [
+        223,
+        261
+      ],
+      "source_names": [
+        "Rest Room Female",
+        "Rest Room Male"
+      ],
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_restrooms",
+      "access": "public_during_library_operating_hours",
+      "wheelchair_accessibility": "confirmed_yes_both",
+      "interior": "fixtures_and_walkable_space",
+      "physical_obstruction": "entire_room_polygons_not_obstructions",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-010",
+      "objectids": [
+        212,
+        219,
+        265,
+        307
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": "A",
+      "classification": "routine_public_circulation_and_emergency_exit_thresholds",
+      "access": "normal_public_circulation_and_emergency_evacuation",
+      "routing": "eligible_for_normal_pedestrian_routing_subject_to_topological_connectivity",
+      "wheelchair_accessibility": "not_verified_for_F3",
+      "geometry_note": "Owner confirms functional doorway thresholds; polygon geometry and actual passable aperture need validation before routing.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-011",
+      "objectids": [
+        249,
+        315
+      ],
+      "source_names": [
+        null,
+        null
+      ],
+      "owner_response": "Both polygons are help desks located in the outer part of Southern Illinois University Press (0362), OBJECTID 239.",
+      "classification": "help_desks_adjacent_to_SIU_Press",
+      "spatial_relationship": "outer_part_of_SIU_Press_0362_OBJECTID_239_as_described_by_owner",
+      "access": "not_yet_confirmed_for_staff_side_or_visitor_side",
+      "physical_obstruction": "desk_furniture_and_staff_working_footprint_not_automatically_entire_polygon_obstruction",
+      "status": "owner_confirmed_function_access_pending"
+    },
+    {
+      "verification_id": "F3-012",
+      "objectids": [
+        249,
+        315
+      ],
+      "source_name": "Help desks (outer part of Southern Illinois University Press 0362)",
+      "owner_choice": "A",
+      "classification": "public_facing_service_desks_with_restricted_staff_side",
+      "public_access": "visitors_may_approach_service_counters",
+      "staff_access": "behind_counter_work_areas_restricted",
+      "routing": "visitor_approach_eligible_subject_to_geometry; behind_counter_excluded_from_public_through_circulation",
+      "physical_obstruction": "desk_furniture_obstructs_its_actual_footprint; do_not_assume_entire_polygon_walkable_or_obstructed",
+      "relationship": "F3-001 OBJECTID 239 remains restricted staff workspace",
+      "wheelchair_accessibility": "not_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F3-013",
+      "objectids": [
+        384
+      ],
+      "source_name": "Elevator",
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_elevator",
+      "access": "public",
+      "wheelchair_accessibility": "owner_confirmed_yes",
+      "vertical_connectivity": "same elevator system as F1; connects F0 through F7 per owner",
+      "routing": "vertical circulation connector; verify geometry/alignment with other floors before building network edges",
+      "status": "owner_confirmed"
+    }
+  ],
+  "next_pending": "F3 technical validation: compare candidate footprint to GI_F-3.pdf; audit polygon coverage, overlaps and gaps; cross-floor elevator alignment. No further named-space access questions pending.",
+  "notes": "Source geometry audited; gross floor footprint not verified."
+}

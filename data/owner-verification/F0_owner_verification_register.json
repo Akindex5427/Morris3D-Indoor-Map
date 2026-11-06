@@ -1,0 +1,370 @@
+{
+  "floor": "F0",
+  "source": "F0.zip / F0/rooms-basement-WGS.geojson",
+  "register_type": "reconstructed_from_historical_evidence",
+  "register_status": "draft_with_F0-P01_owner_reconfirmed_other_items_pending",
+  "created_date": "2026-11-06",
+  "source_geojson_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+  "source_feature_count": 148,
+  "source_identifier_note": "source_fids are original FID attribute values, not ArcGIS OBJECTIDs; source identifiers may change across versions",
+  "evidence_limitations": [
+    "No certified line-by-line export of the 106 historical owner decisions is available.",
+    "Historical interpretation is not new owner authorization or geometric/architectural verification.",
+    "CRS inferred rather than independently verified.",
+    "Existing Stage 2B records show identity mismatches; reconcile each historical ID before importing classifications."
+  ],
+  "decisions": [
+    {
+      "verification_id": "F0-R001",
+      "objectids": [],
+      "source_fids": [
+        121
+      ],
+      "source_name": "floor",
+      "owner_choice": null,
+      "classification": "gross_floor_reference",
+      "interpretation": "Historical owner interpretation identifies FID 121 as the enclosing F0 gross footprint including exterior walls.",
+      "area_rule": "Exclude from additive feature-area sums; metric area provisional pending CRS and architectural verification.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0_area_reconciliation_report.md",
+        "F0-F7_Verification_Rulebook.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R002",
+      "objectids": [],
+      "source_fids": [
+        0
+      ],
+      "source_name": "structure",
+      "owner_choice": null,
+      "classification": "structural_component",
+      "interpretation": "Center for Dewey Studies curved structural wall (historical owner interpretation).",
+      "area_rule": "Subtype and architectural alignment not independently verified.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0_structural_inventory_and_walkability_report.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R003",
+      "objectids": [],
+      "source_fids": [
+        1
+      ],
+      "source_name": "structure",
+      "owner_choice": null,
+      "classification": "structural_component",
+      "interpretation": "Center for Dewey Studies interior structural feature (historical owner interpretation).",
+      "area_rule": "Do not infer an exterior-wall classification.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0_structural_inventory_and_walkability_report.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R004",
+      "objectids": [],
+      "source_fids": [
+        96
+      ],
+      "source_name": "structure",
+      "owner_choice": null,
+      "classification": "door_feature",
+      "interpretation": "Door feature near Stair 3; explicitly excluded from Stair 3 component union in historical owner interpretation.",
+      "area_rule": "Do not count as a Stair 3 component or automatically as physical obstruction.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0_structural_inventory_and_walkability_report.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R005",
+      "objectids": [],
+      "source_fids": [
+        142,
+        143,
+        144
+      ],
+      "source_name": "Structure",
+      "owner_choice": null,
+      "classification": "vertically_distinct_structural_components",
+      "interpretation": "Three distinct vertically positioned components in historical owner interpretation.",
+      "area_rule": "Preserve three feature identities; count horizontal overlap only once in 2D footprint calculations; 3D relationship unresolved.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0_structural_inventory_and_walkability_report.md",
+        "F0_area_reconciliation_report.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R006",
+      "objectids": [],
+      "source_fids": [
+        4,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "source_name": "stairs area / stair components",
+      "owner_choice": null,
+      "classification": "staircase_group_historical",
+      "interpretation": "Historical Stair 2 membership: enclosing FID 4 and nested FIDs 49–65.",
+      "area_rule": "Historical grouping only; reconcile against current source geometry and do not sum nested components.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0-F7_Verification_Rulebook.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R007",
+      "objectids": [],
+      "source_fids": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "source_name": "stair components",
+      "owner_choice": null,
+      "classification": "staircase_group_historical",
+      "interpretation": "Historical Stair 1 membership FIDs 73–95.",
+      "area_rule": "Reconcile membership with current source; do not treat components as separate additive footprints.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0-F7_Verification_Rulebook.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R008",
+      "objectids": [],
+      "source_fids": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "source_name": "stair components",
+      "owner_choice": null,
+      "classification": "staircase_group_historical",
+      "interpretation": "Historical Stair 3 membership FIDs 97–120, excluding FID 96.",
+      "area_rule": "Reconcile membership with current source and account for overlapping stair components.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0-F7_Verification_Rulebook.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R009",
+      "objectids": [],
+      "source_fids": [
+        138
+      ],
+      "source_name": " elevator",
+      "owner_choice": null,
+      "classification": "elevator",
+      "interpretation": "Historical identification of F0 elevator.",
+      "area_rule": "Elevator footprint and accessible service require independent verification.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0-F7_Verification_Rulebook.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R010",
+      "objectids": [],
+      "source_fids": [
+        139
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": null,
+      "classification": "emergency_egress",
+      "interpretation": "Historical identification of F0 emergency-egress feature.",
+      "area_rule": "Routine access permission and route connectivity not established by the historical rulebook.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0-F7_Verification_Rulebook.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R011",
+      "objectids": [],
+      "source_fids": [
+        146
+      ],
+      "source_name": "Mechanical Room (No Access)",
+      "owner_choice": null,
+      "classification": "restricted_mechanical_room",
+      "interpretation": "Source identifies mechanical room with no access; rulebook preserves historical feature identity.",
+      "area_rule": "Restricted room is not automatically an entirely physical obstruction.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0_area_reconciliation_report.md",
+        "F0-F7_Verification_Rulebook.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    },
+    {
+      "verification_id": "F0-R012",
+      "objectids": [],
+      "source_fids": [
+        147
+      ],
+      "source_name": "SCRC Stocks (Staff Only)",
+      "owner_choice": null,
+      "classification": "staff_restricted_stacks",
+      "interpretation": "Source names staff-only stacks; prior interpretation corrects Stocks to Stacks without source edit.",
+      "area_rule": "Staff restriction is not equivalent to an obstruction footprint.",
+      "status": "historical_interpretation_documented_not_reconfirmed",
+      "evidence_files": [
+        "F0_area_reconciliation_report.md"
+      ],
+      "source_identity_status": "requires_current_source_reconciliation",
+      "verification_scope": "historical FID, not current ArcGIS OBJECTID"
+    }
+  ],
+  "model_rules": [
+    {
+      "rule_id": "F0-P01",
+      "status": "owner_reconfirmed_2026-11-06",
+      "interpretation": "Within the F0 gross footprint (historical FID 121), locations not occupied by another digitized polygon are classified as walkable under the mapped-model convention only.",
+      "limitation": "This is not independent verification of physical walkability, wheelchair accessibility, route connectivity, or code-compliant clearance. It does not identify walkable interiors inside digitized polygons. Metric area is provisional pending CRS/source geometry validation.",
+      "evidence": "F0_structural_inventory_and_walkability_report.md",
+      "owner_choice": "retain_model_based_walkability_only",
+      "owner_confirmation_date": "2026-11-06",
+      "applicability": "Apply only to the reconciled source version and verified footprint/feature union; do not treat other digitized polygons as entirely obstructed."
+    },
+    {
+      "rule_id": "F0-P02",
+      "status": "historical_policy",
+      "interpretation": "Fixtures > Columns > Walls for non-overlapping physical-area allocation, only after feature typing and geometry validation.",
+      "evidence": "F0-F7_Verification_Rulebook.md"
+    }
+  ],
+  "provisional_area_audit": {
+    "metric_crs": "EPSG:26916",
+    "assumed_input_crs": "EPSG:4326 (not verified)",
+    "footprint_fid": 121,
+    "footprint_area_m2": 5630.924538972151,
+    "mapped_nonfootprint_union_m2": 3240.978234866516,
+    "uncovered_model_walkable_area_m2": 2389.9463041056274,
+    "structural_candidates": 29,
+    "status": "provisional_not_owner_verified_area"
+  },
+  "unresolved": [
+    {
+      "issue_id": "F0-U01",
+      "issue": "Verify source CRS, current geometry version, and feature identity crosswalk."
+    },
+    {
+      "issue_id": "F0-U02",
+      "issue": "Confirm architectural alignment and subtype for 25 structure-named features without a documented specific owner subtype."
+    },
+    {
+      "issue_id": "F0-U03",
+      "issue": "Determine whether historical stair component memberships apply to current geometry."
+    },
+    {
+      "issue_id": "F0-U04",
+      "issue": "Historical model-based uncovered-area walkability convention owner-reconfirmed; architectural walkability, accessibility, and current-source applicability remain unverified."
+    },
+    {
+      "issue_id": "F0-U05",
+      "issue": "Verify physical obstruction footprints, collection shelf/aisle geometry, and room interior walkability."
+    },
+    {
+      "issue_id": "F0-U06",
+      "issue": "Review historical interpretations and explicitly approve/reject the reconstructed register before production use."
+    }
+  ],
+  "next_pending": "Reconcile historical feature IDs to current geometry; verify CRS; review other historical decisions. F0-P01 owner-reconfirmed as model-only.",
+  "latest_owner_decision": {
+    "decision_id": "F0-P01-RECONFIRM-2026-11-06",
+    "rule_id": "F0-P01",
+    "decision": "retain_model_based_walkability_only",
+    "date": "2026-11-06",
+    "scope": "F0 uncovered area within historical FID 121, excluding union of other digitized polygons",
+    "explicit_exclusions": [
+      "physical accessibility verification",
+      "wheelchair accessibility",
+      "route connectivity",
+      "walkable interiors of digitized features",
+      "approval of provisional area measurement"
+    ]
+  }
+}

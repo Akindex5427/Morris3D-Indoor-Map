@@ -1,0 +1,1510 @@
+{
+  "floor": "F1",
+  "source": "F1.zip / rooms-level-01-WGS.geojson",
+  "decisions": [
+    {
+      "verification_id": "F1-001",
+      "objectids": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_name": "Browsing Room",
+      "owner_choice": "B",
+      "classification": "spatial_zone",
+      "interpretation": "Browsing Room areas with potentially walkable interiors, not automatically physical obstructions",
+      "area_rule": "Do not subtract full polygon footprint as obstruction; accessibility and any internal fixtures require separate treatment",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-002",
+      "objectids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_name": "Printers",
+      "owner_choice": "B",
+      "classification": "service_zone",
+      "interpretation": "Printer service areas including potential standing/walking space; not equipment-only footprints",
+      "area_rule": "Do not subtract entire polygon as physical obstruction; equipment footprint remains unverified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-003",
+      "objectids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "source_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "owner_choice": "B",
+      "classification": "service_zone",
+      "interpretation": "Overall Research & Information Desk service area, potentially including standing and circulation space; not exclusively physical desk or counter footprints",
+      "area_rule": "Do not subtract entire polygon as physical obstruction; physical counters/equipment require separate verified footprints",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-004",
+      "objectids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "source_name": "Delytes Cafe",
+      "classification": "restricted_food_service_workspace",
+      "interpretation": "Compact staff-operated food and beverage service area; not public circulation; limited staff standing and movement",
+      "area_rule": "Exclude from public walkable area; do not automatically count full area as immovable obstruction",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-005",
+      "objectids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "source_name": "Delytes Cafe",
+      "owner_choice": "A",
+      "classification": "restricted_food_service_workspace",
+      "interpretation": "All 16 polygons collectively represent entire cafe workspace, including narrow staff standing area behind counter",
+      "area_rule": "Exclude cafe workspace union from public circulation; retain staff-standing area as potentially traversable by staff; physical fixture footprint not independently measured",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-006",
+      "objectids": [
+        24,
+        25,
+        26,
+        100
+      ],
+      "source_name": "Private Room",
+      "owner_choice": "D",
+      "classification": "room_access_unknown",
+      "interpretation": "Room interiors potentially walkable; access permissions not established",
+      "area_rule": "Do not subtract entire room polygons as physical obstruction; public accessibility remains unknown and cannot be counted as confirmed public walkable space",
+      "status": "owner_confirmed_access_unknown"
+    },
+    {
+      "verification_id": "F1-007",
+      "objectids": [
+        249
+      ],
+      "source_name": "Staff Only",
+      "owner_choice": "A",
+      "classification": "staff_only_space",
+      "interpretation": "Walkable room or workspace for authorized staff, not publicly accessible",
+      "area_rule": "Do not classify full polygon as physical obstruction; exclude from confirmed public-accessible area, include in staff-accessible potential walkable area subject to fixtures",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-008",
+      "objectids": [
+        240
+      ],
+      "source_name": "Access Services (0130) & Offices",
+      "owner_choice": "A",
+      "classification": "staff_only_workspace",
+      "interpretation": "Walkable by authorized staff; not public-accessible",
+      "area_rule": "Exclude from public-accessible area, not from all physical walkability",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-009",
+      "objectids": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        373
+      ],
+      "source_name": "Stair Case",
+      "owner_choice": "A",
+      "classification": "vertical_circulation",
+      "interpretation": "Stair components for movement between floors",
+      "area_rule": "Union stair footprints once; exclude from ordinary level-floor walkable area; report vertical circulation separately",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-010",
+      "objectids": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        155,
+        156,
+        157,
+        158,
+        160,
+        161,
+        162,
+        165,
+        166,
+        167,
+        169,
+        170,
+        171,
+        172,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        234,
+        235,
+        236,
+        237,
+        238,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        272,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        348,
+        349,
+        350,
+        351,
+        352,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364
+      ],
+      "source_name": "Structure",
+      "owner_choice": "A",
+      "classification": "physical_structure",
+      "interpretation": "Permanent walls, columns, or other structural obstructions",
+      "area_rule": "Union physical structural footprints and exclude from walkable area without double counting",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-011",
+      "objectids": [
+        99,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        384,
+        386
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": "A",
+      "classification": "emergency_only_circulation",
+      "interpretation": "Physically walkable emergency-only circulation",
+      "area_rule": "Exclude from normal public circulation; report emergency circulation separately",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-012",
+      "objectids": [],
+      "source_name": "Group Study Space",
+      "owner_choice": "A",
+      "classification": "walkable_study_zone",
+      "interpretation": "Study areas with potentially walkable interiors; not furniture-only polygons",
+      "area_rule": "Do not subtract entire polygon as obstruction; access remains unconfirmed",
+      "status": "owner_confirmed",
+      "source_match_note": "No feature with exact name Group Study Space found in the supplied F1 GeoJSON; decision retained as policy, not linked to F1 polygons."
+    },
+    {
+      "verification_id": "F1-013",
+      "objectids": [
+        88
+      ],
+      "source_name": "Computer Lab 0139",
+      "owner_choice": "A",
+      "classification": "computer_lab_room",
+      "interpretation": "Entire computer lab room containing workstations and walkable space between them; not solely equipment footprint",
+      "area_rule": "Do not subtract entire room polygon as a physical obstruction; internal workstation footprints and public access permissions not independently verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-014",
+      "objectids": [
+        35
+      ],
+      "source_name": "Classroom 0174",
+      "owner_choice": "A",
+      "classification": "classroom_room",
+      "interpretation": "Entire classroom polygon, including seating and walkable circulation space; access restrictions not confirmed",
+      "area_rule": "Do not subtract entire classroom polygon as physical obstruction; internal furniture and public access permissions remain unverified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-015",
+      "objectids": [
+        85
+      ],
+      "source_name": "Special Collections Research Center Reading Room",
+      "owner_choice": "A",
+      "classification": "public_reading_room",
+      "interpretation": "General public reading room with walkable interior, accessible during normal library operating hours",
+      "area_rule": "Count public-accessible usable room area; do not treat entire polygon as physical obstruction",
+      "status": "owner_confirmed",
+      "objectid_note": ""
+    },
+    {
+      "verification_id": "F1-016",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181)",
+      "owner_choice": "A",
+      "classification": "public_facing_office_service_area",
+      "interpretation": "Multiple offices where library visitors may access services; not necessarily unrestricted internal circulation",
+      "area_rule": "Classify public-facing service spaces as usable, subject to separately restricted areas",
+      "status": "owner_confirmed",
+      "objectid_note": ""
+    },
+    {
+      "verification_id": "F1-017",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) \u2014 internal access",
+      "owner_choice": "B",
+      "classification": "mixed_access",
+      "interpretation": "Visitor-accessible service areas and designated offices coexist with staff-only internal offices and workspaces",
+      "area_rule": "Separate public and restricted portions only where mapped internal polygons are identified",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-018",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) \u2014 internal polygon boundaries",
+      "owner_choice": "A",
+      "classification": "internal_spaces_separately_digitized_owner_report",
+      "interpretation": "Owner reports that offices, reception/service areas, and internal circulation have separately digitized polygons",
+      "area_rule": "Match actual internal OBJECTIDs before area allocation; do not infer IDs",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-019",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) \u2014 internal circulation",
+      "owner_choice": "B",
+      "classification": "mixed_circulation",
+      "interpretation": "Some internal corridors serve visitors and others are restricted to staff",
+      "area_rule": "Separate public and staff circulation once corresponding polygons are verified",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-020",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) \u2014 individual offices",
+      "owner_choice": "A",
+      "classification": "public_facing_offices",
+      "interpretation": "Individual public-facing offices receive visitors; earlier separately identified staff-only spaces remain restricted",
+      "area_rule": "Do not classify offices as general public corridors; do not override restricted-space rule",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-021",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) \u2014 office entry",
+      "owner_choice": "B",
+      "classification": "service_related_entry",
+      "interpretation": "Visitors may enter individual offices for services, but offices are not general-purpose public circulation",
+      "area_rule": "Count as service-related usable space, separately from public corridors",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-022",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) \u2014 reception and waiting",
+      "owner_choice": "A",
+      "classification": "public_reception_waiting",
+      "interpretation": "Visitor-accessible reception and waiting areas with walkable interior and possible furniture",
+      "area_rule": "Count as public service/waiting usable space, not whole-polygon obstruction",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-023",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) \u2014 restricted staff workspaces",
+      "owner_choice": "A",
+      "classification": "staff_only_usable",
+      "interpretation": "Staff-only workspaces are physically walkable for authorized personnel, with furniture and fixtures potentially present",
+      "area_rule": "Include in restricted usable area; exclude from public-accessible area; do not subtract entire polygon as obstruction",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-024",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "A",
+      "classification": "public_facing_service_and_office_area",
+      "interpretation": "Visitors may enter for consultations, assistance, or other services; the interior is walkable subject to fixtures and furniture.",
+      "area_rule": "Treat as publicly accessible service/office usable area; do not subtract entire polygon as physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-025",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "A",
+      "classification": "public_exhibition_and_circulation",
+      "interpretation": "Public exhibition area, walkable by visitors during normal library operations.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-026",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "A",
+      "classification": "wall_mounted_displays",
+      "interpretation": "Exhibits predominantly wall-mounted; most floor space unobstructed; no arbitrary obstruction percentage.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-027",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "B",
+      "classification": "exhibition_destination",
+      "interpretation": "Primarily a destination for viewing exhibits, not a through-circulation route.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-028",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "A",
+      "classification": "single_entrance_exit",
+      "interpretation": "Visitors enter and leave through the same opening; precise doorway location unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-029",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "A",
+      "classification": "step_free_entrance",
+      "interpretation": "Owner reports step-free wheelchair-accommodating entrance; ADA dimensions not independently verified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-030",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "A",
+      "classification": "wheelchair_navigable_interior",
+      "interpretation": "Owner reports level, unobstructed wheelchair circulation throughout; ADA dimensions not independently verified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-031",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "A",
+      "classification": "no_visitor_seating",
+      "interpretation": "No visitor seating reported; no seating footprint deduction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-032",
+      "objectids": [
+        233
+      ],
+      "source_name": "Hall Of Presidents And Chancellors",
+      "owner_choice": "A",
+      "classification": "public_exhibition_primary_use",
+      "interpretation": "Primary area allocation is public exhibition, not ordinary through-circulation; avoid double counting.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-033",
+      "objectids": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "source_name": "John C Guyon Auditorium",
+      "owner_choice": "A",
+      "classification": "entire_auditorium_functional_space",
+      "interpretation": "Four polygons collectively represent auditorium functional space including seating, aisles, stage, and walkable interior; not blanket physical obstructions. Public access unverified. Geometry union needed for area accounting.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-034",
+      "objectids": [
+        87,
+        173
+      ],
+      "source_name": "Rest Room Female",
+      "owner_choice": "A",
+      "classification": "complete_restroom_spaces",
+      "interpretation": "Both polygons represent complete female restroom areas including fixtures and walkable interior; do not classify whole polygons as physical obstruction. Public access and wheelchair accessibility not independently verified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-035",
+      "objectids": [
+        97,
+        168
+      ],
+      "source_name": "Rest Room Male",
+      "owner_choice": "A",
+      "classification": "complete_restroom_spaces",
+      "interpretation": "Both polygons represent complete male restroom spaces with fixtures and walkable interior areas. Public access and wheelchair accessibility not independently verified.",
+      "area_rule": "Count as restroom functional area; do not subtract entire polygons as physical obstructions; separately identify fixtures where supported.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-036",
+      "objectids": [
+        375
+      ],
+      "source_name": "Elevator",
+      "owner_choice": "A",
+      "classification": "elevator_shaft_cabin_footprint",
+      "interpretation": "Elevator shaft/cabin footprint used for vertical circulation, not elevator lobby. Exclude from ordinary horizontal walkable floor area; report separately. Floor service and wheelchair accessibility not yet verified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-037",
+      "objectids": [
+        375
+      ],
+      "source_name": "Elevator",
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_elevator_all_floors",
+      "interpretation": "Owner confirms elevator is available to visitors, accommodates wheelchair users, and serves F0\u2013F7. Model as accessible vertical connection across all eight floors. Exact dimensions and independent ADA compliance unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-038",
+      "objectids": [
+        239
+      ],
+      "source_name": "Floor",
+      "owner_choice": "B",
+      "classification": "open_common_floor_area",
+      "interpretation": "Owner confirms OBJECTID 239 represents open/shared floor space excluding separately digitized rooms and enclosed spaces; it is not the complete F1 footprint.",
+      "area_rule": "Treat as common floor area, remove verified obstruction footprints and avoid overlap double-counting. Reconstruct full F1 footprint independently from verified boundary polygons.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-039",
+      "objectids": [
+        102,
+        314,
+        315,
+        316,
+        317,
+        319,
+        322,
+        366,
+        368,
+        370
+      ],
+      "source_name": "Stairs Area",
+      "owner_choice": "B",
+      "classification": "stair_access_circulation",
+      "interpretation": "Owner confirms polygons represent walkable stair approaches and adjacent landings, rather than solely staircase footprints.",
+      "area_rule": "Classify level approaches and landings as circulation where geometrically appropriate; keep actual stair flights separate and resolve overlaps with Stair Case polygons. Do not assume wheelchair accessibility.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-040",
+      "objectids": [
+        320,
+        365,
+        367,
+        369
+      ],
+      "source_name": "Stairs Area Upper",
+      "owner_choice": "B",
+      "classification": "upper_stair_landings_access_circulation",
+      "interpretation": "Owner confirms four polygons represent walkable upper landings and stair-access areas, not exclusively stair-flight footprints.",
+      "area_rule": "Treat as landing/access circulation where geometrically appropriate; reconcile overlaps with Stairs Area and Stair Case polygons; do not assume wheelchair accessibility.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-041",
+      "objectids": [
+        382,
+        383
+      ],
+      "source_name": "Stairs",
+      "owner_choice": "A",
+      "classification": "physical_stair_flights_vertical_circulation",
+      "interpretation": "Owner confirms both polygons represent actual stair flights for vertical pedestrian circulation, not level landing or approach space.",
+      "area_rule": "Report separately as vertical circulation, exclude from ordinary level-floor walkable area, and geometrically union overlapping stair-flight footprints to prevent double-counting. Stairs are not wheelchair-traversable routes.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-042",
+      "objectids": [
+        276
+      ],
+      "source_name": "Front Entrance/Emergency Exit",
+      "owner_choice": "A",
+      "classification": "public_entrance_and_emergency_exit",
+      "interpretation": "Owner confirms this entrance is used routinely by library visitors for entry and exit and also functions as an emergency evacuation exit.",
+      "area_rule": "Include in ordinary public pedestrian network and emergency evacuation network, but count its physical footprint only once. Wheelchair accessibility remains unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-043",
+      "objectids": [
+        159
+      ],
+      "source_name": "Back Entrance/Emergency Exit",
+      "owner_choice": "A",
+      "classification": "public_entrance_and_emergency_exit",
+      "interpretation": "Owner confirms the back entrance is routinely used by visitors for entry and exit and also functions as an emergency evacuation exit.",
+      "area_rule": "Include in both ordinary public pedestrian and emergency evacuation networks, counting physical area once; wheelchair accessibility remains unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-044",
+      "objectids": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_name": null,
+      "owner_choice": "owner_description",
+      "classification": "former_saluki_tech_office",
+      "interpretation": "Seven unnamed polygons correspond to former Saluki Tech student technical-support office; occupant relocated, physical space/structure remains.",
+      "area_rule": "Do not assume all polygons are obstructions; determine individual geometry roles before allocation.",
+      "status": "owner_confirmed_history_current_geometry_pending"
+    },
+    {
+      "verification_id": "F1-045",
+      "objectids": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_name": null,
+      "owner_choice": "B",
+      "classification": "former_office_furnishings_equipment_remain",
+      "interpretation": "Saluki Tech relocated; desks, chairs, computers or other furnishings/equipment remain in the former office space.",
+      "area_rule": "Distinguish room/enclosure area from physical furnishing/equipment footprints; actual dimensions and per-polygon roles unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-046",
+      "objectids": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_name": null,
+      "owner_choice": "B",
+      "classification": "collective_entire_former_office_area",
+      "interpretation": "The seven polygons collectively define the former Saluki Tech office area, including furnishings and walkable interior areas, rather than individual furniture or equipment footprints.",
+      "area_rule": "Use geometric union to avoid overlap double-counting; do not subtract entire office area as physical obstruction. Current public accessibility remains unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-047",
+      "objectids": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_name": null,
+      "owner_choice": "B",
+      "classification": "restricted_access_former_saluki_tech_office",
+      "interpretation": "Former Saluki Tech office is restricted to authorized personnel; not open to routine library visitors. Furniture/equipment remain and interior is potentially walkable.",
+      "area_rule": "Include in restricted usable office area; do not classify entire room as physical obstruction. Subtract only verified fixture footprints.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-048",
+      "objectids": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "source_name": "John C Guyon Auditorium",
+      "owner_choice": "B",
+      "classification": "event_controlled_assembly_space",
+      "interpretation": "Visitors may enter for scheduled lectures, presentations, meetings, or other authorized events; auditorium not generally open outside those activities.",
+      "area_rule": "Report as event-controlled usable assembly space, separate from generally public-accessible area; do not treat entire auditorium as physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-049",
+      "objectids": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "source_name": "John C Guyon Auditorium",
+      "owner_choice": "A",
+      "classification": "fixed_audience_seating",
+      "interpretation": "Permanently installed audience seats with walkable aisles between seating sections.",
+      "area_rule": "Treat fixed seating footprints as occupied; aisles as walkable; do not treat entire auditorium as obstructed. Exact seating footprints and aisle widths unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-050",
+      "objectids": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "source_name": "John C Guyon Auditorium",
+      "owner_choice": "A",
+      "classification": "permanently_elevated_stage",
+      "interpretation": "Auditorium has a fixed raised stage physically elevated above the audience floor. Stage surface may be usable, but is not continuous level circulation with audience floor.",
+      "area_rule": "Report stage separately from audience seating and aisles; do not assume stage is fully obstructed. Exact stage polygon, height and accessibility remain unverified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-051",
+      "objectids": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "source_name": "John C Guyon Auditorium",
+      "owner_choice": null,
+      "classification": "low_level_stage_access_description",
+      "interpretation": "Stage is a low-level raised platform easily climbed by ambulatory users; access method was not yet confirmed.",
+      "area_rule": "Do not infer a ramp, stairs, wheelchair accessibility, or stage height from this description.",
+      "status": "owner_confirmed_partial"
+    },
+    {
+      "verification_id": "F1-052",
+      "objectids": [
+        271,
+        273,
+        274,
+        275
+      ],
+      "source_name": "John C Guyon Auditorium",
+      "owner_choice": "A",
+      "classification": "direct_step_up_stage_access",
+      "interpretation": "Users step directly onto the permanently raised low-level stage from the audience floor; no dedicated stairs or ramp reported.",
+      "area_rule": "Treat stage as an elevated usable surface with a step barrier; exclude from wheelchair-accessible route network unless an alternative route is verified. Stage height unknown.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-053",
+      "objectids": [
+        87,
+        173,
+        97,
+        168
+      ],
+      "source_name": "Rest Room Female; Rest Room Male",
+      "owner_choice": "A",
+      "classification": "public_restrooms",
+      "interpretation": "All four restrooms are available to library visitors during normal operating hours.",
+      "area_rule": "Include in publicly accessible restroom functional area; exclude fixtures from physically walkable interior when verified. Do not assume wheelchair accessibility.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-054",
+      "objectids": [
+        87,
+        173,
+        97,
+        168
+      ],
+      "source_name": "Rest Room Female; Rest Room Male",
+      "owner_choice": "A",
+      "classification": "owner_confirmed_wheelchair_accessible_public_restrooms",
+      "interpretation": "All four public restrooms have step-free entrances, accessible toilet facilities and sufficient wheelchair maneuvering space, as reported by owner.",
+      "area_rule": "Treat as wheelchair-accessible public restroom destinations provisionally; restroom areas remain functional spaces, not entirely obstructed. No independent ADA dimensional compliance verification.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-055",
+      "objectids": [
+        99,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        384,
+        386
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": "A",
+      "classification": "owner_confirmed_step_free_wheelchair_accessible_emergency_exits",
+      "interpretation": "Owner reports all nine Emergency Exit locations provide step-free wheelchair-accessible emergency routes without steps or other mobility barriers.",
+      "area_rule": "Classify as wheelchair-accessible emergency-only circulation, not ordinary public circulation; do not count overlapping areas twice. Exit-route continuity, door clearances, and code compliance not independently verified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-056",
+      "objectids": [
+        99,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        384,
+        386
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": "A",
+      "classification": "exit_doorway_threshold_only",
+      "interpretation": "The nine polygons represent doorways or thresholds only, not surrounding emergency approach/circulation areas.",
+      "area_rule": "Treat as threshold/connection features; do not add separate approach area or double-count overlaps.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-057",
+      "objectids": [
+        99,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        384,
+        386
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": "owner_free_text",
+      "classification": "routine_bidirectional_entry_and_exit",
+      "interpretation": "Owner states doors are used for routine entry and exit, in addition to emergency egress. This supersedes the prior emergency-only operational assumption.",
+      "area_rule": "Connect doorway thresholds to ordinary pedestrian entry/exit and emergency egress networks, subject to actual connectivity and access; avoid double counting threshold area.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-058",
+      "objectids": [
+        99,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        384,
+        386
+      ],
+      "source_name": "Emergency Exit",
+      "owner_choice": "A",
+      "classification": "public_routine_bidirectional_entry_exit",
+      "interpretation": "All nine doors permit routine entry and exit by library visitors during normal library operating hours without special authorization, as confirmed by owner. Also serve emergency egress. Supersedes prior emergency-only operational assumption.",
+      "area_rule": "Treat as publicly accessible pedestrian doorway/threshold connections, not separate approach areas; count overlapping threshold footprint once. Maintain emergency egress connectivity as a separate network attribute.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-059",
+      "objectids": [],
+      "source_name": "Stair Case",
+      "owner_choice": "A",
+      "classification": "individual_stair_components",
+      "interpretation": "Owner confirms the 152 polygons named Stair Case represent individual steps, stair flights, or stair components, excluding surrounding landings and approach areas. Exact OBJECTIDs have not been independently enumerated in this register.",
+      "area_rule": "Union overlapping stair-component polygons to estimate staircase component footprints; do not count them as level-floor wheelchair-accessible circulation or include surrounding landings without separate geometry.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-060",
+      "objectids": [],
+      "source_name": "Stair Case",
+      "owner_choice": "A",
+      "classification": "routine_public_vertical_circulation",
+      "interpretation": "Owner confirms the staircases represented by the 152 Stair Case polygons are available to library visitors for routine movement between floors during normal library operations. This does not independently establish emergency egress compliance.",
+      "area_rule": "Treat individual stair components as public vertical circulation, not level wheelchair-traversable floor area; union overlapping geometry.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-061",
+      "objectids": [],
+      "source_name": "Stair Case",
+      "owner_choice": "A",
+      "classification": "public_stair_network_connects_F0_through_F7",
+      "interpretation": "Owner confirms the public staircase network connects all eight library floors F0\u2013F7. This is network-level connectivity, not evidence that every individual staircase serves every floor. Individual stair alignments and connections remain to be spatially matched.",
+      "area_rule": "Model public vertical stair connectivity across F0\u2013F7 after matching actual staircase components between floors; do not assume every individual staircase spans all floors. Stair flights are not wheelchair-traversable.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-062",
+      "objectids": [],
+      "source_name": "Structure",
+      "owner_choice": "C",
+      "classification": "mixed_permanent_structural_obstructions",
+      "interpretation": "Owner confirms the 116 Structure polygons collectively represent a mixture of walls, columns, pillars, and/or other permanent structural elements; individual polygon subtype is not yet established.",
+      "area_rule": "Treat verified structural footprints as nonwalkable; union overlapping geometry to prevent double counting. Do not infer each individual polygon subtype or subtract areas without checking overlaps and source geometry.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-063",
+      "objectids": [],
+      "source_name": "Structure",
+      "owner_choice": "A",
+      "classification": "actual_structural_footprints_only",
+      "interpretation": "Owner confirms all 116 Structure polygons outline only the actual physical footprints of walls, columns, pillars, or other permanent structural elements; adjacent walkable space is excluded. Individual OBJECTIDs and structural subtypes not enumerated in this decision.",
+      "area_rule": "Treat geometry as nonwalkable structural footprint; union overlaps and clip to floor extent before subtracting once from walkable area. Geometry precision not independently surveyed.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-064",
+      "objectids": [],
+      "source_name": "Structure",
+      "owner_choice": "B",
+      "classification": "partial_height_structural_elements",
+      "interpretation": "Owner confirms all 116 Structure polygons represent partial-height structural elements, shorter than the ceiling. This supersedes any assumption that these polygons represent full-height walls or columns. Exact heights and individual OBJECTIDs remain unverified.",
+      "area_rule": "Retain as nonwalkable physical footprints in plan view; for 3D do not extrude to ceiling height without measured dimensions.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-065",
+      "objectids": [],
+      "source_name": "Structure",
+      "owner_choice": "B",
+      "classification": "partial_height_walls_and_supports",
+      "interpretation": "Owner confirms the 116 Structure polygons collectively represent permanent partial-height walls, columns, or supports that terminate below the ceiling. Individual structural types and exact heights are not established. Consistent with F1-062, F1-063, and F1-064.",
+      "area_rule": "Treat digitized polygons as nonwalkable structural footprints, union overlaps for area accounting; do not infer ceiling-height extrusion or assign unmeasured heights.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-066",
+      "objectids": [],
+      "source_name": "Structure",
+      "owner_choice": "A",
+      "classification": "measured_structural_heights_available",
+      "interpretation": "Owner confirms reliable measured heights or architectural specifications exist for the 116 partial-height Structure elements. No actual measurement values, units, per-polygon mapping, or source documents have yet been supplied or validated.",
+      "area_rule": "Continue using 2D polygon footprints as nonwalkable obstruction areas. Defer 3D extrusion until documented height values can be linked to individual elements; do not invent heights.",
+      "status": "owner_confirmed_source_availability_values_pending"
+    },
+    {
+      "verification_id": "F1-067",
+      "objectids": [
+        88
+      ],
+      "source_name": "Computer Lab 0139",
+      "owner_choice": "B",
+      "classification": "restricted_access_computer_lab",
+      "interpretation": "Owner latest confirmation supersedes earlier choice A. Computer Lab 0139 is restricted to authorized students, staff, scheduled classes, or designated users; routine unrestricted public access is not permitted.",
+      "area_rule": "Treat as restricted-access functional room with equipment footprints occupied and interior circulation walkable; do not subtract entire room as physical obstruction. Wheelchair accessibility and exact equipment footprints remain unverified.",
+      "status": "owner_confirmed_revised"
+    },
+    {
+      "verification_id": "F1-068",
+      "objectids": [
+        88
+      ],
+      "source_name": "Computer Lab 0139",
+      "owner_choice": "A",
+      "classification": "wheelchair_accessible_restricted_computer_lab",
+      "interpretation": "Owner confirms step-free entrance and sufficient interior wheelchair maneuvering space. Restricted-access status from F1-067 remains in effect.",
+      "area_rule": "Include as wheelchair-accessible destination for authorized users, not unrestricted public circulation; equipment footprints occupied and interior maneuvering/circulation walkable. No independent ADA dimensional verification.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-069",
+      "objectids": [
+        35
+      ],
+      "source_name": "Classroom 0174",
+      "owner_choice": "B",
+      "classification": "restricted_access_classroom",
+      "interpretation": "Entry limited to scheduled classes, authorized students, instructors, staff, or designated users; not freely accessible to general library visitors.",
+      "area_rule": "Treat as restricted functional classroom zone with walkable interior and furniture footprints; do not treat entire room as physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-070",
+      "objectids": [
+        35
+      ],
+      "source_name": "Classroom 0174",
+      "owner_choice": "A",
+      "classification": "wheelchair_accessible_restricted_classroom",
+      "interpretation": "Owner confirms step-free entrance and sufficient interior wheelchair maneuvering space; access remains restricted as established in F1-069. ADA dimensional compliance not independently verified.",
+      "area_rule": "Retain walkable interior and furniture footprint distinction; include as wheelchair-accessible destination for authorized users, not general public circulation.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-071",
+      "objectids": [
+        85
+      ],
+      "source_name": "Special Collections Research Center Reading Room",
+      "owner_choice": "A",
+      "classification": "wheelchair_accessible_public_reading_room",
+      "interpretation": "Owner confirms step-free entrance and sufficient interior wheelchair maneuvering space. Public accessibility previously established in F1-015. ADA dimensional compliance not independently verified.",
+      "area_rule": "Treat as accessible public reading destination; distinguish walkable interior from furniture footprints; do not classify entire room as physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-072",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "A",
+      "classification": "wheelchair_accessible_public_facing_service_office_area",
+      "interpretation": "Owner confirms a step-free entrance and sufficient interior wheelchair maneuvering space. Public-facing service/office use previously established in F1-024; individual staff-only areas are not thereby made publicly accessible. ADA dimensional compliance not independently verified.",
+      "area_rule": "Classify as accessible destination for permitted users; retain walkable interior and distinguish furniture/equipment footprints from circulation; do not count whole office as obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-073",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "B",
+      "classification": "mixed_public_restricted_internal_access",
+      "interpretation": "Reception and designated service areas are accessible to visitors; internal offices and workspaces are restricted to authorized personnel. The source polygon does not independently delineate internal boundaries.",
+      "area_rule": "Separate public-facing walkable service/reception space from restricted but potentially walkable office/workspace areas when internal boundaries become available; do not classify the whole polygon as either public circulation or physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-074",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "A",
+      "classification": "walk_in_public_reception_service_access",
+      "interpretation": "Visitors may enter reception and designated service areas during normal operating hours without an appointment. Internal offices and workspaces remain restricted as established in F1-073.",
+      "area_rule": "Classify designated reception and service zones as walk-in public destinations, not unrestricted through-circulation; preserve restricted internal workspace classification and avoid assigning precise boundaries absent digitized geometry.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-075",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "B",
+      "classification": "single_combined_polygon_internal_access_boundaries_not_digitized",
+      "interpretation": "OBJECTID 164 represents the entire Center for Teaching Excellence; internal public reception/service areas and restricted office boundaries are not separately digitized.",
+      "area_rule": "Do not calculate separate public versus restricted areas from OBJECTID 164 alone; additional internal digitization is required. Preserve mixed-access and walk-in reception classifications from F1-073 and F1-074.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-076",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "C",
+      "classification": "no_reliable_internal_boundary_reference_available",
+      "interpretation": "No suitable floor plan or other reliable spatial reference is currently available to establish boundaries between public reception/service areas and restricted internal offices.",
+      "area_rule": "Retain OBJECTID 164 as a single mixed-access polygon. Do not estimate or assign separate public and restricted floor areas without new reliable spatial evidence.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-077",
+      "objectids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "source_name": "Delytes Cafe",
+      "owner_choice": "C",
+      "classification": "staff_workspace_not_wheelchair_accessible",
+      "interpretation": "Restricted staff food-service workspace has barriers or insufficient maneuvering space for practical wheelchair access. Ambulatory staff movement remains possible.",
+      "area_rule": "Do not include staff workspace in wheelchair-accessible routing; do not treat whole workspace as physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-078",
+      "objectids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "source_name": "Delytes Cafe public customer/service area",
+      "owner_choice": "A",
+      "classification": "public_customer_service_area_wheelchair_accessible",
+      "interpretation": "Public customer area has a step-free route to the service counter and sufficient wheelchair maneuvering space, as owner-confirmed. This does not apply to restricted staff workspace.",
+      "area_rule": "Treat accessible customer approach/service area as a public accessible destination; do not assume staff-workspace polygons delineate customer area or count areas twice.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-079",
+      "objectids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "source_name": "Delytes Cafe customer/service area spatial representation",
+      "owner_choice": "B",
+      "classification": "customer_area_within_open_common_floor",
+      "interpretation": "The public customer/service area is part of the surrounding open/common floor polygon; Delytes Cafe OBJECTIDs 298\u2013313 represent the restricted staff workspace.",
+      "area_rule": "Do not allocate a separately measurable customer-area footprint from OBJECTIDs 298\u2013313. The customer approach is part of the general open/common floor area; do not double-count it. Exact customer-service subarea is not independently digitized.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-080",
+      "objectids": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_name": "Printers",
+      "owner_choice": "A",
+      "classification": "wheelchair_accessible_printer_service_zones",
+      "interpretation": "All four printer service zones have step-free approaches and sufficient wheelchair maneuvering space, as owner-confirmed. Accessibility of printer controls and ADA dimensional compliance have not been independently verified.",
+      "area_rule": "Treat service zones as containing both equipment and usable approach/maneuvering space; do not classify the entire polygon as obstructed or count overlapping walkable space twice.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-081",
+      "objectids": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_name": "Browsing Room",
+      "owner_choice": "A",
+      "classification": "wheelchair_accessible_browsing_room_zones",
+      "interpretation": "All four Browsing Room zones have step-free access and sufficient interior wheelchair maneuvering space, as owner-confirmed. ADA dimensional compliance has not been independently verified.",
+      "area_rule": "Treat as walkable functional zones, not entirely obstructed; furniture or fixtures must be accounted for separately where geometry supports it. Avoid double-counting overlapping walkable space.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-082",
+      "objectids": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_name": "Browsing Room",
+      "owner_choice": "A",
+      "classification": "public_access_browsing_room_zones",
+      "interpretation": "All four Browsing Room zones are accessible to library visitors during normal operating hours without special authorization, as owner-confirmed. Wheelchair accessibility was separately confirmed in F1-081.",
+      "area_rule": "Classify as public walkable browsing functional space, not physical obstruction; exclude separately identified furniture footprints and avoid double-counting overlaps.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-083",
+      "objectids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "source_name": "Danielle C. Baker Research & Information Desk",
+      "owner_choice": "owner_clarification",
+      "classification": "restricted_staff_service_workspace",
+      "interpretation": "Digitized polygons cover staff-only desk, shelves, and tables for service personnel; the public-accessible area is surrounding general/common floor space, not these polygons. Do not ask about public access or wheelchair accessibility of this desk polygon again.",
+      "area_rule": "Classify these polygons as restricted staff functional space containing fixtures and possible staff movement, not automatically 100% solid obstruction; public approach/circulation belongs to general floor space.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-084",
+      "objectids": [
+        35
+      ],
+      "source_name": "Classroom 0174",
+      "owner_choice": "owner_clarification",
+      "classification": "classroom_with_tables_chairs_and_access",
+      "interpretation": "Classrooms are accessible for their intended use and contain chairs and tables. Prior F1-069 restricted access means scheduled/authorized educational use, not physical inaccessibility; F1-070 confirms wheelchair accessibility. Apply general classroom interpretation without repetitive room-by-room questions.",
+      "area_rule": "Room polygon represents classroom including furniture and walkable space; do not subtract entire polygon as an obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-085",
+      "objectids": [
+        239
+      ],
+      "source_name": "F1 complete outer floor boundary",
+      "owner_choice": "C",
+      "classification": "reconstruct_boundary_from_existing_geojson",
+      "interpretation": "No authoritative complete architectural outer-boundary plan is available; reconstruct a candidate F1 footprint from existing GeoJSON polygons. OBJECTID 239 Floor covers open/common area only and must not be treated as the complete footprint.",
+      "area_rule": "Do not calculate final gross floor area or utilization percentages until reconstructed outer boundary is checked for gaps, overlaps, and topology; preserve provenance and uncertainty.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-086",
+      "objectids": [],
+      "source_name": "F1 gross outer boundary reconstruction methodology",
+      "owner_choice": "A",
+      "classification": "geojson_reconstruction_with_pdf_crosscheck",
+      "interpretation": "Reconstruct candidate first-floor outer boundary using F1 GeoJSON, visually cross-check against existing GI_F-1.pdf; flag gaps, holes and uncertain segments. PDF is a visual reference, not a surveyed georeferenced boundary.",
+      "area_rule": "Candidate gross area is provisional; no final gross/net utilization percentages until boundary and internal voids are verified.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-087",
+      "objectids": [],
+      "source_name": "Undigitized internal areas within provisional F1 exterior",
+      "owner_choice": "A",
+      "classification": "potential_interior_floor_space_pending_void_validation",
+      "interpretation": "Gaps inside the reconstructed outer boundary are provisionally considered potential usable interior floor space unless the floor-plan PDF or geometry establishes a genuine void. This does not establish that the gaps are walkable or publicly accessible.",
+      "area_rule": "Retain gaps as unclassified potential interior floor space; do not automatically add to net walkable area or subtract as void. Verify the 11 candidate internal holes and distinguish actual voids from undigitized space before final gross/net calculations.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-088",
+      "objectids": [],
+      "source_name": "F1 interior slab continuity and open-to-below areas",
+      "owner_choice": "A",
+      "classification": "continuous_interior_floor_except_normal_vertical_circulation_openings",
+      "interpretation": "Owner reports no atria or substantial open-to-below spaces; ordinary stair and elevator openings remain exceptions. This does not independently verify all 11 geometry-derived holes.",
+      "area_rule": "Do not classify candidate interior holes as atria or substantial voids by default. Examine normal stair/elevator openings separately and retain uncertain undigitized gaps pending geometry/PDF cross-check.",
+      "status": "owner_confirmed"
+    }
+  ],
+  "next_pending": "F1-089: Validate 11 candidate internal holes against staircase/elevator locations and PDF"
+}

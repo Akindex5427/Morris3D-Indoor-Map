@@ -1,0 +1,258 @@
+{
+  "floor": "F5",
+  "source": "F5.zip / rooms-level-5-WGS.geojson",
+  "decisions": [
+    {
+      "verification_id": "F5-001",
+      "objectids": [
+        121,
+        122,
+        123
+      ],
+      "source_names": [
+        "Faculty Research 0580B",
+        "Faculty Research 0580C",
+        "Faculty Writing 0580D"
+      ],
+      "owner_choice": "A",
+      "classification": "publicly_accessible_research_and_writing_rooms",
+      "interpretation": "Available to library visitors during normal operating hours; do not assume faculty-only restrictions from room names.",
+      "area_rule": "Room polygons include usable interior and furniture; do not treat entire rooms as physical obstructions.",
+      "wheelchair_accessibility": "not_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F5-002",
+      "objectids": [
+        4,
+        138,
+        139,
+        141,
+        142,
+        143,
+        144
+      ],
+      "source_names": [
+        "Groups Study 0580A",
+        "Group Study 0510A",
+        "Group Study 0510B",
+        "Group Study 0550B",
+        "Group  Study 0550A",
+        "Group Study 0540A",
+        "Group Study 0540B"
+      ],
+      "owner_choice": "A",
+      "classification": "public_group_study_rooms",
+      "interpretation": "All seven rooms are accessible to eligible library visitors for group study, including reservations where applicable; they are destinations, not unrestricted public through-routes.",
+      "area_rule": "Rooms include furniture and walkable interior; do not classify entire polygons as physical obstructions.",
+      "wheelchair_accessibility": "not_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F5-003",
+      "objectids": [
+        120
+      ],
+      "source_names": [
+        "Rest Room Male"
+      ],
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_restroom",
+      "interpretation": "Publicly accessible during library operating hours and wheelchair-accessible, as owner confirmed.",
+      "area_rule": "Restroom contains fixtures and walkable interior; entire room polygon is not a physical obstruction.",
+      "wheelchair_accessibility": "owner_confirmed_yes",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F5-004",
+      "objectids": [
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "source_names": [
+        "Lc Books PG To PS",
+        "Lc Books HV To PG",
+        "Lc Books HJ To JC",
+        "Lc Folios A To Z",
+        "Lc Books QR To PS"
+      ],
+      "owner_choice": "A",
+      "classification": "public_collection_shelving_with_walkable_aisles",
+      "interpretation": "Owner confirms visitors may browse all five collections and use aisles between shelving rows during library operating hours.",
+      "area_rule": "Shelving footprints are physical obstructions; aisles between shelves are public walkable areas. Do not treat entire collection polygons as wholly blocked or wholly walkable. Aisle geometry and widths are not independently validated.",
+      "wheelchair_accessibility": "not_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F5-005",
+      "objectids": [
+        170,
+        172
+      ],
+      "source_names": [
+        "Emergency Exit Only",
+        "Emergency Exit"
+      ],
+      "owner_choice": "A",
+      "classification": {
+        "170": "emergency_only_exit",
+        "172": "routine_public_and_emergency_exit"
+      },
+      "interpretation": "Owner confirms OBJECTID 170 is reserved for emergency evacuation only; OBJECTID 172 supports routine public circulation and emergency evacuation.",
+      "routing_rule": "Exclude 170 from normal public pedestrian routing and include in emergency evacuation routing; include 172 in both networks, subject to geometric connectivity verification.",
+      "wheelchair_accessibility": "not_verified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F5-006",
+      "objectids": [
+        169
+      ],
+      "source_names": [
+        "Elevator"
+      ],
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_elevator_F0_F7",
+      "interpretation": "Owner confirms F5 OBJECTID 169 is part of the public wheelchair-accessible elevator system connecting F0 through F7.",
+      "routing_rule": "Represent as accessible vertical circulation with inter-floor connectivity; do not treat the entire elevator polygon as ordinary horizontal walking space.",
+      "wheelchair_accessibility": "owner_confirmed_yes",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F5-007",
+      "objectids": [
+        171
+      ],
+      "source_names": [
+        "Floor"
+      ],
+      "owner_choice": "A",
+      "classification": "complete_fifth_floor_footprint",
+      "interpretation": "Owner confirms OBJECTID 171 represents the entire fifth-floor boundary, including rooms and internal areas. This is a semantic owner confirmation, not independent geometric verification.",
+      "area_rule": "Use OBJECTID 171 as candidate gross floor footprint; do not add contained room or structure areas to it. Reproject to an appropriate metric projected CRS and validate against the PDF before reporting gross area.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F5-008",
+      "objectids": [
+        9,
+        10,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        71,
+        72,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "source_names": [
+        "Srairs Area Upper",
+        "Stair Case",
+        "Stairs Area",
+        "Stairs Area Upper",
+        "Stairs Case"
+      ],
+      "owner_choice": "A",
+      "classification": "public_stair_circulation_normal_and_emergency",
+      "interpretation": "Owner confirms all 100 F5 staircase-related polygons represent components of public stair circulation used for routine pedestrian travel and emergency evacuation; component polygons do not imply 100 distinct staircases. Stair routes are not wheelchair-accessible.",
+      "routing_rule": "Include verified connected stair routes in normal pedestrian and emergency evacuation networks; exclude stairs from wheelchair-accessible routes. Preserve individual step geometry without treating entire stairwell as obstructed.",
+      "status": "owner_confirmed"
+    }
+  ],
+  "next_pending": "F5 functional owner verification complete; geometric footprint, staircase topology and area validation pending.",
+  "geometry_status": "owner-confirmed complete Floor polygon OBJECTID 171; geometric boundary and area require PDF and projected-CRS validation; staircase topology pending"
+}

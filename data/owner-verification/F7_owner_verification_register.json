@@ -1,0 +1,160 @@
+{
+  "floor": "F7",
+  "source": "F7.zip / F7/rooms-level-7-WGS.geojson",
+  "decisions": [
+    {
+      "verification_id": "F7-001",
+      "objectids": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "source_names": [
+        "Classroom 0754",
+        "Classroom 0752",
+        "Classroom 0722",
+        "Classroom 0724"
+      ],
+      "owner_choice": "B",
+      "classification": "scheduled_or_authorized_academic_use",
+      "interpretation": "Owner confirms all four F7 classrooms are used for scheduled classes or authorized academic activities, not unrestricted public through-routing.",
+      "routing_rule": "Exclude from unrestricted public through-routes; preserve authorized destination access. Do not treat entire interiors as physical obstructions.",
+      "wheelchair_accessibility": "unverified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F7-002",
+      "objectids": [
+        12,
+        13,
+        91
+      ],
+      "source_names": [
+        "Testing Services",
+        "Center For Learning Support Services",
+        "Tutoring Center"
+      ],
+      "owner_choices": {
+        "part_1": "B",
+        "part_2": "A"
+      },
+      "classifications": {
+        "12": "scheduled_or_authorized_testing_access",
+        "13": "public_to_eligible_students_or_library_visitors_appointments_where_applicable",
+        "91": "public_to_eligible_students_or_library_visitors_appointments_where_applicable"
+      },
+      "routing_rule": "Testing Services is not unrestricted public through-route. Learning Support Services and Tutoring Center are eligible-user public destinations, not automatically through-routes. Do not classify entire room polygons as physical obstructions.",
+      "wheelchair_accessibility": "unverified",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F7-003",
+      "objectids": [
+        34,
+        89
+      ],
+      "source_names": [
+        "Rest Room Female",
+        "Rest Room Male"
+      ],
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_restrooms",
+      "interpretation": "Owner confirms both F7 restrooms are publicly accessible during library operating hours and wheelchair-accessible.",
+      "routing_rule": "Accessible public destinations; fixtures are obstructions but entire restroom polygons are not; do not automatically use as public through-routes.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F7-004",
+      "objectids": [
+        94,
+        70,
+        95
+      ],
+      "source_names": [
+        "Elevator",
+        "Emergency Exit Only",
+        "Emergency Exit Only"
+      ],
+      "owner_choices": {
+        "part_1": "A",
+        "part_2": "B"
+      },
+      "classifications": {
+        "94": "public_wheelchair_accessible_elevator_F0_F7",
+        "70": "routine_public_and_emergency_exit",
+        "95": "routine_public_and_emergency_exit"
+      },
+      "interpretation": "Owner confirms F7 elevator 94 is public, wheelchair accessible and serves F0\u2013F7; despite the source name Emergency Exit Only, both 70 and 95 allow routine public circulation and emergency evacuation.",
+      "routing_rule": "Elevator 94 is accessible vertical circulation. Exits 70 and 95 are eligible for both routine pedestrian and emergency evacuation networks subject to geometric connectivity; exit wheelchair accessibility not established.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F7-005",
+      "objectids": [
+        35,
+        36,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "source_names": [
+        "Stair Case",
+        "Stairs Area",
+        "Stairs Area Lower",
+        "Stairs Area Upper",
+        "Stairs Upper Area"
+      ],
+      "owner_choice": "A",
+      "classification": "public_routine_pedestrian_and_emergency_stair_circulation",
+      "interpretation": "Owner confirms all 48 F7 staircase-related component polygons are available for routine pedestrian circulation and emergency evacuation. Components do not represent 48 independent staircases.",
+      "routing_rule": "Include connected stairways in routine pedestrian and emergency evacuation routing, exclude stairs from wheelchair-accessible routing; do not classify entire stairwells as obstructed. Connectivity requires geometric validation.",
+      "status": "owner_confirmed"
+    }
+  ],
+  "next_pending": "F7 functional verification complete for identified features; technical footprint and geometry validation pending",
+  "geometry_status": "preliminary source inventory only; no Floor polygon; boundary and gross floor area not verified"
+}

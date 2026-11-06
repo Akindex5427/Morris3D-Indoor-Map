@@ -1,0 +1,110 @@
+{
+  "floor": "F2",
+  "source": "F2.zip / F2/rooms-level-02-WGS.geojson",
+  "decisions": [
+    {
+      "verification_id": "F2-001",
+      "objectids": [
+        2
+      ],
+      "source_name": "Information Resources Management",
+      "owner_choice": "B",
+      "classification": "restricted_staff_workspace",
+      "interpretation": "Restricted staff workspace accessible only to authorized personnel; not public circulation. Interior walkability and furniture layout are not established by this decision.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-002",
+      "objectids": [
+        90
+      ],
+      "source_name": "Faulty And Staff Offices",
+      "owner_choice": "B",
+      "classification": "restricted_faculty_staff_offices",
+      "interpretation": "Restricted to faculty, staff, and authorized personnel; excluded from public circulation. Not automatically a physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-003",
+      "objectids": [
+        93
+      ],
+      "source_name": "Writing Center",
+      "owner_choice": "A",
+      "classification": "public_student_service",
+      "interpretation": "Students and other eligible visitors may enter during service hours for appointments or walk-ins. Public-facing service destination; does not establish unrestricted access outside service hours or detailed furniture geometry.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-004",
+      "objectids": [
+        94
+      ],
+      "source_name": "Library Administration",
+      "owner_choice": "B",
+      "classification": "restricted_administrative_offices",
+      "interpretation": "Library Administration is restricted to authorized personnel. Exclude this polygon from public circulation; do not infer that the room is physically obstructed or non-walkable.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-005",
+      "objectids": [
+        92
+      ],
+      "source_name": "Classroom 0261",
+      "owner_choice": "A",
+      "classification": "scheduled_authorized_educational_classroom",
+      "interpretation": "Accessible for scheduled classes and authorized educational activities, with furniture and walkable interior. Exclude from unrestricted public through-circulation; entire polygon is not a physical obstruction. F2 wheelchair accessibility not separately confirmed.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-006",
+      "objectids": [
+        129
+      ],
+      "source_name": "All Gender Restroom",
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_restroom",
+      "interpretation": "Available to library visitors during operating hours and wheelchair-accessible. Polygon represents a restroom with fixtures and usable walkable interior, not a wholly obstructed area.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-007",
+      "objectids": [
+        56,
+        131
+      ],
+      "source_name": "Rest Room Female; Rest Room Male",
+      "owner_choice": "A",
+      "classification": "public_wheelchair_accessible_restrooms",
+      "interpretation": "Both restrooms are publicly accessible during library operating hours and wheelchair-accessible. Each polygon includes restroom fixtures and walkable interior; neither entire polygon is a physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-008",
+      "objectids": [
+        121,
+        238
+      ],
+      "source_name": "Private Room",
+      "owner_choice": "B",
+      "classification": "restricted_authorized_private_rooms",
+      "interpretation": "Both private rooms are accessible only to staff or specifically authorized personnel. Exclude from unrestricted public circulation; do not classify the full room polygons as physical obstructions. Wheelchair accessibility and interior furniture geometry are not established.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F2-009",
+      "objectids": [
+        1,
+        3
+      ],
+      "source_name": "Floor",
+      "owner_choice": "B",
+      "classification": "owner_identified_complete_floor_footprint_combined",
+      "interpretation": "Owner confirms OBJECTIDs 1 and 3 together represent the complete second-floor footprint, including rooms and enclosed areas. Their overlap must be dissolved to avoid double counting. This owner interpretation requires geometric and PDF cross-validation before approving gross floor area.",
+      "area_rule": "Calculate union of polygons 1 and 3, not sum; verify against PDF and other F2 features before treating union as validated gross footprint.",
+      "status": "owner_confirmed_pending_geometry_validation"
+    }
+  ],
+  "next_pending": "F2-010: Audit overlap and coverage of Floor OBJECTIDs 1 and 3 against room/structure polygons and PDF before next owner question."
+}
