@@ -1,0 +1,32 @@
+{
+  "started": "2026-11-15T22:40:31.613Z",
+  "ended": "2026-11-15T22:41:01.244Z",
+  "results": [
+    {
+      "engine": "webkit",
+      "version": "26.0",
+      "width": 1440,
+      "result": "PASS",
+      "presentation": {
+        "width": 83.75,
+        "height": 37,
+        "text": "Function",
+        "style": "normal"
+      },
+      "scope": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim."
+    },
+    {
+      "engine": "webkit",
+      "version": "26.0",
+      "width": 390,
+      "result": "PASS",
+      "presentation": {
+        "width": 58.75,
+        "height": 56,
+        "text": "Function",
+        "style": "normal"
+      },
+      "scope": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim."
+    }
+  ]
+}

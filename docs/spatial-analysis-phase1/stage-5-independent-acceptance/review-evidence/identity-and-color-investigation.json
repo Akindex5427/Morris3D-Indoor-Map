@@ -1,0 +1,549 @@
+{
+  "aliases": [
+    {
+      "floor": 1,
+      "name": "University Honors",
+      "display_matches": [
+        {
+          "properties": {
+            "OBJECTID": 287,
+            "OBJECTID_1": 287,
+            "FID": 286,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "University Honors",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.00159311430976,
+            "Shape_Length": 0.0015931143097570202,
+            "Shape_Area": 7.041296051144952e-8
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:164",
+              "properties": {
+                "OBJECTID": 164,
+                "level": 1,
+                "base_height": 0,
+                "height": 4,
+                "Shape_Length": 193.37466820015612,
+                "Shape_Area": 1103.021884064008,
+                "name": "Center for Teaching Excellence (0110)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:164"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "floor": 1,
+      "name": "Center for Teaching Excellence",
+      "display_matches": [
+        {
+          "properties": {
+            "OBJECTID": 227,
+            "OBJECTID_1": 227,
+            "FID": 226,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "Center For Teaching Excellence",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.000908242790808,
+            "Shape_Length": 0.0009082427908080484,
+            "Shape_Area": 2.1666872187045895e-8
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:98",
+              "properties": {
+                "OBJECTID": 98,
+                "level": 1,
+                "base_height": 0,
+                "height": 4,
+                "Shape_Length": 110.51798798939842,
+                "Shape_Area": 339.41261144811244,
+                "name": "University Honors (0181)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:98"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "floor": 1,
+      "name": "Information Desk",
+      "display_matches": [
+        {
+          "properties": {
+            "OBJECTID": 155,
+            "OBJECTID_1": 155,
+            "FID": 154,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.0000247842970242,
+            "Shape_Length": 0.00002478429702419296,
+            "Shape_Area": 3.8036431053678134e-11
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:17",
+              "properties": {
+                "OBJECTID": 17,
+                "level": 1,
+                "base_height": 0,
+                "height": 2,
+                "Shape_Length": 3.158128752193763,
+                "Shape_Area": 0.5957898378311952,
+                "name": "Danielle C. Baker Research & Information Desk (0161)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:17"
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 156,
+            "OBJECTID_1": 156,
+            "FID": 155,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.0000243174933688,
+            "Shape_Length": 0.000024317493368808638,
+            "Shape_Area": 3.1032067702575695e-11
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:18",
+              "properties": {
+                "OBJECTID": 18,
+                "level": 1,
+                "base_height": 0,
+                "height": 2,
+                "Shape_Length": 2.9215854930049723,
+                "Shape_Area": 0.48620144139524957,
+                "name": "Danielle C. Baker Research & Information Desk (0161)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:18"
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 157,
+            "OBJECTID_1": 157,
+            "FID": 156,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000236231094361,
+            "Shape_Length": 0.00023623109436073553,
+            "Shape_Area": 2.382069982044199e-9
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:19",
+              "properties": {
+                "OBJECTID": 19,
+                "level": 1,
+                "base_height": 0,
+                "height": 2,
+                "Shape_Length": 30.347466455620573,
+                "Shape_Area": 37.315212451852375,
+                "name": "Danielle C. Baker Research & Information Desk (0161)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:19"
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 158,
+            "OBJECTID_1": 158,
+            "FID": 157,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000213340568529,
+            "Shape_Length": 0.00021334056852875658,
+            "Shape_Area": 8.34264379062262e-10
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:20",
+              "properties": {
+                "OBJECTID": 20,
+                "level": 1,
+                "base_height": 0,
+                "height": 2,
+                "Shape_Length": 27.105593163112697,
+                "Shape_Area": 13.06897640212882,
+                "name": "Danielle C. Baker Research & Information Desk (0161)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:20"
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 159,
+            "OBJECTID_1": 159,
+            "FID": 158,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.0000638210897115,
+            "Shape_Length": 0.00006382108971154815,
+            "Shape_Area": 1.529028602876796e-10
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:21",
+              "properties": {
+                "OBJECTID": 21,
+                "level": 1,
+                "base_height": 0,
+                "height": 2,
+                "Shape_Length": 7.706284860767224,
+                "Shape_Area": 2.3952429249840748,
+                "name": "Danielle C. Baker Research & Information Desk (0161)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:21"
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 160,
+            "OBJECTID_1": 160,
+            "FID": 159,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.0000949593472329,
+            "Shape_Length": 0.00009495934723294827,
+            "Shape_Area": 2.691689063789218e-10
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:22",
+              "properties": {
+                "OBJECTID": 22,
+                "level": 1,
+                "base_height": 0,
+                "height": 2,
+                "Shape_Length": 12.70689361901374,
+                "Shape_Area": 4.216551686288255,
+                "name": "Danielle C. Baker Research & Information Desk (0161)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:22"
+              }
+            }
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 161,
+            "OBJECTID_1": 161,
+            "FID": 160,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.0000610180521013,
+            "Shape_Length": 0.000061018052101300126,
+            "Shape_Area": 1.3962176789765433e-10
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:23",
+              "properties": {
+                "OBJECTID": 23,
+                "level": 1,
+                "base_height": 0,
+                "height": 2,
+                "Shape_Length": 7.372661810337525,
+                "Shape_Area": 2.18721991227277,
+                "name": "Danielle C. Baker Research & Information Desk (0161)",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:23"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "floor": 1,
+      "name": "Circulation Desk",
+      "display_matches": [
+        {
+          "properties": {
+            "OBJECTID": 355,
+            "OBJECTID_1": 355,
+            "FID": 354,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5,
+            "name": "Circulation Desk",
+            "stack": "Stack B",
+            "color": "red",
+            "Shape_Leng": 0.000741797164819,
+            "Shape_Length": 0.0007417971648192285,
+            "Shape_Area": 2.7685909631049708e-8
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:240",
+              "properties": {
+                "OBJECTID": 240,
+                "level": 1,
+                "base_height": 0,
+                "height": 1.5,
+                "Shape_Length": 90.06153055837223,
+                "Shape_Area": 433.7014113487317,
+                "name": "Access Services (0130) & Offices",
+                "stack": "Stack B",
+                "floor": 1,
+                "__roomSearchKey": "/rooms-level-01-WGS.geojson#F1:OBJECTID:240"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "floor": 3,
+      "name": "Siu Press",
+      "display_matches": [
+        {
+          "properties": {
+            "OBJECTID": 876,
+            "OBJECTID_1": 876,
+            "FID": 875,
+            "level": 3,
+            "base_heigh": 13.5,
+            "height": 15.5,
+            "name": "Siu Press",
+            "stack": "Stack D",
+            "color": "white",
+            "Shape_Leng": 0.000995182616971,
+            "Shape_Length": 0.0009951826169713055,
+            "Shape_Area": 2.329330418290589e-8
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-03-WGS.geojson#F3:OBJECTID:239",
+              "properties": {
+                "OBJECTID": 239,
+                "stack": "Stack D",
+                "level": 3,
+                "base_height": 0,
+                "height": 3.5,
+                "name": "Southern Illinois University Press (0362)",
+                "Shape_Length": 124.51043904548722,
+                "Shape_Area": 364.8922283391632,
+                "floor": 3,
+                "__roomSearchKey": "/rooms-level-03-WGS.geojson#F3:OBJECTID:239"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "floor": 3,
+      "name": "Lerner Music Studio",
+      "display_matches": [
+        {
+          "properties": {
+            "OBJECTID": 906,
+            "OBJECTID_1": 906,
+            "FID": 905,
+            "level": 3,
+            "base_heigh": 13.5,
+            "height": 16.5,
+            "name": "Lerner Music Studio",
+            "stack": "Stack D",
+            "color": "lightcyan",
+            "Shape_Leng": 0.000367390240561,
+            "Shape_Length": 0.0003673902405610938,
+            "Shape_Area": 5.36862647281023e-9
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-03-WGS.geojson#F3:OBJECTID:270",
+              "properties": {
+                "OBJECTID": 270,
+                "stack": "Stack D",
+                "level": 3,
+                "base_height": 0,
+                "height": 3,
+                "name": "Lerner Music Studio",
+                "Shape_Length": 44.782014836597746,
+                "Shape_Area": 84.1004449997262,
+                "floor": 3,
+                "__roomSearchKey": "/rooms-level-03-WGS.geojson#F3:OBJECTID:270"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "floor": 5,
+      "name": "Study Group 0580B",
+      "display_matches": [
+        {
+          "properties": {
+            "OBJECTID": 1327,
+            "OBJECTID_1": 1327,
+            "FID": 1326,
+            "level": 5,
+            "base_heigh": 21.5,
+            "height": 23,
+            "name": "Study Group 0580B",
+            "stack": "Stack F",
+            "color": "coral",
+            "Shape_Leng": 0.000287857624684,
+            "Shape_Length": 0.0002878576246836515,
+            "Shape_Area": 4.233662229113524e-9
+          },
+          "matches": [
+            {
+              "key": "/rooms-level-5-WGS.geojson#F5:OBJECTID:121",
+              "properties": {
+                "OBJECTID": 121,
+                "stack": "Stack F",
+                "level": 5,
+                "base_height": 0,
+                "height": 3,
+                "name": "Faculty Research 0580B",
+                "Shape_Length": 36.440779813366305,
+                "Shape_Area": 66.3208210574194,
+                "floor": 5,
+                "__roomSearchKey": "/rooms-level-5-WGS.geojson#F5:OBJECTID:121"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "colors": [
+    {
+      "floor": 2,
+      "missing": [
+        {
+          "key": "/rooms-level-02-WGS.geojson#F2:OBJECTID:266",
+          "properties": {
+            "OBJECTID": 266,
+            "level": 2,
+            "base_height": 0,
+            "height": 0.6,
+            "Shape_Length": 23.41007512228661,
+            "Shape_Area": 24.855116126884486,
+            "name": "Emergency Exit",
+            "stack": "Stack C",
+            "floor": 2,
+            "__roomSearchKey": "/rooms-level-02-WGS.geojson#F2:OBJECTID:266"
+          },
+          "rendered_default": [
+            100,
+            150,
+            200
+          ]
+        }
+      ],
+      "combined_exit_colors": []
+    },
+    {
+      "floor": 6,
+      "missing": [
+        {
+          "key": "/rooms-level-6-WGS.geojson#F6:OBJECTID:143",
+          "properties": {
+            "OBJECTID": 143,
+            "level": 6,
+            "base_height": 0,
+            "height": 0.6,
+            "Shape_Length": 48.216667486723075,
+            "Shape_Area": 102.49675405405353,
+            "name": "Emergency Exit Only",
+            "stack": "Stack G",
+            "floor": 6,
+            "__roomSearchKey": "/rooms-level-6-WGS.geojson#F6:OBJECTID:143"
+          },
+          "rendered_default": [
+            100,
+            150,
+            200
+          ]
+        },
+        {
+          "key": "/rooms-level-6-WGS.geojson#F6:OBJECTID:144",
+          "properties": {
+            "OBJECTID": 144,
+            "level": 6,
+            "base_height": 0,
+            "height": 0.6,
+            "Shape_Length": 47.11414331222853,
+            "Shape_Area": 72.21189985755076,
+            "name": "Emergency Exit",
+            "stack": "Stack G",
+            "floor": 6,
+            "__roomSearchKey": "/rooms-level-6-WGS.geojson#F6:OBJECTID:144"
+          },
+          "rendered_default": [
+            100,
+            150,
+            200
+          ]
+        }
+      ],
+      "combined_exit_colors": []
+    }
+  ]
+}

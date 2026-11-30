@@ -16,6 +16,7 @@ import { useIndoorBuilding, buildFilteredIndoorFeatureCollection, computeElevati
 import MapCameraControls from "./MapCameraControls";
 import RoomColorLegend from "./RoomColorLegend";
 import { createCorrespondenceLayers, correspondenceOverlayData } from "../layers/roomCorrespondenceLayers";
+import { spatialAnalysisOverlayData, createSpatialAnalysisLayers } from "../layers/spatialAnalysisLayers";
 import { useMapCameraNavigation } from "../hooks/useMapCameraNavigation";
 import { DEFAULT_BUILDING_ORIENTATION, MIN_MAP_ZOOM, MAX_MAP_ZOOM, fitBuildingCamera, getBuildingFitPoints, getWallFitPoints } from "../utils/buildingCamera";
 import { useBuildingWallLayers } from "../layers/buildingWallLayer";
@@ -243,6 +244,7 @@ const Map3D = ({
   onRoomHover,
   roomColorMode = "original",
   correspondenceFeatures,
+  spatialAnalysisFeatures = EMPTY_FEATURES,
   correspondenceMatch = null, overlapFocusRequest = null,
   authoritativeFeatures = EMPTY_FEATURES,
   viewState: externalViewState,
@@ -653,6 +655,9 @@ const Map3D = ({
     authoritativeFeatures, floorsToDisplay, BUILDING_FLOOR_SPACING, heightExaggeration, correspondenceMatch),
     [correspondenceFeatures, authoritativeFeatures, floorsToDisplay, heightExaggeration, correspondenceMatch]);
   const correspondenceLayers = useMemo(() => createCorrespondenceLayers({ data: correspondenceData }), [correspondenceData]);
+  const spatialAnalysisLayers = useMemo(() => createSpatialAnalysisLayers(spatialAnalysisOverlayData(
+    spatialAnalysisFeatures, authoritativeFeatures, floorsToDisplay, BUILDING_FLOOR_SPACING, heightExaggeration)),
+    [spatialAnalysisFeatures, authoritativeFeatures, floorsToDisplay, heightExaggeration]);
   const lastOverlapFocusKey = useRef(null);
   useEffect(() => {
     if (!overlapFocusRequest || lastOverlapFocusKey.current === overlapFocusRequest.key || !isDeckReady ||
@@ -682,6 +687,7 @@ const Map3D = ({
     ...nightEnvelopeLayers(stackedWallLayers, environment.surfaceNight, nightTuning, floorsToDisplay.length),
     // Low-opacity fixture halos accompany the illuminated room surfaces.
     ...interiorLightLayers,
+    ...spatialAnalysisLayers,
     ...correspondenceLayers,
   ];
   const activeRenderPath =

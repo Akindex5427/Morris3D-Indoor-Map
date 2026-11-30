@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "suites": [
+    {
+      "suite": "5D-qa",
+      "passed": 4
+    },
+    {
+      "suite": "independent-browser",
+      "passed": 15
+    },
+    {
+      "suite": "supplemental-browser",
+      "passed": 2
+    }
+  ],
+  "state_probes": 8,
+  "original_reproduction": "PASS",
+  "excel_samples": 9,
+  "excel_formulas_evaluated": 0,
+  "note": "One installed Excel CSV-open path only; LF/space not prefixed remains compatibility limitation."
+}

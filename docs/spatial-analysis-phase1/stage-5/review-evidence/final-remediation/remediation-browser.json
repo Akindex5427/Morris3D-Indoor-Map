@@ -1,0 +1,2258 @@
+{
+  "results": [
+    {
+      "name": "All eight comparison values and VERIFIED labels match Stage 2; all rows simultaneously visible",
+      "status": "passed",
+      "comparison": [
+        {
+          "floor": 0,
+          "value": 5630.92474451664,
+          "text": "F0\n5,630.92 m²\nVERIFIED"
+        },
+        {
+          "floor": 1,
+          "value": 5569.212031039911,
+          "text": "F1\n5,569.21 m²\nVERIFIED"
+        },
+        {
+          "floor": 2,
+          "value": 4335.906537076231,
+          "text": "F2\n4,335.91 m²\nVERIFIED"
+        },
+        {
+          "floor": 3,
+          "value": 2883.862927776302,
+          "text": "F3\n2,883.86 m²\nVERIFIED"
+        },
+        {
+          "floor": 4,
+          "value": 2384.5888022828735,
+          "text": "F4\n2,384.59 m²\nVERIFIED"
+        },
+        {
+          "floor": 5,
+          "value": 5697.771013230615,
+          "text": "F5\n5,697.77 m²\nVERIFIED"
+        },
+        {
+          "floor": 6,
+          "value": 4292.269770203395,
+          "text": "F6\n4,292.27 m²\nVERIFIED"
+        },
+        {
+          "floor": 7,
+          "value": 4312.387576991141,
+          "text": "F7\n4,312.39 m²\nVERIFIED"
+        }
+      ],
+      "simultaneous": true
+    },
+    {
+      "name": "Comparison selects a floor through the existing application floor control",
+      "status": "passed"
+    },
+    {
+      "name": "F0 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 147,
+      "categories": [
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F0 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 147,
+      "categories": [
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F1 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 355,
+      "categories": [
+        {
+          "key": "auditorium",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "circulation",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "classroom",
+          "bar": [
+            145,
+            112,
+            158
+          ],
+          "donut": [
+            145,
+            112,
+            158
+          ],
+          "allocation": [
+            145,
+            112,
+            158
+          ],
+          "legend": [
+            145,
+            112,
+            158
+          ]
+        },
+        {
+          "key": "elevator",
+          "bar": [
+            81,
+            131,
+            103
+          ],
+          "donut": [
+            81,
+            131,
+            103
+          ],
+          "allocation": [
+            81,
+            131,
+            103
+          ],
+          "legend": [
+            81,
+            131,
+            103
+          ]
+        },
+        {
+          "key": "exhibition",
+          "bar": [
+            182,
+            93,
+            101
+          ],
+          "donut": [
+            182,
+            93,
+            101
+          ],
+          "allocation": [
+            182,
+            93,
+            101
+          ],
+          "legend": [
+            182,
+            93,
+            101
+          ]
+        },
+        {
+          "key": "food_service",
+          "bar": [
+            99,
+            121,
+            138
+          ],
+          "donut": null,
+          "allocation": null,
+          "legend": [
+            99,
+            121,
+            138
+          ]
+        },
+        {
+          "key": "laboratory",
+          "bar": [
+            139,
+            121,
+            77
+          ],
+          "donut": [
+            139,
+            121,
+            77
+          ],
+          "allocation": [
+            139,
+            121,
+            77
+          ],
+          "legend": [
+            139,
+            121,
+            77
+          ]
+        },
+        {
+          "key": "office",
+          "bar": [
+            69,
+            111,
+            146
+          ],
+          "donut": [
+            69,
+            111,
+            146
+          ],
+          "allocation": [
+            69,
+            111,
+            146
+          ],
+          "legend": [
+            69,
+            111,
+            146
+          ]
+        },
+        {
+          "key": "restroom",
+          "bar": [
+            149,
+            120,
+            108
+          ],
+          "donut": [
+            149,
+            120,
+            108
+          ],
+          "allocation": [
+            149,
+            120,
+            108
+          ],
+          "legend": [
+            149,
+            120,
+            108
+          ]
+        },
+        {
+          "key": "service",
+          "bar": [
+            101,
+            150,
+            149
+          ],
+          "donut": [
+            101,
+            150,
+            149
+          ],
+          "allocation": [
+            101,
+            150,
+            149
+          ],
+          "legend": [
+            101,
+            150,
+            149
+          ]
+        },
+        {
+          "key": "staircase",
+          "bar": [
+            119,
+            115,
+            177
+          ],
+          "donut": [
+            119,
+            115,
+            177
+          ],
+          "allocation": [
+            119,
+            115,
+            177
+          ],
+          "legend": [
+            119,
+            115,
+            177
+          ]
+        },
+        {
+          "key": "structure",
+          "bar": [
+            154,
+            89,
+            109
+          ],
+          "donut": [
+            154,
+            89,
+            109
+          ],
+          "allocation": [
+            154,
+            89,
+            109
+          ],
+          "legend": [
+            154,
+            89,
+            109
+          ]
+        },
+        {
+          "key": "study",
+          "bar": [
+            103,
+            121,
+            75
+          ],
+          "donut": [
+            103,
+            121,
+            75
+          ],
+          "allocation": [
+            103,
+            121,
+            75
+          ],
+          "legend": [
+            103,
+            121,
+            75
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F1 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 355,
+      "categories": [
+        {
+          "key": "mixed",
+          "bar": [
+            171,
+            115,
+            46
+          ],
+          "donut": [
+            171,
+            115,
+            46
+          ],
+          "allocation": [
+            171,
+            115,
+            46
+          ],
+          "legend": [
+            171,
+            115,
+            46
+          ]
+        },
+        {
+          "key": "public",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "scheduled_authorized",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "staff_restricted",
+          "bar": [
+            145,
+            112,
+            158
+          ],
+          "donut": [
+            145,
+            112,
+            158
+          ],
+          "allocation": [
+            145,
+            112,
+            158
+          ],
+          "legend": [
+            145,
+            112,
+            158
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F2 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 241,
+      "categories": [
+        {
+          "key": "classroom",
+          "bar": [
+            145,
+            112,
+            158
+          ],
+          "donut": [
+            145,
+            112,
+            158
+          ],
+          "allocation": [
+            145,
+            112,
+            158
+          ],
+          "legend": [
+            145,
+            112,
+            158
+          ]
+        },
+        {
+          "key": "office",
+          "bar": [
+            69,
+            111,
+            146
+          ],
+          "donut": [
+            69,
+            111,
+            146
+          ],
+          "allocation": [
+            69,
+            111,
+            146
+          ],
+          "legend": [
+            69,
+            111,
+            146
+          ]
+        },
+        {
+          "key": "restroom",
+          "bar": [
+            149,
+            120,
+            108
+          ],
+          "donut": [
+            149,
+            120,
+            108
+          ],
+          "allocation": [
+            149,
+            120,
+            108
+          ],
+          "legend": [
+            149,
+            120,
+            108
+          ]
+        },
+        {
+          "key": "service",
+          "bar": [
+            101,
+            150,
+            149
+          ],
+          "donut": [
+            101,
+            150,
+            149
+          ],
+          "allocation": [
+            101,
+            150,
+            149
+          ],
+          "legend": [
+            101,
+            150,
+            149
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F2 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 241,
+      "categories": [
+        {
+          "key": "public",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "scheduled_authorized",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "staff_restricted",
+          "bar": [
+            145,
+            112,
+            158
+          ],
+          "donut": [
+            145,
+            112,
+            158
+          ],
+          "allocation": [
+            145,
+            112,
+            158
+          ],
+          "legend": [
+            145,
+            112,
+            158
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 288,
+      "categories": [
+        {
+          "key": "circulation",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "elevator",
+          "bar": [
+            81,
+            131,
+            103
+          ],
+          "donut": [
+            81,
+            131,
+            103
+          ],
+          "allocation": [
+            81,
+            131,
+            103
+          ],
+          "legend": [
+            81,
+            131,
+            103
+          ]
+        },
+        {
+          "key": "office",
+          "bar": [
+            69,
+            111,
+            146
+          ],
+          "donut": [
+            69,
+            111,
+            146
+          ],
+          "allocation": [
+            69,
+            111,
+            146
+          ],
+          "legend": [
+            69,
+            111,
+            146
+          ]
+        },
+        {
+          "key": "restroom",
+          "bar": [
+            149,
+            120,
+            108
+          ],
+          "donut": [
+            149,
+            120,
+            108
+          ],
+          "allocation": [
+            149,
+            120,
+            108
+          ],
+          "legend": [
+            149,
+            120,
+            108
+          ]
+        },
+        {
+          "key": "study",
+          "bar": [
+            103,
+            121,
+            75
+          ],
+          "donut": [
+            103,
+            121,
+            75
+          ],
+          "allocation": [
+            103,
+            121,
+            75
+          ],
+          "legend": [
+            103,
+            121,
+            75
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F3 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 288,
+      "categories": [
+        {
+          "key": "public",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "scheduled_authorized",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "staff_restricted",
+          "bar": [
+            145,
+            112,
+            158
+          ],
+          "donut": [
+            145,
+            112,
+            158
+          ],
+          "allocation": [
+            145,
+            112,
+            158
+          ],
+          "legend": [
+            145,
+            112,
+            158
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 199,
+      "categories": [
+        {
+          "key": "circulation",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "collections",
+          "bar": [
+            171,
+            115,
+            46
+          ],
+          "donut": [
+            171,
+            115,
+            46
+          ],
+          "allocation": [
+            171,
+            115,
+            46
+          ],
+          "legend": [
+            171,
+            115,
+            46
+          ]
+        },
+        {
+          "key": "elevator",
+          "bar": [
+            81,
+            131,
+            103
+          ],
+          "donut": [
+            81,
+            131,
+            103
+          ],
+          "allocation": [
+            81,
+            131,
+            103
+          ],
+          "legend": [
+            81,
+            131,
+            103
+          ]
+        },
+        {
+          "key": "office",
+          "bar": [
+            69,
+            111,
+            146
+          ],
+          "donut": [
+            69,
+            111,
+            146
+          ],
+          "allocation": [
+            69,
+            111,
+            146
+          ],
+          "legend": [
+            69,
+            111,
+            146
+          ]
+        },
+        {
+          "key": "research",
+          "bar": [
+            166,
+            101,
+            54
+          ],
+          "donut": [
+            166,
+            101,
+            54
+          ],
+          "allocation": [
+            166,
+            101,
+            54
+          ],
+          "legend": [
+            166,
+            101,
+            54
+          ]
+        },
+        {
+          "key": "restroom",
+          "bar": [
+            149,
+            120,
+            108
+          ],
+          "donut": [
+            149,
+            120,
+            108
+          ],
+          "allocation": [
+            149,
+            120,
+            108
+          ],
+          "legend": [
+            149,
+            120,
+            108
+          ]
+        },
+        {
+          "key": "study",
+          "bar": [
+            103,
+            121,
+            75
+          ],
+          "donut": [
+            103,
+            121,
+            75
+          ],
+          "allocation": [
+            103,
+            121,
+            75
+          ],
+          "legend": [
+            103,
+            121,
+            75
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F4 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 199,
+      "categories": [
+        {
+          "key": "mixed",
+          "bar": [
+            171,
+            115,
+            46
+          ],
+          "donut": [
+            171,
+            115,
+            46
+          ],
+          "allocation": [
+            171,
+            115,
+            46
+          ],
+          "legend": [
+            171,
+            115,
+            46
+          ]
+        },
+        {
+          "key": "public",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "scheduled_authorized",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "staff_restricted",
+          "bar": [
+            145,
+            112,
+            158
+          ],
+          "donut": [
+            145,
+            112,
+            158
+          ],
+          "allocation": [
+            145,
+            112,
+            158
+          ],
+          "legend": [
+            145,
+            112,
+            158
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F5 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 148,
+      "categories": [
+        {
+          "key": "circulation",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "collections",
+          "bar": [
+            171,
+            115,
+            46
+          ],
+          "donut": [
+            171,
+            115,
+            46
+          ],
+          "allocation": [
+            171,
+            115,
+            46
+          ],
+          "legend": [
+            171,
+            115,
+            46
+          ]
+        },
+        {
+          "key": "elevator",
+          "bar": [
+            81,
+            131,
+            103
+          ],
+          "donut": [
+            81,
+            131,
+            103
+          ],
+          "allocation": [
+            81,
+            131,
+            103
+          ],
+          "legend": [
+            81,
+            131,
+            103
+          ]
+        },
+        {
+          "key": "research",
+          "bar": [
+            166,
+            101,
+            54
+          ],
+          "donut": [
+            166,
+            101,
+            54
+          ],
+          "allocation": [
+            166,
+            101,
+            54
+          ],
+          "legend": [
+            166,
+            101,
+            54
+          ]
+        },
+        {
+          "key": "restroom",
+          "bar": [
+            149,
+            120,
+            108
+          ],
+          "donut": null,
+          "allocation": null,
+          "legend": [
+            149,
+            120,
+            108
+          ]
+        },
+        {
+          "key": "staircase",
+          "bar": [
+            119,
+            115,
+            177
+          ],
+          "donut": [
+            119,
+            115,
+            177
+          ],
+          "allocation": [
+            119,
+            115,
+            177
+          ],
+          "legend": [
+            119,
+            115,
+            177
+          ]
+        },
+        {
+          "key": "study",
+          "bar": [
+            103,
+            121,
+            75
+          ],
+          "donut": [
+            103,
+            121,
+            75
+          ],
+          "allocation": [
+            103,
+            121,
+            75
+          ],
+          "legend": [
+            103,
+            121,
+            75
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F5 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 148,
+      "categories": [
+        {
+          "key": "emergency_only",
+          "bar": [
+            182,
+            93,
+            101
+          ],
+          "donut": [
+            182,
+            93,
+            101
+          ],
+          "allocation": [
+            182,
+            93,
+            101
+          ],
+          "legend": [
+            182,
+            93,
+            101
+          ]
+        },
+        {
+          "key": "public",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F6 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 138,
+      "categories": [
+        {
+          "key": "circulation",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "collections",
+          "bar": [
+            171,
+            115,
+            46
+          ],
+          "donut": [
+            171,
+            115,
+            46
+          ],
+          "allocation": [
+            171,
+            115,
+            46
+          ],
+          "legend": [
+            171,
+            115,
+            46
+          ]
+        },
+        {
+          "key": "elevator",
+          "bar": [
+            81,
+            131,
+            103
+          ],
+          "donut": [
+            81,
+            131,
+            103
+          ],
+          "allocation": [
+            81,
+            131,
+            103
+          ],
+          "legend": [
+            81,
+            131,
+            103
+          ]
+        },
+        {
+          "key": "restroom",
+          "bar": [
+            149,
+            120,
+            108
+          ],
+          "donut": [
+            149,
+            120,
+            108
+          ],
+          "allocation": [
+            149,
+            120,
+            108
+          ],
+          "legend": [
+            149,
+            120,
+            108
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F6 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 138,
+      "categories": [
+        {
+          "key": "emergency_only",
+          "bar": [
+            182,
+            93,
+            101
+          ],
+          "donut": [
+            182,
+            93,
+            101
+          ],
+          "allocation": [
+            182,
+            93,
+            101
+          ],
+          "legend": [
+            182,
+            93,
+            101
+          ]
+        },
+        {
+          "key": "public",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "scheduled_authorized",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F7 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 90,
+      "categories": [
+        {
+          "key": "circulation",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "elevator",
+          "bar": [
+            81,
+            131,
+            103
+          ],
+          "donut": [
+            81,
+            131,
+            103
+          ],
+          "allocation": [
+            81,
+            131,
+            103
+          ],
+          "legend": [
+            81,
+            131,
+            103
+          ]
+        },
+        {
+          "key": "restroom",
+          "bar": [
+            149,
+            120,
+            108
+          ],
+          "donut": [
+            149,
+            120,
+            108
+          ],
+          "allocation": [
+            149,
+            120,
+            108
+          ],
+          "legend": [
+            149,
+            120,
+            108
+          ]
+        },
+        {
+          "key": "service",
+          "bar": [
+            101,
+            150,
+            149
+          ],
+          "donut": [
+            101,
+            150,
+            149
+          ],
+          "allocation": [
+            101,
+            150,
+            149
+          ],
+          "legend": [
+            101,
+            150,
+            149
+          ]
+        },
+        {
+          "key": "staircase",
+          "bar": [
+            119,
+            115,
+            177
+          ],
+          "donut": [
+            119,
+            115,
+            177
+          ],
+          "allocation": [
+            119,
+            115,
+            177
+          ],
+          "legend": [
+            119,
+            115,
+            177
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F7 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "status": "passed",
+      "count": 90,
+      "categories": [
+        {
+          "key": "public",
+          "bar": [
+            20,
+            133,
+            140
+          ],
+          "donut": [
+            20,
+            133,
+            140
+          ],
+          "allocation": [
+            20,
+            133,
+            140
+          ],
+          "legend": [
+            20,
+            133,
+            140
+          ]
+        },
+        {
+          "key": "scheduled_authorized",
+          "bar": [
+            84,
+            118,
+            173
+          ],
+          "donut": [
+            84,
+            118,
+            173
+          ],
+          "allocation": [
+            84,
+            118,
+            173
+          ],
+          "legend": [
+            84,
+            118,
+            173
+          ]
+        },
+        {
+          "key": "unknown",
+          "bar": [
+            124,
+            136,
+            151
+          ],
+          "donut": [
+            124,
+            136,
+            151
+          ],
+          "allocation": [
+            124,
+            136,
+            151
+          ],
+          "legend": [
+            124,
+            136,
+            151
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Physical mode is explicitly UNAVAILABLE and creates no analytical geometry",
+      "status": "passed",
+      "text": "Physical obstruction UNAVAILABLE\n\nMeasurements and classifications are unavailable. No obstruction polygons are displayed. Access restrictions, uncovered areas and unknown classifications cannot establish physical obstructions.\n\nNo independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+    },
+    {
+      "name": "F0 verification uses explicit assertion or historical fingerprint evidence; no technical-to-owner promotion",
+      "status": "passed",
+      "counts": {
+        "@historical": 42,
+        "@unresolved": 106
+      }
+    },
+    {
+      "name": "F1 verification uses explicit assertion or historical fingerprint evidence; no technical-to-owner promotion",
+      "status": "passed",
+      "counts": {
+        "@provisional": 348,
+        "@unresolved": 7
+      }
+    },
+    {
+      "name": "Collapsed summary retains actual floor, coverage, mode, statuses and warnings",
+      "status": "passed",
+      "summary": "F1 · Verification\nMapped Polygon Coverage\n5,569.21 m²\nTechnically verified\n\nFunction / access: PROVISIONAL · 0 fully owner-verified features.\n\nGross floor area, physical obstruction and net usable area: UNAVAILABLE.\n\nOwner source link: unverified · 99 unresolved records.\n\nClear analytical view"
+    },
+    {
+      "name": "D1: room-search clear removes analytical details, selection and all temporary layers",
+      "status": "passed"
+    },
+    {
+      "name": "D4: all tab targets persist with matching roles, labels and hidden state; keyboard navigation works",
+      "status": "passed",
+      "aria": [
+        {
+          "tab": "sa-tab-functional",
+          "target": "sa-content-functional",
+          "role": "tabpanel",
+          "label": "sa-tab-functional",
+          "hidden": true,
+          "selected": false
+        },
+        {
+          "tab": "sa-tab-access",
+          "target": "sa-content-access",
+          "role": "tabpanel",
+          "label": "sa-tab-access",
+          "hidden": false,
+          "selected": true
+        },
+        {
+          "tab": "sa-tab-quality",
+          "target": "sa-content-quality",
+          "role": "tabpanel",
+          "label": "sa-tab-quality",
+          "hidden": true,
+          "selected": false
+        },
+        {
+          "tab": "sa-tab-source",
+          "target": "sa-content-source",
+          "role": "tabpanel",
+          "label": "sa-tab-source",
+          "hidden": true,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "name": "D5: actual composited dark selected-tab contrast exceeds 4.5:1",
+      "status": "passed",
+      "contrast": {
+        "foreground": "rgb(165, 201, 238)",
+        "background": "rgba(17, 29, 41, 0.92)",
+        "opaque_parent": "rgb(23, 42, 58)",
+        "composite_background": [
+          17.48,
+          30.04,
+          42.36
+        ],
+        "ratio": 9.792084137198538,
+        "font_size": "13px"
+      }
+    },
+    {
+      "name": "Responsive interactions 320x568: donut, touch selection, mode, collapse/expand and map controls",
+      "status": "passed",
+      "layout": {
+        "width": 320,
+        "height": 568,
+        "panel": {
+          "x": 21,
+          "y": 155.3125,
+          "width": 208,
+          "height": 361.6875,
+          "bottom": 517
+        },
+        "document_overflow": false,
+        "content_overflow": false,
+        "client_width": 206,
+        "scroll_width": 206,
+        "donut_width": 182,
+        "donut_fits": true,
+        "fit_reachable": true
+      }
+    },
+    {
+      "name": "Responsive interactions 390x844: donut, touch selection, mode, collapse/expand and map controls",
+      "status": "passed",
+      "layout": {
+        "width": 390,
+        "height": 844,
+        "panel": {
+          "x": 21,
+          "y": 363,
+          "width": 278,
+          "height": 430,
+          "bottom": 793
+        },
+        "document_overflow": false,
+        "content_overflow": false,
+        "client_width": 276,
+        "scroll_width": 276,
+        "donut_width": 205,
+        "donut_fits": true,
+        "fit_reachable": true
+      }
+    },
+    {
+      "name": "Responsive interactions 768x1024: donut, touch selection, mode, collapse/expand and map controls",
+      "status": "passed",
+      "layout": {
+        "width": 768,
+        "height": 1024,
+        "panel": {
+          "x": 21,
+          "y": 543,
+          "width": 656,
+          "height": 430,
+          "bottom": 973
+        },
+        "document_overflow": false,
+        "content_overflow": false,
+        "client_width": 654,
+        "scroll_width": 654,
+        "donut_width": 205,
+        "donut_fits": true,
+        "fit_reachable": true
+      }
+    },
+    {
+      "name": "Responsive interactions 1024x768: donut, touch selection, mode, collapse/expand and map controls",
+      "status": "passed",
+      "layout": {
+        "width": 1024,
+        "height": 768,
+        "panel": {
+          "x": 409,
+          "y": 107.65625,
+          "width": 390,
+          "height": 609.34375,
+          "bottom": 717
+        },
+        "document_overflow": false,
+        "content_overflow": false,
+        "client_width": 388,
+        "scroll_width": 388,
+        "donut_width": 205,
+        "donut_fits": true,
+        "fit_reachable": true
+      }
+    },
+    {
+      "name": "Responsive interactions 1440x1000: donut, touch selection, mode, collapse/expand and map controls",
+      "status": "passed",
+      "layout": {
+        "width": 1440,
+        "height": 1000,
+        "panel": {
+          "x": 439,
+          "y": 115.0625,
+          "width": 390,
+          "height": 833.9375,
+          "bottom": 949
+        },
+        "document_overflow": false,
+        "content_overflow": false,
+        "client_width": 388,
+        "scroll_width": 388,
+        "donut_width": 205,
+        "donut_fits": true,
+        "fit_reachable": true
+      }
+    },
+    {
+      "name": "Responsive interactions 844x390: donut, touch selection, mode, collapse/expand and map controls",
+      "status": "passed",
+      "layout": {
+        "width": 844,
+        "height": 390,
+        "panel": {
+          "x": 21,
+          "y": 61,
+          "width": 732,
+          "height": 278,
+          "bottom": 339
+        },
+        "document_overflow": false,
+        "content_overflow": false,
+        "client_width": 730,
+        "scroll_width": 730,
+        "donut_width": 205,
+        "donut_fits": true,
+        "fit_reachable": true
+      }
+    },
+    {
+      "name": "Comparison source mismatch withholds only affected value without substituting zero; retry restores eight verified rows",
+      "status": "passed"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,9 @@
+# Option C focused remediation report
+
+The original three F1 routing tests failed before reaching route assertions because their exact historical labels no longer occur in the current individual-floor source. Historical individual geometry authentication maps FID 147 to OBJECTID 164 (western footprint), FID 87 to OBJECTID 98 (eastern footprint), and first desk FID 15 to OBJECTID 17. Test fixtures now select these unique source IDs and verify their full source, graph, geometry, and obstacle hashes.
+
+H10 retains its encoded anchor, centroid distinction, fixed coordinate, and original tolerance. Independent resolution confirms the western graph point remains within that tolerance. H11/H12 retain route success, diagnostic-segment, and resolved endpoint assertions. Test-only checks additionally require nonempty routes, graph node/edge continuity, endpoints at the graph-resolved snap, and independent topology checks against supplied obstacles for computed and rendered paths. These checks concern the technical graph only.
+
+Separate current-name tests confirm and route to current Honors OBJECTID 98 and CTE OBJECTID 164. Their identities, geometries, names and graph approaches are distinct. The combined F-ALL export was not modified. Its historical names remain a separate observed source inconsistency; no export change was authorized.
+
+The work is limited to `src/utils/routeAnchors.test.js`, two test-only fixture files under `src/utils/__fixtures__/`, and this evidence directory. Protected scientific inputs authenticate unchanged. The independent acceptance baseline was 474/456/18/0; after remediation the suite reports 477 total, 462 passed, 15 failed, 0 skipped. The 15 other historical failures remain visible. Focused suite: 156 passed. Production build: PASS. Browser S4-AR-01: PASS; UI route results are recorded in `browser-results.json`.

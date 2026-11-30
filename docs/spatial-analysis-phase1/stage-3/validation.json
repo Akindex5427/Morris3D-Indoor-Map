@@ -1,0 +1,366 @@
+{
+  "stage": 3,
+  "branch": "feature/spatial-analysis-phase1",
+  "head": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+  "production_activation": false,
+  "local_availability": "Vite development only; import.meta.env.DEV",
+  "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+  "integrity": {
+    "protected_files_checked": 173,
+    "protected_files_unchanged": 170,
+    "authorized_runtime_integration_changes": [
+      "src/App.jsx",
+      "src/components/Map3D.jsx",
+      "src/components/MultiFloorRouteTimeline.jsx"
+    ],
+    "pre_stage3_files_checked": 1015,
+    "only_preexisting_files_modified": [
+      "src/App.jsx",
+      "src/components/Map3D.jsx",
+      "src/components/MultiFloorRouteTimeline.jsx"
+    ],
+    "stage1_and_stage2_unchanged": true,
+    "original_tests_unchanged": true,
+    "netlify_configuration_unchanged": true,
+    "sources": [
+      {
+        "floor": 0,
+        "source": "public/rooms-basement-WGS.geojson",
+        "sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+        "mapped_polygon_coverage_m2": 5630.92474451664
+      },
+      {
+        "floor": 1,
+        "source": "public/rooms-level-01-WGS.geojson",
+        "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+        "mapped_polygon_coverage_m2": 5569.212031039911
+      },
+      {
+        "floor": 2,
+        "source": "public/rooms-level-02-WGS.geojson",
+        "sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+        "mapped_polygon_coverage_m2": 4335.906537076231
+      },
+      {
+        "floor": 3,
+        "source": "public/rooms-level-03-WGS.geojson",
+        "sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+        "mapped_polygon_coverage_m2": 2883.862927776302
+      },
+      {
+        "floor": 4,
+        "source": "public/rooms-level-04-WGS.geojson",
+        "sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+        "mapped_polygon_coverage_m2": 2384.5888022828735
+      },
+      {
+        "floor": 5,
+        "source": "public/rooms-level-5-WGS.geojson",
+        "sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+        "mapped_polygon_coverage_m2": 5697.771013230615
+      },
+      {
+        "floor": 6,
+        "source": "public/rooms-level-6-WGS.geojson",
+        "sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+        "mapped_polygon_coverage_m2": 4292.269770203395
+      },
+      {
+        "floor": 7,
+        "source": "public/rooms-level-7-WGS.geojson",
+        "sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+        "mapped_polygon_coverage_m2": 4312.387576991141
+      }
+    ]
+  },
+  "tests": {
+    "stage2": {
+      "files": 43,
+      "passed": 385,
+      "failed": 18,
+      "pending": 0
+    },
+    "stage3": {
+      "files": 46,
+      "passed": 405,
+      "failed": 18,
+      "pending": 0
+    },
+    "dashboard": {
+      "files": 3,
+      "passed": 20,
+      "failed": 0,
+      "pending": 0
+    }
+  },
+  "existing_test_statuses_unchanged": 403,
+  "additional_regressions": 0,
+  "failures": [
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization finds every removed/added feature and the separate height-only change",
+      "message": "AssertionError: expected [ 137, 138, 139, 140, 146 ] to deeply equal [ 137, 138, 139, 140 ]"
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization assesses the owner replacement without mutating either export or any unrelated floor",
+      "message": "AssertionError: expected [ '6:1610', '6:1611', '6:1612', …(2) ] to deeply equal [ '6:1609', '6:1610', '6:1611', …(2) ]"
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization confirms owner-export elevations and flags differing XY without duplicate footprints",
+      "message": "AssertionError: expected [ '152', '153', '154', '151', '156' ] to deeply equal [ '147', '148', '149', '150', '146' ]"
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization validates all 138 F6 footprints, keeps partitions searchable, and leaves mismatched display links unresolved",
+      "message": "TypeError: Cannot read properties of undefined (reading 'match_status')"
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization preserves unrelated owner-approved classifications and all approval payloads during version migration",
+      "message": "Error: Unrelated floor source changed"
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization keeps booth metadata provisional, records zero enclosed rooms, and blocks allocated area without a zone",
+      "message": "AssertionError: expected false to be true // Object.is equality"
+    },
+    {
+      "file": "src/spaceAnalytics/relationships.test.js",
+      "name": "real Morris Library cases retains the authoritative inventory and reconciles positive intersections with the reviewed F6 update",
+      "message": "AssertionError: expected [ …(791) ] to deeply equal [ …(790) ]"
+    },
+    {
+      "file": "src/utils/featureColors.test.js",
+      "name": "featureColors restores missing level-6 room colors from the all-floor dataset",
+      "message": "AssertionError: expected 2 to be +0 // Object.is equality"
+    },
+    {
+      "file": "src/utils/featureColors.test.js",
+      "name": "featureColors restores missing level-2 display colors from the all-floor dataset",
+      "message": "AssertionError: expected 1 to be +0 // Object.is equality"
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_1 routing anchors uses the encoded centerline anchor for University honors",
+      "message": "Error: Unable to find room \"University honors\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_1 routing anchors routes University honors to its centerline anchor without crossing obstacles",
+      "message": "Error: Unable to find room \"information desk\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_1 routing anchors keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "message": "Error: Unable to find room \"information desk\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_3 routing anchors routes SIU Press to Lerner music studio on the level-3 centerline graph",
+      "message": "Error: Unable to find room \"siu press\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_4 centerline routing routes from level 1 to F4 geospatial resources through the matching elevator component",
+      "message": "Error: Unable to find room \"circulation desk\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_5 centerline routing normalizes level-5 room name variants to explicit centerline anchors",
+      "message": "Error: Unable to find room \"study group 0580b\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "inline door anchor on room polygon properties inline anchor takes precedence over an explicit centerline anchor",
+      "message": "Error: Unable to find room \"University honors\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "geometry-derived anchor as universal fallback never returns the old room_centroid source when no anchor index is provided",
+      "message": "Error: Unable to find room \"information desk\" in the requested dataset."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "geometry-derived anchor as universal fallback geometry-derived anchor routes without crossing obstacles",
+      "message": "Error: Unable to find room \"information desk\" in the requested dataset."
+    }
+  ],
+  "failure_counts_by_file": {
+    "src/spaceAnalytics/floorSynchronization.test.js": 6,
+    "src/spaceAnalytics/relationships.test.js": 1,
+    "src/utils/featureColors.test.js": 2,
+    "src/utils/routeAnchors.test.js": 9
+  },
+  "dashboard_tests": [
+    {
+      "file": "src/components/SpatialAnalysisDashboard.test.jsx",
+      "name": "renders explicit loading, version failure and combined-floor states",
+      "status": "passed"
+    },
+    {
+      "file": "src/components/SpatialAnalysisDashboard.test.jsx",
+      "name": "renders original numerical data and separate technical, provisional and unavailable states",
+      "status": "passed"
+    },
+    {
+      "file": "src/components/SpatialAnalysisDashboard.test.jsx",
+      "name": "never draws a chart using an unavailable or zero denominator",
+      "status": "passed"
+    },
+    {
+      "file": "src/components/SpatialAnalysisDashboard.test.jsx",
+      "name": "exposes feature dimension statuses and scoped source assertion references from the artifact",
+      "status": "passed"
+    },
+    {
+      "file": "src/layers/spatialAnalysisLayers.test.js",
+      "name": "builds temporary roof highlights on visible floors without changing geometry or colors",
+      "status": "passed"
+    },
+    {
+      "file": "src/layers/spatialAnalysisLayers.test.js",
+      "name": "retains elevation differences in stacked views and removes all layers when cleared",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary rejects corrupt bytes and a changed calculation version even when its new hash is supplied",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F0 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F1 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F2 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F3 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F4 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F5 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F6 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary binds F7 current geometry and preserves every Stage 2 metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary rejects stale source bytes, changed map geometry and changed catalog membership",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary resolves a rendered Z-adjusted feature by verified catalog key and exact XY, never by historical FID alone",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary returns exact artifact category membership and only verified-floor feature IDs",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary rejects identical footprints on another floor and ambiguous unkeyed display objects",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/dashboardData.test.js",
+      "name": "Stage 3 reviewed artifact and map identity boundary withholds zero/invalid partitions and formats unavailable versus small positive areas distinctly",
+      "status": "passed"
+    }
+  ],
+  "raw_results": {
+    "stage2": {
+      "path": ".tmp/stage2-regression-tests.json",
+      "sha256": "07b3f7ef7f58581486d7d77fe1584cd09c5b3343defe09439aa1c0b401e127ab"
+    },
+    "stage3": {
+      "path": ".tmp/stage3-regression-tests.json",
+      "sha256": "f61a133b1972aa380c66e099db8380ec630afd4860c606e99b3aafa7a60eb24f"
+    },
+    "dashboard": {
+      "path": ".tmp/stage3-dashboard-tests.json",
+      "sha256": "4eb87b5bb8fcc025977608bf22356d7c369ec396f0ba0d554990373089ea2b44"
+    }
+  },
+  "browser": {
+    "browser-validation.json": {
+      "passed_cases": 14,
+      "uncaught_page_errors": 0,
+      "sha256": "84c4a9e603b0b5b883d525847b81f6f557b6d2e0a245327131457de8412e99e0"
+    },
+    "integration-validation.json": {
+      "passed_cases": 8,
+      "uncaught_page_errors": 0,
+      "sha256": "b210475eaacd59ef2749afbb45b8fbbd958091d47807fb86f1672d6330a44778"
+    }
+  },
+  "build": {
+    "command": "npm run build",
+    "exit_code": 0,
+    "vite_version": "5.4.21",
+    "transformed_modules": 1037,
+    "duration_seconds": 38.5,
+    "warnings": [
+      "Existing Vite CJS Node API deprecation",
+      "Existing JavaScript chunks exceed the 500 kB warning threshold"
+    ],
+    "production_activation": false,
+    "production_launcher_present": false,
+    "production_artifact_fetch_url_present": false,
+    "stage2_audit_artifact_in_dist": false,
+    "deployment_performed": false
+  },
+  "build_asset_sha256": {
+    "dist/assets/index-YmujiMzg.js": "bdfc0557ab68f8c3dbd9d09e1979ff9d7f74544c37a4ac96378ade62781da3c9",
+    "dist/assets/index-YmujiMzg.js.map": "9488818331cf3dae72b0a6b9f9bebcf97d51f547466f4392a7a697524e305aa7",
+    "dist/assets/index-Z6eoqvZ9.css": "fddb3d7d527c6f93d8912ecb1720bb3aa4b01dd4859b6bfea82c2649ce5e2224",
+    "dist/assets/mapbox-gl-CP1p_oN9.js": "994527922aa2ab732e12e51d1e8e841568a6e62a898fd8604bca46b8bc87fea7",
+    "dist/assets/mapbox-gl-CP1p_oN9.js.map": "17d95f86d69e9ad94717ac82e1294a6b8f6603394d79c25c1b3f83934bce5093",
+    "dist/assets/roomCorrespondence.worker-ErcRmtyW.js": "2dbe5dd697a21cdf2b16d5632acb1782b49f5b3dec5dae561ebff9346d25d6a6",
+    "dist/assets/roomCorrespondence.worker-ErcRmtyW.js.map": "25ec7a61cf138aa580eb5b8a86b548ae183039a8c2b66dc40eb7ed56450628b9"
+  },
+  "environment": {
+    "node": "v22.18.0",
+    "shared_baseline_dependencies": {
+      "vitest": "2.1.9",
+      "vite": "5.4.21",
+      "esbuild": "0.21.5",
+      "jsts": "2.7.1",
+      "polyclip-ts": "0.16.8",
+      "d3-geo": "1.7.1"
+    }
+  },
+  "production_artifact_omitted": true,
+  "limitations": [
+    "18 established baseline failures remain; no new failures.",
+    "Browser QA is automated Chrome with software WebGL and emulated touch; not manual assistive-technology or device certification.",
+    "Stages 4 and 5 are not implemented."
+  ]
+}

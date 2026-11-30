@@ -1,0 +1,74 @@
+{
+  "branch": "feature/spatial-analysis-phase1",
+  "stage2_artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+  "stage2_manifest_sha256": "6aa7eeb293935c4e7b904c5c9e87bc10ba4eca71d0806312d872a78b3ea7c2a8",
+  "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+  "stage2_manifest_and_protected_inputs_verified": true,
+  "floors": [
+    {
+      "floor": 0,
+      "source_dataset": "/rooms-basement-WGS.geojson",
+      "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+      "geometry_fingerprints_verified": 148,
+      "metric_statuses_verified": true
+    },
+    {
+      "floor": 1,
+      "source_dataset": "/rooms-level-01-WGS.geojson",
+      "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+      "geometry_fingerprints_verified": 355,
+      "metric_statuses_verified": true
+    },
+    {
+      "floor": 2,
+      "source_dataset": "/rooms-level-02-WGS.geojson",
+      "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+      "geometry_fingerprints_verified": 243,
+      "metric_statuses_verified": true
+    },
+    {
+      "floor": 3,
+      "source_dataset": "/rooms-level-03-WGS.geojson",
+      "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+      "geometry_fingerprints_verified": 288,
+      "metric_statuses_verified": true
+    },
+    {
+      "floor": 4,
+      "source_dataset": "/rooms-level-04-WGS.geojson",
+      "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+      "geometry_fingerprints_verified": 199,
+      "metric_statuses_verified": true
+    },
+    {
+      "floor": 5,
+      "source_dataset": "/rooms-level-5-WGS.geojson",
+      "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+      "geometry_fingerprints_verified": 149,
+      "metric_statuses_verified": true
+    },
+    {
+      "floor": 6,
+      "source_dataset": "/rooms-level-6-WGS.geojson",
+      "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+      "geometry_fingerprints_verified": 138,
+      "metric_statuses_verified": true
+    },
+    {
+      "floor": 7,
+      "source_dataset": "/rooms-level-7-WGS.geojson",
+      "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+      "geometry_fingerprints_verified": 90,
+      "metric_statuses_verified": true
+    }
+  ],
+  "stage3_baseline": {
+    "passed": 416,
+    "failed": 18,
+    "skipped": 0,
+    "browser_scenarios": 57,
+    "build_exit_code": 0
+  },
+  "source_geometry_and_area_recalculation": false,
+  "production_activation": false
+}

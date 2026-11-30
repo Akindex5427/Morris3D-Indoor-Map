@@ -1,0 +1,23 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const walk=(root,dir=root)=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>{const p=path.join(dir,e.name);return e.isDirectory()?walk(root,p):[path.relative(root,p).replaceAll('\\','/')];});
+const currentRoot='dist',savedRoot='docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build';
+const currentFiles=walk(currentRoot).sort(),savedFiles=walk(savedRoot).sort();
+const missing=savedFiles.filter(p=>!currentFiles.includes(p)),extra=currentFiles.filter(p=>!savedFiles.includes(p));
+const differences=savedFiles.filter(p=>currentFiles.includes(p)).map(p=>({path:p,saved:hash(path.join(savedRoot,p)),current:hash(path.join(currentRoot,p))})).filter(x=>x.saved!==x.current);
+const mapPaths=differences.filter(x=>x.path.endsWith('.map')).map(x=>{
+ const a=JSON.parse(fs.readFileSync(path.join(savedRoot,x.path),'utf8')),b=JSON.parse(fs.readFileSync(path.join(currentRoot,x.path),'utf8'));
+ const contentHash=v=>v.map(s=>crypto.createHash('sha256').update(s||'').digest('hex'));
+ return {path:x.path,byte_hashes_differ:true,mappings_identical:a.mappings===b.mappings,names_identical:JSON.stringify(a.names)===JSON.stringify(b.names),sources_content_identical:JSON.stringify(contentHash(a.sourcesContent||[]))===JSON.stringify(contentHash(b.sourcesContent||[])),source_paths_identical:JSON.stringify(a.sources)===JSON.stringify(b.sources),old_first_source:a.sources?.[0],current_first_source:b.sources?.[0],file_identical:a.file===b.file};
+});
+const nonMapDifferences=differences.filter(x=>!x.path.endsWith('.map'));
+const bundle=JSON.parse(fs.readFileSync('docs/spatial-analysis-phase1/stage-5/build-results.json','utf8'));
+const bundleChecks=bundle.bundles.map(b=>({path:b.path,expected_sha256:b.sha256,actual_sha256:fs.existsSync(b.path)?hash(b.path):null,match:fs.existsSync(b.path)&&hash(b.path)===b.sha256,bytes:fs.existsSync(b.path)?fs.statSync(b.path).size:null}));
+const artifactCopied=fs.existsSync('dist/data/space-analytics/phase1/area-analysis.json')||fs.existsSync('dist/area-analysis.json');
+const js=walk(currentRoot).filter(p=>p.endsWith('.js')).map(p=>fs.readFileSync(path.join(currentRoot,p),'utf8')).join('\n');
+const mapsEquivalent=mapPaths.every(x=>x.mappings_identical&&x.names_identical&&x.sources_content_identical&&x.file_identical);
+const sameAllExceptRelocatedSourceMapPaths=missing.length===0&&extra.length===0&&nonMapDifferences.length===0&&mapsEquivalent;
+const report={status:sameAllExceptRelocatedSourceMapPaths&&bundleChecks.every(x=>x.match)&&!artifactCopied&&bundle.production_activation===false?'PASS':'INCONCLUSIVE',fresh_build_exit:Number(fs.readFileSync('docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-build.exit.txt','utf8').trim()),current_dist_file_count:currentFiles.length,saved_option_c_build_file_count:savedFiles.length,missing_from_current:missing,extra_in_current:extra,content_hash_differences:differences,non_source_map_content_differences:nonMapDifferences,source_map_equivalence:mapPaths,source_maps_equivalent_except_relative_source_paths:mapsEquivalent,bundle_hash_checks:bundleChecks,production_launcher_or_artifact_fetch:js.includes('spatial-analysis-launch')||js.includes('/data/space-analytics/phase1/area-analysis.json'),artifact_copied:artifactCopied,production_activation:bundle.production_activation,warnings:bundle.warnings};
+fs.writeFileSync('docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/build-integrity.json',JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({status:report.status,filesCurrent:currentFiles.length,filesSaved:savedFiles.length,missing:missing.length,extra:extra.length,nonMapDifferences:nonMapDifferences.length,sourceMapsEquivalent:mapsEquivalent,bundleHashesMatch:bundleChecks.every(x=>x.match),artifactCopied,productionActivation:bundle.production_activation},null,2));
+if(report.status!=='PASS'||report.fresh_build_exit!==0||report.production_launcher_or_artifact_fetch)process.exitCode=1;

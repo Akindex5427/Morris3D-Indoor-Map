@@ -1,0 +1,760 @@
+{
+  "files": [
+    {
+      "path": "dist/basement_centerlines.geojson",
+      "bytes": 57694,
+      "sha256": "7e24366c79d89bc78c3a77c735efa6bccb755973c96b450c2c9b6949fff9d0c6"
+    },
+    {
+      "path": "dist/basemment_centerlines.geojson",
+      "bytes": 73214,
+      "sha256": "7ed8751ae8ba5664e6a8716eab34003c31d9c5b42940564d4f061c386d114cbd"
+    },
+    {
+      "path": "dist/favicon.ico",
+      "bytes": 3870,
+      "sha256": "3d10f7da6c603178340081668c4ac5b3ae9743ca9a262ab0fcd312fbb9f48bdd"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 726,
+      "sha256": "688ad240dad0a80668ddf34291793f8227b720a6cce50e2810c7c7cf8e3fb468"
+    },
+    {
+      "path": "dist/interior_lights.geojson",
+      "bytes": 76756,
+      "sha256": "97baa3a6d44b078211941effe8572f85b02a1d4df7b460123d67c280d3261568"
+    },
+    {
+      "path": "dist/interior_lights_basement.geojson",
+      "bytes": 7164,
+      "sha256": "a348c67961ab6090b506a61558d34cd9706d173d794821d57a864e16ad867342"
+    },
+    {
+      "path": "dist/interior_lights_level_1.geojson",
+      "bytes": 7539,
+      "sha256": "6615460a32d8ce71eb7d528e6212b854d280f56477eca691e55215fddc9b559a"
+    },
+    {
+      "path": "dist/interior_lights_level_2.geojson",
+      "bytes": 8668,
+      "sha256": "6bfa0a0df355b998806d7bf3a1ce303f1a82aaccb71a6b1b48e648007c4ff4a6"
+    },
+    {
+      "path": "dist/interior_lights_level_3.geojson",
+      "bytes": 6038,
+      "sha256": "2bbc6bebf4e20c5f16d26c4e5f421adb07f13ea2c29e776ecd9f8ea25a8bbe46"
+    },
+    {
+      "path": "dist/interior_lights_level_4.geojson",
+      "bytes": 8666,
+      "sha256": "182af493b9066023a309b53c194a55801761ff49281ad3c4fea893c9735bd86e"
+    },
+    {
+      "path": "dist/interior_lights_level_5.geojson",
+      "bytes": 7163,
+      "sha256": "e8d71ccbddca9fe833899fccbe7ed590e5d3dcdb5a0e365d57963e8aed36b701"
+    },
+    {
+      "path": "dist/interior_lights_level_6.geojson",
+      "bytes": 6788,
+      "sha256": "6263cf170fc09f7db0fa2fc10f8d30bd8a26447661784e8197b7be3685f875f3"
+    },
+    {
+      "path": "dist/manifest.json",
+      "bytes": 492,
+      "sha256": "50b3d8c3903af3f78d871b94557ab14f4e39ca192eaca3d2cfa863c867279a14"
+    },
+    {
+      "path": "dist/robots.txt",
+      "bytes": 67,
+      "sha256": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2"
+    },
+    {
+      "path": "dist/rooms-all-WGS-v6.geojson",
+      "bytes": 1304337,
+      "sha256": "31309b325db7b8e378d909ae8facfbbe0005a290021f10cc262f08fc5d2945be"
+    },
+    {
+      "path": "dist/rooms-basement-WGS.geojson",
+      "bytes": 103046,
+      "sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4"
+    },
+    {
+      "path": "dist/rooms-level-01-WGS.geojson",
+      "bytes": 269532,
+      "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+    },
+    {
+      "path": "dist/rooms-level-02-WGS.geojson",
+      "bytes": 152661,
+      "sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981"
+    },
+    {
+      "path": "dist/rooms-level-03-WGS.geojson",
+      "bytes": 183531,
+      "sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6"
+    },
+    {
+      "path": "dist/rooms-level-04-WGS.geojson",
+      "bytes": 115991,
+      "sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514"
+    },
+    {
+      "path": "dist/rooms-level-5-WGS.geojson",
+      "bytes": 93110,
+      "sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e"
+    },
+    {
+      "path": "dist/rooms-level-6-WGS.geojson",
+      "bytes": 95983,
+      "sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33"
+    },
+    {
+      "path": "dist/rooms-level-7-WGS.geojson",
+      "bytes": 78877,
+      "sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d"
+    },
+    {
+      "path": "dist/room_basement_obstacle_buffered.geojson",
+      "bytes": 27960,
+      "sha256": "00b3a25a70c08c89f02b627216b80ecd3c57a1cbb71e4320e857377bf40ad3de"
+    },
+    {
+      "path": "dist/room_basement_walkable.geojson",
+      "bytes": 23729,
+      "sha256": "a75e39bf334e3cdca5201ec869e901d1c9704a85a90b89b73220009a5f2c134a"
+    },
+    {
+      "path": "dist/room_level_1_centerlines.geojson",
+      "bytes": 44944,
+      "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf"
+    },
+    {
+      "path": "dist/room_level_1_obstacle_buffered.geojson",
+      "bytes": 169603,
+      "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99"
+    },
+    {
+      "path": "dist/room_level_1_walkable.geojson",
+      "bytes": 131498,
+      "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff"
+    },
+    {
+      "path": "dist/room_level_2_centerlines.geojson",
+      "bytes": 2999,
+      "sha256": "9b56514bd6d5e30084eff53a9d8408e083bfd69314cf19cb7271771053fb4f12"
+    },
+    {
+      "path": "dist/room_level_2_obstacle_buffered.geojson",
+      "bytes": 59043,
+      "sha256": "875e1c88b94ee06bb82b0ef96c022b514bd67a06dccbf29c2ba2c715fc02997a"
+    },
+    {
+      "path": "dist/room_level_2_walkable.geojson",
+      "bytes": 92343,
+      "sha256": "d4dd56a6ff2c01a4b9bd3b70e5e6989e86cf3c24475cc1fa2e2fb52ebc6dd9dc"
+    },
+    {
+      "path": "dist/room_level_3_centerlines.geojson",
+      "bytes": 118132,
+      "sha256": "f100df1042ea22773e3baea0095ef9057d5d0d514ed5cecf6ccad45ab033d41c"
+    },
+    {
+      "path": "dist/room_level_3_obstacle_buffered.geojson",
+      "bytes": 144927,
+      "sha256": "90a5b3a03212224b0e81807aad5978308f17d9fd3103df0a389033b7a6860708"
+    },
+    {
+      "path": "dist/room_level_3_walkable.geojson",
+      "bytes": 252369,
+      "sha256": "a7ac2852ebaabc58fc4d72a1bdaee3569c0580f27e4927019d591d2d4fdc90be"
+    },
+    {
+      "path": "dist/room_level_4_centerlines.geojson",
+      "bytes": 8051,
+      "sha256": "4de6d60ed8b7fa3fa812b72b282b8660b55b8b1231fc7c003e30277299fc0114"
+    },
+    {
+      "path": "dist/room_level_4_obstacle_buffered.geojson",
+      "bytes": 100046,
+      "sha256": "09ad46542be00d0ec2fc5ae55e126f58e7af23adacce1587a4e7676e7c8006ff"
+    },
+    {
+      "path": "dist/room_level_4_walkable.geojson",
+      "bytes": 169811,
+      "sha256": "d95f686fce8a4f67c4fa6d0d15920334c98d2fea25c9763bdedbb27e85083777"
+    },
+    {
+      "path": "dist/room_level_5_centerlines.geojson",
+      "bytes": 54520,
+      "sha256": "21d0b6fbaf4e6b6b9a5ca007d7a61d7752a0d941901f9a86debd8230827fd471"
+    },
+    {
+      "path": "dist/room_level_5_obstacle_buffered.geojson",
+      "bytes": 22064,
+      "sha256": "db2de944aca61d0ce7e6db9b4b6bb88b214d4e86e3111cd544a058fa96b4db78"
+    },
+    {
+      "path": "dist/room_level_5_walkable.geojson",
+      "bytes": 8477,
+      "sha256": "9c7f15660c3c7001c8bbfa1fabb8b40593ab77fe9e6a86145dd0153039e07b77"
+    },
+    {
+      "path": "dist/room_level_6_centerlines.geojson",
+      "bytes": 23294,
+      "sha256": "33a5eb382eddd510b328d2585e8506b982d18849159c2502d1c5459e4e22a6ed"
+    },
+    {
+      "path": "dist/room_level_6_obstacle_buffered.geojson",
+      "bytes": 60410,
+      "sha256": "2c1086268b6fef6b7f5e13c9c5738342c50b7032574a0d7fd6885d1f23494e54"
+    },
+    {
+      "path": "dist/room_level_6_walkable.geojson",
+      "bytes": 57859,
+      "sha256": "f77e1354a3bb3ed75684ac1beb50303b35738785942a0980cc27b4a4d159113c"
+    },
+    {
+      "path": "dist/room_level_7_centerlines.geojson",
+      "bytes": 14371,
+      "sha256": "cafc02a031a0f3ae31cfe93b1fb719dd31a50bd0856266b56c6f05095b54ef57"
+    },
+    {
+      "path": "dist/room_level_7_obstacle_buffered.geojson",
+      "bytes": 62590,
+      "sha256": "c5624c91efb275c05a8cf42f62d832345c0d3a72aa28bfa6ce30811ef05752f9"
+    },
+    {
+      "path": "dist/room_level_7_walkable.geojson",
+      "bytes": 60939,
+      "sha256": "e2598e7ec5ed5501d511c9cb6b1a4adc4db1e526f3efe4e4f0b9a942e622b7d8"
+    },
+    {
+      "path": "dist/wall.geojson",
+      "bytes": 42216,
+      "sha256": "ea84527c4d056ff198ace646bd964d63c8ecb60903c6e9aa45a6231121088f1c"
+    },
+    {
+      "path": "dist/wall_room_basement.geojson",
+      "bytes": 2607,
+      "sha256": "0817e5255bcd53d900b5d5e04109b7ee596c0490385ce66a92ce04abc9564e34"
+    },
+    {
+      "path": "dist/wall_room_level_1.geojson",
+      "bytes": 10934,
+      "sha256": "6dd011b9c2309fbf1cae4bc781ffb69bd7b65706abfa7905c3bb49a1d0d5edb1"
+    },
+    {
+      "path": "dist/wall_room_level_2.geojson",
+      "bytes": 4320,
+      "sha256": "42e0f8aaade621341259a83a0a7f253c9b30d04e2c10c0f3ca2387a086e32647"
+    },
+    {
+      "path": "dist/wall_room_level_3.geojson",
+      "bytes": 4210,
+      "sha256": "4f769be9eac799df9cfe629c86438c29e9ede8a6a97a87b06ce784945af97176"
+    },
+    {
+      "path": "dist/wall_room_level_4.geojson",
+      "bytes": 1221,
+      "sha256": "ce75ecfe1c049b2234fb721a7e19e491e256a37a7880f3ddfc70e3d2289f62a1"
+    },
+    {
+      "path": "dist/wall_room_level_5.geojson",
+      "bytes": 1554,
+      "sha256": "bfa7ea766c4dbfcabbfdb3cdcc499259bfaae5ce72486c88831d6e59eb433e55"
+    },
+    {
+      "path": "dist/wall_room_level_6.geojson",
+      "bytes": 1471,
+      "sha256": "b44a071a57187c4fd069cc16eba01a352529c374021d91379f7674968ddd5aac"
+    },
+    {
+      "path": "dist/wall_room_level_7.geojson",
+      "bytes": 1470,
+      "sha256": "4db74ee662924bc22df449c0498ae375b48860c86e8b64efb26334f3c358d88f"
+    },
+    {
+      "path": "dist/assets/index-B68pkV7K.css",
+      "bytes": 110847,
+      "sha256": "13cccd8b93aa24418e32b88f13838f2e0b3e3db0db2d3326a5b50b2aa4ff907c"
+    },
+    {
+      "path": "dist/assets/index-Disoxw6i.js",
+      "bytes": 1549395,
+      "sha256": "a429a9e1cb961d8375c634c443d876a87adfb273c3480cb489b4ef890be81965"
+    },
+    {
+      "path": "dist/assets/index-Disoxw6i.js.map",
+      "bytes": 5386812,
+      "sha256": "8596dfd14662f591988ec03c3918b009b4192dab00f3d302c1ac86b58d8b2279"
+    },
+    {
+      "path": "dist/assets/mapbox-gl-Dx6OxmNj.js",
+      "bytes": 1677627,
+      "sha256": "e39057d7d71db849049bc0035d2c9c2a17b94d63cfc608f84bb10606e74772d4"
+    },
+    {
+      "path": "dist/assets/mapbox-gl-Dx6OxmNj.js.map",
+      "bytes": 3482264,
+      "sha256": "433546931663337be424323e7660b5c8efdcfefaf161c460f5ac48eee0e03d5d"
+    },
+    {
+      "path": "dist/assets/roomCorrespondence.worker-ErcRmtyW.js",
+      "bytes": 273741,
+      "sha256": "2dbe5dd697a21cdf2b16d5632acb1782b49f5b3dec5dae561ebff9346d25d6a6"
+    },
+    {
+      "path": "dist/assets/roomCorrespondence.worker-ErcRmtyW.js.map",
+      "bytes": 1071686,
+      "sha256": "25ec7a61cf138aa580eb5b8a86b548ae183039a8c2b66dc40eb7ed56450628b9"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_core.js",
+      "bytes": 2414,
+      "sha256": "2b490fcbab5cde5cf2bd3710dc0be34af988753849ba8321dae0e84688fba7a7"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_core.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_extensions.js",
+      "bytes": 84816,
+      "sha256": "81a476e21ea5d6b337b0023fb6e5b503b0c9255474acf1b4600bafd6e5a4a3dd"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_extensions.js.map",
+      "bytes": 191404,
+      "sha256": "4dc4b0f3bb09a33de6a9f474aff983f0b52f4639b8af6b8fe7329a11983787f4"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_layers.js",
+      "bytes": 204383,
+      "sha256": "297327103037b9e8d23121b09e886ede2e766d38bc4fdfc59664857239c530c8"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_layers.js.map",
+      "bytes": 501784,
+      "sha256": "fde92618209f8bbe3051ea0a737c541c6de36cae2857774aef36b41493e4092c"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_mesh-layers.js",
+      "bytes": 230311,
+      "sha256": "cc9e3aa9c31cefdefca57aae3a22dbe32003a15e3621f5e54efbb100bfdca5d2"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_mesh-layers.js.map",
+      "bytes": 556109,
+      "sha256": "e3fede49e99094f43d8d83d941e217c800078b195f015a9db309330b92a89fdb"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_react.js",
+      "bytes": 11862,
+      "sha256": "1f81e0e52575d2c56ea8bb8cb11cbc1ddab70c0415c08727e5706488d93cf894"
+    },
+    {
+      "path": "node_modules/.vite/deps/@deck__gl_react.js.map",
+      "bytes": 31890,
+      "sha256": "af832813642b552ab73b9d068d66830bad813d8cbc840aef82d953067aadd385"
+    },
+    {
+      "path": "node_modules/.vite/deps/@luma__gl_core.js",
+      "bytes": 1796,
+      "sha256": "0487bc0b7ae045efff988183ec0f4395d091cdf9eafeb35fe405964e06d51d3d"
+    },
+    {
+      "path": "node_modules/.vite/deps/@luma__gl_core.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/@turf_buffer.js",
+      "bytes": 423347,
+      "sha256": "3538b6502247c08ac8469034428e3dbacb5f321b2c8d6941023298c4f2fdd179"
+    },
+    {
+      "path": "node_modules/.vite/deps/@turf_buffer.js.map",
+      "bytes": 1149573,
+      "sha256": "eb1d0defd49ada9e808f13653c481879cb964b242366319862e288b385685613"
+    },
+    {
+      "path": "node_modules/.vite/deps/@turf_difference.js",
+      "bytes": 5688,
+      "sha256": "02df00ee296d11f946cdb91262363d4fc3c00230b4d63454b5cde6b0f57ac34b"
+    },
+    {
+      "path": "node_modules/.vite/deps/@turf_difference.js.map",
+      "bytes": 93004,
+      "sha256": "dbdf9a7a8ab8f6becc036b7f8bcbec1346855b9bfec9b59b9119c872be382d24"
+    },
+    {
+      "path": "node_modules/.vite/deps/@turf_helpers.js",
+      "bytes": 8113,
+      "sha256": "f94c72d5cb631203b7b4afc1e88d4017d2a04d5e1006e26f25d300ddccbbf48d"
+    },
+    {
+      "path": "node_modules/.vite/deps/@turf_helpers.js.map",
+      "bytes": 32950,
+      "sha256": "6cde4e1622a28a2197506218f877bee8d4659cdb29cc6d5ba76d5b496a626955"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-3S2NOM3Z.js",
+      "bytes": 39530,
+      "sha256": "f330e0243fcda44e993f9b8990c15aa5bf64b7c810f2bae504db1aa8e984cc6e"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-3S2NOM3Z.js.map",
+      "bytes": 71887,
+      "sha256": "424421f8129c044e1060c94375611fb3911f008befdb724a402bb412a905fa87"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-6GD5ODXS.js",
+      "bytes": 16087,
+      "sha256": "f987956ed966a7f06f8d1db90b8b4d3beb263c02d4ea6f2559d29b173bb2d4a8"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-6GD5ODXS.js.map",
+      "bytes": 35154,
+      "sha256": "90f901904faf5de6fc127a51a08d05b54231eb58f02ff3d97c59bd31d0abddc8"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-7QXXCSS2.js",
+      "bytes": 2746,
+      "sha256": "3b9674e8d8165533d786ce7db85255d1ec5d4365eefafe2efdf41202a95811d5"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-7QXXCSS2.js.map",
+      "bytes": 4474,
+      "sha256": "ffd725f1ab5ef98c92d849d76087ff40856354b6311ef9b39f569cb418d2b138"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-BBECJMTQ.js",
+      "bytes": 684,
+      "sha256": "786963070655ec3a9473f4d0712a9d09be49c5eaaca38090fc5b806f657ea971"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-BBECJMTQ.js.map",
+      "bytes": 1032,
+      "sha256": "aacedf89dc6cd51668e01d4d5719efda54cf1b2bd93ad8f067e72022465ce5a7"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-DC5AMYBS.js",
+      "bytes": 1830,
+      "sha256": "d8840fb5b382f9734cb1c1b4b12ca0bbd3022a456d8405fac0e71cfa4f2c6029"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-DC5AMYBS.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-DTFTYKNY.js",
+      "bytes": 628,
+      "sha256": "4d6629ec861d6088b9b95e85ebbb49f26fc9ca191fa5e2de8b670008cd079499"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-DTFTYKNY.js.map",
+      "bytes": 926,
+      "sha256": "4b40d98879487df37cb1736d02f0b87313549e792586c6d990c5a4a2fe4144d2"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-IXMV5XMP.js",
+      "bytes": 19107,
+      "sha256": "ad4be684ff745d46ef15e7edffaa887f7b196bfa873987954257b275407bb9e9"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-IXMV5XMP.js.map",
+      "bytes": 34031,
+      "sha256": "9daf0774fa3f6324e60ddf5ca6b91bb64e63293604ecfdad2fffc4733546d835"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-JHPA6534.js",
+      "bytes": 80145,
+      "sha256": "c2c688ff14383f22dfca0a2f3a3089f7520945325b81f0141a2d370ad7410b2d"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-JHPA6534.js.map",
+      "bytes": 165961,
+      "sha256": "a82087d87d26806020f6cc63203b9098db9cd195f7bbe355ec4bbf2eba5079d5"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-JYN4KXAN.js",
+      "bytes": 532032,
+      "sha256": "71a6356e9459c4da8f2af276cf8fcc7642aaa13a307ee84b71f614bd43e337df"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-JYN4KXAN.js.map",
+      "bytes": 1345566,
+      "sha256": "dfa109f29c129932b0e22848d2c2ea9f27e3b7f06df52f3b271bc3b2626abf68"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-L5ZSC2ZY.js",
+      "bytes": 13480,
+      "sha256": "c3d8d70fb83e94e1e577807ac3d1740ad42a1f885eb4976c253f20ab49bb313a"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-L5ZSC2ZY.js.map",
+      "bytes": 29369,
+      "sha256": "b39d115f99506c9bd087cdbc52623f8f92c12ac86a03e1c23b9de6523fe7c9d3"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-M56BFIVR.js",
+      "bytes": 10412,
+      "sha256": "bd14e49501fd7b3bec6eafb83e2b58ce1482c01ec97df6003049f0d2bd0a8183"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-M56BFIVR.js.map",
+      "bytes": 19134,
+      "sha256": "208910fe0665256272496a085681e3c02dbe51e7788095a25dc8ca556979ddfa"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-NUMECXU6.js",
+      "bytes": 928027,
+      "sha256": "b469642f478221aaae93a4ea3c077167be5bcad7d8d34a50bf7a2cdecac55fb6"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-NUMECXU6.js.map",
+      "bytes": 1492548,
+      "sha256": "705430c9d0d247622a005ddba0505d92d3bf3eeea9faef32e52ad434af6f590c"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-OO4WB44Q.js",
+      "bytes": 94469,
+      "sha256": "87545cf45da37ef79ff997b98a25e2856b602d2a4fb733a265b7fa013d31ba57"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-OO4WB44Q.js.map",
+      "bytes": 246082,
+      "sha256": "3e9c796649736ddead4bb2afc9e651edff2e96d9a5f44caefc7e6ad342502906"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-OW56PNA2.js",
+      "bytes": 73093,
+      "sha256": "b3c7b662647eb94323eef1099bf9209c369814a231c761923652b03d504284fb"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-OW56PNA2.js.map",
+      "bytes": 134913,
+      "sha256": "4c9cacd28ec0a50fa67685d7229278c550fa97921f06f086051544051bdb065b"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-RJPYMOBW.js",
+      "bytes": 54706,
+      "sha256": "23f6d0b587e99ed64875aeb61e56d0dc1a00374f4be3be9bbece6776b394340e"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-RJPYMOBW.js.map",
+      "bytes": 97952,
+      "sha256": "e094ea19c004a87260596f8320a8c61174b7a9f52065ec9f6bc3a830e6277e32"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-RLJ2RCJQ.js",
+      "bytes": 77784,
+      "sha256": "332ce82925824dc7417c4f56383d76cc715879ab3e0af9c557ad5b5c7a91da9b"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-RLJ2RCJQ.js.map",
+      "bytes": 125603,
+      "sha256": "f5d0c19a14f5d1dff300a368f32020726a9ad0260d1ffba7429f98b1dff8799b"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-TCLYNPMO.js",
+      "bytes": 456428,
+      "sha256": "98130a8c987eac4d70bf66717ac86b4c5cb4a41528d94fee3925b2e90db53ee5"
+    },
+    {
+      "path": "node_modules/.vite/deps/chunk-TCLYNPMO.js.map",
+      "bytes": 1160484,
+      "sha256": "6ae4ba858ae02a8593696580a6d66b7d67ca0b4e7968b108d76b48de51606e97"
+    },
+    {
+      "path": "node_modules/.vite/deps/d3-geo.js",
+      "bytes": 2828,
+      "sha256": "21b1ad9f023a975c3c7408cf3eec86773766e7b8f66ba42d283cef717489dcbf"
+    },
+    {
+      "path": "node_modules/.vite/deps/d3-geo.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_algorithm_Centroid.js",
+      "bytes": 4195,
+      "sha256": "27e2a3c7f6ed00c537dee7eef74e88f1f28d1bda5624b95d2c2cc91bdb733acb"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_algorithm_Centroid.js.map",
+      "bytes": 7387,
+      "sha256": "d6eca8d379698b6a2a7ac89ef4cbe3cc7b9ed535926ead4707b72926fe4ef48b"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js",
+      "bytes": 6485,
+      "sha256": "8592610d83a0da3423db6825b572e4429103c5f0ad82f402145eedbdde8de4cc"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js.map",
+      "bytes": 11155,
+      "sha256": "295e3c1586ca14982bc41ca44e6930c7b1327fec1373c827b8f0a5a1cdf31d1e"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js",
+      "bytes": 452,
+      "sha256": "aec51d94511cc3fedc13e2d258be5b6d15c4273908051c560cffec744dbdb148"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_geom_Coordinate.js",
+      "bytes": 218,
+      "sha256": "8d4176da8a0290b589c3d4c6ed2d83bca130bb911faba5d85bd238727de1bb98"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_geom_Coordinate.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_geom_Location.js",
+      "bytes": 212,
+      "sha256": "96c578ed924b8f223cffab40b834c350603ee4a60b98eef6be6d15c7a26d059f"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_geom_Location.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js",
+      "bytes": 12121,
+      "sha256": "7fead7058fe8a566a40fa996f20bb1124a1fc59de4b5e44abd1169509b840d40"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js.map",
+      "bytes": 19323,
+      "sha256": "9805bf7ad0f6c9c4dd49b248a11d9caff0e2b48b0a539367d5f3f5b8c6176203"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js",
+      "bytes": 14069,
+      "sha256": "2acae7b16729b555e56283817f2dba0d00b74264a30a368719c88e928fb4f6c1"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js.map",
+      "bytes": 24719,
+      "sha256": "eb4f5fc0af18f7f2c33074ecf759fe36fe92c5bfd0cf3c176c3ab743fcf43509"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js",
+      "bytes": 163500,
+      "sha256": "54f95cc06fd76ee0d8621b140a5ac2eb741d1559960a538a893bcad7912da174"
+    },
+    {
+      "path": "node_modules/.vite/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js.map",
+      "bytes": 296613,
+      "sha256": "b3cd2f017c11e91d6052a765de010f7c342a4635c113d3da2343dc1ffc633d42"
+    },
+    {
+      "path": "node_modules/.vite/deps/mapbox-gl-DNXLNSZQ.js",
+      "bytes": 2398962,
+      "sha256": "bd38b28b1b3a0d28c649396ca293ebba372f9fd2afdb2b27946ccb2842e44e91"
+    },
+    {
+      "path": "node_modules/.vite/deps/mapbox-gl-DNXLNSZQ.js.map",
+      "bytes": 7728884,
+      "sha256": "6b212b50c4166014de9adeafcc443243b79f49bacff65d97ad90379934172feb"
+    },
+    {
+      "path": "node_modules/.vite/deps/package.json",
+      "bytes": 23,
+      "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+    },
+    {
+      "path": "node_modules/.vite/deps/polyclip-ts.js",
+      "bytes": 261,
+      "sha256": "63d8708e81cef7cd9a115ebef38c339237ffc588e90420e3caf8a19585fc7351"
+    },
+    {
+      "path": "node_modules/.vite/deps/polyclip-ts.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/react-dom.js",
+      "bytes": 193,
+      "sha256": "bd884f1ce4ff66607053e637923bc5dc381d372cf87715520315873cc667de10"
+    },
+    {
+      "path": "node_modules/.vite/deps/react-dom.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/react-dom_client.js",
+      "bytes": 1016,
+      "sha256": "2262f42cb1e97fccbece7d1813a4ada4b3c2c89ac562852cf30a131a22500fac"
+    },
+    {
+      "path": "node_modules/.vite/deps/react-dom_client.js.map",
+      "bytes": 1213,
+      "sha256": "87a72a755115c22ca831a58d5ce011a816f41322c730a421c53ac1814db598b5"
+    },
+    {
+      "path": "node_modules/.vite/deps/react-map-gl.js",
+      "bytes": 45890,
+      "sha256": "f721e434af91510c01f6ada0c42bbd61ecc93ff45a6db5e1054ceeeaf711fbf9"
+    },
+    {
+      "path": "node_modules/.vite/deps/react-map-gl.js.map",
+      "bytes": 102058,
+      "sha256": "e89e0bf969ff3b35af8534a437b424cb774ec44ca2ab68066258be6404841cd0"
+    },
+    {
+      "path": "node_modules/.vite/deps/react.js",
+      "bytes": 151,
+      "sha256": "1aa860a7a14fe7dfa2f7e95d431188c34f1925dca8b6f2a75ed1fc8bb34f6ef6"
+    },
+    {
+      "path": "node_modules/.vite/deps/react.js.map",
+      "bytes": 93,
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+    },
+    {
+      "path": "node_modules/.vite/deps/react_jsx-dev-runtime.js",
+      "bytes": 36967,
+      "sha256": "b39955518418e400cb51e74f5945699d923ab9d63241e796ff58d25b48f3ea6b"
+    },
+    {
+      "path": "node_modules/.vite/deps/react_jsx-dev-runtime.js.map",
+      "bytes": 61084,
+      "sha256": "e87f9b85831c866a248f9bfb4a88f296c67c074b2b395b98e25aaf03cceb6f8b"
+    },
+    {
+      "path": "node_modules/.vite/deps/react_jsx-runtime.js",
+      "bytes": 37306,
+      "sha256": "e20460f71c419f26594fc45673d9225483379adf7b475d5f084d35a03b0173e2"
+    },
+    {
+      "path": "node_modules/.vite/deps/react_jsx-runtime.js.map",
+      "bytes": 61911,
+      "sha256": "a4f9e1af56cfc0cf64e8f3cad84c8069c6c0a22b87efd95866d679afa0a708b6"
+    },
+    {
+      "path": "node_modules/.vite/deps/_metadata.json",
+      "bytes": 6434,
+      "sha256": "8129703cda1b1544b83500defc78754e0101c2b8efa229502049ee3f813ea969"
+    },
+    {
+      "path": "node_modules/.vite/vitest/results.json",
+      "bytes": 4476,
+      "sha256": "5c3cdeafb9a0926c16b2519e57415113654644f07574a8155916a088ea6fcf77"
+    }
+  ],
+  "note": "Inventory of unavoidable ignored build/test/server outputs. No pre-audit byte snapshot exists for ignored output directories, so this is not a claim that every listed file changed. They are not committed."
+}

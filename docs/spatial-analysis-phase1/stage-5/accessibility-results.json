@@ -1,0 +1,1318 @@
+{
+  "results": [
+    {
+      "id": "D-keyboard",
+      "name": "Focus, accessible labels, tabs, keyboard resize, Escape and focus return",
+      "status": "PASS",
+      "duration_ms": 8525,
+      "evidence": {
+        "focus": {
+          "id": "sa-tab-access",
+          "outline": "rgb(46, 93, 135) solid 3px",
+          "boxShadow": "rgba(17, 34, 45, 0.08) 0px 10px 30px 0px"
+        },
+        "semantics": {
+          "name": "Spatial Analysis",
+          "statuses": [
+            {
+              "role": "status",
+              "live": "polite",
+              "text": ""
+            },
+            {
+              "role": "status",
+              "live": null,
+              "text": "Select a chart or a map feature to explore"
+            }
+          ],
+          "unnamed": []
+        },
+        "reduced_motion": true,
+        "screen_reader": "NOT VERIFIED: no assistive-technology session executed"
+      }
+    },
+    {
+      "id": "D-mobile-light",
+      "name": "Narrow viewport, labels, text metrics and theme visual sample",
+      "status": "PASS",
+      "duration_ms": 8369,
+      "evidence": {
+        "geometry": {
+          "x": 21,
+          "y": 363,
+          "width": 278,
+          "height": 430
+        },
+        "styles": {
+          "panel": "sa-panel sa-compact",
+          "theme": "<html lang=\"en\"><head>\n    <script type=\"module\">import { injectIntoGlobalHook } from \"/@react-refresh\";\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () => {};\nwindow.$RefreshSig$ = () => (type) => type;</script>\n\n    <script type=\"module\" src",
+          "controls": [
+            {
+              "name": "Collapse Spatial Analysis",
+              "width": 36,
+              "height": 40,
+              "font": "23px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Close Spatial Analysis",
+              "width": 36,
+              "height": 40,
+              "font": "23px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Select one floorF0 · BasementF1F2F3F4F5F6F7",
+              "width": 183.4375,
+              "height": 33,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgb(246, 248, 249)"
+            },
+            {
+              "name": "Analyze F0",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F1",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(46, 93, 135, 0.12)"
+            },
+            {
+              "name": "Analyze F2",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F3",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F4",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F5",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F6",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F7",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Mapped horizontal floor-level coverageFunctional classification areaAccess classification areaData completeness / qualityGross floor areaPhysical obstruction areaNet usable / walkable areaF0 mapped-model uncovered area",
+              "width": 252,
+              "height": 44,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgb(246, 248, 249)"
+            },
+            {
+              "name": "Compare F0: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F1: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(46, 93, 135, 0.12)"
+            },
+            {
+              "name": "Compare F2: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F3: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F4: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F5: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F6: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F7: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Download CSV",
+              "width": 100.203125,
+              "height": 40,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgb(246, 248, 249)"
+            },
+            {
+              "name": "Download JSON",
+              "width": 108.03125,
+              "height": 40,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgb(246, 248, 249)"
+            },
+            {
+              "name": "Mapped Polygon CoverageTechnically verified5,569.21 m²Dissolved source polygons · select to highlight",
+              "width": 252,
+              "height": 157.09375,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Function",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(33, 72, 108)",
+              "background": "rgba(255, 255, 255, 0.9)"
+            },
+            {
+              "name": "Access",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Quality",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Source",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Auditorium254.58 m²4 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Circulation252.22 m²25 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Classroom106.89 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Elevator9.81 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Exhibition189.68 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Food service43.80 m²16 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Laboratory92.58 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Office283.27 m²2 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Restroom98.32 m²4 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Service939.99 m²13 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Staircase24.82 m²154 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Structure720.60 m²116 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Study174.22 m²5 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unknown2,492.97 m²12 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Auditorium · exclusive254.58 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Circulation · exclusive237.87 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Classroom · exclusive106.89 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Elevator · exclusive5.61 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Exhibition · exclusive189.68 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Laboratory · exclusive92.58 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Office · exclusive283.27 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Restroom · exclusive98.32 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Service · exclusive933.40 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Staircase · exclusive19.32 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Structure · exclusive686.95 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Study · exclusive163.28 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unknown · exclusive2,402.30 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Shared / ambiguous95.19 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 2 · feature.id 26.60 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 3 · feature.id 30.86 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 4 · feature.id 40.93 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 5 · feature.id 51.07 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 6 · feature.id 610.19 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 7 · feature.id 70.75 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 8 · feature.id 80.14 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 9 · feature.id 90.19 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 10 · feature.id 1080.69 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 11 · feature.id 110.45 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 12 · feature.id 120.24 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 13 · feature.id 1312.53 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 14 · feature.id 140.17 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 15 · feature.id 150.33 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 16 · feature.id 164.66 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 17 · feature.id 170.37 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 18 · feature.id 180.30 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 19 · feature.id 1923.31 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 20 · feature.id 208.17 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 21 · feature.id 211.50 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Previous",
+              "width": 55.078125,
+              "height": 40,
+              "font": "10px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgb(246, 248, 249)"
+            },
+            {
+              "name": "Next",
+              "width": 38.8125,
+              "height": 40,
+              "font": "10px",
+              "color": "rgb(21, 37, 49)",
+              "background": "rgb(246, 248, 249)"
+            }
+          ],
+          "legend": true
+        },
+        "contrast": "NOT VERIFIED for composited translucent map backgrounds; inspect screenshot and recorded CSS values. No WCAG claim."
+      }
+    },
+    {
+      "id": "D-mobile-dark",
+      "name": "Narrow viewport, labels, text metrics and theme visual sample",
+      "status": "PASS",
+      "duration_ms": 9724,
+      "evidence": {
+        "geometry": {
+          "x": 21,
+          "y": 363,
+          "width": 278,
+          "height": 430
+        },
+        "styles": {
+          "panel": "sa-panel sa-compact",
+          "theme": "<html lang=\"en\"><head>\n    <script type=\"module\">import { injectIntoGlobalHook } from \"/@react-refresh\";\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () => {};\nwindow.$RefreshSig$ = () => (type) => type;</script>\n\n    <script type=\"module\" src",
+          "controls": [
+            {
+              "name": "Collapse Spatial Analysis",
+              "width": 36,
+              "height": 40,
+              "font": "23px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Close Spatial Analysis",
+              "width": 36,
+              "height": 40,
+              "font": "23px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Select one floorF0 · BasementF1F2F3F4F5F6F7",
+              "width": 183.4375,
+              "height": 33,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgb(18, 33, 47)"
+            },
+            {
+              "name": "Analyze F0",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F1",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(120, 163, 207, 0.16)"
+            },
+            {
+              "name": "Analyze F2",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F3",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F4",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F5",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F6",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Analyze F7",
+              "width": 252,
+              "height": 45.5,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Mapped horizontal floor-level coverageFunctional classification areaAccess classification areaData completeness / qualityGross floor areaPhysical obstruction areaNet usable / walkable areaF0 mapped-model uncovered area",
+              "width": 252,
+              "height": 44,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgb(18, 33, 47)"
+            },
+            {
+              "name": "Compare F0: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F1: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(120, 163, 207, 0.16)"
+            },
+            {
+              "name": "Compare F2: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F3: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F4: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F5: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F6: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Compare F7: Mapped horizontal floor-level coverage",
+              "width": 252,
+              "height": 76,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Download CSV",
+              "width": 100.203125,
+              "height": 40,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgb(18, 33, 47)"
+            },
+            {
+              "name": "Download JSON",
+              "width": 108.03125,
+              "height": 40,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgb(18, 33, 47)"
+            },
+            {
+              "name": "Mapped Polygon CoverageTechnically verified5,569.21 m²Dissolved source polygons · select to highlight",
+              "width": 252,
+              "height": 157.09375,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Function",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(165, 201, 238)",
+              "background": "rgba(17, 29, 41, 0.92)"
+            },
+            {
+              "name": "Access",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Quality",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Source",
+              "width": 58.75,
+              "height": 57,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Auditorium254.58 m²4 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Circulation252.22 m²25 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Classroom106.89 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Elevator9.81 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Exhibition189.68 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Food service43.80 m²16 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Laboratory92.58 m²1 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Office283.27 m²2 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Restroom98.32 m²4 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Service939.99 m²13 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Staircase24.82 m²154 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Structure720.60 m²116 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Study174.22 m²5 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unknown2,492.97 m²12 source features · Provisional classification",
+              "width": 252,
+              "height": 73.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Auditorium · exclusive254.58 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Circulation · exclusive237.87 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Classroom · exclusive106.89 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Elevator · exclusive5.61 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Exhibition · exclusive189.68 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Laboratory · exclusive92.58 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Office · exclusive283.27 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Restroom · exclusive98.32 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Service · exclusive933.40 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Staircase · exclusive19.32 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Structure · exclusive686.95 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Study · exclusive163.28 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unknown · exclusive2,402.30 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Shared / ambiguous95.19 m²",
+              "width": 252,
+              "height": 40,
+              "font": "11px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 2 · feature.id 26.60 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 3 · feature.id 30.86 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 4 · feature.id 40.93 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "PrintersOBJECTID 5 · feature.id 51.07 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 6 · feature.id 610.19 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 7 · feature.id 70.75 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 8 · feature.id 80.14 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Browsing RoomOBJECTID 9 · feature.id 90.19 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 10 · feature.id 1080.69 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 11 · feature.id 110.45 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 12 · feature.id 120.24 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 13 · feature.id 1312.53 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 14 · feature.id 140.17 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 15 · feature.id 150.33 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Unnamed featureOBJECTID 16 · feature.id 164.66 m²",
+              "width": 252,
+              "height": 53,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 17 · feature.id 170.37 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 18 · feature.id 180.30 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 19 · feature.id 1923.31 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 20 · feature.id 208.17 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Danielle C. Baker Research & Information Desk (0161)OBJECTID 21 · feature.id 211.50 m²",
+              "width": 252,
+              "height": 72.5,
+              "font": "13px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "name": "Previous",
+              "width": 55.078125,
+              "height": 40,
+              "font": "10px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgb(18, 33, 47)"
+            },
+            {
+              "name": "Next",
+              "width": 38.8125,
+              "height": 40,
+              "font": "10px",
+              "color": "rgb(237, 243, 248)",
+              "background": "rgb(18, 33, 47)"
+            }
+          ],
+          "legend": true
+        },
+        "contrast": "NOT VERIFIED for composited translucent map backgrounds; inspect screenshot and recorded CSS values. No WCAG claim."
+      }
+    }
+  ],
+  "additional_contrast": "Fresh final-remediation/browser includes actual composited selected-tab contrast >4.5:1. Not general UI contrast certification.",
+  "automated_tool": "Playwright semantic/keyboard checks; axe not installed; no dependency installed.",
+  "not_verified": [
+    "Live screen-reader use",
+    "Full WCAG conformance",
+    "All translucent/background contrast combinations"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "project_name": "Morris3D-IndoorMap",
+  "project_phase": "Spatial Analysis Phase 1",
+  "closeout_documentation_date": "2026-11-30",
+  "original_implementation_stage_count": 5,
+  "completed_original_stages": 5,
+  "project_development_status": "COMPLETE",
+  "final_status": "Original five-stage development scope complete; Stage 5 technical acceptance PASS within the documented development scope.",
+  "stage_statuses": [
+    {
+      "stage": 1,
+      "name": "Repository Audit and Owner-Data Reconciliation",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": 2,
+      "name": "Spatial Geometry and Area Analysis Engine",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": 3,
+      "name": "Integrated Spatial Analysis Dashboard",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": 4,
+      "name": "Building-Wide Analysis, Comparison, and Reporting",
+      "status": "COMPLETE"
+    },
+    {
+      "stage": 5,
+      "name": "Final Integration QA and Independent Acceptance",
+      "status": "COMPLETE",
+      "technical_verdict": "PASS",
+      "acceptance_scope": "Documented development scope"
+    }
+  ],
+  "final_stage_5_technical_verdict": "PASS",
+  "full_test_suite": {
+    "total": 477,
+    "passed": 462,
+    "failed": 15,
+    "skipped": 0,
+    "description": "The 15 remaining failures match baseline test identities and first failure conditions and were accepted as nonblocking exceptions for the documented development-scope acceptance. The full suite is not passing."
+  },
+  "known_accepted_exceptions": [
+    "15 baseline test failures remain visible: six floor synchronization, one relationships, two feature color, and six route-anchor failures.",
+    "H13-H18 legacy room-name lookups fail before their route assertions execute.",
+    "The F-ALL historical-label mismatch for OBJECTIDs 227 and 287 remains open and documented.",
+    "Accessibility, spreadsheet import, browser/device parity, and long-duration performance evidence remain bounded as described in accepted reports.",
+    "F0 owner/source status mismatch remains disclosed; A/E/F are unavailable, C/D are provisional, and B is not owner-authoritative."
+  ],
+  "open_documented_limitations": [
+    "Mapped polygon coverage is not gross floor area, physical obstruction, usable area, or walkable area.",
+    "The accepted record does not claim full screen-reader/WCAG certification, all spreadsheet import paths, full browser/device parity, physical-device coverage, or a multi-hour performance soak.",
+    "The F-ALL combined source retains historical labels for OBJECTIDs 227 and 287."
+  ],
+  "production_state": {
+    "activation": false,
+    "deployment_performed": false,
+    "deployment_or_activation_authorized_by_closeout": false
+  },
+  "final_closeout_documents": {
+    "project_closeout": "docs/spatial-analysis-phase1/project-closeout/PROJECT-CLOSEOUT.md",
+    "final_status_matrix": "docs/spatial-analysis-phase1/project-closeout/FINAL-STATUS-MATRIX.md",
+    "evidence_index": "docs/spatial-analysis-phase1/project-closeout/EVIDENCE-INDEX.md",
+    "manifest": "docs/spatial-analysis-phase1/project-closeout/PROJECT-CLOSEOUT-MANIFEST.json"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "results": [
+    {
+      "case": "keyboard room search and repeated selection replace chart highlight with verified source feature",
+      "status": "passed"
+    },
+    {
+      "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n... Skipped lines\n\n  'Rooms Above & Below\\n' +\n    '×\\n' +\n    '\\n' +\n    'Immediate neighboring floors · horizontal footprint analysis\\n' +\n    '\\n' +\n...\n    '\\n' +\n+   'Audio starts only when requested; uses a voice on this device.\\n' +\n-   'No local English voice is available yet. Enable a device voice or read the analysis summary below.\\n' +\n    '\\n' +\n    'Read analysis summary\\n' +\n    '\\n' +\n    'Footprint overlap does not establish doors, stairs, elevators, physical connectivity, structural support, or shared building systems.'\n\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\review\\spatial-analysis-integration.cjs:42:12"
+    }
+  ],
+  "errors": []
+}

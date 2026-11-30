@@ -1,0 +1,16 @@
+{
+  "command": [
+    "npm",
+    "test",
+    "--",
+    "--run",
+    "--cache=false",
+    "--reporter=verbose",
+    "--reporter=json",
+    "--outputFile=docs/spatial-analysis-phase1/stage-5-independent-acceptance/independent-tests.json"
+  ],
+  "started": "2026-11-15T17:22:50.106Z",
+  "ended": "2026-11-15T17:23:25.591Z",
+  "exit": 1,
+  "error": null
+}

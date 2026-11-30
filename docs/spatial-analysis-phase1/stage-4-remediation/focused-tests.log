@@ -1,0 +1,24 @@
+
+> indoor-map-3d@0.1.0 test
+> vitest --run src/spaceAnalytics/sourceVerificationState.test.js --reporter=verbose --reporter=json --outputFile=docs/spatial-analysis-phase1/stage-4-remediation/focused-tests.json
+
+
+ RUN  v2.1.9 C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap
+
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > initial authenticated F0-F7 proofs yield complete coverage
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > pending F6 verification immediately excludes its earlier successful contribution
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > late actual F6 checksum failure invalidates totals and both serializers
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > failed source remains excluded after leaving it and recovers only after a fresh successful proof
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > all pending or unavailable proofs yield explicit null, never fabricated zero
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > a delayed initial building verification cannot overwrite a newer selected-floor failure
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > superseded success and failure responses cannot replace a newer proof
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > rapid floor changes cancel a pending proof without restoring its old success or accepting late completion
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > retry invalidates all old request generations; completed unrelated proofs survive ordinary cleanup
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  20:04:16
+   Duration  1.14s (transform 110ms, setup 0ms, collect 179ms, tests 229ms, environment 0ms, prepare 280ms)
+
+JSON report written to C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/docs/spatial-analysis-phase1/stage-4-remediation/focused-tests.json
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m

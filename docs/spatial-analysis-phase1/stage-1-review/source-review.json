@@ -1,0 +1,3370 @@
+{
+  "sources": [
+    {
+      "floor": 0,
+      "path": "public/rooms-basement-WGS.geojson",
+      "current_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+      "master_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+      "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+      "register_source": "F0.zip / F0/rooms-basement-WGS.geojson",
+      "register_expected_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+      "external_register_identical": true,
+      "source_features": 148,
+      "external_inventory": {
+        "available": true,
+        "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_feature_area_audit.csv",
+        "sha256": "f06eb8b293a08475cd4f95f3b170eb015383f14e7d41b4a233d9a8b130cc23b4",
+        "rows": 148,
+        "source_features": 148,
+        "compared_columns": [
+          "name",
+          "stored_area_m2_unverified",
+          "geometry_type"
+        ],
+        "missing_current_ids": [],
+        "differences": [
+          {
+            "id": "130",
+            "field": "name",
+            "audit": "oversized journal a - e",
+            "current": "oversized journal a - f"
+          }
+        ],
+        "limitation": "Attribute corroboration only. These CSVs contain no coordinates or reference geometry fingerprints; computed area columns were not used as identity or recalculated."
+      },
+      "stage1_confirmed_decision_feature_candidates": 0,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [],
+      "pending_decisions": {
+        "source_version_mismatch": [
+          "F0-R001",
+          "F0-R002",
+          "F0-R003",
+          "F0-R004",
+          "F0-R005",
+          "F0-R006",
+          "F0-R007",
+          "F0-R008",
+          "F0-R009",
+          "F0-R010",
+          "F0-R011",
+          "F0-R012"
+        ]
+      }
+    },
+    {
+      "floor": 1,
+      "path": "public/rooms-level-01-WGS.geojson",
+      "current_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+      "master_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+      "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+      "register_source": "F1.zip / rooms-level-01-WGS.geojson",
+      "register_expected_sha256": null,
+      "external_register_identical": true,
+      "source_features": 355,
+      "external_inventory": {
+        "available": true,
+        "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_feature_area_audit.csv",
+        "sha256": "b3344d9a0fdd3222fc256927335e32fbfb559cfff74bff7a776d179699069551",
+        "rows": 355,
+        "source_features": 355,
+        "compared_columns": [
+          "name",
+          "stack",
+          "level",
+          "base_height",
+          "height",
+          "stored_area"
+        ],
+        "missing_current_ids": [],
+        "differences": [],
+        "limitation": "Attribute corroboration only. These CSVs contain no coordinates or reference geometry fingerprints; computed area columns were not used as identity or recalculated."
+      },
+      "stage1_confirmed_decision_feature_candidates": 348,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:100",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:102",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:106",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:107",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:108",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:109",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:110",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:111",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:112",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:113",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:114",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:115",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:116",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:117",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:118",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:119",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:120",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:121",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:122",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:123",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:124",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:125",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:126",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:127",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:128",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:129",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:131",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:132",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:133",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:134",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:135",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:136",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:137",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:138",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:139",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:140",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:141",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:142",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:143",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:144",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:145",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:146",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:147",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:148",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:149",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:150",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:151",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:152",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:153",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:154",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:155",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:156",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:157",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:158",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:159",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:160",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:161",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:162",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:164",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:165",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:166",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:167",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:168",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:169",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:17",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:170",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:171",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:172",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:173",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:178",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:179",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:18",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:180",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:181",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:182",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:183",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:184",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:185",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:186",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:187",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:188",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:189",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:19",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:190",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:191",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:192",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:193",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:194",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:195",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:196",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:197",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:198",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:199",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:2",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:20",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:200",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:203",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:204",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:205",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:206",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:207",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:208",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:209",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:21",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:210",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:211",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:212",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:213",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:214",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:215",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:216",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:217",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:218",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:219",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:22",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:220",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:221",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:222",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:223",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:224",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:225",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:226",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:227",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:228",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:229",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:23",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:230",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:231",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:232",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:233",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:234",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:235",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:236",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:237",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:238",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:239",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:24",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:240",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:241",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:242",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:243",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:244",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:245",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:246",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:247",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:248",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:249",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:25",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:250",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:251",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:252",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:253",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:254",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:255",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:256",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:257",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:258",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:259",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:26",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:260",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:261",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:262",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:263",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:264",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:265",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:266",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:267",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:268",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:269",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:27",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:270",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:271",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:272",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:273",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:274",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:275",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:276",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:277",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:278",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:279",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:28",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:280",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:281",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:282",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:283",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:284",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:285",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:286",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:287",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:288",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:289",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:29",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:290",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:291",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:292",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:293",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:294",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:295",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:296",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:297",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:298",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:299",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:3",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:30",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:300",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:301",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:302",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:303",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:304",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:305",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:306",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:307",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:308",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:309",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:31",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:310",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:311",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:312",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:313",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:314",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:315",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:316",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:317",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:319",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:32",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:320",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:322",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:324",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:325",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:326",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:327",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:328",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:329",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:33",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:330",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:331",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:332",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:333",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:334",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:335",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:336",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:337",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:338",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:339",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:34",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:340",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:341",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:342",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:343",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:344",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:345",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:346",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:347",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:348",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:349",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:35",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:350",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:351",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:352",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:354",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:355",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:356",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:357",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:358",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:359",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:360",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:361",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:362",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:363",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:364",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:365",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:366",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:367",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:368",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:369",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:370",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:373",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:375",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:376",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:377",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:378",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:379",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:380",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:381",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:382",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:383",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:384",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:386",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:4",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:41",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:42",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:43",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:44",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:45",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:46",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:47",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:48",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:49",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:5",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:50",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:51",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:52",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:53",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:54",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:55",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:56",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:57",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:58",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:59",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:6",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:60",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:66",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:67",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:68",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:69",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:7",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:70",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:71",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:72",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:73",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:74",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:75",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:76",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:77",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:78",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:79",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:8",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:80",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:81",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:82",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:83",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:84",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:85",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:86",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:87",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:88",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:89",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:9",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:90",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:91",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:92",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:93",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:94",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:95",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:96",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:97",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:98",
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:99"
+      ],
+      "pending_decisions": {
+        "unmatched": [
+          "F1-012"
+        ],
+        "name_mismatch": [
+          "F1-017",
+          "F1-018",
+          "F1-019",
+          "F1-020",
+          "F1-021",
+          "F1-022",
+          "F1-023",
+          "F1-078",
+          "F1-079",
+          "F1-083"
+        ],
+        "identifier_only": [
+          "F1-044",
+          "F1-045",
+          "F1-046",
+          "F1-047"
+        ],
+        "name_group_pending": [
+          "F1-059",
+          "F1-060",
+          "F1-062",
+          "F1-063",
+          "F1-064",
+          "F1-065"
+        ]
+      }
+    },
+    {
+      "floor": 2,
+      "path": "public/rooms-level-02-WGS.geojson",
+      "current_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+      "master_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+      "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+      "register_source": "F2.zip / F2/rooms-level-02-WGS.geojson",
+      "register_expected_sha256": null,
+      "external_register_identical": true,
+      "source_features": 243,
+      "external_inventory": {
+        "available": true,
+        "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F2_feature_area_audit.csv",
+        "sha256": "4dfaa386956af62994c3f1e3d05c7ec045da2eeaf09363852ebf4eedcf387d12",
+        "rows": 243,
+        "source_features": 243,
+        "compared_columns": [
+          "name",
+          "stack",
+          "level",
+          "base_height",
+          "height",
+          "stored_Shape_Area"
+        ],
+        "missing_current_ids": [],
+        "differences": [],
+        "limitation": "Attribute corroboration only. These CSVs contain no coordinates or reference geometry fingerprints; computed area columns were not used as identity or recalculated."
+      },
+      "stage1_confirmed_decision_feature_candidates": 12,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:1",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:121",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:129",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:131",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:2",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:238",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:3",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:56",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:90",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:92",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:93",
+        "/rooms-level-02-WGS.geojson#F2:OBJECTID:94"
+      ],
+      "pending_decisions": {}
+    },
+    {
+      "floor": 3,
+      "path": "public/rooms-level-03-WGS.geojson",
+      "current_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+      "master_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+      "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+      "register_source": "F3.zip / rooms-level-03-WGS.geojson",
+      "register_expected_sha256": null,
+      "external_register_identical": true,
+      "source_features": 288,
+      "external_inventory": {
+        "available": true,
+        "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F3_feature_area_audit.csv",
+        "sha256": "9a5ddf7f075c3157cbbad9a03c05b5f3b9025eac80861903e102cc7dc6eea04b",
+        "rows": 288,
+        "source_features": 288,
+        "compared_columns": [
+          "name",
+          "level",
+          "base_height",
+          "height",
+          "stored_Shape_Area",
+          "geometry_type"
+        ],
+        "missing_current_ids": [],
+        "differences": [],
+        "limitation": "Attribute corroboration only. These CSVs contain no coordinates or reference geometry fingerprints; computed area columns were not used as identity or recalculated."
+      },
+      "stage1_confirmed_decision_feature_candidates": 18,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:212",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:219",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:223",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:239",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:259",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:261",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:262",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:265",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:267",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:268",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:269",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:270",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:291",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:292",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:293",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:307",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:382",
+        "/rooms-level-03-WGS.geojson#F3:OBJECTID:384"
+      ],
+      "pending_decisions": {
+        "identifier_only": [
+          "F3-006",
+          "F3-011"
+        ],
+        "name_mismatch": [
+          "F3-012"
+        ]
+      }
+    },
+    {
+      "floor": 4,
+      "path": "public/rooms-level-04-WGS.geojson",
+      "current_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+      "master_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+      "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+      "register_source": "F4.zip / rooms-level-04-WGS.geojson",
+      "register_expected_sha256": null,
+      "external_register_identical": true,
+      "source_features": 199,
+      "external_inventory": {
+        "available": true,
+        "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F4_feature_area_audit.csv",
+        "sha256": "e97d21205428990ca585bc37f49d40fc1ee8057abbfbf654675eb94af5cbe25c",
+        "rows": 199,
+        "source_features": 199,
+        "compared_columns": [
+          "name",
+          "stack",
+          "level",
+          "stored_Shape_Area",
+          "geometry_type"
+        ],
+        "missing_current_ids": [],
+        "differences": [],
+        "limitation": "Attribute corroboration only. These CSVs contain no coordinates or reference geometry fingerprints; computed area columns were not used as identity or recalculated."
+      },
+      "stage1_confirmed_decision_feature_candidates": 30,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:141",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:15",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:16",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:196",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:20",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:206",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:207",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:208",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:209",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:21",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:210",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:22",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:23",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:4",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:5",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:6",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:60",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:61",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:69",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:7",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:70",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:71",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:72",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:73",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:74",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:75",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:76",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:77",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:78",
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:88"
+      ],
+      "pending_decisions": {}
+    },
+    {
+      "floor": 5,
+      "path": "public/rooms-level-5-WGS.geojson",
+      "current_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+      "master_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+      "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+      "register_source": "F5.zip / rooms-level-5-WGS.geojson",
+      "register_expected_sha256": null,
+      "external_register_identical": true,
+      "source_features": 149,
+      "external_inventory": {
+        "available": true,
+        "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F5_feature_area_audit.csv",
+        "sha256": "47c8ead8852c3683bef6a937892e9e943ef3da72dcf194752fc4a8bc68e23732",
+        "rows": 149,
+        "source_features": 149,
+        "compared_columns": [
+          "name",
+          "stack",
+          "level",
+          "base_height",
+          "height",
+          "Shape_Area",
+          "Shape_Length"
+        ],
+        "missing_current_ids": [],
+        "differences": [],
+        "limitation": "Attribute corroboration only. These CSVs contain no coordinates or reference geometry fingerprints; computed area columns were not used as identity or recalculated."
+      },
+      "stage1_confirmed_decision_feature_candidates": 120,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:10",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:100",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:101",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:102",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:103",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:104",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:105",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:106",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:107",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:108",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:109",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:110",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:111",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:112",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:113",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:120",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:121",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:122",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:123",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:124",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:125",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:126",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:127",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:128",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:129",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:130",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:131",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:132",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:133",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:134",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:135",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:138",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:139",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:141",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:142",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:143",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:144",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:145",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:146",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:147",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:148",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:149",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:16",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:169",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:17",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:170",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:171",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:172",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:18",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:19",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:20",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:21",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:22",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:23",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:24",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:25",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:26",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:27",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:28",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:29",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:30",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:31",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:32",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:33",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:34",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:35",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:36",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:37",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:38",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:39",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:4",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:40",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:41",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:42",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:43",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:44",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:45",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:46",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:47",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:48",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:49",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:50",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:51",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:52",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:53",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:54",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:55",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:56",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:57",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:58",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:59",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:60",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:61",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:62",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:63",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:71",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:72",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:78",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:79",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:80",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:81",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:82",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:83",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:84",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:85",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:86",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:87",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:88",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:89",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:9",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:90",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:91",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:92",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:93",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:94",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:95",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:96",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:97",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:98",
+        "/rooms-level-5-WGS.geojson#F5:OBJECTID:99"
+      ],
+      "pending_decisions": {}
+    },
+    {
+      "floor": 6,
+      "path": "public/rooms-level-6-WGS.geojson",
+      "current_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+      "master_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+      "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+      "register_source": "F6.zip/F6/rooms-level-6-WGS.geojson",
+      "register_expected_sha256": null,
+      "external_register_identical": true,
+      "source_features": 138,
+      "external_inventory": {
+        "available": true,
+        "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F6_feature_area_audit.csv",
+        "sha256": "41c23fb5ea55792f73c3bf3c8dc190d9bdbe9489a9241efd91fc47033ab1a327",
+        "rows": 138,
+        "source_features": 138,
+        "compared_columns": [
+          "name",
+          "level",
+          "stored_Shape_Area",
+          "geometry_type"
+        ],
+        "missing_current_ids": [],
+        "differences": [],
+        "limitation": "Attribute corroboration only. These CSVs contain no coordinates or reference geometry fingerprints; computed area columns were not used as identity or recalculated."
+      },
+      "stage1_confirmed_decision_feature_candidates": 19,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:116",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:126",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:127",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:128",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:133",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:136",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:141",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:142",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:143",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:144",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:151",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:152",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:153",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:154",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:156",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:6",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:7",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:8",
+        "/rooms-level-6-WGS.geojson#F6:OBJECTID:9"
+      ],
+      "pending_decisions": {
+        "name_group_pending": [
+          "F6-007"
+        ]
+      }
+    },
+    {
+      "floor": 7,
+      "path": "public/rooms-level-7-WGS.geojson",
+      "current_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+      "master_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+      "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+      "register_source": "F7.zip / F7/rooms-level-7-WGS.geojson",
+      "register_expected_sha256": null,
+      "external_register_identical": true,
+      "source_features": 90,
+      "external_inventory": {
+        "available": false
+      },
+      "stage1_confirmed_decision_feature_candidates": 60,
+      "candidate_catalog_keys_provisional_not_geometry_approved": [
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:12",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:13",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:3",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:34",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:35",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:36",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:39",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:4",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:40",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:41",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:42",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:43",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:44",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:45",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:46",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:47",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:48",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:49",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:50",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:51",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:52",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:53",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:54",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:55",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:56",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:57",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:58",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:59",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:60",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:61",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:62",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:63",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:64",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:65",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:66",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:70",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:71",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:72",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:73",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:74",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:75",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:76",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:77",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:78",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:79",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:8",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:80",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:81",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:82",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:83",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:84",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:85",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:86",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:87",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:88",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:89",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:9",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:91",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:94",
+        "/rooms-level-7-WGS.geojson#F7:OBJECTID:95"
+      ],
+      "pending_decisions": {}
+    }
+  ],
+  "supporting_files": [
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0-F7_Verification_Register.xlsx",
+      "sha256": "59d2fe58c027ebec14e6f70f2ae4efd6ca43a719dc4f7efe0eeaab33f51407f4"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0-F7_Verification_Rulebook.md",
+      "sha256": "a7bc42e2b3e2f5789faa780b0cafb6ca1c4d2ed6e0fa1cd71b17beed4b216576"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_area_audit_summary.json",
+      "sha256": "8019ca080bfdf7bb7f79ee23d102b9e49f796ebd370463a4287d5fbe68dd0136"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_area_reconciliation_report.md",
+      "sha256": "53d498b6738f1acc33d1d7377c8052aa9be10fab3795f45234eaa73720646c74"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_feature_area_audit.csv",
+      "sha256": "f06eb8b293a08475cd4f95f3b170eb015383f14e7d41b4a233d9a8b130cc23b4"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_initial_audit.json",
+      "sha256": "3afcd79e8927f3b4a76656896d96f166f150ad20621b6a1b5df7fc4e14db1363"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_owner_verification_register.json",
+      "sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_structural_candidate_inventory.csv",
+      "sha256": "7ac0392cadbfd739ce21b4d3afd32bbdc5224bd8ad8934c2563d0eeff585d8c6"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F0_structural_inventory_and_walkability_report.md",
+      "sha256": "4190d828449b2a425f3dea337185d6e31b4a0350ec1d5b281645825ac1b465fe"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_boundary_reconstruction_audit.json",
+      "sha256": "8d2dd23857e3b255345c783ce41afdcb3d4614a0331eb57aec45fd22e95d56c7"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_feature_area_audit.csv",
+      "sha256": "b3344d9a0fdd3222fc256927335e32fbfb559cfff74bff7a776d179699069551"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_footprint_candidate_review.csv",
+      "sha256": "3182309cc09c476f59c3d08fef8b94aa1ebbc6c1a5758a0184433d94fbac8094"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_footprint_reconstruction_findings.md",
+      "sha256": "35688c2e59384d4b98b61c1fe007ad607f346b4559e27ebcad2cec057732be47"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_owner_verification_register (1).json",
+      "sha256": "dee27c1c1ac1c8b97752387147889c8ffb91d5b217a66549bdcdb3dce6b23772"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_owner_verification_register (2).json",
+      "sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F1_owner_verification_register.json",
+      "sha256": "12277a15871b6860ce31f9d31aa125765b0a9b7dcee33a5169a282f3af69a189"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F2_feature_area_audit.csv",
+      "sha256": "4dfaa386956af62994c3f1e3d05c7ec045da2eeaf09363852ebf4eedcf387d12"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F2_initial_verification_report.md",
+      "sha256": "676bcc2b7fe4f8ded28c50e19cfc237154329c0eb6c9c92ac9e0a30057c08c86"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F2_owner_verification_register.json",
+      "sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F3_feature_area_audit.csv",
+      "sha256": "9a5ddf7f075c3157cbbad9a03c05b5f3b9025eac80861903e102cc7dc6eea04b"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F3_initial_verification_report.md",
+      "sha256": "f024981d0ba4c044e309915d6ed7924a9e53f19272333c1200baef1fb9b0cee1"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F3_owner_verification_register.json",
+      "sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F4_feature_area_audit.csv",
+      "sha256": "e97d21205428990ca585bc37f49d40fc1ee8057abbfbf654675eb94af5cbe25c"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F4_initial_verification_report.md",
+      "sha256": "39be92c85655e4fb4c506a1aefd42beb6ccfa51b7217f011019164c745607fd2"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F4_owner_verification_register.json",
+      "sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F5_feature_area_audit.csv",
+      "sha256": "47c8ead8852c3683bef6a937892e9e943ef3da72dcf194752fc4a8bc68e23732"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F5_initial_verification_report.md",
+      "sha256": "b4baa8bf4535257ed9b23098a5ed95a3f4e0df17667f5fe161a6fb29248d4a29"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F5_owner_verification_register.json",
+      "sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F6_feature_area_audit.csv",
+      "sha256": "41c23fb5ea55792f73c3bf3c8dc190d9bdbe9489a9241efd91fc47033ab1a327"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F6_initial_verification_report.md",
+      "sha256": "254d3a027170b5a84e4140091db5bf077670c23942d62da8bc80f5b50714a0cb"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F6_owner_verification_register.json",
+      "sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\F7_owner_verification_register.json",
+      "sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e"
+    },
+    {
+      "path": "C:\\Users\\ChristDNA\\Downloads\\Floor Verification files\\Morris_Library_Stage_2B_Owner_Review.xlsx",
+      "sha256": "534236660b0d071e3241f14a4f473dee4a67f0188b93435a40a3b1d72cf100c1"
+    }
+  ],
+  "f4_counter_scope_review": {
+    "legacy_metadata_sha256": "35ed743f6fb2edede40467496a8c2ba95a342f310dedd5e6e498511fd0690fb2",
+    "legacy_claim": {
+      "confirmation_id": "owner-f4-help-desk-counter",
+      "floor_id": 4,
+      "feature_ids": [
+        "/rooms-level-04-WGS.geojson#F4:OBJECTID:7"
+      ],
+      "statement": "Physical service counter inside Geospatial Resources.",
+      "source": "Owner instruction: Targeted F6 Geometry Synchronization After Re-Digitization",
+      "status": "owner_confirmed",
+      "verification_timestamp": null
+    },
+    "current_claim": {
+      "verification_id": "F4-002",
+      "objectids": [
+        7
+      ],
+      "source_name": "Help Desk",
+      "owner_choice": "A",
+      "classification": "public_facing_help_desk_restricted_staff_side",
+      "interpretation": "Visitors may approach the help desk for assistance; the staff working area behind the counter is restricted to authorized personnel.",
+      "area_rule": "Do not treat the entire desk polygon as either public walkable space or physical obstruction; counter and staff-side geometry require separate delineation for routing.",
+      "status": "owner_confirmed"
+    },
+    "finding": "Resolve whether OBJECTID 7 delineates only the counter or a larger service/work zone before whole-polygon obstruction allocation. Claims retained; no precedence inferred."
+  },
+  "f0_history": {
+    "expected_archive_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+    "reachable_historical_geojson_blobs": [
+      {
+        "git_blob": "b4e967575ebe2bfbf26751a355780906d741d2c7",
+        "path": "docs/space-analytics-stage-2b-f0/baseline-F0.geojson",
+        "sha256": "20b36e5d76af03730889b4fbc6f2d4b779aca17258ebdabd0dee8ce1dca11085",
+        "features": 148
+      },
+      {
+        "git_blob": "9a8929e9b4264afa3c3557d14909144cb539c357",
+        "path": "docs/space-analytics-stage-2b-f0/history/preceding-9be596896c68/F0-AUTHORITATIVE-SNAPSHOT.geojson",
+        "sha256": "9be596896c68c09320b932f48dfd42c8880892547847967f1bca268f7b4e9011",
+        "features": 149
+      },
+      {
+        "git_blob": "45336094fca922a84d9e0096af2bf630dabc8f6b",
+        "path": "docs/space-analytics-stage-2b-f0/inventory-refresh/F0-AUTHORITATIVE-SNAPSHOT.geojson",
+        "sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+        "features": 148
+      },
+      {
+        "git_blob": "1ddf1b0bd73a4b35ee0af83159362d340de91f95",
+        "path": "public/rooms-basement-WGS.geojson",
+        "sha256": "7794d424fcadc205315aba420aa6852feb867a7ab91251eeaa88639955e12749",
+        "features": 149
+      },
+      {
+        "git_blob": "c753760ebf6a4e0ce6d397af0ea0a6e308bc91a4",
+        "path": "public/rooms-basement-WGS.geojson",
+        "sha256": "b1922ea5849986d9e0d57df9074faa66a44ca4735d5c3a074cfdc41c6c709e41",
+        "features": 150
+      },
+      {
+        "git_blob": "cacddf0971b0a46642dc879e6205a1b662751d92",
+        "path": "public/rooms-basement-WGS.geojson",
+        "sha256": "b146bdbeab3c56a7ad78296644ea9307317c9516ca063faca178007c86e85d31",
+        "features": 151
+      }
+    ],
+    "expected_archive_found": false,
+    "expected_archive_source": "F0.zip / F0/rooms-basement-WGS.geojson (148 features), cited by the external area audit and reconstructed register",
+    "predecessor_sha256": "9be596896c68c09320b932f48dfd42c8880892547847967f1bca268f7b4e9011",
+    "stage2a_sha256": "20b36e5d76af03730889b4fbc6f2d4b779aca17258ebdabd0dee8ce1dca11085",
+    "unique_exact_geometry_links": 148,
+    "renumbered_fids": 52,
+    "removed_predecessors": [
+      {
+        "FID": 96,
+        "FID_": 105,
+        "stack": "stairs",
+        "level": 0,
+        "base_heigh": 0,
+        "height": 1,
+        "name": "structure",
+        "z_values": 4.5,
+        "Shape_Leng": 158.563644438,
+        "Shape_Area": 636.458416576,
+        "color": "grey"
+      }
+    ],
+    "historical_semantic_status_counts": {
+      "owner_verified_matched": 42,
+      "owner_verified_identity_pending": 104,
+      "technical_review_required": 1,
+      "unresolved_owner_review": 1
+    },
+    "historical_semantic_status_by_fid": {
+      "0": "owner_verified_matched",
+      "1": "owner_verified_matched",
+      "2": "owner_verified_matched",
+      "3": "owner_verified_matched",
+      "4": "owner_verified_identity_pending",
+      "5": "owner_verified_matched",
+      "6": "owner_verified_matched",
+      "7": "owner_verified_matched",
+      "8": "owner_verified_matched",
+      "9": "owner_verified_matched",
+      "10": "owner_verified_matched",
+      "11": "owner_verified_matched",
+      "12": "owner_verified_matched",
+      "13": "owner_verified_matched",
+      "14": "owner_verified_matched",
+      "15": "owner_verified_matched",
+      "16": "owner_verified_matched",
+      "17": "owner_verified_identity_pending",
+      "18": "owner_verified_identity_pending",
+      "19": "owner_verified_identity_pending",
+      "20": "owner_verified_identity_pending",
+      "21": "owner_verified_identity_pending",
+      "22": "owner_verified_matched",
+      "23": "owner_verified_identity_pending",
+      "24": "owner_verified_identity_pending",
+      "25": "owner_verified_identity_pending",
+      "26": "owner_verified_identity_pending",
+      "27": "owner_verified_identity_pending",
+      "28": "owner_verified_identity_pending",
+      "29": "owner_verified_identity_pending",
+      "30": "owner_verified_identity_pending",
+      "31": "owner_verified_identity_pending",
+      "32": "owner_verified_identity_pending",
+      "33": "owner_verified_identity_pending",
+      "34": "owner_verified_identity_pending",
+      "35": "owner_verified_identity_pending",
+      "36": "owner_verified_identity_pending",
+      "37": "owner_verified_identity_pending",
+      "38": "owner_verified_identity_pending",
+      "39": "owner_verified_identity_pending",
+      "40": "owner_verified_identity_pending",
+      "41": "owner_verified_identity_pending",
+      "42": "owner_verified_identity_pending",
+      "43": "owner_verified_identity_pending",
+      "44": "owner_verified_identity_pending",
+      "45": "owner_verified_identity_pending",
+      "46": "owner_verified_identity_pending",
+      "47": "owner_verified_identity_pending",
+      "48": "owner_verified_identity_pending",
+      "49": "owner_verified_identity_pending",
+      "50": "owner_verified_identity_pending",
+      "51": "owner_verified_identity_pending",
+      "52": "owner_verified_identity_pending",
+      "53": "owner_verified_identity_pending",
+      "54": "owner_verified_identity_pending",
+      "55": "owner_verified_identity_pending",
+      "56": "owner_verified_identity_pending",
+      "57": "owner_verified_identity_pending",
+      "58": "owner_verified_identity_pending",
+      "59": "owner_verified_identity_pending",
+      "60": "owner_verified_identity_pending",
+      "61": "owner_verified_identity_pending",
+      "62": "owner_verified_identity_pending",
+      "63": "owner_verified_identity_pending",
+      "64": "owner_verified_identity_pending",
+      "65": "owner_verified_identity_pending",
+      "66": "owner_verified_matched",
+      "67": "owner_verified_matched",
+      "68": "owner_verified_matched",
+      "69": "owner_verified_matched",
+      "70": "owner_verified_matched",
+      "71": "owner_verified_matched",
+      "72": "owner_verified_matched",
+      "73": "owner_verified_identity_pending",
+      "74": "owner_verified_identity_pending",
+      "75": "owner_verified_identity_pending",
+      "76": "owner_verified_identity_pending",
+      "77": "owner_verified_identity_pending",
+      "78": "owner_verified_identity_pending",
+      "79": "owner_verified_identity_pending",
+      "80": "owner_verified_identity_pending",
+      "81": "owner_verified_identity_pending",
+      "82": "owner_verified_identity_pending",
+      "83": "owner_verified_identity_pending",
+      "84": "owner_verified_identity_pending",
+      "85": "owner_verified_identity_pending",
+      "86": "owner_verified_identity_pending",
+      "87": "owner_verified_identity_pending",
+      "88": "owner_verified_identity_pending",
+      "89": "owner_verified_identity_pending",
+      "90": "owner_verified_identity_pending",
+      "91": "owner_verified_identity_pending",
+      "92": "owner_verified_identity_pending",
+      "93": "owner_verified_identity_pending",
+      "94": "owner_verified_identity_pending",
+      "95": "owner_verified_identity_pending",
+      "96": "owner_verified_matched",
+      "97": "owner_verified_identity_pending",
+      "98": "owner_verified_identity_pending",
+      "99": "owner_verified_identity_pending",
+      "100": "owner_verified_identity_pending",
+      "101": "owner_verified_identity_pending",
+      "102": "owner_verified_identity_pending",
+      "103": "owner_verified_identity_pending",
+      "104": "owner_verified_identity_pending",
+      "105": "owner_verified_identity_pending",
+      "106": "owner_verified_identity_pending",
+      "107": "owner_verified_identity_pending",
+      "108": "owner_verified_identity_pending",
+      "109": "owner_verified_identity_pending",
+      "110": "owner_verified_identity_pending",
+      "111": "owner_verified_identity_pending",
+      "112": "owner_verified_identity_pending",
+      "113": "owner_verified_identity_pending",
+      "114": "owner_verified_identity_pending",
+      "115": "owner_verified_identity_pending",
+      "116": "owner_verified_identity_pending",
+      "117": "owner_verified_identity_pending",
+      "118": "owner_verified_identity_pending",
+      "119": "owner_verified_identity_pending",
+      "120": "owner_verified_identity_pending",
+      "121": "owner_verified_matched",
+      "122": "owner_verified_matched",
+      "123": "owner_verified_matched",
+      "124": "owner_verified_identity_pending",
+      "125": "owner_verified_matched",
+      "126": "owner_verified_matched",
+      "127": "owner_verified_matched",
+      "128": "owner_verified_matched",
+      "129": "owner_verified_identity_pending",
+      "130": "owner_verified_identity_pending",
+      "131": "owner_verified_identity_pending",
+      "132": "owner_verified_identity_pending",
+      "133": "owner_verified_matched",
+      "134": "owner_verified_matched",
+      "135": "owner_verified_matched",
+      "136": "owner_verified_identity_pending",
+      "137": "owner_verified_matched",
+      "138": "technical_review_required",
+      "139": "unresolved_owner_review",
+      "140": "owner_verified_matched",
+      "141": "owner_verified_matched",
+      "142": "owner_verified_matched",
+      "143": "owner_verified_matched",
+      "144": "owner_verified_matched",
+      "145": "owner_verified_matched",
+      "146": "owner_verified_identity_pending",
+      "147": "owner_verified_identity_pending"
+    },
+    "geometry_links": [
+      {
+        "current_fid": 0,
+        "current_secondary_fid": 0,
+        "geometry_sha256": "071ea7d18d16a46494c0b6d1f27f88d045190b1fd6c8271801a5b83c9ab4b182",
+        "predecessor_fids": [
+          0
+        ],
+        "predecessor_secondary_fids": [
+          0
+        ],
+        "stage2a_fids": [
+          0
+        ]
+      },
+      {
+        "current_fid": 1,
+        "current_secondary_fid": 1,
+        "geometry_sha256": "2a04fcd16afdd311c2bc5c88efab08a9b48abe81726df61e702e591d45f9fa42",
+        "predecessor_fids": [
+          1
+        ],
+        "predecessor_secondary_fids": [
+          1
+        ],
+        "stage2a_fids": [
+          1
+        ]
+      },
+      {
+        "current_fid": 2,
+        "current_secondary_fid": 2,
+        "geometry_sha256": "30eaa619d9b2d001ba9e32b4b632915f9e9f561fdc35f5636bfab35c2e68763d",
+        "predecessor_fids": [
+          2
+        ],
+        "predecessor_secondary_fids": [
+          2
+        ],
+        "stage2a_fids": [
+          2
+        ]
+      },
+      {
+        "current_fid": 3,
+        "current_secondary_fid": 3,
+        "geometry_sha256": "15799ab5c8d3bb6f0de1b1fb55a690927f8a446c82ac66dce7b87dda26097fa5",
+        "predecessor_fids": [
+          3
+        ],
+        "predecessor_secondary_fids": [
+          3
+        ],
+        "stage2a_fids": [
+          3
+        ]
+      },
+      {
+        "current_fid": 4,
+        "current_secondary_fid": 4,
+        "geometry_sha256": "77079f0accb4e9f2401d71307d30f8f6124555074f3d23ec03dc473641ab8b5a",
+        "predecessor_fids": [
+          4
+        ],
+        "predecessor_secondary_fids": [
+          4
+        ],
+        "stage2a_fids": [
+          4
+        ]
+      },
+      {
+        "current_fid": 5,
+        "current_secondary_fid": 10,
+        "geometry_sha256": "914c19bcc1e220810303a3d1781efc46e4b39427d8e3d7fc61d95d23a6be5cdf",
+        "predecessor_fids": [
+          5
+        ],
+        "predecessor_secondary_fids": [
+          10
+        ],
+        "stage2a_fids": [
+          5
+        ]
+      },
+      {
+        "current_fid": 6,
+        "current_secondary_fid": 11,
+        "geometry_sha256": "52ff7e7f91d4282c2a911a0fe0094ea2591a02c0ecc2d37e4f63f8459eef4e9b",
+        "predecessor_fids": [
+          6
+        ],
+        "predecessor_secondary_fids": [
+          11
+        ],
+        "stage2a_fids": [
+          6
+        ]
+      },
+      {
+        "current_fid": 7,
+        "current_secondary_fid": 12,
+        "geometry_sha256": "749a334c4ed0aebf3eb36e5aa66f956b81bc08672945a8a2d3d69dc3e991d8e8",
+        "predecessor_fids": [
+          7
+        ],
+        "predecessor_secondary_fids": [
+          12
+        ],
+        "stage2a_fids": [
+          7
+        ]
+      },
+      {
+        "current_fid": 8,
+        "current_secondary_fid": 13,
+        "geometry_sha256": "f3c08a9a4b6bbd1554c92f0d056d91b8b71deb4a555552eae58022142cad1536",
+        "predecessor_fids": [
+          8
+        ],
+        "predecessor_secondary_fids": [
+          13
+        ],
+        "stage2a_fids": [
+          8
+        ]
+      },
+      {
+        "current_fid": 9,
+        "current_secondary_fid": 14,
+        "geometry_sha256": "34174bf633780f1eef8d3c9d186f29bf73ff6dfc3829ea4894add09d70a4cf78",
+        "predecessor_fids": [
+          9
+        ],
+        "predecessor_secondary_fids": [
+          14
+        ],
+        "stage2a_fids": [
+          9
+        ]
+      },
+      {
+        "current_fid": 10,
+        "current_secondary_fid": 15,
+        "geometry_sha256": "5cbe4cc65584d2e6c37a4965b5545817da43da47651418ac5832e9b1ae5812f2",
+        "predecessor_fids": [
+          10
+        ],
+        "predecessor_secondary_fids": [
+          15
+        ],
+        "stage2a_fids": [
+          10
+        ]
+      },
+      {
+        "current_fid": 11,
+        "current_secondary_fid": 16,
+        "geometry_sha256": "bdba1f0d67b0ebab4280a346812f51faa238ed47f909a5e471fe0c4b7912191a",
+        "predecessor_fids": [
+          11
+        ],
+        "predecessor_secondary_fids": [
+          16
+        ],
+        "stage2a_fids": [
+          11
+        ]
+      },
+      {
+        "current_fid": 12,
+        "current_secondary_fid": 17,
+        "geometry_sha256": "1fd02ebbacb1ec2764528935c81ff2e47f87c7fb9e2c1663cdf36a7135356a83",
+        "predecessor_fids": [
+          12
+        ],
+        "predecessor_secondary_fids": [
+          17
+        ],
+        "stage2a_fids": [
+          12
+        ]
+      },
+      {
+        "current_fid": 13,
+        "current_secondary_fid": 18,
+        "geometry_sha256": "7df860e4f6da22e1a04c7e7839cc714a0e1692da8330a28c800b5e0b0327c709",
+        "predecessor_fids": [
+          13
+        ],
+        "predecessor_secondary_fids": [
+          18
+        ],
+        "stage2a_fids": [
+          13
+        ]
+      },
+      {
+        "current_fid": 14,
+        "current_secondary_fid": 19,
+        "geometry_sha256": "0f07c13e92f2d17c674d7d14885e674c8ecb1143810a8b723c332960b9ee63a6",
+        "predecessor_fids": [
+          14
+        ],
+        "predecessor_secondary_fids": [
+          19
+        ],
+        "stage2a_fids": [
+          14
+        ]
+      },
+      {
+        "current_fid": 15,
+        "current_secondary_fid": 20,
+        "geometry_sha256": "3c89faee3ff7f6a725b7eedbbadd0cd98c0241a0b4074cde0d9d8c8b0916a1c3",
+        "predecessor_fids": [
+          15
+        ],
+        "predecessor_secondary_fids": [
+          20
+        ],
+        "stage2a_fids": [
+          15
+        ]
+      },
+      {
+        "current_fid": 16,
+        "current_secondary_fid": 21,
+        "geometry_sha256": "2eb9591ab13e90c78a2d8130aea8d39c65402782848efa9044b14bbca540ff53",
+        "predecessor_fids": [
+          16
+        ],
+        "predecessor_secondary_fids": [
+          21
+        ],
+        "stage2a_fids": [
+          16
+        ]
+      },
+      {
+        "current_fid": 17,
+        "current_secondary_fid": 22,
+        "geometry_sha256": "ea0acc97f5f025a4e1d63487e72ac5ee15d5a1542c38e33dd5782dcf8326c6b8",
+        "predecessor_fids": [
+          17
+        ],
+        "predecessor_secondary_fids": [
+          22
+        ],
+        "stage2a_fids": [
+          17
+        ]
+      },
+      {
+        "current_fid": 18,
+        "current_secondary_fid": 24,
+        "geometry_sha256": "6013e8d31f1f0985788c2978877a146fda78daf7ca5e02f9f6cd0400d35f8b55",
+        "predecessor_fids": [
+          18
+        ],
+        "predecessor_secondary_fids": [
+          24
+        ],
+        "stage2a_fids": [
+          18
+        ]
+      },
+      {
+        "current_fid": 19,
+        "current_secondary_fid": 25,
+        "geometry_sha256": "256630735568714e84b004c3fb280b8c7dc5d758516f404ad70b1103f00ebb6f",
+        "predecessor_fids": [
+          19
+        ],
+        "predecessor_secondary_fids": [
+          25
+        ],
+        "stage2a_fids": [
+          19
+        ]
+      },
+      {
+        "current_fid": 20,
+        "current_secondary_fid": 26,
+        "geometry_sha256": "94fc1aaa8d4246cf45a225160c708ec932908d7c7ad73bcc1620950098173f33",
+        "predecessor_fids": [
+          20
+        ],
+        "predecessor_secondary_fids": [
+          26
+        ],
+        "stage2a_fids": [
+          20
+        ]
+      },
+      {
+        "current_fid": 21,
+        "current_secondary_fid": 27,
+        "geometry_sha256": "60751058f1ccead745b6c99da421c524391a4fb179c79c7c0daa99f0ba74335e",
+        "predecessor_fids": [
+          21
+        ],
+        "predecessor_secondary_fids": [
+          27
+        ],
+        "stage2a_fids": [
+          21
+        ]
+      },
+      {
+        "current_fid": 22,
+        "current_secondary_fid": 28,
+        "geometry_sha256": "aae51ee7441ead2789c93905f94672df9ab2f9d43a19f074ef1175a576a078b5",
+        "predecessor_fids": [
+          22
+        ],
+        "predecessor_secondary_fids": [
+          28
+        ],
+        "stage2a_fids": [
+          22
+        ]
+      },
+      {
+        "current_fid": 23,
+        "current_secondary_fid": 29,
+        "geometry_sha256": "5a8a31773b5a68f1bc8ac234b52a83e4ae7eee03c77cd56bf58ac2891730756a",
+        "predecessor_fids": [
+          23
+        ],
+        "predecessor_secondary_fids": [
+          29
+        ],
+        "stage2a_fids": [
+          23
+        ]
+      },
+      {
+        "current_fid": 24,
+        "current_secondary_fid": 30,
+        "geometry_sha256": "399c74664ed54fcd5acf77c0182d6a604241129fd54dcc74331f5ee9a47673ee",
+        "predecessor_fids": [
+          24
+        ],
+        "predecessor_secondary_fids": [
+          30
+        ],
+        "stage2a_fids": [
+          24
+        ]
+      },
+      {
+        "current_fid": 25,
+        "current_secondary_fid": 31,
+        "geometry_sha256": "03216a5ae06846d66a5f5781238d2147e7dc1e05875a5b7334f18ba18a36ddee",
+        "predecessor_fids": [
+          25
+        ],
+        "predecessor_secondary_fids": [
+          31
+        ],
+        "stage2a_fids": [
+          25
+        ]
+      },
+      {
+        "current_fid": 26,
+        "current_secondary_fid": 32,
+        "geometry_sha256": "e5ca43685c9c6a657af5f0578921395aef4bcb8d415b0bd47c3df305b129ebbf",
+        "predecessor_fids": [
+          26
+        ],
+        "predecessor_secondary_fids": [
+          32
+        ],
+        "stage2a_fids": [
+          26
+        ]
+      },
+      {
+        "current_fid": 27,
+        "current_secondary_fid": 33,
+        "geometry_sha256": "a3eab8c0c17b36ece71096818c7d2d3976963c551fad89a061d7c3bdcc7b3109",
+        "predecessor_fids": [
+          27
+        ],
+        "predecessor_secondary_fids": [
+          33
+        ],
+        "stage2a_fids": [
+          27
+        ]
+      },
+      {
+        "current_fid": 28,
+        "current_secondary_fid": 34,
+        "geometry_sha256": "5b9b5725e8df1c0804c2e767d4078ffff205c4a8a98e4599a7d388fa75002640",
+        "predecessor_fids": [
+          28
+        ],
+        "predecessor_secondary_fids": [
+          34
+        ],
+        "stage2a_fids": [
+          28
+        ]
+      },
+      {
+        "current_fid": 29,
+        "current_secondary_fid": 35,
+        "geometry_sha256": "56327975a3431f1fcaa16d1f7196896215aef2067614dcbd84f04227847a5c7c",
+        "predecessor_fids": [
+          29
+        ],
+        "predecessor_secondary_fids": [
+          35
+        ],
+        "stage2a_fids": [
+          29
+        ]
+      },
+      {
+        "current_fid": 30,
+        "current_secondary_fid": 36,
+        "geometry_sha256": "7572d8c2e4b6e49cae2959531af331104d6250b89461e53c17e6ddc53ed973a5",
+        "predecessor_fids": [
+          30
+        ],
+        "predecessor_secondary_fids": [
+          36
+        ],
+        "stage2a_fids": [
+          30
+        ]
+      },
+      {
+        "current_fid": 31,
+        "current_secondary_fid": 37,
+        "geometry_sha256": "5bfa487780d653724100822e138a2757790f2406e9b7723ff0b0548f102c1875",
+        "predecessor_fids": [
+          31
+        ],
+        "predecessor_secondary_fids": [
+          37
+        ],
+        "stage2a_fids": [
+          31
+        ]
+      },
+      {
+        "current_fid": 32,
+        "current_secondary_fid": 38,
+        "geometry_sha256": "f85547db02126ab1bdc3767c183da8497d9b8f141046fcbf44b50de6c619c761",
+        "predecessor_fids": [
+          32
+        ],
+        "predecessor_secondary_fids": [
+          38
+        ],
+        "stage2a_fids": [
+          32
+        ]
+      },
+      {
+        "current_fid": 33,
+        "current_secondary_fid": 39,
+        "geometry_sha256": "d5f9fb180368b4a7957c7dbd4bc5bf35a44822e89b03080da9b819e4cad8980b",
+        "predecessor_fids": [
+          33
+        ],
+        "predecessor_secondary_fids": [
+          39
+        ],
+        "stage2a_fids": [
+          33
+        ]
+      },
+      {
+        "current_fid": 34,
+        "current_secondary_fid": 40,
+        "geometry_sha256": "9616bc94d65ba90a3bd5fd1cfb472f40503f781942553fdfb7759d3a695882f2",
+        "predecessor_fids": [
+          34
+        ],
+        "predecessor_secondary_fids": [
+          40
+        ],
+        "stage2a_fids": [
+          34
+        ]
+      },
+      {
+        "current_fid": 35,
+        "current_secondary_fid": 41,
+        "geometry_sha256": "061c176597c1bf18c84964a4af85b55a4b3e5c39422bc7d85110b347ff09529d",
+        "predecessor_fids": [
+          35
+        ],
+        "predecessor_secondary_fids": [
+          41
+        ],
+        "stage2a_fids": [
+          35
+        ]
+      },
+      {
+        "current_fid": 36,
+        "current_secondary_fid": 42,
+        "geometry_sha256": "7c6f4b59a0283805ae9a3e473799f0b9ba39ea6e92a379b37d4e09f1f6e56ef2",
+        "predecessor_fids": [
+          36
+        ],
+        "predecessor_secondary_fids": [
+          42
+        ],
+        "stage2a_fids": [
+          36
+        ]
+      },
+      {
+        "current_fid": 37,
+        "current_secondary_fid": 43,
+        "geometry_sha256": "477baa59001a41ba44ed2c168b207faf7de3e33c3a86c7589d498f2e76092a63",
+        "predecessor_fids": [
+          37
+        ],
+        "predecessor_secondary_fids": [
+          43
+        ],
+        "stage2a_fids": [
+          37
+        ]
+      },
+      {
+        "current_fid": 38,
+        "current_secondary_fid": 44,
+        "geometry_sha256": "726b815ce823fe11ba51fc4fe0336c2487a88d98ff1ada7f6d9142aac26cd410",
+        "predecessor_fids": [
+          38
+        ],
+        "predecessor_secondary_fids": [
+          44
+        ],
+        "stage2a_fids": [
+          38
+        ]
+      },
+      {
+        "current_fid": 39,
+        "current_secondary_fid": 45,
+        "geometry_sha256": "cbd615bba6a2055eef4e0c8fc14cf141672d67d6c57d83ecaf7e9ddb292dc419",
+        "predecessor_fids": [
+          39
+        ],
+        "predecessor_secondary_fids": [
+          45
+        ],
+        "stage2a_fids": [
+          39
+        ]
+      },
+      {
+        "current_fid": 40,
+        "current_secondary_fid": 46,
+        "geometry_sha256": "93c049a6ed3698020b6a1a4bac48b5e1287409e6038db82b5ca398c07e1db249",
+        "predecessor_fids": [
+          40
+        ],
+        "predecessor_secondary_fids": [
+          46
+        ],
+        "stage2a_fids": [
+          40
+        ]
+      },
+      {
+        "current_fid": 41,
+        "current_secondary_fid": 47,
+        "geometry_sha256": "34511741f5110a2f3e343b0c1320d1d1aab77b95aead325b7cb2329d32206098",
+        "predecessor_fids": [
+          41
+        ],
+        "predecessor_secondary_fids": [
+          47
+        ],
+        "stage2a_fids": [
+          41
+        ]
+      },
+      {
+        "current_fid": 42,
+        "current_secondary_fid": 48,
+        "geometry_sha256": "96f9c1ecf24418da619e2bcf68cc604faa0f15969f70913d657324c8ced05533",
+        "predecessor_fids": [
+          42
+        ],
+        "predecessor_secondary_fids": [
+          48
+        ],
+        "stage2a_fids": [
+          42
+        ]
+      },
+      {
+        "current_fid": 43,
+        "current_secondary_fid": 49,
+        "geometry_sha256": "6e32f03acc3853828593fd3747477a677259db6bb0575e697b8a46d60ddc9f5d",
+        "predecessor_fids": [
+          43
+        ],
+        "predecessor_secondary_fids": [
+          49
+        ],
+        "stage2a_fids": [
+          43
+        ]
+      },
+      {
+        "current_fid": 44,
+        "current_secondary_fid": 50,
+        "geometry_sha256": "7aecec763131aec7968d46adfd248ffd045b5f209d27a7d2655aeee75331f4d8",
+        "predecessor_fids": [
+          44
+        ],
+        "predecessor_secondary_fids": [
+          50
+        ],
+        "stage2a_fids": [
+          44
+        ]
+      },
+      {
+        "current_fid": 45,
+        "current_secondary_fid": 51,
+        "geometry_sha256": "436c90c56b1e5b4138db06e9dcdb036c7636db70590e8bb5215955430a043b12",
+        "predecessor_fids": [
+          45
+        ],
+        "predecessor_secondary_fids": [
+          51
+        ],
+        "stage2a_fids": [
+          45
+        ]
+      },
+      {
+        "current_fid": 46,
+        "current_secondary_fid": 52,
+        "geometry_sha256": "e2c211b571b0d51d27b4e1cc1b8c38e91526ceb41c52cb4f5ba8bd54c552aab1",
+        "predecessor_fids": [
+          46
+        ],
+        "predecessor_secondary_fids": [
+          52
+        ],
+        "stage2a_fids": [
+          46
+        ]
+      },
+      {
+        "current_fid": 47,
+        "current_secondary_fid": 53,
+        "geometry_sha256": "05fa6d0ba2c502bd7b211b8df0d84483875f97a030b0b28e1b17577128ac8223",
+        "predecessor_fids": [
+          47
+        ],
+        "predecessor_secondary_fids": [
+          53
+        ],
+        "stage2a_fids": [
+          47
+        ]
+      },
+      {
+        "current_fid": 48,
+        "current_secondary_fid": 54,
+        "geometry_sha256": "e8828e583f7ef9e66d4e87889ced3f41a881cc088dcad09db54aa8d833f04567",
+        "predecessor_fids": [
+          48
+        ],
+        "predecessor_secondary_fids": [
+          54
+        ],
+        "stage2a_fids": [
+          48
+        ]
+      },
+      {
+        "current_fid": 49,
+        "current_secondary_fid": 55,
+        "geometry_sha256": "36027623d937d44738a4c2dd7e66d2c0c79297629dc05b998589d809e7371bea",
+        "predecessor_fids": [
+          49
+        ],
+        "predecessor_secondary_fids": [
+          55
+        ],
+        "stage2a_fids": [
+          49
+        ]
+      },
+      {
+        "current_fid": 50,
+        "current_secondary_fid": 56,
+        "geometry_sha256": "a3d47ead80a4004e91a3eab8577f8111c95411461ee373ce15bc8a759d8ef620",
+        "predecessor_fids": [
+          50
+        ],
+        "predecessor_secondary_fids": [
+          56
+        ],
+        "stage2a_fids": [
+          50
+        ]
+      },
+      {
+        "current_fid": 51,
+        "current_secondary_fid": 57,
+        "geometry_sha256": "fd07bdc6d7b0c91b9b3c0efe52959908b4759d38b79bf0931cd34db6981c6107",
+        "predecessor_fids": [
+          51
+        ],
+        "predecessor_secondary_fids": [
+          57
+        ],
+        "stage2a_fids": [
+          51
+        ]
+      },
+      {
+        "current_fid": 52,
+        "current_secondary_fid": 58,
+        "geometry_sha256": "7806df94a4ffcc854e78a70c76ee139c672cafefc4edb4ea1d76317573407f0a",
+        "predecessor_fids": [
+          52
+        ],
+        "predecessor_secondary_fids": [
+          58
+        ],
+        "stage2a_fids": [
+          52
+        ]
+      },
+      {
+        "current_fid": 53,
+        "current_secondary_fid": 59,
+        "geometry_sha256": "7d6b2c64002075d8a4c194187adbdf4b5d37b882789519d6ad108f8a54d1b6f3",
+        "predecessor_fids": [
+          53
+        ],
+        "predecessor_secondary_fids": [
+          59
+        ],
+        "stage2a_fids": [
+          53
+        ]
+      },
+      {
+        "current_fid": 54,
+        "current_secondary_fid": 60,
+        "geometry_sha256": "275c6eea4c8cde21ef9b64042341db5eedeabb947786ddfa769baf4bdc690d15",
+        "predecessor_fids": [
+          54
+        ],
+        "predecessor_secondary_fids": [
+          60
+        ],
+        "stage2a_fids": [
+          54
+        ]
+      },
+      {
+        "current_fid": 55,
+        "current_secondary_fid": 61,
+        "geometry_sha256": "7d6592710842dfc091cda09bf3bda576c0fb1e25fa796a57529b6e669f7fb96c",
+        "predecessor_fids": [
+          55
+        ],
+        "predecessor_secondary_fids": [
+          61
+        ],
+        "stage2a_fids": [
+          55
+        ]
+      },
+      {
+        "current_fid": 56,
+        "current_secondary_fid": 62,
+        "geometry_sha256": "097c5f165d745e848df996a998d7df24b322bea50224a284031c21813ae66955",
+        "predecessor_fids": [
+          56
+        ],
+        "predecessor_secondary_fids": [
+          62
+        ],
+        "stage2a_fids": [
+          56
+        ]
+      },
+      {
+        "current_fid": 57,
+        "current_secondary_fid": 63,
+        "geometry_sha256": "50b15c45bdda25d6b9da9ce84d9649960de7f127bf5bf120c9a186bcdd9bead6",
+        "predecessor_fids": [
+          57
+        ],
+        "predecessor_secondary_fids": [
+          63
+        ],
+        "stage2a_fids": [
+          57
+        ]
+      },
+      {
+        "current_fid": 58,
+        "current_secondary_fid": 64,
+        "geometry_sha256": "f9e8ac8a6a9b8be8e601a6fc356504aa88272b5ac8e88afa38549b97f1f5af47",
+        "predecessor_fids": [
+          58
+        ],
+        "predecessor_secondary_fids": [
+          64
+        ],
+        "stage2a_fids": [
+          58
+        ]
+      },
+      {
+        "current_fid": 59,
+        "current_secondary_fid": 65,
+        "geometry_sha256": "860309af7deb78af747fd8dfaaf541f60dc2c167702ec15e87fa1e48696343cd",
+        "predecessor_fids": [
+          59
+        ],
+        "predecessor_secondary_fids": [
+          65
+        ],
+        "stage2a_fids": [
+          59
+        ]
+      },
+      {
+        "current_fid": 60,
+        "current_secondary_fid": 66,
+        "geometry_sha256": "4fe9a2a615df20ba06ee44990555f4436da7b778cb618c07bd50aa7af96e6777",
+        "predecessor_fids": [
+          60
+        ],
+        "predecessor_secondary_fids": [
+          66
+        ],
+        "stage2a_fids": [
+          60
+        ]
+      },
+      {
+        "current_fid": 61,
+        "current_secondary_fid": 67,
+        "geometry_sha256": "1eab8ae3f9808164793675b2e93a56a742fe166a05dd0934a463dd9092a19cf1",
+        "predecessor_fids": [
+          61
+        ],
+        "predecessor_secondary_fids": [
+          67
+        ],
+        "stage2a_fids": [
+          61
+        ]
+      },
+      {
+        "current_fid": 62,
+        "current_secondary_fid": 68,
+        "geometry_sha256": "ded09f2fd0058197902626f253f8da10aa7558d9c2afc8bde9c36fec08066ef3",
+        "predecessor_fids": [
+          62
+        ],
+        "predecessor_secondary_fids": [
+          68
+        ],
+        "stage2a_fids": [
+          62
+        ]
+      },
+      {
+        "current_fid": 63,
+        "current_secondary_fid": 69,
+        "geometry_sha256": "844e4c703bba06efd8a9c6206ff320f0140712a768ed9d8d2fceabcab4f25c0a",
+        "predecessor_fids": [
+          63
+        ],
+        "predecessor_secondary_fids": [
+          69
+        ],
+        "stage2a_fids": [
+          63
+        ]
+      },
+      {
+        "current_fid": 64,
+        "current_secondary_fid": 70,
+        "geometry_sha256": "0f26e3f8107e4dedbdbbe9b361998c2b5429a7f3dbc6e541cffd666be5d695b1",
+        "predecessor_fids": [
+          64
+        ],
+        "predecessor_secondary_fids": [
+          70
+        ],
+        "stage2a_fids": [
+          64
+        ]
+      },
+      {
+        "current_fid": 65,
+        "current_secondary_fid": 71,
+        "geometry_sha256": "a193d958d1be083defa6c42459ec255ca14659bab34becf076d6435ee02a8068",
+        "predecessor_fids": [
+          65
+        ],
+        "predecessor_secondary_fids": [
+          71
+        ],
+        "stage2a_fids": [
+          65
+        ]
+      },
+      {
+        "current_fid": 66,
+        "current_secondary_fid": 72,
+        "geometry_sha256": "fcf266f5f09bd7f32ef3e7b30ed2ad61b08dc29199ee693a79eebee160f38c8c",
+        "predecessor_fids": [
+          66
+        ],
+        "predecessor_secondary_fids": [
+          72
+        ],
+        "stage2a_fids": [
+          66
+        ]
+      },
+      {
+        "current_fid": 67,
+        "current_secondary_fid": 73,
+        "geometry_sha256": "5943cea312d90b20bb43db9076f812380f3f7efbb7c3af023f43b791c91b2aff",
+        "predecessor_fids": [
+          67
+        ],
+        "predecessor_secondary_fids": [
+          73
+        ],
+        "stage2a_fids": [
+          67
+        ]
+      },
+      {
+        "current_fid": 68,
+        "current_secondary_fid": 74,
+        "geometry_sha256": "95353a44b528095b3988bc3e570ae5db6d71bd03850a5b9b0fe7266e879ebb30",
+        "predecessor_fids": [
+          68
+        ],
+        "predecessor_secondary_fids": [
+          74
+        ],
+        "stage2a_fids": [
+          68
+        ]
+      },
+      {
+        "current_fid": 69,
+        "current_secondary_fid": 75,
+        "geometry_sha256": "8a95f88746cfa57c192b66d91f6948a1f2a4ab22bcb9194db794fc37d8797b8b",
+        "predecessor_fids": [
+          69
+        ],
+        "predecessor_secondary_fids": [
+          75
+        ],
+        "stage2a_fids": [
+          69
+        ]
+      },
+      {
+        "current_fid": 70,
+        "current_secondary_fid": 78,
+        "geometry_sha256": "d6c1dabcb98fbbd4402fe25b1214526e591b69ef119d804732b438e6fb6d039e",
+        "predecessor_fids": [
+          70
+        ],
+        "predecessor_secondary_fids": [
+          78
+        ],
+        "stage2a_fids": [
+          70
+        ]
+      },
+      {
+        "current_fid": 71,
+        "current_secondary_fid": 79,
+        "geometry_sha256": "74950bc2b95191251532443e661db31d34e31f238bf7bf65c8a2ba8fafd5f9e3",
+        "predecessor_fids": [
+          71
+        ],
+        "predecessor_secondary_fids": [
+          79
+        ],
+        "stage2a_fids": [
+          71
+        ]
+      },
+      {
+        "current_fid": 72,
+        "current_secondary_fid": 80,
+        "geometry_sha256": "eff9210df679f35ab40ecb015705a4447c137dbb243674b8addeaee9c5831289",
+        "predecessor_fids": [
+          72
+        ],
+        "predecessor_secondary_fids": [
+          80
+        ],
+        "stage2a_fids": [
+          72
+        ]
+      },
+      {
+        "current_fid": 73,
+        "current_secondary_fid": 82,
+        "geometry_sha256": "757ee62081748600ac7c6e61a30c89f1c089bbf568756f94a66f4db03800033d",
+        "predecessor_fids": [
+          73
+        ],
+        "predecessor_secondary_fids": [
+          82
+        ],
+        "stage2a_fids": [
+          74
+        ]
+      },
+      {
+        "current_fid": 74,
+        "current_secondary_fid": 83,
+        "geometry_sha256": "325e432bc4c23a4676db0264a028efede2dc4e5502d066ec55fc9c4a8cf37a93",
+        "predecessor_fids": [
+          74
+        ],
+        "predecessor_secondary_fids": [
+          83
+        ],
+        "stage2a_fids": [
+          75
+        ]
+      },
+      {
+        "current_fid": 75,
+        "current_secondary_fid": 84,
+        "geometry_sha256": "a1cb019f99461113140a15b45a5c3f91322560d8dafe9699ae192e4877cd7709",
+        "predecessor_fids": [
+          75
+        ],
+        "predecessor_secondary_fids": [
+          84
+        ],
+        "stage2a_fids": [
+          76
+        ]
+      },
+      {
+        "current_fid": 76,
+        "current_secondary_fid": 85,
+        "geometry_sha256": "e019e91d0e7f9a61d563e2a46a376c9e72a688427269d14da703cb5243fa1e03",
+        "predecessor_fids": [
+          76
+        ],
+        "predecessor_secondary_fids": [
+          85
+        ],
+        "stage2a_fids": [
+          77
+        ]
+      },
+      {
+        "current_fid": 77,
+        "current_secondary_fid": 86,
+        "geometry_sha256": "3204f6462674d919f96e6f530a29b1677fa5fcc558ff99440714733a2e5c4dff",
+        "predecessor_fids": [
+          77
+        ],
+        "predecessor_secondary_fids": [
+          86
+        ],
+        "stage2a_fids": [
+          78
+        ]
+      },
+      {
+        "current_fid": 78,
+        "current_secondary_fid": 87,
+        "geometry_sha256": "58046a3aa7bf50a97a573bb87e39845cf116e4af0319762c8be925a104d20c26",
+        "predecessor_fids": [
+          78
+        ],
+        "predecessor_secondary_fids": [
+          87
+        ],
+        "stage2a_fids": [
+          79
+        ]
+      },
+      {
+        "current_fid": 79,
+        "current_secondary_fid": 88,
+        "geometry_sha256": "ca47d086f104333a474c7c2eb02b1a24c37414ffeb1cafa920fab93bafc69afb",
+        "predecessor_fids": [
+          79
+        ],
+        "predecessor_secondary_fids": [
+          88
+        ],
+        "stage2a_fids": [
+          80
+        ]
+      },
+      {
+        "current_fid": 80,
+        "current_secondary_fid": 89,
+        "geometry_sha256": "632e813f831414b6e2ff77e5b8a8772710e7ef34c3496df2129d59b3d625a2c3",
+        "predecessor_fids": [
+          80
+        ],
+        "predecessor_secondary_fids": [
+          89
+        ],
+        "stage2a_fids": [
+          81
+        ]
+      },
+      {
+        "current_fid": 81,
+        "current_secondary_fid": 90,
+        "geometry_sha256": "d113f8b4019d8ff3856ef13e8b256842e92b12e145e488f101528e701cc4497a",
+        "predecessor_fids": [
+          81
+        ],
+        "predecessor_secondary_fids": [
+          90
+        ],
+        "stage2a_fids": [
+          82
+        ]
+      },
+      {
+        "current_fid": 82,
+        "current_secondary_fid": 91,
+        "geometry_sha256": "b01ff2650552d8e020366382a0da44c607eb6cd81fecddbced6fed8665a0a327",
+        "predecessor_fids": [
+          82
+        ],
+        "predecessor_secondary_fids": [
+          91
+        ],
+        "stage2a_fids": [
+          83
+        ]
+      },
+      {
+        "current_fid": 83,
+        "current_secondary_fid": 92,
+        "geometry_sha256": "3cf5ae791768f9b58fa741871cd69abc51bb7ae27da420e412337ba668d11830",
+        "predecessor_fids": [
+          83
+        ],
+        "predecessor_secondary_fids": [
+          92
+        ],
+        "stage2a_fids": [
+          84
+        ]
+      },
+      {
+        "current_fid": 84,
+        "current_secondary_fid": 93,
+        "geometry_sha256": "5b8251967db21615f96f9416e31f6f5ac7a445d740266677ff59605e0cef3fee",
+        "predecessor_fids": [
+          84
+        ],
+        "predecessor_secondary_fids": [
+          93
+        ],
+        "stage2a_fids": [
+          85
+        ]
+      },
+      {
+        "current_fid": 85,
+        "current_secondary_fid": 94,
+        "geometry_sha256": "36d822fcfa6436d9294a83389394be14959b8dd3283116939fa7230afcaed838",
+        "predecessor_fids": [
+          85
+        ],
+        "predecessor_secondary_fids": [
+          94
+        ],
+        "stage2a_fids": [
+          86
+        ]
+      },
+      {
+        "current_fid": 86,
+        "current_secondary_fid": 95,
+        "geometry_sha256": "3523b34356fbc58d07487b1c4dfa78349663bdc676ed6de12dbeaba2a8b88159",
+        "predecessor_fids": [
+          86
+        ],
+        "predecessor_secondary_fids": [
+          95
+        ],
+        "stage2a_fids": [
+          87
+        ]
+      },
+      {
+        "current_fid": 87,
+        "current_secondary_fid": 96,
+        "geometry_sha256": "20f5caebfdf7e3e00fbe588e74352afac21c0d5e55f9291104e801cc48b3c0b3",
+        "predecessor_fids": [
+          87
+        ],
+        "predecessor_secondary_fids": [
+          96
+        ],
+        "stage2a_fids": [
+          88
+        ]
+      },
+      {
+        "current_fid": 88,
+        "current_secondary_fid": 97,
+        "geometry_sha256": "acca4658ab2cf031fa2ea5ec9c1305b7ef2ec4587cb829f214433dcfb3fc5132",
+        "predecessor_fids": [
+          88
+        ],
+        "predecessor_secondary_fids": [
+          97
+        ],
+        "stage2a_fids": [
+          89
+        ]
+      },
+      {
+        "current_fid": 89,
+        "current_secondary_fid": 98,
+        "geometry_sha256": "99fa97dba0d29a85391908c6051d8317fe285742fae4440910bcf6179dc3c4d4",
+        "predecessor_fids": [
+          89
+        ],
+        "predecessor_secondary_fids": [
+          98
+        ],
+        "stage2a_fids": [
+          90
+        ]
+      },
+      {
+        "current_fid": 90,
+        "current_secondary_fid": 99,
+        "geometry_sha256": "dbab30a3092882f5a9c53d502dc52b2ca215140076307b18f9b57a3902b6e47e",
+        "predecessor_fids": [
+          90
+        ],
+        "predecessor_secondary_fids": [
+          99
+        ],
+        "stage2a_fids": [
+          91
+        ]
+      },
+      {
+        "current_fid": 91,
+        "current_secondary_fid": 100,
+        "geometry_sha256": "2adc8ecf3200fdaa7864ea2b8aabe124aaffed03a9d3d7fa0b6fc13edfc6c0b5",
+        "predecessor_fids": [
+          91
+        ],
+        "predecessor_secondary_fids": [
+          100
+        ],
+        "stage2a_fids": [
+          92
+        ]
+      },
+      {
+        "current_fid": 92,
+        "current_secondary_fid": 101,
+        "geometry_sha256": "c6a125c35360e52609ee49be6bb9ed0517069a6ab51816cf0abc8813a5c454c0",
+        "predecessor_fids": [
+          92
+        ],
+        "predecessor_secondary_fids": [
+          101
+        ],
+        "stage2a_fids": [
+          93
+        ]
+      },
+      {
+        "current_fid": 93,
+        "current_secondary_fid": 102,
+        "geometry_sha256": "f6d5ef4a2d86ad39862fb4898bc2c341929dd7f9c8d00b00583f480e91e4a0aa",
+        "predecessor_fids": [
+          93
+        ],
+        "predecessor_secondary_fids": [
+          102
+        ],
+        "stage2a_fids": [
+          94
+        ]
+      },
+      {
+        "current_fid": 94,
+        "current_secondary_fid": 103,
+        "geometry_sha256": "bf93043ea91887223fc8a2fcc9dd3f4c635c39d1171bb961ecd5df014eec4396",
+        "predecessor_fids": [
+          94
+        ],
+        "predecessor_secondary_fids": [
+          103
+        ],
+        "stage2a_fids": [
+          95
+        ]
+      },
+      {
+        "current_fid": 95,
+        "current_secondary_fid": 104,
+        "geometry_sha256": "0eb2c0cea3e6a68d036f799c40f67272ef526dfd47c1fde7c142a0cf3c0a8743",
+        "predecessor_fids": [
+          95
+        ],
+        "predecessor_secondary_fids": [
+          104
+        ],
+        "stage2a_fids": [
+          96
+        ]
+      },
+      {
+        "current_fid": 96,
+        "current_secondary_fid": 106,
+        "geometry_sha256": "4e0de6db828c0fa38ebec2296ebb7b57dbbc3f5746a807e2f16d12dc7761a94c",
+        "predecessor_fids": [
+          97
+        ],
+        "predecessor_secondary_fids": [
+          106
+        ],
+        "stage2a_fids": [
+          98
+        ]
+      },
+      {
+        "current_fid": 97,
+        "current_secondary_fid": 107,
+        "geometry_sha256": "74842a8fed66780a0fe1a72a61ad18916ab2f576b89c70159044c1dd421906a3",
+        "predecessor_fids": [
+          98
+        ],
+        "predecessor_secondary_fids": [
+          107
+        ],
+        "stage2a_fids": [
+          99
+        ]
+      },
+      {
+        "current_fid": 98,
+        "current_secondary_fid": 108,
+        "geometry_sha256": "0bef091710561e2e413ccd19bdbefc70a6183b253400340ff597ba9b7ca3adc8",
+        "predecessor_fids": [
+          99
+        ],
+        "predecessor_secondary_fids": [
+          108
+        ],
+        "stage2a_fids": [
+          100
+        ]
+      },
+      {
+        "current_fid": 99,
+        "current_secondary_fid": 109,
+        "geometry_sha256": "95fc022c387322bdbb4f553773611a3e94d400e4f9d305a5002e54f429633dd9",
+        "predecessor_fids": [
+          100
+        ],
+        "predecessor_secondary_fids": [
+          109
+        ],
+        "stage2a_fids": [
+          101
+        ]
+      },
+      {
+        "current_fid": 100,
+        "current_secondary_fid": 110,
+        "geometry_sha256": "eeddd625dcc1dfcdb673fe23af831f93c47039ec50dc10f4b29505d03ba22c78",
+        "predecessor_fids": [
+          101
+        ],
+        "predecessor_secondary_fids": [
+          110
+        ],
+        "stage2a_fids": [
+          102
+        ]
+      },
+      {
+        "current_fid": 101,
+        "current_secondary_fid": 111,
+        "geometry_sha256": "35bf8bfab4371e55fba63c85b87faa186b997cd5b586e905f1e9bba9bbe477da",
+        "predecessor_fids": [
+          102
+        ],
+        "predecessor_secondary_fids": [
+          111
+        ],
+        "stage2a_fids": [
+          103
+        ]
+      },
+      {
+        "current_fid": 102,
+        "current_secondary_fid": 112,
+        "geometry_sha256": "edcb66c804d76a9ef581322be8f570fd5ecc21dce201a7786ff7e4605f32180d",
+        "predecessor_fids": [
+          103
+        ],
+        "predecessor_secondary_fids": [
+          112
+        ],
+        "stage2a_fids": [
+          104
+        ]
+      },
+      {
+        "current_fid": 103,
+        "current_secondary_fid": 113,
+        "geometry_sha256": "38a16f4d260b1fcabc34330fb2b9da81a8f45996b66213be2842b104a6c00686",
+        "predecessor_fids": [
+          104
+        ],
+        "predecessor_secondary_fids": [
+          113
+        ],
+        "stage2a_fids": [
+          105
+        ]
+      },
+      {
+        "current_fid": 104,
+        "current_secondary_fid": 114,
+        "geometry_sha256": "839dd1b3235c09bc9eec7f481ed29533ac6bb28c01bf65f07a9f2337000ad238",
+        "predecessor_fids": [
+          105
+        ],
+        "predecessor_secondary_fids": [
+          114
+        ],
+        "stage2a_fids": [
+          106
+        ]
+      },
+      {
+        "current_fid": 105,
+        "current_secondary_fid": 115,
+        "geometry_sha256": "39dcdf8d0b376f82881c664c9a627fe14187aa430032c0e3da69d087846d048a",
+        "predecessor_fids": [
+          106
+        ],
+        "predecessor_secondary_fids": [
+          115
+        ],
+        "stage2a_fids": [
+          107
+        ]
+      },
+      {
+        "current_fid": 106,
+        "current_secondary_fid": 116,
+        "geometry_sha256": "533f742263ba6a2abf2eed471786c011d5985f41ce5cf371f33a5982891b2c66",
+        "predecessor_fids": [
+          107
+        ],
+        "predecessor_secondary_fids": [
+          116
+        ],
+        "stage2a_fids": [
+          108
+        ]
+      },
+      {
+        "current_fid": 107,
+        "current_secondary_fid": 117,
+        "geometry_sha256": "5607082c09f416ed60b27b90d7bc2d69e9ddad036da3204b12c63a48fa82bdba",
+        "predecessor_fids": [
+          108
+        ],
+        "predecessor_secondary_fids": [
+          117
+        ],
+        "stage2a_fids": [
+          109
+        ]
+      },
+      {
+        "current_fid": 108,
+        "current_secondary_fid": 118,
+        "geometry_sha256": "064fff399a91c07811e657ad2fc7040dc3d7392470bf785f3e5e0c5def5e8747",
+        "predecessor_fids": [
+          109
+        ],
+        "predecessor_secondary_fids": [
+          118
+        ],
+        "stage2a_fids": [
+          110
+        ]
+      },
+      {
+        "current_fid": 109,
+        "current_secondary_fid": 119,
+        "geometry_sha256": "715aaad3532efd96c253914b8607dd13415ae8892cba459c43ac086fb9242700",
+        "predecessor_fids": [
+          110
+        ],
+        "predecessor_secondary_fids": [
+          119
+        ],
+        "stage2a_fids": [
+          111
+        ]
+      },
+      {
+        "current_fid": 110,
+        "current_secondary_fid": 120,
+        "geometry_sha256": "9756274f30ee814bcc7096085547a1da432ee0a0bcbfb6a29d4ae5a84add074d",
+        "predecessor_fids": [
+          111
+        ],
+        "predecessor_secondary_fids": [
+          120
+        ],
+        "stage2a_fids": [
+          112
+        ]
+      },
+      {
+        "current_fid": 111,
+        "current_secondary_fid": 121,
+        "geometry_sha256": "b708cc465c2bc33704fd02c8166a432fe26233c38b51952fedd72075ed6fa44e",
+        "predecessor_fids": [
+          112
+        ],
+        "predecessor_secondary_fids": [
+          121
+        ],
+        "stage2a_fids": [
+          113
+        ]
+      },
+      {
+        "current_fid": 112,
+        "current_secondary_fid": 122,
+        "geometry_sha256": "7e201642628820826578719408d93371c9efdd84167646c133f630346584e338",
+        "predecessor_fids": [
+          113
+        ],
+        "predecessor_secondary_fids": [
+          122
+        ],
+        "stage2a_fids": [
+          114
+        ]
+      },
+      {
+        "current_fid": 113,
+        "current_secondary_fid": 123,
+        "geometry_sha256": "9075ea4aaebc787cf499a3c8e690875b8c4fe16a269c4aaae952295c2f1d8bcc",
+        "predecessor_fids": [
+          114
+        ],
+        "predecessor_secondary_fids": [
+          123
+        ],
+        "stage2a_fids": [
+          115
+        ]
+      },
+      {
+        "current_fid": 114,
+        "current_secondary_fid": 124,
+        "geometry_sha256": "cefbecb0e66a0e5a8eeb634d71a509c5afa8e355e1bfa121f9dea88b034a6067",
+        "predecessor_fids": [
+          115
+        ],
+        "predecessor_secondary_fids": [
+          124
+        ],
+        "stage2a_fids": [
+          116
+        ]
+      },
+      {
+        "current_fid": 115,
+        "current_secondary_fid": 125,
+        "geometry_sha256": "18565e43b32e14e9eaa2f8fb6226dcf3f33bb91381a931257390375817ce6547",
+        "predecessor_fids": [
+          116
+        ],
+        "predecessor_secondary_fids": [
+          125
+        ],
+        "stage2a_fids": [
+          117
+        ]
+      },
+      {
+        "current_fid": 116,
+        "current_secondary_fid": 126,
+        "geometry_sha256": "6bd135b6979a3fedefb8af8562a78f56a562aa3abe29c0c89284d7cb3d437661",
+        "predecessor_fids": [
+          117
+        ],
+        "predecessor_secondary_fids": [
+          126
+        ],
+        "stage2a_fids": [
+          118
+        ]
+      },
+      {
+        "current_fid": 117,
+        "current_secondary_fid": 127,
+        "geometry_sha256": "251d21840df34d4241f6a87f3e8286a7e25e89c6cce1165d4f713a10c801decf",
+        "predecessor_fids": [
+          118
+        ],
+        "predecessor_secondary_fids": [
+          127
+        ],
+        "stage2a_fids": [
+          119
+        ]
+      },
+      {
+        "current_fid": 118,
+        "current_secondary_fid": 128,
+        "geometry_sha256": "d68bc7f9b24350f250a12e3430ecc37d6e0469c496cd2f96e6e21f4902e1b7d0",
+        "predecessor_fids": [
+          119
+        ],
+        "predecessor_secondary_fids": [
+          128
+        ],
+        "stage2a_fids": [
+          120
+        ]
+      },
+      {
+        "current_fid": 119,
+        "current_secondary_fid": 129,
+        "geometry_sha256": "ac627df334d23b1481d17569e26942edb9f617362da47e9ff942f8973f548652",
+        "predecessor_fids": [
+          120
+        ],
+        "predecessor_secondary_fids": [
+          129
+        ],
+        "stage2a_fids": [
+          121
+        ]
+      },
+      {
+        "current_fid": 120,
+        "current_secondary_fid": 130,
+        "geometry_sha256": "ef377126b04219d34d0beba6375c810271a8f33b232d1e18f9f6cdefd3c3faff",
+        "predecessor_fids": [
+          121
+        ],
+        "predecessor_secondary_fids": [
+          130
+        ],
+        "stage2a_fids": [
+          122
+        ]
+      },
+      {
+        "current_fid": 121,
+        "current_secondary_fid": 131,
+        "geometry_sha256": "081ec86d99f2d1685b18c95d4187591542671f1564c10fa16337b3f3b47fdd9a",
+        "predecessor_fids": [
+          122
+        ],
+        "predecessor_secondary_fids": [
+          131
+        ],
+        "stage2a_fids": [
+          123
+        ]
+      },
+      {
+        "current_fid": 122,
+        "current_secondary_fid": 132,
+        "geometry_sha256": "de3c49ca9ba53e0c3e5b0be60104a4b2e1e84d7b9c271d222eaa87abe6ffb754",
+        "predecessor_fids": [
+          123
+        ],
+        "predecessor_secondary_fids": [
+          132
+        ],
+        "stage2a_fids": [
+          124
+        ]
+      },
+      {
+        "current_fid": 123,
+        "current_secondary_fid": 133,
+        "geometry_sha256": "b5674319c9afa35166acaf16ded8fee16a1650a2df96aa42f8b3b341fa48a2c6",
+        "predecessor_fids": [
+          124
+        ],
+        "predecessor_secondary_fids": [
+          133
+        ],
+        "stage2a_fids": [
+          125
+        ]
+      },
+      {
+        "current_fid": 124,
+        "current_secondary_fid": 134,
+        "geometry_sha256": "c751a57b01339ee9819b51667ed9ce83801a85f0883225ec8a3c597f8b45ba4f",
+        "predecessor_fids": [
+          125
+        ],
+        "predecessor_secondary_fids": [
+          134
+        ],
+        "stage2a_fids": [
+          126
+        ]
+      },
+      {
+        "current_fid": 125,
+        "current_secondary_fid": 135,
+        "geometry_sha256": "171642b7225bac3fa2cc8f0cc2cfa2d5ebe256b94d0cb91f80b967c4e7e13db3",
+        "predecessor_fids": [
+          126
+        ],
+        "predecessor_secondary_fids": [
+          135
+        ],
+        "stage2a_fids": [
+          127
+        ]
+      },
+      {
+        "current_fid": 126,
+        "current_secondary_fid": 136,
+        "geometry_sha256": "4976200956a43e55c28cac55d91beb25258f15af8efd26d116402ae3f85f6f91",
+        "predecessor_fids": [
+          127
+        ],
+        "predecessor_secondary_fids": [
+          136
+        ],
+        "stage2a_fids": [
+          128
+        ]
+      },
+      {
+        "current_fid": 127,
+        "current_secondary_fid": 137,
+        "geometry_sha256": "5c278be46fbdccb9e540e5fa3de88c2e2acf2969533681daf639c1efd1bbaf74",
+        "predecessor_fids": [
+          128
+        ],
+        "predecessor_secondary_fids": [
+          137
+        ],
+        "stage2a_fids": [
+          129
+        ]
+      },
+      {
+        "current_fid": 128,
+        "current_secondary_fid": 138,
+        "geometry_sha256": "5d8d845c186e9c51ba6fb5d410bedd17c1705e35cc02830ab89b739df42c6d4a",
+        "predecessor_fids": [
+          129
+        ],
+        "predecessor_secondary_fids": [
+          138
+        ],
+        "stage2a_fids": [
+          130
+        ]
+      },
+      {
+        "current_fid": 129,
+        "current_secondary_fid": 139,
+        "geometry_sha256": "b1ca400e86b8f19724323e45f0ef4e20856f441a1910bbc4702c7a2e13ca85a8",
+        "predecessor_fids": [
+          130
+        ],
+        "predecessor_secondary_fids": [
+          139
+        ],
+        "stage2a_fids": [
+          131
+        ]
+      },
+      {
+        "current_fid": 130,
+        "current_secondary_fid": 140,
+        "geometry_sha256": "6696c62b3a05aee28ccdc5182b2f99a3bec4e8866d99d5725d9dcb2ec80a391f",
+        "predecessor_fids": [
+          131
+        ],
+        "predecessor_secondary_fids": [
+          140
+        ],
+        "stage2a_fids": [
+          132
+        ]
+      },
+      {
+        "current_fid": 131,
+        "current_secondary_fid": 141,
+        "geometry_sha256": "ca64845138c3394ea3f7be85f0d5a42370469a51e44b7b748aa0e40a962d5037",
+        "predecessor_fids": [
+          132
+        ],
+        "predecessor_secondary_fids": [
+          141
+        ],
+        "stage2a_fids": [
+          133
+        ]
+      },
+      {
+        "current_fid": 132,
+        "current_secondary_fid": 142,
+        "geometry_sha256": "0214051393101744468ad45b6c0012a3f43188e5212078b2c475a93d664e173f",
+        "predecessor_fids": [
+          133
+        ],
+        "predecessor_secondary_fids": [
+          142
+        ],
+        "stage2a_fids": [
+          134
+        ]
+      },
+      {
+        "current_fid": 133,
+        "current_secondary_fid": 143,
+        "geometry_sha256": "ee8a6873bdc1f647e8359700ffe79f99acfbca5a6f990bcbc70dd07a31a7c80e",
+        "predecessor_fids": [
+          134
+        ],
+        "predecessor_secondary_fids": [
+          143
+        ],
+        "stage2a_fids": [
+          135
+        ]
+      },
+      {
+        "current_fid": 134,
+        "current_secondary_fid": 144,
+        "geometry_sha256": "85facfe53270ffb88b4475a56d751ef2277dacf3d343a04866e25c354ab36a0b",
+        "predecessor_fids": [
+          135
+        ],
+        "predecessor_secondary_fids": [
+          144
+        ],
+        "stage2a_fids": [
+          136
+        ]
+      },
+      {
+        "current_fid": 135,
+        "current_secondary_fid": 145,
+        "geometry_sha256": "2f693117b3b2ce3bece1f2307b4522d805e85bd83b3431f5521aa2bfc1ac8d8c",
+        "predecessor_fids": [
+          136
+        ],
+        "predecessor_secondary_fids": [
+          145
+        ],
+        "stage2a_fids": [
+          137
+        ]
+      },
+      {
+        "current_fid": 136,
+        "current_secondary_fid": 146,
+        "geometry_sha256": "a4f7dbf8fa173d9a5bf1d877be369a24e57188446759205258cf857808583774",
+        "predecessor_fids": [
+          137
+        ],
+        "predecessor_secondary_fids": [
+          146
+        ],
+        "stage2a_fids": [
+          138
+        ]
+      },
+      {
+        "current_fid": 137,
+        "current_secondary_fid": 147,
+        "geometry_sha256": "37ffaea918540267a4f6bb85d5351adcb8a932d9e3339947589268a31e840569",
+        "predecessor_fids": [
+          138
+        ],
+        "predecessor_secondary_fids": [
+          147
+        ],
+        "stage2a_fids": [
+          139
+        ]
+      },
+      {
+        "current_fid": 138,
+        "current_secondary_fid": 148,
+        "geometry_sha256": "5177a83f8cb61061f908419a1bad8d1c85e0197ffd37dd2801af4789fa50d604",
+        "predecessor_fids": [
+          139
+        ],
+        "predecessor_secondary_fids": [
+          148
+        ],
+        "stage2a_fids": [
+          140
+        ]
+      },
+      {
+        "current_fid": 139,
+        "current_secondary_fid": 149,
+        "geometry_sha256": "288209849e91045d347981fc9f88bfc878736a4ff15e370aa43588f8a83fc66b",
+        "predecessor_fids": [
+          140
+        ],
+        "predecessor_secondary_fids": [
+          149
+        ],
+        "stage2a_fids": [
+          141
+        ]
+      },
+      {
+        "current_fid": 140,
+        "current_secondary_fid": 150,
+        "geometry_sha256": "c16fb75f4418643b56e855d0a2462e279f29ca7c49d9f23558169f5b20f6d939",
+        "predecessor_fids": [
+          141
+        ],
+        "predecessor_secondary_fids": [
+          150
+        ],
+        "stage2a_fids": [
+          142
+        ]
+      },
+      {
+        "current_fid": 141,
+        "current_secondary_fid": 151,
+        "geometry_sha256": "0c87b6638a4d1e2bd1f3642b96e28375e18e0bb64460be2480b20f4c5d742819",
+        "predecessor_fids": [
+          142
+        ],
+        "predecessor_secondary_fids": [
+          151
+        ],
+        "stage2a_fids": [
+          143
+        ]
+      },
+      {
+        "current_fid": 142,
+        "current_secondary_fid": 152,
+        "geometry_sha256": "95594c51adb706776ad63fa1b35ac77dab967a91362de1ce69c355b3893c9e6d",
+        "predecessor_fids": [
+          143
+        ],
+        "predecessor_secondary_fids": [
+          152
+        ],
+        "stage2a_fids": [
+          144
+        ]
+      },
+      {
+        "current_fid": 143,
+        "current_secondary_fid": 153,
+        "geometry_sha256": "2d3edb7b2cadc15857c6ae04bf0c2eb731e8bdd3f5a1ef43785a5084790bb69d",
+        "predecessor_fids": [
+          144
+        ],
+        "predecessor_secondary_fids": [
+          153
+        ],
+        "stage2a_fids": [
+          145
+        ]
+      },
+      {
+        "current_fid": 144,
+        "current_secondary_fid": 154,
+        "geometry_sha256": "0030560138f598cc27995f75126312584560ded53b007cb7e896e6767b6d5837",
+        "predecessor_fids": [
+          145
+        ],
+        "predecessor_secondary_fids": [
+          154
+        ],
+        "stage2a_fids": [
+          146
+        ]
+      },
+      {
+        "current_fid": 145,
+        "current_secondary_fid": 155,
+        "geometry_sha256": "bfdb1db863b1ea2ab5342be2b1a47a45acf23ace004c94eab3461e062522bdc4",
+        "predecessor_fids": [
+          146
+        ],
+        "predecessor_secondary_fids": [
+          155
+        ],
+        "stage2a_fids": [
+          147
+        ]
+      },
+      {
+        "current_fid": 146,
+        "current_secondary_fid": 156,
+        "geometry_sha256": "7426f7e46788d4d7a5621381d4ed514612088bb8dcefdfd1cc69d3d8cbfb4626",
+        "predecessor_fids": [
+          147
+        ],
+        "predecessor_secondary_fids": [
+          156
+        ],
+        "stage2a_fids": []
+      },
+      {
+        "current_fid": 147,
+        "current_secondary_fid": 157,
+        "geometry_sha256": "d2e34b72f0706b7a36dedcff65b712e8c185ee1c2684ad82e19066750363e5ac",
+        "predecessor_fids": [
+          148
+        ],
+        "predecessor_secondary_fids": [
+          157
+        ],
+        "stage2a_fids": []
+      }
+    ],
+    "limitation": "Exact geometry continuity applies only to the available repository snapshots, not to the unlocated be9de3… archive or to every reconstructed owner meaning."
+  },
+  "no_new_area_calculations": true,
+  "source_files_modified": false
+}

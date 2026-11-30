@@ -1,0 +1,30 @@
+{
+  "exit_code": 0,
+  "vite_version": "5.4.21",
+  "modules": 1039,
+  "seconds": 28.16,
+  "production_activation": false,
+  "launcher_and_artifact_fetch_absent": true,
+  "artifact_not_copied": true,
+  "warnings": [
+    "Vite CJS Node API deprecated (existing)",
+    "Chunks exceed 500 kB (existing)"
+  ],
+  "bundles": [
+    {
+      "path": "dist/assets/index-BPzhposg.js",
+      "bytes": 1537179,
+      "sha256": "244d21c25b7ef67e65611009c5a53c32555b439901f8e50d4525e30af9053c83"
+    },
+    {
+      "path": "dist/assets/mapbox-gl-ivWCpfzp.js",
+      "bytes": 1677627,
+      "sha256": "0bd743d59e108def1a161dcd8f7e1f9e411c6cbe845a0aa9f83d96e0013e9a94"
+    },
+    {
+      "path": "dist/assets/roomCorrespondence.worker-ErcRmtyW.js",
+      "bytes": 273741,
+      "sha256": "2dbe5dd697a21cdf2b16d5632acb1782b49f5b3dec5dae561ebff9346d25d6a6"
+    }
+  ]
+}

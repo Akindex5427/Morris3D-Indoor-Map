@@ -1,0 +1,499 @@
+{
+  "excel_positive_control": {
+    "file": "positive-control.csv",
+    "excel_version": "16.0",
+    "columns": 27,
+    "has_formula": true,
+    "formula": "=1+1",
+    "value": 2,
+    "text": "2"
+  },
+  "pairs": [
+    {
+      "path": "review-evidence/independent-browser/all-floor-partial.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+      "json_sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/away.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+      "json_sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/complete.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+      "json_sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+      "value": 35106.92340311711,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/failed.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+      "json_sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/late-initial.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+      "json_sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/network-404.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "7fc07f13c8cd04f723c9dda9982036de2b56159f342aad8d77e0aebfa8b8a546",
+      "json_sha256": "b23e4202cb103c2d8273e1292d3b9800978cfa99b18c925af4076ce0fece3518",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/network-503.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "7fc07f13c8cd04f723c9dda9982036de2b56159f342aad8d77e0aebfa8b8a546",
+      "json_sha256": "b23e4202cb103c2d8273e1292d3b9800978cfa99b18c925af4076ce0fece3518",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/network-abort.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "f5c450ccab6d610bbccd98f813a4f0d889898b266c678992d3675e7470f25560",
+      "json_sha256": "0f5a2a3b08c926883da7e64ec4fff46e52849f01be2a2ed4fd614d3b19e8c159",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/recovered.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+      "json_sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+      "value": 35106.92340311711,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/retry-recovered.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+      "json_sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+      "value": 35106.92340311711,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/superseded-failure.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+      "json_sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+      "value": 35106.92340311711,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/superseded-success.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+      "json_sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/independent-browser/unavailable.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "84229c70c714af02b2fb0a26c174b0886610471556eac06e49d1ba39c7533945",
+      "json_sha256": "51abc1453c801d14a22e517e1f9ed6e185ab3b3ec2a2fbf3f8477d5ab292f668",
+      "value": null,
+      "included_floors": []
+    },
+    {
+      "path": "review-evidence/supplemental-browser/geometry-identity.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "0736a3a69ae14d71f333b33645c108253d8138b589ff321918ea60f68c501d2e",
+      "json_sha256": "599bc59bc560db19f178b83918c354d5eac81ec586e37485f00ff71d73d1db1e",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/supplemental-browser/immediate-away.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+      "json_sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+      "value": 30814.653632913716,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/5D-qa/native.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+      "json_sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+      "value": 35106.92340311711,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "path": "review-evidence/final-stage4/browser-export.json",
+      "rows": 558,
+      "fields": 27,
+      "csv_sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+      "json_sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+      "value": 35106.92340311711,
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "pair_count": 17,
+  "all_fields_match": true,
+  "serializer_probe": {
+    "records": [
+      {
+        "input": "=1+1",
+        "quoted_cell": "\"'=1+1\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": true,
+        "json_preserved": true
+      },
+      {
+        "input": "+1+1",
+        "quoted_cell": "\"'+1+1\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'+1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": true,
+        "json_preserved": true
+      },
+      {
+        "input": "-1+1",
+        "quoted_cell": "\"'-1+1\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'-1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": true,
+        "json_preserved": true
+      },
+      {
+        "input": "@SUM(1,1)",
+        "quoted_cell": "\"'@SUM(1,1)\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'@SUM(1,1)\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": true,
+        "json_preserved": true
+      },
+      {
+        "input": "\t=1+1",
+        "quoted_cell": "\"'\t=1+1\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'\t=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": true,
+        "json_preserved": true
+      },
+      {
+        "input": "\r=1+1",
+        "quoted_cell": "\"'\r=1+1\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'\r=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": true,
+        "json_preserved": true
+      },
+      {
+        "input": "\n=1+1",
+        "quoted_cell": "\"\n=1+1\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"\n=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": false,
+        "json_preserved": true
+      },
+      {
+        "input": " =1+1",
+        "quoted_cell": "\" =1+1\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\" =1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": false,
+        "json_preserved": true
+      },
+      {
+        "input": "A, \"quoted\"\nmeasurement",
+        "quoted_cell": "\"A, \"\"quoted\"\"\nmeasurement\"",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"A, \"\"quoted\"\"\nmeasurement\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Required evidence absent.\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"fixture-horizontal/v1\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"fixture-calculation/v1\",\"morris-area-analysis/v1\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/fixture-f0.geojson\"\",\"\"source_sha256\"\":\"\"1111111111111111111111111111111111111111111111111111111111111111\"\",\"\"owner_source_status\"\":\"\"unverified\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Required evidence absent.\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"Synthetic arithmetic fixture; not real building evidence.\"\"]\"",
+        "prefixed": false,
+        "json_preserved": true
+      }
+    ],
+    "invalid": [
+      {
+        "name": "negative",
+        "status": "PASS",
+        "both_formats_reject": true
+      },
+      {
+        "name": "NaN",
+        "status": "PASS",
+        "both_formats_reject": true
+      },
+      {
+        "name": "infinity",
+        "status": "PASS",
+        "both_formats_reject": true
+      },
+      {
+        "name": "string_numeric",
+        "status": "PASS",
+        "both_formats_reject": true
+      },
+      {
+        "name": "unverified",
+        "status": "PASS",
+        "both_formats_reject": true
+      },
+      {
+        "name": "promotion",
+        "status": "PASS",
+        "both_formats_reject": true
+      },
+      {
+        "name": "missing_provenance",
+        "status": "PASS",
+        "both_formats_reject": true
+      }
+    ],
+    "large": {
+      "rows": 90000,
+      "csv_bytes": 177825460,
+      "json_bytes": 271555288,
+      "csv_ms": 1517.8998,
+      "json_ms": 1071.1767000000002,
+      "csv_sha256": "53185ab869f7bdb79f51942a577a9bf58050157e5eae43d730094dcc43c60adc",
+      "json_sha256": "25b76649f615ade604d5bd2de3870e5f6096601526f06c68cbe67a089ceb6bb8"
+    },
+    "spreadsheet_execution": "NOT VERIFIED: no installed spreadsheet command found. Leading LF and leading space remain unprefixed. This is a serializer boundary observation, not a demonstrated spreadsheet execution exploit. No scientific value or provenance changed."
+  },
+  "excel": [
+    {
+      "file": "case-0.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "'=1+1",
+      "value": "'=1+1",
+      "text": "'=1+1"
+    },
+    {
+      "file": "case-1.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "'+1+1",
+      "value": "'+1+1",
+      "text": "'+1+1"
+    },
+    {
+      "file": "case-2.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "'-1+1",
+      "value": "'-1+1",
+      "text": "'-1+1"
+    },
+    {
+      "file": "case-3.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "'@SUM(1,1)",
+      "value": "'@SUM(1,1)",
+      "text": "'@SUM(1,1)"
+    },
+    {
+      "file": "case-4.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "'\t=1+1",
+      "value": "'\t=1+1",
+      "text": "'\t=1+1"
+    },
+    {
+      "file": "case-5.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "'\r=1+1",
+      "value": "'\r=1+1",
+      "text": "'\r=1+1"
+    },
+    {
+      "file": "case-6.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "\n=1+1",
+      "value": "\n=1+1",
+      "text": "\n=1+1"
+    },
+    {
+      "file": "case-7.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": " =1+1",
+      "value": " =1+1",
+      "text": " =1+1"
+    },
+    {
+      "file": "case-8.csv",
+      "excel_version": "16.0",
+      "columns": 27,
+      "has_formula": false,
+      "formula": "A, \"quoted\"\nmeasurement",
+      "value": "A, \"quoted\"\nmeasurement",
+      "text": "A, \"quoted\"\nmeasurement"
+    }
+  ]
+}

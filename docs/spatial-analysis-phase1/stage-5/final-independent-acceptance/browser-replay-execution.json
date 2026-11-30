@@ -1,0 +1,7 @@
+{
+  "port": 3013,
+  "execution": {
+    "exit": 0
+  },
+  "scope": "Current-name UI route replay; original app behavior and route assertions unchanged. Outputs are audit-local."
+}

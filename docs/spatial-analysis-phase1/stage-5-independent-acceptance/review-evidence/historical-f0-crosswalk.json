@@ -1,0 +1,1479 @@
+{
+  "old_path": "docs/space-analytics-stage-2b-f0/baseline-F0.geojson",
+  "old_sha256": "20b36e5d76af03730889b4fbc6f2d4b779aca17258ebdabd0dee8ce1dca11085",
+  "current_path": "public/rooms-basement-WGS.geojson",
+  "current_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+  "mappings": [
+    {
+      "old_id": 0,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 0,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 1,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 1,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 2,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 2,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 3,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 3,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 4,
+      "old_name": "stairs area",
+      "matches": [
+        {
+          "current_id": 4,
+          "current_name": "stairs area"
+        }
+      ]
+    },
+    {
+      "old_id": 5,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 5,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 6,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 6,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 7,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 7,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 8,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 8,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 9,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 9,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 10,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 10,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 11,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 11,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 12,
+      "old_name": "rest room male",
+      "matches": [
+        {
+          "current_id": 12,
+          "current_name": "rest room male"
+        }
+      ]
+    },
+    {
+      "old_id": 13,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 13,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 14,
+      "old_name": "rest room female",
+      "matches": [
+        {
+          "current_id": 14,
+          "current_name": "rest room female"
+        }
+      ]
+    },
+    {
+      "old_id": 15,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 15,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 16,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 16,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 17,
+      "old_name": "stairs area upper",
+      "matches": [
+        {
+          "current_id": 17,
+          "current_name": "stairs area upper"
+        }
+      ]
+    },
+    {
+      "old_id": 18,
+      "old_name": "stairs area base",
+      "matches": [
+        {
+          "current_id": 18,
+          "current_name": "stairs area base"
+        }
+      ]
+    },
+    {
+      "old_id": 19,
+      "old_name": "stairs area base",
+      "matches": [
+        {
+          "current_id": 19,
+          "current_name": "stairs area base"
+        }
+      ]
+    },
+    {
+      "old_id": 20,
+      "old_name": "stairs area base",
+      "matches": [
+        {
+          "current_id": 20,
+          "current_name": "stairs area base"
+        }
+      ]
+    },
+    {
+      "old_id": 21,
+      "old_name": "stairs area base",
+      "matches": [
+        {
+          "current_id": 21,
+          "current_name": "stairs area base"
+        }
+      ]
+    },
+    {
+      "old_id": 22,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 22,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 23,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 23,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 24,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 24,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 25,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 25,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 26,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 26,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 27,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 27,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 28,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 28,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 29,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 29,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 30,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 30,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 31,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 31,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 32,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 32,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 33,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 33,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 34,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 34,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 35,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 35,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 36,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 36,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 37,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 37,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 38,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 38,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 39,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 39,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 40,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 40,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 41,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 41,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 42,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 42,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 43,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 43,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 44,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 44,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 45,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 45,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 46,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 46,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 47,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 47,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 48,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 48,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 49,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 49,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 50,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 50,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 51,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 51,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 52,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 52,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 53,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 53,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 54,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 54,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 55,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 55,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 56,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 56,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 57,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 57,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 58,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 58,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 59,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 59,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 60,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 60,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 61,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 61,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 62,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 62,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 63,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 63,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 64,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 64,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 65,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 65,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 66,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 66,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 67,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 67,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 68,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 68,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 69,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 69,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 70,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 70,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 71,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 71,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 72,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 72,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 73,
+      "old_name": "structure",
+      "matches": []
+    },
+    {
+      "old_id": 74,
+      "old_name": "stairs area base",
+      "matches": [
+        {
+          "current_id": 73,
+          "current_name": "stairs area base"
+        }
+      ]
+    },
+    {
+      "old_id": 75,
+      "old_name": "stairs area upper",
+      "matches": [
+        {
+          "current_id": 74,
+          "current_name": "stairs area upper"
+        }
+      ]
+    },
+    {
+      "old_id": 76,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 75,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 77,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 76,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 78,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 77,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 79,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 78,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 80,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 79,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 81,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 80,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 82,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 81,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 83,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 82,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 84,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 83,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 85,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 84,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 86,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 85,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 87,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 86,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 88,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 87,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 89,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 88,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 90,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 89,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 91,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 90,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 92,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 91,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 93,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 92,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 94,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 93,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 95,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 94,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 96,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 95,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 97,
+      "old_name": "structure",
+      "matches": []
+    },
+    {
+      "old_id": 98,
+      "old_name": "structure",
+      "matches": [
+        {
+          "current_id": 96,
+          "current_name": "structure"
+        }
+      ]
+    },
+    {
+      "old_id": 99,
+      "old_name": "stairs area upper",
+      "matches": [
+        {
+          "current_id": 97,
+          "current_name": "stairs area upper"
+        }
+      ]
+    },
+    {
+      "old_id": 100,
+      "old_name": "stairs area upper",
+      "matches": [
+        {
+          "current_id": 98,
+          "current_name": "stairs area upper"
+        }
+      ]
+    },
+    {
+      "old_id": 101,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 99,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 102,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 100,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 103,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 101,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 104,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 102,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 105,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 103,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 106,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 104,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 107,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 105,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 108,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 106,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 109,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 107,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 110,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 108,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 111,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 109,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 112,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 110,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 113,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 111,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 114,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 112,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 115,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 113,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 116,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 114,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 117,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 115,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 118,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 116,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 119,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 117,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 120,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 118,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 121,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 119,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 122,
+      "old_name": "stair case",
+      "matches": [
+        {
+          "current_id": 120,
+          "current_name": "stair case"
+        }
+      ]
+    },
+    {
+      "old_id": 123,
+      "old_name": "floor",
+      "matches": [
+        {
+          "current_id": 121,
+          "current_name": "floor"
+        }
+      ]
+    },
+    {
+      "old_id": 124,
+      "old_name": "dewey books 001 to 330",
+      "matches": [
+        {
+          "current_id": 122,
+          "current_name": "dewey books 001 to 330"
+        }
+      ]
+    },
+    {
+      "old_id": 125,
+      "old_name": "dewey books q001 to q998",
+      "matches": [
+        {
+          "current_id": 123,
+          "current_name": "dewey books q001 to q998"
+        }
+      ]
+    },
+    {
+      "old_id": 126,
+      "old_name": "dewey books 551 to 882",
+      "matches": [
+        {
+          "current_id": 124,
+          "current_name": "dewey books 551 to 882"
+        }
+      ]
+    },
+    {
+      "old_id": 127,
+      "old_name": "dewey books 330 to 551",
+      "matches": [
+        {
+          "current_id": 125,
+          "current_name": "dewey books 330 to 551"
+        }
+      ]
+    },
+    {
+      "old_id": 128,
+      "old_name": "dewey books 823 to 914",
+      "matches": [
+        {
+          "current_id": 126,
+          "current_name": "dewey books 823 to 914"
+        }
+      ]
+    },
+    {
+      "old_id": 129,
+      "old_name": "dewey folios 001 to 999",
+      "matches": [
+        {
+          "current_id": 127,
+          "current_name": "dewey folios 001 to 999"
+        }
+      ]
+    },
+    {
+      "old_id": 130,
+      "old_name": "dewey books 914 to 999",
+      "matches": [
+        {
+          "current_id": 128,
+          "current_name": "dewey books 914 to 999"
+        }
+      ]
+    },
+    {
+      "old_id": 131,
+      "old_name": "journals 1995 & older a to f",
+      "matches": [
+        {
+          "current_id": 129,
+          "current_name": "journals 1995 & older a to f"
+        }
+      ]
+    },
+    {
+      "old_id": 132,
+      "old_name": "oversized journal a - f",
+      "matches": [
+        {
+          "current_id": 130,
+          "current_name": "oversized journal a - f"
+        }
+      ]
+    },
+    {
+      "old_id": 133,
+      "old_name": "journals 1995 & older f to i",
+      "matches": [
+        {
+          "current_id": 131,
+          "current_name": "journals 1995 & older f to i"
+        }
+      ]
+    },
+    {
+      "old_id": 134,
+      "old_name": "oversized journals f - h",
+      "matches": [
+        {
+          "current_id": 132,
+          "current_name": "oversized journals f - h"
+        }
+      ]
+    },
+    {
+      "old_id": 135,
+      "old_name": "national union catalog",
+      "matches": [
+        {
+          "current_id": 133,
+          "current_name": "national union catalog"
+        }
+      ]
+    },
+    {
+      "old_id": 136,
+      "old_name": "oversized journals i - z",
+      "matches": [
+        {
+          "current_id": 134,
+          "current_name": "oversized journals i - z"
+        }
+      ]
+    },
+    {
+      "old_id": 137,
+      "old_name": "storage 3 books",
+      "matches": [
+        {
+          "current_id": 135,
+          "current_name": "storage 3 books"
+        }
+      ]
+    },
+    {
+      "old_id": 138,
+      "old_name": "journals 1995 & older j to z",
+      "matches": [
+        {
+          "current_id": 136,
+          "current_name": "journals 1995 & older j to z"
+        }
+      ]
+    },
+    {
+      "old_id": 139,
+      "old_name": "indexes",
+      "matches": [
+        {
+          "current_id": 137,
+          "current_name": "indexes"
+        }
+      ]
+    },
+    {
+      "old_id": 140,
+      "old_name": " elevator",
+      "matches": [
+        {
+          "current_id": 138,
+          "current_name": " elevator"
+        }
+      ]
+    },
+    {
+      "old_id": 141,
+      "old_name": "Emergency Exit",
+      "matches": [
+        {
+          "current_id": 139,
+          "current_name": "Emergency Exit"
+        }
+      ]
+    },
+    {
+      "old_id": 142,
+      "old_name": "Structure",
+      "matches": [
+        {
+          "current_id": 140,
+          "current_name": "Structure"
+        }
+      ]
+    },
+    {
+      "old_id": 143,
+      "old_name": "Structure",
+      "matches": [
+        {
+          "current_id": 141,
+          "current_name": "Structure"
+        }
+      ]
+    },
+    {
+      "old_id": 144,
+      "old_name": "Structure",
+      "matches": [
+        {
+          "current_id": 142,
+          "current_name": "Structure"
+        }
+      ]
+    },
+    {
+      "old_id": 145,
+      "old_name": "Structure",
+      "matches": [
+        {
+          "current_id": 143,
+          "current_name": "Structure"
+        }
+      ]
+    },
+    {
+      "old_id": 146,
+      "old_name": "Structure",
+      "matches": [
+        {
+          "current_id": 144,
+          "current_name": "Structure"
+        }
+      ]
+    },
+    {
+      "old_id": 147,
+      "old_name": "Structure",
+      "matches": [
+        {
+          "current_id": 145,
+          "current_name": "Structure"
+        }
+      ]
+    }
+  ],
+  "scope": "Read-only complete XY footprint equality at existing export precision; geometric correspondence does not confer owner approval or identity reassignment."
+}

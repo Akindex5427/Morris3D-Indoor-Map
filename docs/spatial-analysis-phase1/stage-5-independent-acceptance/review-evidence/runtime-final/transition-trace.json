@@ -1,0 +1,56 @@
+[
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "disabled": [
+      true,
+      true
+    ],
+    "alert": null
+  },
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "disabled": [
+      true,
+      true
+    ],
+    "alert": null
+  },
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "disabled": [
+      true,
+      true
+    ],
+    "alert": null
+  },
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "disabled": [
+      false,
+      false
+    ],
+    "alert": "Analysis unavailableF6 source checksum mismatch. Comparison value withheld.Retry verification"
+  },
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "disabled": [
+      false,
+      false
+    ],
+    "alert": "Analysis unavailableF6 source checksum mismatch. Comparison value withheld.Retry verification"
+  },
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "disabled": [
+      false,
+      false
+    ],
+    "alert": "Analysis unavailableF6 source checksum mismatch. Comparison value withheld.Retry verification"
+  }
+]

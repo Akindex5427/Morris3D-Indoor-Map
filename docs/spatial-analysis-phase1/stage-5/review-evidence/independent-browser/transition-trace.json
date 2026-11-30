@@ -1,0 +1,29 @@
+[
+  {
+    "floor": "1",
+    "value": "35106.92340311711",
+    "text": "F0–F7 · COMPLETE RESULT\nAggregate mapped horizontal floor-level coverage\n35,106.92 m²\nVERIFIED\n\nSum of dissolved mapped coverage on the included floors. Not gross building area, net usable area, walkable area or 3D surface area.\n\nIncluded: F0, F1, F2, F3, F4, F5, F6, F7 · 8/8 floors.",
+    "disabled": [
+      false,
+      false
+    ]
+  },
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "text": "F0–F7 · PARTIAL RESULT\nAggregate mapped horizontal floor-level coverage\n30,814.65 m²\nVERIFIED\n\nSum of dissolved mapped coverage on the included floors. Not gross building area, net usable area, walkable area or 3D surface area.\n\nIncluded: F0, F1, F2, F3, F4, F5, F7 · 7/8 floors.\n\nF6: F6 source verification is pending. Source dataset/version checksum mismatch. Calculation version mismatch.",
+    "disabled": [
+      true,
+      true
+    ]
+  },
+  {
+    "floor": "6",
+    "value": "30814.653632913716",
+    "text": "F0–F7 · PARTIAL RESULT\nAggregate mapped horizontal floor-level coverage\n30,814.65 m²\nVERIFIED\n\nSum of dissolved mapped coverage on the included floors. Not gross building area, net usable area, walkable area or 3D surface area.\n\nIncluded: F0, F1, F2, F3, F4, F5, F7 · 7/8 floors.\n\nF6: F6 source checksum mismatch. Comparison value withheld. Source dataset/version checksum mismatch. Calculation version mismatch.",
+    "disabled": [
+      false,
+      false
+    ]
+  }
+]

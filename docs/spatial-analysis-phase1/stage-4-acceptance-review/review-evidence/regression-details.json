@@ -1,0 +1,409 @@
+{
+  "baseline": "docs/spatial-analysis-phase1/stage-3-remediation/full-tests.json",
+  "counts": {
+    "numTotalTests": 465,
+    "numPassedTests": 447,
+    "numFailedTests": 18,
+    "numPendingTests": 0
+  },
+  "failures": [
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "test": "targeted F6 geometry synchronization finds every removed/added feature and the separate height-only change",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "AssertionError: expected [ 137, 138, 139, 140, 146 ] to deeply equal [ 137, 138, 139, 140 ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:16:63\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "AssertionError: expected [ 137, 138, 139, 140, 146 ] to deeply equal [ 137, 138, 139, 140 ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:16:63\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "test": "targeted F6 geometry synchronization assesses the owner replacement without mutating either export or any unrelated floor",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "AssertionError: expected [ '6:1610', '6:1611', '6:1612', …(2) ] to deeply equal [ '6:1609', '6:1610', '6:1611', …(2) ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:27:92\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "AssertionError: expected [ '6:1610', '6:1611', '6:1612', …(2) ] to deeply equal [ '6:1609', '6:1610', '6:1611', …(2) ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:27:92\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "test": "targeted F6 geometry synchronization confirms owner-export elevations and flags differing XY without duplicate footprints",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "AssertionError: expected [ '152', '153', '154', '151', '156' ] to deeply equal [ '147', '148', '149', '150', '146' ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:33:114\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "AssertionError: expected [ '152', '153', '154', '151', '156' ] to deeply equal [ '147', '148', '149', '150', '146' ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:33:114\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "test": "targeted F6 geometry synchronization validates all 138 F6 footprints, keeps partitions searchable, and leaves mismatched display links unresolved",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "TypeError: Cannot read properties of undefined (reading 'match_status')\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:46:124\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "TypeError: Cannot read properties of undefined (reading 'match_status')\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:46:124\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "test": "targeted F6 geometry synchronization preserves unrelated owner-approved classifications and all approval payloads during version migration",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unrelated floor source changed\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.js:48:110\n    at Array.map (<anonymous>)\n    at Module.migrateFloorMetadata (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.js:45:31)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:51:72\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)"
+      ],
+      "current_messages": [
+        "Error: Unrelated floor source changed\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.js:48:110\n    at Array.map (<anonymous>)\n    at Module.migrateFloorMetadata (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.js:45:31)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:51:72\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "test": "targeted F6 geometry synchronization keeps booth metadata provisional, records zero enclosed rooms, and blocks allocated area without a zone",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "AssertionError: expected false to be true // Object.is equality\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:56:121\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "AssertionError: expected false to be true // Object.is equality\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\floorSynchronization.test.js:56:121\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/spaceAnalytics/relationships.test.js",
+      "test": "real Morris Library cases retains the authoritative inventory and reconciles positive intersections with the reviewed F6 update",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "AssertionError: expected [ …(791) ] to deeply equal [ …(790) ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\relationships.test.js:73:109\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "AssertionError: expected [ …(791) ] to deeply equal [ …(790) ]\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\spaceAnalytics\\relationships.test.js:73:109\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/featureColors.test.js",
+      "test": "featureColors restores missing level-6 room colors from the all-floor dataset",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "AssertionError: expected 2 to be +0 // Object.is equality\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\featureColors.test.js:50:57\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "AssertionError: expected 2 to be +0 // Object.is equality\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\featureColors.test.js:50:57\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/featureColors.test.js",
+      "test": "featureColors restores missing level-2 display colors from the all-floor dataset",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "AssertionError: expected 1 to be +0 // Object.is equality\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\featureColors.test.js:86:57\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "current_messages": [
+        "AssertionError: expected 1 to be +0 // Object.is equality\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\featureColors.test.js:86:57\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)\n    at startTests (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1271:3)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "room_level_1 routing anchors uses the encoded centerline anchor for University honors",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"University honors\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:169:18\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"University honors\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:169:18\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "room_level_1 routing anchors routes University honors to its centerline anchor without crossing obstacles",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:190:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:190:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "room_level_1 routing anchors keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:220:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:220:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "room_level_3 routing anchors routes SIU Press to Lerner music studio on the level-3 centerline graph",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"siu press\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:308:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"siu press\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:308:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "room_level_4 centerline routing routes from level 1 to F4 geospatial resources through the matching elevator component",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"circulation desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:394:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"circulation desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:394:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "room_level_5 centerline routing normalizes level-5 room name variants to explicit centerline anchors",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"study group 0580b\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:441:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"study group 0580b\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:441:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "inline door anchor on room polygon properties inline anchor takes precedence over an explicit centerline anchor",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"University honors\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:688:18\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"University honors\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:688:18\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "geometry-derived anchor as universal fallback never returns the old room_centroid source when no anchor index is provided",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:735:18\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:735:18\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "test": "geometry-derived anchor as universal fallback geometry-derived anchor routes without crossing obstacles",
+      "historical_status": "failed",
+      "current_status": "failed",
+      "historical_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:771:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "current_messages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:771:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "same_error": true,
+      "same_failure_site": true,
+      "test_source_unchanged": true
+    }
+  ],
+  "new_tests": [
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "rejects duplicate or unknown source memberships rather than inflating coverage"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "excludes a duplicated proof or source manifest identity"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "rejects non-conserved shared allocations and unapproved category precedence"
+    ],
+    [
+      "src/spaceAnalytics/analysisExports.test.js",
+      "serializes deterministically without timestamps or precision loss"
+    ],
+    [
+      "src/spaceAnalytics/analysisExports.test.js",
+      "preserves unavailable nulls, explanations, provisional categories and non-additivity"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "excludes duplicate floor results without choosing an arbitrary copy or double counting"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "rejects incompatible units on either the result or its metric"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "keeps every value null when all source checks fail, instead of summing to zero"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "withholds null, NaN, negative and unavailable coverage measurements"
+    ],
+    [
+      "src/spaceAnalytics/analysisExports.test.js",
+      "CSV and JSON agree for every numeric value, null, status and provenance field"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "keeps unknown and mixed distinct, and uses zero only for a proven absent category"
+    ],
+    [
+      "src/spaceAnalytics/analysisExports.test.js",
+      "rejects malformed numeric values and classification promotion at the export boundary"
+    ],
+    [
+      "src/components/BuildingAnalysisPanel.test.jsx",
+      "maps comparison records to existing coverage, category and shared selection contracts"
+    ],
+    [
+      "src/spaceAnalytics/analysisExports.test.js",
+      "exports included/excluded floors and per-contributor source versions for partial results"
+    ],
+    [
+      "src/components/BuildingAnalysisPanel.test.jsx",
+      "displays partial totals with excluded floors and reasons"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "returns a disclosed partial result when a required floor is missing"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "excludes a checksum, dataset or calculation-version mismatch at each provenance boundary"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "does not mutate per-floor metrics, manifest or source checks"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "propagates quality counts, provenance, limitations and exclusion reasons"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "keeps gross, obstruction, net usable and F0 uncovered unavailable even if supplied numeric values"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "rejects incompatible methods instead of aggregating unlike areas"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "rejects duplicate category membership and incomplete allocation membership"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "authenticates all actual F0–F7 sources and yields the saved coverage sum and conserved category partitions"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "rejects duplicated required floor identities"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "rejects changed source bytes and geometry fingerprints before comparing floors"
+    ],
+    [
+      "src/spaceAnalytics/analysisExports.test.js",
+      "round-trips CSV commas, quotes and embedded newlines and protects spreadsheet formula text"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "never promotes functional or access classifications to owner authority"
+    ],
+    [
+      "src/components/BuildingAnalysisPanel.test.jsx",
+      "keeps loading and corrupt-artifact states explicit without invented values"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "preserves non-additive category unions and independently established exclusive/shared arithmetic"
+    ],
+    [
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "sums independent 10 and 20 m² footprints on separate levels even with overlapping XY"
+    ],
+    [
+      "src/components/BuildingAnalysisPanel.test.jsx",
+      "renders the same aggregate and per-floor numeric records that exports consume"
+    ]
+  ],
+  "missing_tests": [],
+  "changed_statuses": []
+}

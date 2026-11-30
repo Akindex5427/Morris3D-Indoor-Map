@@ -1,0 +1,17 @@
+
+ RUN  v2.1.9 C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap
+
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H10 uses the encoded anchor for the western historical Honors footprint (F1 OBJECTID 164)
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H11 routes the first historical desk component to the western historical Honors footprint (17 to 164) without crossing obstacles
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H12 keeps the first-desk route to the eastern historical CTE footprint (17 to 98) on the graph and stops at its anchor
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > selects and routes to OBJECTID 98: 'University Honors (0181)'
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > selects and routes to OBJECTID 164: 'Center for Teaching Excellence (0110)'
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > keeps current Honors98 and CTE164 identities, geometries and selected graph approaches distinct
+
+ Test Files  1 passed (1)
+      Tests  6 passed | 20 skipped (26)
+   Start at  09:35:34
+   Duration  5.23s (transform 630ms, setup 0ms, collect 4.19s, tests 400ms, environment 0ms, prepare 183ms)
+
+JSON report written to C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/docs/spatial-analysis-phase1/stage-5-option-c-remediation/f1-tests.json
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m

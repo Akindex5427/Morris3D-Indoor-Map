@@ -1,0 +1,1176 @@
+{
+  "audit": {
+    "title": "Stage 5 final independent acceptance verification",
+    "timestamp_utc": "2026-11-30T18:39:17.520Z",
+    "timezone_context": "America/Chicago",
+    "verdict": "PASS",
+    "scope": "Read-only acceptance audit; generated files are isolated under the new final-independent-acceptance directory."
+  },
+  "environment": {
+    "operating_system": "Windows_NT 10.0.26300",
+    "platform": "win32",
+    "architecture": "x64",
+    "shell": "PowerShell",
+    "node": "v22.18.0",
+    "npm": "10.9.3",
+    "vitest": "2.1.9",
+    "vite": "5.4.21",
+    "browser": "157.0.8103.79",
+    "package_name": "indoor-map-3d",
+    "package_version": "0.1.0"
+  },
+  "git": {
+    "branch_before": "feature/spatial-analysis-phase1",
+    "head_before": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+    "branch_after": "feature/spatial-analysis-phase1",
+    "head_after": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+    "branch_unchanged": true,
+    "head_unchanged": true,
+    "status_before": {
+      "entries": 1862,
+      "sha256": "12ca34572fd54c7d51121e63173b754aae9f15ee457f60a00c9c4111c3aba552",
+      "tracked_modified": 5,
+      "untracked": 1857
+    },
+    "status_after": {
+      "entries": 1985,
+      "sha256": "56c1f5f112df2fb78afdc3edaaf50a3fe2d45b39866719aa68dd5d69704f8454",
+      "tracked_modified": 5,
+      "untracked": 1980
+    },
+    "status_evidence_file": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/workspace-integrity.json",
+    "before_status_reconstructed_from": "Option C source-integrity.json status_after plus the 19 later Option C evidence paths below",
+    "audit_files_only_addition": true,
+    "git_metadata_differences": []
+  },
+  "tests": {
+    "full_suite_command": "npm.cmd test -- --run --reporter=json --outputFile=docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-full-tests.json",
+    "routing_focus_command": "npm.cmd test -- --run src/utils/routeAnchors.test.js --reporter=json --outputFile=docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-routing-tests.json",
+    "baseline_full_suite": {
+      "total": 474,
+      "passed": 456,
+      "failed": 18,
+      "skipped": 0
+    },
+    "current_full_suite": {
+      "total": 477,
+      "passed": 462,
+      "failed": 15,
+      "skipped": 0,
+      "todo": 0,
+      "exit_code": 1
+    },
+    "current_routing_file": {
+      "total": 26,
+      "passed": 20,
+      "failed": 6,
+      "skipped": 0,
+      "todo": 0,
+      "exit_code": 1
+    },
+    "remaining_failures": 15,
+    "all_current_failures_match_baseline": true,
+    "new_current_failures": [],
+    "exact_full_failure_text_and_stack_matches": 9,
+    "current_name_tests": [
+      {
+        "test": "room_level_1 current source names (version-specific, not occupancy certification) selects and routes to OBJECTID 98: 'University Honors (0181)'",
+        "status": "passed"
+      },
+      {
+        "test": "room_level_1 current source names (version-specific, not occupancy certification) selects and routes to OBJECTID 164: 'Center for Teaching Excellence (0110)'",
+        "status": "passed"
+      },
+      {
+        "test": "room_level_1 current source names (version-specific, not occupancy certification) keeps current Honors98 and CTE164 identities, geometries and selected graph approaches distinct",
+        "status": "passed"
+      }
+    ],
+    "h10_h12": [
+      {
+        "test": "room_level_1 routing anchors S5-H10 uses the encoded anchor for the western historical Honors footprint (F1 OBJECTID 164)",
+        "status": "passed"
+      },
+      {
+        "test": "room_level_1 routing anchors S5-H11 routes the first historical desk component to the western historical Honors footprint (17 to 164) without crossing obstacles",
+        "status": "passed"
+      },
+      {
+        "test": "room_level_1 routing anchors S5-H12 keeps the first-desk route to the eastern historical CTE footprint (17 to 98) on the graph and stops at its anchor",
+        "status": "passed"
+      }
+    ],
+    "test_discovery_skipped_or_todo": true
+  },
+  "build": {
+    "command": "npm run build",
+    "exit_code": 0,
+    "status": "PASS",
+    "dist_file_count": 62,
+    "saved_option_c_dist_file_count": 62,
+    "missing_files": [],
+    "extra_files": [],
+    "non_source_map_content_differences": [],
+    "production_activation": false,
+    "log_file": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-build.log"
+  },
+  "browser": {
+    "browser_version": "157.0.8103.79",
+    "independent_route_results": [
+      {
+        "id": "UI-F1-17-to-98",
+        "result": "PASS",
+        "selected_start": "Danielle C. Baker Research & Information Desk (0161)",
+        "selected_end": "University Honors (0181)",
+        "distance_m": 55.74,
+        "coordinate_count": 25,
+        "graph_node_count": 25,
+        "rendered_segment_count": 24,
+        "obstacle_intersection_count": 0,
+        "endpoint": {
+          "lat": 37.715043956683424,
+          "lng": -89.22045346311371
+        }
+      },
+      {
+        "id": "UI-F1-17-to-164",
+        "result": "PASS",
+        "selected_start": "Danielle C. Baker Research & Information Desk (0161)",
+        "selected_end": "Center for Teaching Excellence (0110)",
+        "distance_m": 54.3,
+        "coordinate_count": 23,
+        "graph_node_count": 23,
+        "rendered_segment_count": 22,
+        "obstacle_intersection_count": 0,
+        "endpoint": {
+          "lat": 37.71504479937819,
+          "lng": -89.22050919074745
+        }
+      }
+    ],
+    "page_errors": [],
+    "cold_start_attempt_exit": 1,
+    "cold_start_note": "F1 selector timed out before UI route selection during cold-cache startup; retry with warmed Vite cache and 60-second wait passed.",
+    "warmed_cache_retry_exit": 0,
+    "f_all_observation": {
+      "finding": "Historical labels remain in combined F-ALL display source; open separately from current individual-floor routes.",
+      "rows": [
+        {
+          "objectId": 227,
+          "name": "Center For Teaching Excellence",
+          "layer": "indoor-building-layer"
+        },
+        {
+          "objectId": 287,
+          "name": "University Honors",
+          "layer": "indoor-building-layer"
+        },
+        {
+          "objectId": 227,
+          "name": "Center For Teaching Excellence",
+          "layer": "procedural-interior-room-walls"
+        },
+        {
+          "objectId": 287,
+          "name": "University Honors",
+          "layer": "procedural-interior-room-walls"
+        }
+      ]
+    },
+    "results_file": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-results.json",
+    "evidence_file": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-evidence-review.json"
+  },
+  "scientific_integrity": {
+    "status": "PASS",
+    "artifact": {
+      "path": "data/space-analytics/phase1/area-analysis.json",
+      "sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+      "expected_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+      "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+      "expected_calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+      "manifest_match": true
+    },
+    "coverage": {
+      "full_m2": 35106.92340311711,
+      "expected_full_m2": 35106.92340311711,
+      "difference_m2": 0,
+      "excluding_f6_m2": 30814.65363291371,
+      "expected_excluding_f6_m2": 30814.653632913716,
+      "difference_m2_excluding_f6": -7.275957614183426e-12,
+      "tolerance_m2": 1e-9
+    },
+    "floor_count": [
+      {
+        "floor": 0,
+        "source_path": "public/rooms-basement-WGS.geojson",
+        "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+        "register_path": "data/owner-verification/F0_owner_verification_register.json",
+        "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+        "feature_count": 148,
+        "B_value": 5630.92474451664,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      },
+      {
+        "floor": 1,
+        "source_path": "public/rooms-level-01-WGS.geojson",
+        "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+        "register_path": "data/owner-verification/F1_owner_verification_register.json",
+        "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+        "feature_count": 355,
+        "B_value": 5569.212031039911,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      },
+      {
+        "floor": 2,
+        "source_path": "public/rooms-level-02-WGS.geojson",
+        "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+        "register_path": "data/owner-verification/F2_owner_verification_register.json",
+        "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+        "feature_count": 243,
+        "B_value": 4335.906537076231,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      },
+      {
+        "floor": 3,
+        "source_path": "public/rooms-level-03-WGS.geojson",
+        "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+        "register_path": "data/owner-verification/F3_owner_verification_register.json",
+        "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+        "feature_count": 288,
+        "B_value": 2883.862927776302,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      },
+      {
+        "floor": 4,
+        "source_path": "public/rooms-level-04-WGS.geojson",
+        "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+        "register_path": "data/owner-verification/F4_owner_verification_register.json",
+        "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+        "feature_count": 199,
+        "B_value": 2384.5888022828735,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      },
+      {
+        "floor": 5,
+        "source_path": "public/rooms-level-5-WGS.geojson",
+        "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+        "register_path": "data/owner-verification/F5_owner_verification_register.json",
+        "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+        "feature_count": 149,
+        "B_value": 5697.771013230615,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      },
+      {
+        "floor": 6,
+        "source_path": "public/rooms-level-6-WGS.geojson",
+        "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+        "register_path": "data/owner-verification/F6_owner_verification_register.json",
+        "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+        "feature_count": 138,
+        "B_value": 4292.269770203395,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      },
+      {
+        "floor": 7,
+        "source_path": "public/rooms-level-7-WGS.geojson",
+        "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+        "register_path": "data/owner-verification/F7_owner_verification_register.json",
+        "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+        "feature_count": 90,
+        "B_value": 4312.387576991141,
+        "B_status": "VERIFIED",
+        "protected_statuses": {
+          "A": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "C": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "D": {
+            "value": null,
+            "status": "PROVISIONAL"
+          },
+          "E": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "F": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        }
+      }
+    ],
+    "owner_authority": {
+      "F0_owner_source_status": "mismatch",
+      "other_floors": [
+        {
+          "floor": 1,
+          "status": "unverified"
+        },
+        {
+          "floor": 2,
+          "status": "unverified"
+        },
+        {
+          "floor": 3,
+          "status": "unverified"
+        },
+        {
+          "floor": 4,
+          "status": "unverified"
+        },
+        {
+          "floor": 5,
+          "status": "unverified"
+        },
+        {
+          "floor": 6,
+          "status": "unverified"
+        },
+        {
+          "floor": 7,
+          "status": "unverified"
+        }
+      ],
+      "all_metric_B_owner_authoritative_false": true
+    },
+    "authentication_file": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/scientific-independent-audit.json"
+  },
+  "source_identity": {
+    "status": "PASS",
+    "historical_source": {
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/history/12dcc27c78e2/public/rooms-level-01-WGS.geojson.snapshot",
+      "sha256": "6c000b3ddb0827f29f058c583a46717a15d38ed1b719d57c488fd1c5021927dc"
+    },
+    "current_source": {
+      "path": "public/rooms-level-01-WGS.geojson",
+      "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+    },
+    "exact_geometry_pairs": [
+      {
+        "historical_fid": 147,
+        "current_objectid": 164,
+        "exact_geometry_match": true
+      },
+      {
+        "historical_fid": 87,
+        "current_objectid": 98,
+        "exact_geometry_match": true
+      },
+      {
+        "historical_fid": 15,
+        "current_objectid": 17,
+        "exact_geometry_match": true
+      }
+    ],
+    "evidence_file": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/source-identity-authentication.json"
+  },
+  "workspace_integrity": {
+    "status": "PASS",
+    "pre_remediation_inventory_files": 2603,
+    "pre_remediation_missing_files": 0,
+    "option_c_changed_existing_files": [
+      "src/utils/routeAnchors.test.js"
+    ],
+    "option_c_unauthorized_additions": [],
+    "later_option_c_evidence_reconciled": 19,
+    "later_option_c_evidence_all_in_scope": true,
+    "detailed_evidence_file": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/workspace-integrity.json"
+  },
+  "relevant_artifact_hashes": [
+    {
+      "path": "data/space-analytics/phase1/area-analysis.json",
+      "sha256_after_audit": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb"
+    },
+    {
+      "path": "public/rooms-level-01-WGS.geojson",
+      "sha256_after_audit": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+    },
+    {
+      "path": "src/utils/routeAnchors.test.js",
+      "sha256_after_audit": "020e6d1f3a2b64ab7fb7e21eaf1701b2ab669cd10bd5aa86e13d9f6b6680b948"
+    },
+    {
+      "path": "src/utils/__fixtures__/f1-routing-contracts.json",
+      "sha256_after_audit": "08b49a992ea993201d284fc3306062a82bdd637f71bd95ecd9084c6208cd06e2"
+    },
+    {
+      "path": "src/utils/__fixtures__/f1RoutingAssertions.js",
+      "sha256_after_audit": "77fc4886ff6760a7eeab0f0f4b6ca3616e8c10cd8fe0c550f0b80c5f714037e3"
+    }
+  ],
+  "evidence_inventory": {
+    "path_root": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance",
+    "file_count": 122,
+    "manifest_excluded_from_own_inventory": true,
+    "files": [
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/ACCEPTANCE-REPORT.md",
+        "bytes": 9023,
+        "sha256": "517e44a6f2eae17a10f4a901c32bd9ef6e1307c6fc3e5866734196e374ce487f"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/REGRESSION-COMPARISON.md",
+        "bytes": 12340,
+        "sha256": "4588620fd0a4f6e0ce66348649b9afcc3959fab649db141616c1f2a9596614ea"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/REQUIREMENTS-MATRIX.md",
+        "bytes": 29548,
+        "sha256": "ceeea1e0ffedc92bf8305a96bdad5518a313b9a5a81ce5dc31361f0ec18f68cb"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-evidence-review.cjs",
+        "bytes": 3389,
+        "sha256": "aec99a13ee2997f31217763f3263eab9d946196392ae62a59b7d27bbc30e01ea"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-evidence-review.json",
+        "bytes": 18522,
+        "sha256": "5b40bd4dd7e3bf63066b7dcbc06d294b28c8c68ea9f715e4c1783175cd968523"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-replay-execution.json",
+        "bytes": 178,
+        "sha256": "ff97c8d014bc0d2f7ff54b30d6d39486559a9419f8ac89cf18db390aa9944aaa"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-replay-retry.exit.txt",
+        "bytes": 3,
+        "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-replay-retry.log",
+        "bytes": 1396,
+        "sha256": "98a2d1b53a3ea35d5b4bb2ebc6f5274cf793a8249e7fb2980e836b4545142d7f"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-replay.exit.txt",
+        "bytes": 3,
+        "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-replay.log",
+        "bytes": 1394,
+        "sha256": "99214ef6f896f9ed8c7bde53034385c0756e862021f6bf1e522421a2303e6fca"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-results.json",
+        "bytes": 137724,
+        "sha256": "caa610bac5d8f07491c23a3bff21b4f58b265499784673b200337f4065cdd43d"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-routing-audit.cjs",
+        "bytes": 5221,
+        "sha256": "16cfe30704caa11c8de65bb2f9c480cd096e54cb7931aeff932af1d6686a3754"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/browser-run-audit.cjs",
+        "bytes": 1172,
+        "sha256": "b0b92c7368951938374e38d714276a7b51120c1ef6ea0d5b74f5bdccd092f7af"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/build-integrity-audit.cjs",
+        "bytes": 4142,
+        "sha256": "fb03331560ec4da51e6e92963584b2a87f6afef946980b6672699041d39b5e7e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/build-integrity.json",
+        "bytes": 2817,
+        "sha256": "a6679bafafb1241c2c88e7fe225eeda6825638f574abb22b47b3668fb09e6f83"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/compare-tests.cjs",
+        "bytes": 4852,
+        "sha256": "b8ffca8e9bd58e5ee4f261ed99bf6bcdf2ac1b5d07cff80625ae8a2eff53353f"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-build.exit.txt",
+        "bytes": 3,
+        "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-build.log",
+        "bytes": 2928,
+        "sha256": "9b1e65301963113f635d4504da311fff8b36544278105a566abd2889bfbca21a"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-full-tests.exit.txt",
+        "bytes": 3,
+        "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-full-tests.json",
+        "bytes": 179759,
+        "sha256": "93d4cc6c42f84619d43fc904df8442dcb7465eaaade29b46c721a6d47b29cc5f"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-full-tests.log",
+        "bytes": 2094,
+        "sha256": "888f586ac7541fbfaa8a9fca9b87c13d9e24f584979aa4a07c05d5e0b4f1ab5d"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-routing-tests.exit.txt",
+        "bytes": 3,
+        "sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-routing-tests.json",
+        "bytes": 17287,
+        "sha256": "5c06a9496300f565fc986fd3e77665792436d7b364b41716b6024516e5de41ff"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/current-routing-tests.log",
+        "bytes": 1742,
+        "sha256": "77cf4d0cea4cb71baf5c236f254c17cf103a27cc36b80687e0aeabd9d5473dda"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/generate-regression.cjs",
+        "bytes": 5106,
+        "sha256": "53d726431a96eaf2467b15ba743600e8524658f5bda3d9828c827fa837fae460"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/generate-requirements.cjs",
+        "bytes": 8816,
+        "sha256": "2268b006439670a6bafc37e064ced42c2fd6094c55046abd94aa8eabaa02996b"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/option-c-route-test.diff",
+        "bytes": 14602,
+        "sha256": "9b04759ae146b1496c2718b0ad460ce8d2efaa3e46eabb777b8ce730d2203a09"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/regression-comparison.json",
+        "bytes": 32117,
+        "sha256": "6c1b174f84c84ffd1a0b117c42f33fc6045ced870a591bbff6b7fc63dbe97e58"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/browser-failure.png",
+        "bytes": 6489,
+        "sha256": "cb9c3b8047859412e8abcaed51ad9ecefb4bd820c8849af4992e593d500d1836"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/browser-route-164.png",
+        "bytes": 354547,
+        "sha256": "2f49769c1b834a084ea12d2621168135ae63c7be9e3d82f78d47791bdccdb0c3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/browser-route-98.png",
+        "bytes": 361150,
+        "sha256": "6e0d908a7adcfa24d015e386051dec140b34dac980a3ed5421e063800562247c"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_core.js",
+        "bytes": 2414,
+        "sha256": "24e1bcb9ab2b062e8df83adb44a8b8bfc9bbd80b9edcff4751f6dfa84fe09fa9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_core.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_extensions.js",
+        "bytes": 84816,
+        "sha256": "12e7bcc5d623dac3ffbeeb323fa7a2e8ecd3c6447afb3aaddcb5645800f8b41e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_extensions.js.map",
+        "bytes": 192244,
+        "sha256": "22f1735f1a648e4b0a8adb8925fc6893fd081e72130dd14b5115f5b3a15f4750"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_layers.js",
+        "bytes": 204383,
+        "sha256": "91e1dc6eddc82b549b9c6eb0c32ecd41c9c055c295aa985ac18993bed62f5691"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_layers.js.map",
+        "bytes": 503436,
+        "sha256": "c653b3da8a15f3e8c8023e491df2b9f86fc1ffd573f4b38767ead1e0f10b81f4"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_mesh-layers.js",
+        "bytes": 230311,
+        "sha256": "ce4cceee3b0fa6526d0b849f7702074b78016d5e4975a68886ee6fbd9112cfc7"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_mesh-layers.js.map",
+        "bytes": 558433,
+        "sha256": "eebd1914ac64679481ea2f1caba9d4a7da8028d5689805d3162031f41c3cb6a3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_react.js",
+        "bytes": 11862,
+        "sha256": "84df2ae79b9844b18cdd316927b60ede904e138f706a824b6b8de8cdc3f9542f"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_react.js.map",
+        "bytes": 32086,
+        "sha256": "62d305ae1778e899513f82541587ba2f9b7f13ce49c659cfe40c6ee510049125"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@luma__gl_core.js",
+        "bytes": 1796,
+        "sha256": "453e928e621859b70f6b1c493f650662ca01e72fa238f3b370a5f417c44d03a3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@luma__gl_core.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@turf_buffer.js",
+        "bytes": 466403,
+        "sha256": "8c7d1c6fd1827baa883ced0caf4ecbf756411608ecd66e0695b10624e7280275"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@turf_buffer.js.map",
+        "bytes": 1263014,
+        "sha256": "c18242eff9886c66854664e5e2ec97218ec3006b0d0d96188bdf1495ed93a9dc"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@turf_difference.js",
+        "bytes": 99720,
+        "sha256": "d2b31fefab5d165204aa5a3af2b8e48b87ac82aa3068519219197ec7eef0e57e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@turf_difference.js.map",
+        "bytes": 339410,
+        "sha256": "6f38dffdff4ae121aacd04732629b5323d0c27da9e7da03a8a382197f61bbd78"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@turf_helpers.js",
+        "bytes": 8113,
+        "sha256": "f94c72d5cb631203b7b4afc1e88d4017d2a04d5e1006e26f25d300ddccbbf48d"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/@turf_helpers.js.map",
+        "bytes": 32978,
+        "sha256": "00187aac85c93ca53a10fc24ec4a5f94f1a839826a2262470a25b2b1d9ae47c8"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/_metadata.json",
+        "bytes": 6632,
+        "sha256": "35c3b7c960cf3cbb0c49f99c30313820b820c6e2bc80c47896e7c506da22143c"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-2XCQEYA5.js",
+        "bytes": 684,
+        "sha256": "8e4ff8365cbb80f7998884137e28be98ff25c26d763c4f81befe35394469e9d6"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-2XCQEYA5.js.map",
+        "bytes": 1060,
+        "sha256": "d7bce20780ed185a7d1548b5c38acdf41fe132e7ffdd8ce85f5202c77ec7fdf0"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-5WGY4LOE.js",
+        "bytes": 10412,
+        "sha256": "8a0b3d6e3f15149af93b50d241ce93f8bbdea7a4337f0f4842776b76d10ed9b6"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-5WGY4LOE.js.map",
+        "bytes": 19274,
+        "sha256": "1a1fe629634057d2bfecfa00760ab690457dc6c1eec6169ecd2a592f915f9899"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-5ZBS4CJZ.js",
+        "bytes": 54706,
+        "sha256": "f5f8e7db54418ec88206c67e6bfaf0339f8577b22e7866b5a657cd12e04f49c1"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-5ZBS4CJZ.js.map",
+        "bytes": 98540,
+        "sha256": "9012c71e01eaf9d276584abfe796ccc1ff1f0c4992eac5d2d0ad9c10ae591e85"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-D34KQRR6.js",
+        "bytes": 13480,
+        "sha256": "f9118c9a6234cd54901c8384e35d76dacf2176e5a8bc69b23d7c525673ca2b25"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-D34KQRR6.js.map",
+        "bytes": 29677,
+        "sha256": "970e126472f6639e3818dea3f547a11e1782cb909af8786527d761b868fc2162"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-DC5AMYBS.js",
+        "bytes": 1830,
+        "sha256": "d8840fb5b382f9734cb1c1b4b12ca0bbd3022a456d8405fac0e71cfa4f2c6029"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-DC5AMYBS.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-IIGTLTCP.js",
+        "bytes": 2746,
+        "sha256": "7a4869f023f74ad5eabfd695a8b4014bb1c43b63918150c5d093f03992bdee37"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-IIGTLTCP.js.map",
+        "bytes": 4530,
+        "sha256": "c59ebe19842c2aa68a298b4e65bb555380b6cb023c86d00278167c0c47102bbb"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-LWNH3KMV.js",
+        "bytes": 532032,
+        "sha256": "aecfc8d0b75a81171fe8a64096fc2a1ece82d5654f6db5a917d98381de4ad7f2"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-LWNH3KMV.js.map",
+        "bytes": 1350774,
+        "sha256": "87972cd912ed44c709d0213b14bc6125d73100f4eed6a1fe1dc3943a49c5201e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-PKBKRYSG.js",
+        "bytes": 628,
+        "sha256": "e0d970b260dd2d07e12fde6fbf5edf9a60b501c0b1c447d4174aaae9e41e2707"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-PKBKRYSG.js.map",
+        "bytes": 982,
+        "sha256": "d0ac9d5adb9ce4fb0260bff84489f5cfa6da9b05e5d0d2e8ad5d7cd852eaace0"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-QPZ4Y7HS.js",
+        "bytes": 39530,
+        "sha256": "d33d2c094653015621582ee2d7df615efb5a680932af8f567b235470503843ea"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-QPZ4Y7HS.js.map",
+        "bytes": 72167,
+        "sha256": "fb18cb2c3d3a410668e33b05214049a64bdda02b5fc1e52d2882a24f51566ee8"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-R7J3RT3O.js",
+        "bytes": 73093,
+        "sha256": "c8b78077a62babe2bd86bbf3dde68d0be47c2a0af9cdeef2c257b64b9cb4ea4b"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-R7J3RT3O.js.map",
+        "bytes": 135753,
+        "sha256": "821260dfcdcf0205adf5edb173775672b26f8ba790bad9bcf8453e0a73b18d6e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-TDI4SO3D.js",
+        "bytes": 19107,
+        "sha256": "280084339b02d5d354a906a9dc7c330df305c25b85b993983545c2fcf37aeb65"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-TDI4SO3D.js.map",
+        "bytes": 34171,
+        "sha256": "0ee660fac60e776d160a80e707e8a4a87cfea18b91d080e6907a4aa1474cefc0"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-V35X3KKK.js",
+        "bytes": 928027,
+        "sha256": "d0db7828ebc9fbedb091da0bb6cee56cce6b305e3c9bb1962296d0ea475aefe0"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-V35X3KKK.js.map",
+        "bytes": 1492660,
+        "sha256": "aa15f61fc03d9cc268ee8deb61d77cb8cde90e87e7eed18206ee41a40491430f"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-YFD2NGAP.js",
+        "bytes": 77784,
+        "sha256": "e4168deb74f555cf98b31baea6d2e420d25f2078771d4e49c9bb9091b9a2ea23"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-YFD2NGAP.js.map",
+        "bytes": 125659,
+        "sha256": "5cf7f825cab6c709c00d062a78bad5772fab8eae298e5a9ffdafe183b3cc0701"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-YQIB75HO.js",
+        "bytes": 16087,
+        "sha256": "b7c0f070710a4fccdeccb128127d62db156a39f1977e4c1257be55242e4f0a43"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-YQIB75HO.js.map",
+        "bytes": 35182,
+        "sha256": "243712df2027d212a45a96516f64483e8efeee1adbd76d97f07606ef0f5a47d3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-Z74VXSLY.js",
+        "bytes": 456428,
+        "sha256": "5cb1eb70a0fd006a749644526ee9e91272490babb1fd0ba4bc332b3996c4e083"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/chunk-Z74VXSLY.js.map",
+        "bytes": 1164712,
+        "sha256": "837b4c56298e283a6dd1f1d3ae9c2252848be2908eb5d17eed4a3a6a1f8dcd3a"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_Centroid.js",
+        "bytes": 4195,
+        "sha256": "a36226638c4020e49307871c83ed690085cd8e32a593f221df3b6f6ab2164247"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_Centroid.js.map",
+        "bytes": 7415,
+        "sha256": "9a5deb2e29aa4c06a534361c5560c89ae76ec2e10101814baf5fc07bf994671c"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js",
+        "bytes": 6485,
+        "sha256": "66fb7888422dbcbce49284f736bbbeb71abf5da907464b451c1b38ac2555512d"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js.map",
+        "bytes": 11183,
+        "sha256": "170ab1822e5aea9769c4c0b9aff72f3354f9e98f41c7da99f788181bd891231e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js",
+        "bytes": 452,
+        "sha256": "74b20d66b426213df2537008d1984a3329b0784dff5373ce82e5f2cb54dc202d"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Coordinate.js",
+        "bytes": 218,
+        "sha256": "8cdf3725d5575b4514e50f70dd8a9365bc38b3a349fb19bdc78b6074c014b9f3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Coordinate.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Location.js",
+        "bytes": 212,
+        "sha256": "282ba6a0230264b9f1e312ef6e3b2351b34655aba5ae4dbb764fab5b537104b4"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Location.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js",
+        "bytes": 12121,
+        "sha256": "c34a7ea667487a392a70f1a6d9e66273cb4e4c98e22961ac01afb7d0ad526f4a"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js.map",
+        "bytes": 19379,
+        "sha256": "577412d9a6cbda4d09872b80c7a11030ce1aa090f2e140ebb9aecd79aa47ee27"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js",
+        "bytes": 14069,
+        "sha256": "783ecad677118893be606bab971019e2fa72225aee08d71e5d69813ed8483ef1"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js.map",
+        "bytes": 24859,
+        "sha256": "e37d6978aa9cce54882bc8f123b56a33de3c434aa635792300c8af9c6c9cc6ed"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js",
+        "bytes": 163500,
+        "sha256": "557bfe26bec299ded18cf3b5e5ec7019868eb98bbe4b9b97b9c4545e8237f3b3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js.map",
+        "bytes": 298349,
+        "sha256": "841469e0d7e48f11cd19b603eaf55d340afeed7ab638897275863c37fd56d451"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/mapbox-gl-OFVRS5QY.js",
+        "bytes": 2398962,
+        "sha256": "2e987f7bfaf5ea0f57bf2355978d1ba45e29a607b168fd38019e3b7d516cd8ab"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/mapbox-gl-OFVRS5QY.js.map",
+        "bytes": 7742996,
+        "sha256": "6b829309df375965e9e7afee5490b62fdcd383b5e3ef8c0678c6379c197862eb"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/package.json",
+        "bytes": 23,
+        "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react-dom.js",
+        "bytes": 193,
+        "sha256": "e88f651ef08ee77f37e602c593880fb9204d44b6fd7375126de08334635b76bd"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react-dom.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react-dom_client.js",
+        "bytes": 1016,
+        "sha256": "b3f8c451cf71698b50e6edbb4b0a66cc552270e0a89aab6d2fd22c8142f91d91"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react-dom_client.js.map",
+        "bytes": 1241,
+        "sha256": "f9242f4dc9bb0526fea756130cac4c0ba00afca1c7a2159a9746c4a9a479b265"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react-map-gl.js",
+        "bytes": 45890,
+        "sha256": "141351bbb8d0196ece2fcf6a8e4361b7feacbbe3139c8b7c47b0c2510c8ce061"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react-map-gl.js.map",
+        "bytes": 102674,
+        "sha256": "0f183630ffafa54337d92c88c471aa84068392e3a8c001173ab942f9db4e4495"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react.js",
+        "bytes": 151,
+        "sha256": "922a63e7abd5fe773e8d851b167f73c4a76f99e55b6ea303575cb7f7af9285f3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react.js.map",
+        "bytes": 93,
+        "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-dev-runtime.js",
+        "bytes": 36967,
+        "sha256": "fd86c7ce6ce04a5f237a62f7efda8b1f7b81d2a049190dd3f080630ec0f467b0"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-dev-runtime.js.map",
+        "bytes": 61140,
+        "sha256": "b6560d6c6ccaf827f0c60bda3bbad513748ca64bcfd89ea4f495d74f0e690c48"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-runtime.js",
+        "bytes": 37306,
+        "sha256": "ebc170b2a5f8ace1978cd93db0bd5e2befa464e128ccf4f15fd04c9b385385e4"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-runtime.js.map",
+        "bytes": 61967,
+        "sha256": "c2267757b8fc5e84ce131d9b78b94bf3d9badc2f00baf2fcada0d73699ece3f8"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/s4-ar-01-review.cjs",
+        "bytes": 2055,
+        "sha256": "62649157e7c93e66516389b1971548e745d56b0a3b2772232b562c19b2767f5e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/s4-ar-01-review.json",
+        "bytes": 2210,
+        "sha256": "6b421461d52b7d6ec7cbe9560fb7c56c094279017262fe342324b0f5ecf2098e"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/scientific-authentication.cjs",
+        "bytes": 4318,
+        "sha256": "2a2e9b2c549085797b757f628a0a7c7f6d8174bae00db032aeb9ea28bea3d1b3"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/scientific-independent-audit.cjs",
+        "bytes": 6057,
+        "sha256": "ded308b866d35199b761c4eb06ba2ede744e98646263822e934c731e1ae12229"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/scientific-independent-audit.json",
+        "bytes": 9192,
+        "sha256": "9646f9043946a5cff0dd00409b03a27ac136d1bd25d4f90ad4bafee64a3934c9"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/scientific-integrity.json",
+        "bytes": 7878,
+        "sha256": "30afa72356ff2d6148f4d7d9ca670d9dba9d7efb559e3197009f7a71d19dcfb6"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/source-identity-authentication.cjs",
+        "bytes": 3144,
+        "sha256": "8ab8d938d5eeea1b82d948a51929e2cdfb57ed048845484a06b0340189348906"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/source-identity-authentication.json",
+        "bytes": 2485,
+        "sha256": "98eb117ba3cad48df5ccb961ee91fcf334c4fccbfc18cabcb38e312c453e74a5"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/workspace-integrity-audit.cjs",
+        "bytes": 6556,
+        "sha256": "f5da531fd5bda2d6aa41c2c23bb1806fc41e8e972cfee32e16caa3faf71d5776"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/workspace-integrity.json",
+        "bytes": 654595,
+        "sha256": "e1c36354da40ea9e585b576c79c43363e0c7344282c1869496c31a1cf1fa128a"
+      },
+      {
+        "path": "docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/write-audit-manifest.cjs",
+        "bytes": 9699,
+        "sha256": "08074705b83b6f5150444d29d5ee56474abbc74fcc310674cca01f95ae6e51ba"
+      }
+    ]
+  }
+}

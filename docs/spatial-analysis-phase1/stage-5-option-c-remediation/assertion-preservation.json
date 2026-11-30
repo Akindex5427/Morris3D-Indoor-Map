@@ -1,0 +1,92 @@
+[
+  {
+    "finding": "H10",
+    "assertion": "anchor source level1_centerline_anchor",
+    "treatment": "PRESERVED WITH AUTHENTICATED IDENTITY UPDATE"
+  },
+  {
+    "finding": "H10",
+    "assertion": "truthy target coordinate",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H10",
+    "assertion": "fixed longitude and latitude within original 0.00005-degree tolerance",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H10",
+    "assertion": "both target coordinates differ from centroid",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H11",
+    "assertion": "route success",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H11",
+    "assertion": "each diagnostic segment valid and nonintersecting",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H11",
+    "assertion": "finalGraphEnd matches selected target within original per-axis tolerance",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H12",
+    "assertion": "start coordinate truthy",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H12",
+    "assertion": "destination anchor source",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H12",
+    "assertion": "route success",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H12",
+    "assertion": "each diagnostic segment valid and nonintersecting",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H12",
+    "assertion": "finalGraphEnd matches selected target within original per-axis tolerance",
+    "treatment": "PRESERVED UNCHANGED"
+  },
+  {
+    "finding": "H11/H12",
+    "assertion": "nonempty render/computed coordinates and segment diagnostics",
+    "treatment": "RESTRUCTURED WITHOUT LOSS OF COVERAGE"
+  },
+  {
+    "finding": "H11/H12",
+    "assertion": "exact resolved graph endpoint and graph edge membership",
+    "treatment": "RESTRUCTURED WITHOUT LOSS OF COVERAGE"
+  },
+  {
+    "finding": "H11/H12",
+    "assertion": "independent obstacle topology intersection checks for computed/rendered paths",
+    "treatment": "RESTRUCTURED WITHOUT LOSS OF COVERAGE"
+  },
+  {
+    "finding": "Current source",
+    "assertion": "F1 OBJECTID 98 name University Honors (0181)",
+    "treatment": "RESTRUCTURED WITHOUT LOSS OF COVERAGE"
+  },
+  {
+    "finding": "Current source",
+    "assertion": "F1 OBJECTID 164 name CTE (0110)",
+    "treatment": "RESTRUCTURED WITHOUT LOSS OF COVERAGE"
+  },
+  {
+    "finding": "Historical name contracts",
+    "assertion": "Real-world occupancy or historical label intent",
+    "treatment": "REQUIRES OWNER DECISION"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "command": "npm run build",
+  "exit_code": 0,
+  "error": null,
+  "log": "review-evidence/build.log",
+  "warnings": [
+    "Vite CJS Node API deprecation",
+    "Chunks exceed 500 kB"
+  ],
+  "bundles": [
+    {
+      "path": "dist/assets/index-CNLWiOh2.js",
+      "bytes": 1538696,
+      "sha256": "58d9b2c9d00310ba9af3839903f5ac427682dbc54225e13f9da31b9db72635d6"
+    },
+    {
+      "path": "dist/assets/mapbox-gl-DVnxaNUA.js",
+      "bytes": 1677627,
+      "sha256": "03dd69984c504c7eedc4233e0ac78d4d0d46f0e8a83b1e1c6250b3d7b7f3f2dd"
+    },
+    {
+      "path": "dist/assets/roomCorrespondence.worker-ErcRmtyW.js",
+      "bytes": 273741,
+      "sha256": "2dbe5dd697a21cdf2b16d5632acb1782b49f5b3dec5dae561ebff9346d25d6a6"
+    }
+  ],
+  "matches_remediation_build": true,
+  "artifact_copied": false,
+  "production_launcher_or_artifact_fetch_present": false,
+  "production_activation": false
+}

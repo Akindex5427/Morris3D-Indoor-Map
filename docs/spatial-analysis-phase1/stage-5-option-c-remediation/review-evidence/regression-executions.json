@@ -1,0 +1,18 @@
+[
+  {
+    "mode": "routing",
+    "exit": 1
+  },
+  {
+    "mode": "focused",
+    "exit": 0
+  },
+  {
+    "mode": "full",
+    "exit": 1
+  },
+  {
+    "mode": "build",
+    "exit": 0
+  }
+]

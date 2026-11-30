@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "engine": "firefox",
+      "version": "140.0.2",
+      "width": 1440,
+      "result": "PASS",
+      "presentation": {
+        "width": 83.75,
+        "height": 37.5,
+        "text": "Function",
+        "style": "normal"
+      },
+      "voices": [],
+      "scope": "Activation, total, F6, keyboard tab and visual sample only."
+    },
+    {
+      "engine": "firefox",
+      "version": "140.0.2",
+      "width": 390,
+      "result": "PASS",
+      "presentation": {
+        "width": 58.75,
+        "height": 57,
+        "text": "Function",
+        "style": "normal"
+      },
+      "voices": [],
+      "scope": "Activation, total, F6, keyboard tab and visual sample only."
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "result": "FAIL",
+      "error": "locator.waitFor: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('.sa-coverage') to be visible\u001b[22m\n\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5-independent-acceptance\\review-evidence\\ui-audit.cjs:44:364"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.0",
+      "width": 390,
+      "result": "PASS",
+      "presentation": {
+        "width": 58.75,
+        "height": 56,
+        "text": "Function",
+        "style": "normal"
+      },
+      "voices": [],
+      "scope": "Activation, total, F6, keyboard tab and visual sample only."
+    }
+  ]
+}

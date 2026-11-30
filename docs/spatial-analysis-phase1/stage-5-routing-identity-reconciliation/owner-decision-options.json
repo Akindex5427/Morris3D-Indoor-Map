@@ -1,0 +1,52 @@
+{
+  "options": [
+    {
+      "option": "A",
+      "name": "Preserve historical physical destinations",
+      "honors_target": "F1 individual OBJECTID 164, western CTE (0110) footprint",
+      "cte_target": "F1 individual OBJECTID 98, eastern Honors (0181) footprint",
+      "consequence": "Retain old physical anchor coverage; rename test descriptions to physical historical contracts and use authenticated IDs. Current display names remain unchanged.",
+      "authority": "Owner must approve a physical-location interpretation despite changed department labels.",
+      "coverage": "Keep H10 old fixed coordinate and tolerance; preserve all route/endpoint/obstacle assertions for the original footprints.",
+      "risk": "Historical test titles could mislead users/reviewers if presented as current department guidance."
+    },
+    {
+      "option": "B",
+      "name": "Preserve current named destinations",
+      "honors_target": "F1 individual OBJECTID 98, eastern Honors (0181) footprint",
+      "cte_target": "F1 individual OBJECTID 164, western CTE (0110) footprint",
+      "consequence": "Named routes follow the current department source; H10 fixed expected coordinate must explicitly change after owner approval.",
+      "authority": "Current names have source/owner classification support, but replacing historical physical coverage requires a separate owner contract decision.",
+      "coverage": "Keep explicit-anchor source, centroid distinction, success, obstacle, and endpoint invariants; add physical-anchor regression coverage for both old footprints.",
+      "risk": "Name-only fixture substitution silently changes locations; enlarging the old tolerance would conceal the change."
+    },
+    {
+      "option": "C",
+      "name": "Separate physical routing invariants from historical naming",
+      "honors_target": "Physical western and eastern cases pinned independently; current named Honors remains OBJECTID 98",
+      "cte_target": "Physical eastern and western cases pinned independently; current named CTE remains OBJECTID 164",
+      "consequence": "Separate versioned physical graph tests from current naming/identity assertions. Keep an explicit unresolved or approved historical-contract record.",
+      "authority": "Owner must still approve named-contract disposition and service approaches; technical separation itself supplies no acceptance waiver.",
+      "coverage": "Retain both physical endpoints, all meaningful invariants, and explicit current-name mappings; no skipped historical blocker disguised as a pass.",
+      "risk": "More test organization; careless splitting could drop the named contract or count independent coverage as its resolution."
+    },
+    {
+      "option": "D",
+      "name": "Formally retire the historical named contract",
+      "honors_target": "UNDECIDED pending authoritative retirement and replacement specification",
+      "cte_target": "UNDECIDED pending authoritative retirement and replacement specification",
+      "consequence": "Consider only with evidence that the named contract no longer applies. No such retirement authority is present.",
+      "authority": "Explicit approving owner, supporting evidence, approval date/reference, and separately authorized implementation are mandatory.",
+      "coverage": "Retirement alone does not delete tests: retain equivalent both-footprint anchor, route, nonempty obstacle, and endpoint checks plus current named destination coverage.",
+      "risk": "Unjustified removal reduces coverage and can manufacture acceptance."
+    }
+  ],
+  "chosen_option": "UNDECIDED",
+  "technical_recommendation": "C; not an owner decision",
+  "historical_coordinate_fidelity": "A most directly retains H10 physical reference",
+  "approvals": {
+    "S5-H10": "UNDECIDED",
+    "S5-H11": "UNDECIDED",
+    "S5-H12": "UNDECIDED"
+  }
+}

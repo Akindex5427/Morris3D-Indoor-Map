@@ -1,0 +1,10 @@
+const fs=require('node:fs'),crypto=require('node:crypto');
+const out='docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,'')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const code=require('esbuild').buildSync({stdin:{contents:`export {routeFootprintSignature} from './src/utils/routeLabelIdentity';`,resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'cjs'}).outputFiles[0].text;
+const m=new(require('node:module'))(__filename,module);m.paths=module.paths;m._compile(code,__filename);const signature=m.exports.routeFootprintSignature;
+const oldPath='docs/space-analytics-stage-2b-f0/baseline-F0.geojson',newPath='public/rooms-basement-WGS.geojson',old=read(oldPath),current=read(newPath);
+const id=f=>f.properties.OBJECTID??f.properties.FID??f.id;
+const mappings=old.features.map(f=>({old_id:id(f),old_name:f.properties.name,matches:current.features.filter(g=>signature(g.geometry)===signature(f.geometry)).map(g=>({current_id:id(g),current_name:g.properties.name}))}));
+fs.writeFileSync(out+'/historical-f0-crosswalk.json',JSON.stringify({old_path:oldPath,old_sha256:hash(oldPath),current_path:newPath,current_sha256:hash(newPath),mappings,scope:'Read-only complete XY footprint equality at existing export precision; geometric correspondence does not confer owner approval or identity reassignment.'},null,2)+'\n');
+console.log(JSON.stringify({old_hash:hash(oldPath),old_count:old.features.length,new_count:current.features.length,unique_geometry_matches:mappings.filter(r=>r.matches.length===1).length,unmatched:mappings.filter(r=>!r.matches.length).map(r=>r.old_id),background:mappings.filter(r=>/floor/i.test(r.old_name||''))}));

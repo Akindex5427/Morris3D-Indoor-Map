@@ -1,0 +1,15 @@
+{
+  "executions": [
+    {
+      "file": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-routing.cjs",
+      "exit": 0
+    },
+    {
+      "file": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/runtime-replay.cjs",
+      "exit": 0
+    }
+  ],
+  "port": 3008,
+  "runtimeSource": "docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-audit.cjs",
+  "adaptation": "Evidence output path and localhost port only; all runtime assertions retained."
+}

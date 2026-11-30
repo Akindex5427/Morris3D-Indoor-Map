@@ -1,0 +1,21 @@
+
+> indoor-map-3d@0.1.0 build
+> vite build --outDir docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 1045 modules transformed.
+rendering chunks...
+computing gzip size...
+docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/index.html                                        0.73 kB │ gzip:   0.42 kB
+docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/roomCorrespondence.worker-ErcRmtyW.js    273.74 kB
+docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/index-B68pkV7K.css                       110.85 kB │ gzip:  18.88 kB
+docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/index-CNLWiOh2.js                      1,538.57 kB │ gzip: 437.82 kB │ map: 5,369.46 kB
+docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/mapbox-gl-DVnxaNUA.js                  1,677.30 kB │ gzip: 463.92 kB │ map: 3,481.94 kB
+✓ built in 28.77s
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

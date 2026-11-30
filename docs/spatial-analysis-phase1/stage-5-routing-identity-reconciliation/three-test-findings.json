@@ -1,0 +1,51 @@
+{
+  "original_tests": [
+    {
+      "ancestorTitles": [
+        "room_level_1 routing anchors"
+      ],
+      "fullName": "room_level_1 routing anchors uses the encoded centerline anchor for University honors",
+      "status": "failed",
+      "title": "uses the encoded centerline anchor for University honors",
+      "duration": 7.765599999999722,
+      "failureMessages": [
+        "Error: Unable to find room \"University honors\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:169:18\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "meta": {}
+    },
+    {
+      "ancestorTitles": [
+        "room_level_1 routing anchors"
+      ],
+      "fullName": "room_level_1 routing anchors routes University honors to its centerline anchor without crossing obstacles",
+      "status": "failed",
+      "title": "routes University honors to its centerline anchor without crossing obstacles",
+      "duration": 1.5318999999999505,
+      "failureMessages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:190:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "meta": {}
+    },
+    {
+      "ancestorTitles": [
+        "room_level_1 routing anchors"
+      ],
+      "fullName": "room_level_1 routing anchors keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "status": "failed",
+      "title": "keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "duration": 0.619499999999789,
+      "failureMessages": [
+        "Error: Unable to find room \"information desk\" in the requested dataset.\n    at getRoom (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:151:11)\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\src\\utils\\routeAnchors.test.js:220:13\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:146:14\n    at file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:533:11\n    at runWithTimeout (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:39:7)\n    at runTest (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1056:17)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runSuite (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1205:15)\n    at runFiles (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/@vitest/runner/dist/index.js:1262:5)"
+      ],
+      "meta": {}
+    }
+  ],
+  "first_reachable_commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+  "naming_revision": "25357b35b05ffb65603b43cfe7085901d9c70817",
+  "unresolved": [
+    "S5-H10: physical Honors footprint versus current named Honors; fixed coordinate versus approved current anchor rule",
+    "S5-H11: destination interpretation inherited fromH10 plus public approach/start anchor for the already-classified restricted staff desk geometry",
+    "S5-H12: physical CTE footprint versus current named CTE and intended current graph approach"
+  ],
+  "acceptance": "INCONCLUSIVE; this investigation does not repair tests or grant acceptance"
+}

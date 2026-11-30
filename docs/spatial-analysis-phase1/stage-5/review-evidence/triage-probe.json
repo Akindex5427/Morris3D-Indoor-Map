@@ -1,0 +1,320 @@
+{
+  "aliases": [
+    {
+      "floor": 1,
+      "name": "University honors",
+      "combined_names": [
+        {
+          "OBJECTID": 287,
+          "OBJECTID_1": 287,
+          "FID": 286,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 6.5,
+          "name": "University Honors",
+          "stack": "Stack B",
+          "color": "lime",
+          "Shape_Leng": 0.00159311430976,
+          "Shape_Length": 0.0015931143097570202,
+          "Shape_Area": 7.041296051144952e-8
+        }
+      ],
+      "first_display_id": 287,
+      "matches": [
+        {
+          "OBJECTID": 164,
+          "level": 1,
+          "base_height": 0,
+          "height": 4,
+          "Shape_Length": 193.37466820015612,
+          "Shape_Area": 1103.021884064008,
+          "name": "Center for Teaching Excellence (0110)",
+          "stack": "Stack B"
+        }
+      ],
+      "unique": true
+    },
+    {
+      "floor": 1,
+      "name": "information desk",
+      "combined_names": [
+        {
+          "OBJECTID": 155,
+          "OBJECTID_1": 155,
+          "FID": 154,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5.5,
+          "name": "Information Desk",
+          "stack": "Stack B",
+          "color": "purple",
+          "Shape_Leng": 0.0000247842970242,
+          "Shape_Length": 0.00002478429702419296,
+          "Shape_Area": 3.8036431053678134e-11
+        },
+        {
+          "OBJECTID": 156,
+          "OBJECTID_1": 156,
+          "FID": 155,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5.5,
+          "name": "Information Desk",
+          "stack": "Stack B",
+          "color": "purple",
+          "Shape_Leng": 0.0000243174933688,
+          "Shape_Length": 0.000024317493368808638,
+          "Shape_Area": 3.1032067702575695e-11
+        },
+        {
+          "OBJECTID": 157,
+          "OBJECTID_1": 157,
+          "FID": 156,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5.5,
+          "name": "Information Desk",
+          "stack": "Stack B",
+          "color": "purple",
+          "Shape_Leng": 0.000236231094361,
+          "Shape_Length": 0.00023623109436073553,
+          "Shape_Area": 2.382069982044199e-9
+        },
+        {
+          "OBJECTID": 158,
+          "OBJECTID_1": 158,
+          "FID": 157,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5.5,
+          "name": "Information Desk",
+          "stack": "Stack B",
+          "color": "purple",
+          "Shape_Leng": 0.000213340568529,
+          "Shape_Length": 0.00021334056852875658,
+          "Shape_Area": 8.34264379062262e-10
+        },
+        {
+          "OBJECTID": 159,
+          "OBJECTID_1": 159,
+          "FID": 158,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5.5,
+          "name": "Information Desk",
+          "stack": "Stack B",
+          "color": "purple",
+          "Shape_Leng": 0.0000638210897115,
+          "Shape_Length": 0.00006382108971154815,
+          "Shape_Area": 1.529028602876796e-10
+        },
+        {
+          "OBJECTID": 160,
+          "OBJECTID_1": 160,
+          "FID": 159,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5.5,
+          "name": "Information Desk",
+          "stack": "Stack B",
+          "color": "purple",
+          "Shape_Leng": 0.0000949593472329,
+          "Shape_Length": 0.00009495934723294827,
+          "Shape_Area": 2.691689063789218e-10
+        },
+        {
+          "OBJECTID": 161,
+          "OBJECTID_1": 161,
+          "FID": 160,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5.5,
+          "name": "Information Desk",
+          "stack": "Stack B",
+          "color": "purple",
+          "Shape_Leng": 0.0000610180521013,
+          "Shape_Length": 0.000061018052101300126,
+          "Shape_Area": 1.3962176789765433e-10
+        }
+      ],
+      "first_display_id": 155,
+      "matches": [
+        {
+          "OBJECTID": 17,
+          "level": 1,
+          "base_height": 0,
+          "height": 2,
+          "Shape_Length": 3.158128752193763,
+          "Shape_Area": 0.5957898378311952,
+          "name": "Danielle C. Baker Research & Information Desk (0161)",
+          "stack": "Stack B"
+        }
+      ],
+      "unique": true
+    },
+    {
+      "floor": 1,
+      "name": "circulation desk",
+      "combined_names": [
+        {
+          "OBJECTID": 355,
+          "OBJECTID_1": 355,
+          "FID": 354,
+          "level": 1,
+          "base_heigh": 4.5,
+          "height": 5,
+          "name": "Circulation Desk",
+          "stack": "Stack B",
+          "color": "red",
+          "Shape_Leng": 0.000741797164819,
+          "Shape_Length": 0.0007417971648192285,
+          "Shape_Area": 2.7685909631049708e-8
+        }
+      ],
+      "first_display_id": 355,
+      "matches": [
+        {
+          "OBJECTID": 240,
+          "level": 1,
+          "base_height": 0,
+          "height": 1.5,
+          "Shape_Length": 90.06153055837223,
+          "Shape_Area": 433.7014113487317,
+          "name": "Access Services (0130) & Offices",
+          "stack": "Stack B"
+        }
+      ],
+      "unique": true
+    },
+    {
+      "floor": 3,
+      "name": "siu press",
+      "combined_names": [
+        {
+          "OBJECTID": 876,
+          "OBJECTID_1": 876,
+          "FID": 875,
+          "level": 3,
+          "base_heigh": 13.5,
+          "height": 15.5,
+          "name": "Siu Press",
+          "stack": "Stack D",
+          "color": "white",
+          "Shape_Leng": 0.000995182616971,
+          "Shape_Length": 0.0009951826169713055,
+          "Shape_Area": 2.329330418290589e-8
+        }
+      ],
+      "first_display_id": 876,
+      "matches": [
+        {
+          "OBJECTID": 239,
+          "stack": "Stack D",
+          "level": 3,
+          "base_height": 0,
+          "height": 3.5,
+          "name": "Southern Illinois University Press (0362)",
+          "Shape_Length": 124.51043904548722,
+          "Shape_Area": 364.8922283391632
+        }
+      ],
+      "unique": true
+    },
+    {
+      "floor": 5,
+      "name": "study group 0580b",
+      "combined_names": [
+        {
+          "OBJECTID": 1327,
+          "OBJECTID_1": 1327,
+          "FID": 1326,
+          "level": 5,
+          "base_heigh": 21.5,
+          "height": 23,
+          "name": "Study Group 0580B",
+          "stack": "Stack F",
+          "color": "coral",
+          "Shape_Leng": 0.000287857624684,
+          "Shape_Length": 0.0002878576246836515,
+          "Shape_Area": 4.233662229113524e-9
+        }
+      ],
+      "first_display_id": 1327,
+      "matches": [
+        {
+          "OBJECTID": 121,
+          "stack": "Stack F",
+          "level": 5,
+          "base_height": 0,
+          "height": 3,
+          "name": "Faculty Research 0580B",
+          "Shape_Length": 36.440779813366305,
+          "Shape_Area": 66.3208210574194
+        }
+      ],
+      "unique": true
+    }
+  ],
+  "colors": [
+    {
+      "floor": 2,
+      "missing": [
+        {
+          "OBJECTID": 266,
+          "level": 2,
+          "base_height": 0,
+          "height": 0.6,
+          "Shape_Length": 23.41007512228661,
+          "Shape_Area": 24.855116126884486,
+          "name": "Emergency Exit",
+          "stack": "Stack C"
+        }
+      ],
+      "reference_exit_colors": []
+    },
+    {
+      "floor": 6,
+      "missing": [
+        {
+          "OBJECTID": 143,
+          "level": 6,
+          "base_height": 0,
+          "height": 0.6,
+          "Shape_Length": 48.216667486723075,
+          "Shape_Area": 102.49675405405353,
+          "name": "Emergency Exit Only",
+          "stack": "Stack G"
+        },
+        {
+          "OBJECTID": 144,
+          "level": 6,
+          "base_height": 0,
+          "height": 0.6,
+          "Shape_Length": 47.11414331222853,
+          "Shape_Area": 72.21189985755076,
+          "name": "Emergency Exit",
+          "stack": "Stack G"
+        }
+      ],
+      "reference_exit_colors": []
+    }
+  ],
+  "f6": {
+    "removed": [
+      137,
+      138,
+      139,
+      140,
+      146
+    ],
+    "added": [
+      151,
+      152,
+      153,
+      154,
+      156
+    ],
+    "unchanged": 133,
+    "modified": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "command": "npm test -- --run --reporter=verbose --reporter=json --outputFile=docs/spatial-analysis-phase1/stage-5/baseline-tests.json",
+  "exit_code": 1,
+  "error": null
+}

@@ -1,0 +1,784 @@
+{
+  "audit_browser": {
+    "version": "157.0.8103.79",
+    "exit": 0,
+    "page_errors": [],
+    "first_attempt": {
+      "exit": 1,
+      "cause": "F1 selector timed out before UI route selection during cold-cache startup; retry with warmed Vite cache and 60-second wait passed."
+    },
+    "retry": {
+      "exit": 0
+    }
+  },
+  "independent_ui_routes": [
+    {
+      "id": "UI-F1-17-to-98",
+      "result": "PASS",
+      "selected_start": "Danielle C. Baker Research & Information Desk (0161)",
+      "selected_end": "University Honors (0181)",
+      "reported_status_text": "FROM\nDanielle C. Baker Research & Information Desk (0161)\nTO\nUniversity Honors (0181)\nDISTANCE\n~55.7m",
+      "distance_m": 55.74,
+      "coordinate_count": 25,
+      "graph_node_count": 25,
+      "graph_node_ids": [
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8",
+        "n114",
+        "n113",
+        "n150",
+        "n110",
+        "n37",
+        "n36",
+        "n35",
+        "n34",
+        "n33",
+        "n32",
+        "n31",
+        "n125",
+        "n104",
+        "n103",
+        "n102",
+        "n101"
+      ],
+      "start_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "distanceMeters": 2.0338257741512859e-10,
+        "componentId": 0,
+        "nodeId": "n0"
+      },
+      "end_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.715043956683424,
+          "lng": -89.22045346311371
+        },
+        "distanceMeters": 7.694024435175488e-11,
+        "componentId": 0,
+        "nodeId": "n101"
+      },
+      "final_graph_end": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "last_computed_coordinate": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "rendered_segment_count": 24,
+      "all_rendered_segments_valid": true,
+      "rendered_obstacle_intersection_count": 0,
+      "rendered_segments": [
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        }
+      ],
+      "screenshot": "review-evidence/browser-route-98.png"
+    },
+    {
+      "id": "UI-F1-17-to-164",
+      "result": "PASS",
+      "selected_start": "Danielle C. Baker Research & Information Desk (0161)",
+      "selected_end": "Center for Teaching Excellence (0110)",
+      "reported_status_text": "FROM\nDanielle C. Baker Research & Information Desk (0161)\nTO\nCenter for Teaching Excellence (0110)\nDISTANCE\n~54.3m",
+      "distance_m": 54.3,
+      "coordinate_count": 23,
+      "graph_node_count": 23,
+      "graph_node_ids": [
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8",
+        "n114",
+        "n113",
+        "n150",
+        "n110",
+        "n37",
+        "n36",
+        "n35",
+        "n34",
+        "n33",
+        "n32",
+        "n31",
+        "n30",
+        "n29",
+        "n28"
+      ],
+      "start_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "distanceMeters": 2.0338257741512859e-10,
+        "componentId": 0,
+        "nodeId": "n0"
+      },
+      "end_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.71504479937819,
+          "lng": -89.22050919074745
+        },
+        "distanceMeters": 5.310801993816962e-10,
+        "componentId": 0,
+        "nodeId": "n28"
+      },
+      "final_graph_end": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "last_computed_coordinate": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "rendered_segment_count": 22,
+      "all_rendered_segments_valid": true,
+      "rendered_obstacle_intersection_count": 0,
+      "rendered_segments": [
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        }
+      ],
+      "screenshot": "review-evidence/browser-route-164.png"
+    }
+  ],
+  "prior_option_c_ui_routes": [
+    {
+      "id": "UI-F1-17-to-98",
+      "result": "PASS",
+      "selected_start": "Danielle C. Baker Research & Information Desk (0161)",
+      "selected_end": "University Honors (0181)",
+      "reported_status_text": "FROM\nDanielle C. Baker Research & Information Desk (0161)\nTO\nUniversity Honors (0181)\nDISTANCE\n~55.7m",
+      "distance_m": 55.74,
+      "coordinate_count": 25,
+      "graph_node_count": 25,
+      "graph_node_ids": [
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8",
+        "n114",
+        "n113",
+        "n150",
+        "n110",
+        "n37",
+        "n36",
+        "n35",
+        "n34",
+        "n33",
+        "n32",
+        "n31",
+        "n125",
+        "n104",
+        "n103",
+        "n102",
+        "n101"
+      ],
+      "start_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "distanceMeters": 2.0338257741512859e-10,
+        "componentId": 0,
+        "nodeId": "n0"
+      },
+      "end_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.715043956683424,
+          "lng": -89.22045346311371
+        },
+        "distanceMeters": 7.694024435175488e-11,
+        "componentId": 0,
+        "nodeId": "n101"
+      },
+      "final_graph_end": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "last_computed_coordinate": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "rendered_segment_count": 24,
+      "all_rendered_segments_valid": true,
+      "rendered_obstacle_intersection_count": 0,
+      "rendered_segments": [
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        }
+      ],
+      "screenshot": "review-evidence/browser-route-98.png"
+    },
+    {
+      "id": "UI-F1-17-to-164",
+      "result": "PASS",
+      "selected_start": "Danielle C. Baker Research & Information Desk (0161)",
+      "selected_end": "Center for Teaching Excellence (0110)",
+      "reported_status_text": "FROM\nDanielle C. Baker Research & Information Desk (0161)\nTO\nCenter for Teaching Excellence (0110)\nDISTANCE\n~54.3m",
+      "distance_m": 54.3,
+      "coordinate_count": 23,
+      "graph_node_count": 23,
+      "graph_node_ids": [
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8",
+        "n114",
+        "n113",
+        "n150",
+        "n110",
+        "n37",
+        "n36",
+        "n35",
+        "n34",
+        "n33",
+        "n32",
+        "n31",
+        "n30",
+        "n29",
+        "n28"
+      ],
+      "start_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "distanceMeters": 2.0338257741512859e-10,
+        "componentId": 0,
+        "nodeId": "n0"
+      },
+      "end_snap": {
+        "kind": "node",
+        "point": {
+          "lat": 37.71504479937819,
+          "lng": -89.22050919074745
+        },
+        "distanceMeters": 5.310801993816962e-10,
+        "componentId": 0,
+        "nodeId": "n28"
+      },
+      "final_graph_end": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "last_computed_coordinate": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "rendered_segment_count": 22,
+      "all_rendered_segments_valid": true,
+      "rendered_obstacle_intersection_count": 0,
+      "rendered_segments": [
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        },
+        {
+          "valid": true,
+          "intersectsObstacle": false,
+          "reason": null
+        }
+      ],
+      "screenshot": "review-evidence/browser-route-164.png"
+    }
+  ],
+  "f_all_observation": {
+    "finding": "Historical labels remain in combined F-ALL display source; open separately from current individual-floor routes.",
+    "rows": [
+      {
+        "objectId": 227,
+        "name": "Center For Teaching Excellence",
+        "layer": "indoor-building-layer"
+      },
+      {
+        "objectId": 287,
+        "name": "University Honors",
+        "layer": "indoor-building-layer"
+      },
+      {
+        "objectId": 227,
+        "name": "Center For Teaching Excellence",
+        "layer": "procedural-interior-room-walls"
+      },
+      {
+        "objectId": 287,
+        "name": "University Honors",
+        "layer": "procedural-interior-room-walls"
+      }
+    ]
+  },
+  "scope": "UI graph-route verification only. Does not verify room occupancy, semantic ownership, public entrance, surveyed doors, physical clearance or accessibility."
+}

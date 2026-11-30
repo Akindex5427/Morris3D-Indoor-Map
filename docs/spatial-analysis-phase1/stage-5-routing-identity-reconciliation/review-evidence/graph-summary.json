@@ -1,0 +1,262 @@
+{
+  "current": {
+    "nodes": 155,
+    "edges": 211,
+    "obstacle_polygons": 12,
+    "walkable_polygons": 2,
+    "validationFallbackUsed": false,
+    "projection": {
+      "originLng": -89.2204367111797,
+      "originLat": 37.71530996879466
+    },
+    "selected_anchor_nodes": [
+      {
+        "source": "current:rooms:OBJECTID:17",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557945817306854,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:18",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557945817306854,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:19",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557945817306854,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:20",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557945817306854,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:21",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557945817306854,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:22",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557945817306854,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:23",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557945817306854,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:98",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.715043956683424,
+            "lng": -89.22045346311371
+          },
+          "distanceMeters": 1.162629294378038,
+          "componentId": 0,
+          "nodeId": "n101"
+        }
+      },
+      {
+        "source": "current:rooms:OBJECTID:164",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71504479937819,
+            "lng": -89.22050919074745
+          },
+          "distanceMeters": 1.6882568542012801,
+          "componentId": 0,
+          "nodeId": "n28"
+        }
+      }
+    ]
+  },
+  "introduction": {
+    "nodes": 82,
+    "edges": 108,
+    "obstacle_polygons": 12,
+    "walkable_polygons": 2,
+    "validationFallbackUsed": false,
+    "projection": {
+      "originLng": -89.2204367111797,
+      "originLat": 37.71528710547298
+    },
+    "selected_anchor_nodes": [
+      {
+        "source": "introduction:rooms:FID:15",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557947837689135,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:16",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557947837689135,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:17",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557947837689135,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:18",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557947837689135,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:19",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557947837689135,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:20",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557947837689135,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:21",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "distanceMeters": 0.6557947837689135,
+          "componentId": 0,
+          "nodeId": "n0"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:87",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.715043956683424,
+            "lng": -89.22045346311371
+          },
+          "distanceMeters": 1.1626296525900317,
+          "componentId": 0,
+          "nodeId": "n77"
+        }
+      },
+      {
+        "source": "introduction:rooms:FID:147",
+        "snap": {
+          "kind": "node",
+          "point": {
+            "lat": 37.71504479937819,
+            "lng": -89.22050919074745
+          },
+          "distanceMeters": 1.688257374283136,
+          "componentId": 0,
+          "nodeId": "n66"
+        }
+      }
+    ]
+  }
+}

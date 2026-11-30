@@ -1,0 +1,15 @@
+const fs = require('node:fs');
+const crypto = require('node:crypto');
+const {execFileSync} = require('node:child_process');
+const out = 'docs/spatial-analysis-phase1/stage-5-option-c-remediation';
+const git = (...args) => execFileSync('git', args, {encoding: 'utf8', env: {...process.env, GIT_OPTIONAL_LOCKS: '0'}});
+const hash = p => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const paths = [...new Set(git('ls-files', '--cached', '--others', '--exclude-standard', '-z').split('\0').filter(Boolean))];
+const files = paths.filter(p => !p.startsWith(out + '/') && fs.existsSync(p)).map(path => ({path, sha256: hash(path)}));
+const metadata = ['.git/HEAD', '.git/index', '.git/packed-refs', '.git/refs/heads/feature/spatial-analysis-phase1', '.git/logs/HEAD', '.git/logs/refs/heads/feature/spatial-analysis-phase1'].filter(fs.existsSync).map(path => ({path, sha256: hash(path)}));
+const baseline = {recorded: new Date().toISOString(), branch: git('branch', '--show-current').trim(), head: git('rev-parse', 'HEAD').trim(), status: git('status', '--short', '--untracked-files=all'), files, metadata};
+if (fs.existsSync(out + '/baseline.json')) throw new Error('Baseline already captured; refusing overwrite');
+fs.writeFileSync(out + '/baseline.json', JSON.stringify(baseline, null, 2) + '\n');
+fs.copyFileSync('src/utils/routeAnchors.test.js', out + '/review-evidence/routeAnchors.test.js.before');
+fs.copyFileSync('C:/Users/ChristDNA/.codex/attachments/bf5213e7-634a-4edf-ab15-a402478e887e/Pasted text.txt', out + '/AUTHORIZATION.md');
+console.log(JSON.stringify({branch: baseline.branch, head: baseline.head, files: files.length}));

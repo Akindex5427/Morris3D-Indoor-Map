@@ -1,0 +1,28 @@
+{
+  "execution": {
+    "command": "npm run build",
+    "exit_code": 0,
+    "error": null
+  },
+  "bundles": [
+    {
+      "path": "dist/assets/index-Disoxw6i.js",
+      "bytes": 1549395,
+      "sha256": "a429a9e1cb961d8375c634c443d876a87adfb273c3480cb489b4ef890be81965"
+    },
+    {
+      "path": "dist/assets/mapbox-gl-Dx6OxmNj.js",
+      "bytes": 1677627,
+      "sha256": "e39057d7d71db849049bc0035d2c9c2a17b94d63cfc608f84bb10606e74772d4"
+    },
+    {
+      "path": "dist/assets/roomCorrespondence.worker-ErcRmtyW.js",
+      "bytes": 273741,
+      "sha256": "2dbe5dd697a21cdf2b16d5632acb1782b49f5b3dec5dae561ebff9346d25d6a6"
+    }
+  ],
+  "matches_stage4_bundles": true,
+  "production_activation": false,
+  "launcher_or_artifact_fetch_in_bundles": false,
+  "artifact_copied": false
+}

@@ -1,0 +1,7 @@
+{
+  "source": "review/spatial-analysis-stage4-browser.cjs",
+  "iteration": "1",
+  "exit": 1,
+  "change": "Output directory only; native readiness observations wrap existing wait without altering its result or any assertion.",
+  "native_voice_observations": []
+}

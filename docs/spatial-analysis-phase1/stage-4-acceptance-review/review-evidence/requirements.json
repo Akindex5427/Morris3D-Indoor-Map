@@ -1,0 +1,315 @@
+{
+  "counts": {
+    "PASS": 45,
+    "NOT VERIFIED": 2,
+    "FAIL": 4
+  },
+  "requirements": [
+    {
+      "id": "R01",
+      "requirement": "Required development branch and unchanged HEAD",
+      "result": "PASS",
+      "evidence": "repository-comparison.json: branch/head"
+    },
+    {
+      "id": "R02",
+      "requirement": "Stage 4 modifications confined to authorized analytical integration",
+      "result": "PASS",
+      "evidence": "Pre-stage4 hash comparison: two modified, 75 added, zero deleted; declared inventory matches"
+    },
+    {
+      "id": "R03",
+      "requirement": "Protected Stage 1/2 evidence preserved",
+      "result": "PASS",
+      "evidence": "All pre-stage4 evidence hashes unchanged; Stage 2 manifest/supporting hashes authenticated"
+    },
+    {
+      "id": "R04",
+      "requirement": "Original source GeoJSON and owner registers preserved",
+      "result": "PASS",
+      "evidence": "probes.cjs: all eight source/register hashes and 1,610 geometry fingerprints"
+    },
+    {
+      "id": "R05",
+      "requirement": "No Stage 4 dependency, routing-engine or deployment-configuration changes",
+      "result": "PASS",
+      "evidence": "Pre-stage4 hash comparison; package/App/Map3D/timeline differences from HEAD predate Stage 4"
+    },
+    {
+      "id": "R06",
+      "requirement": "No production analytical activation",
+      "result": "PASS",
+      "evidence": "current.json false; build-verification.json: launcher/fetch absent and artifact not copied"
+    },
+    {
+      "id": "R07",
+      "requirement": "Historical absence of remote push/merge/deployment",
+      "result": "NOT VERIFIED",
+      "evidence": "S4-AR-05: local repository cannot prove remote activity; host/service audit records needed"
+    },
+    {
+      "id": "R08",
+      "requirement": "Exact added/modified/deleted/untracked inventory",
+      "result": "PASS",
+      "evidence": "FILES.md and repository-comparison.json; ignored evidence is included in content inventory"
+    },
+    {
+      "id": "R09",
+      "requirement": "All authenticated F0-F7 floors participate",
+      "result": "PASS",
+      "evidence": "probes.cjs and stage4-settled/browser-validation.json"
+    },
+    {
+      "id": "R10",
+      "requirement": "35,106.92 m² reproducible from authenticated artifact",
+      "result": "PASS",
+      "evidence": "35106.92340311711 m²; independent source-and-export-probes.json and export-comparison.json"
+    },
+    {
+      "id": "R11",
+      "requirement": "Compatible per-floor sums without vertical dissolution",
+      "result": "PASS",
+      "evidence": "buildingAnalysis.js scalar reduction; independent math.fsum and automated separate-level fixture"
+    },
+    {
+      "id": "R12",
+      "requirement": "No Stage 4 geometry recalculation or repair",
+      "result": "PASS",
+      "evidence": "buildingAnalysis.js only sums supplied measurements; preserved engine/artifact/source hashes"
+    },
+    {
+      "id": "R13",
+      "requirement": "Every known invalid/missing floor produces partial or unavailable totals",
+      "result": "FAIL",
+      "evidence": "S4-AR-01: initial fault passes, but a later detected F6 mismatch leaves COMPLETE totals"
+    },
+    {
+      "id": "R14",
+      "requirement": "Duplicate floor and feature identities rejected",
+      "result": "PASS",
+      "evidence": "Fresh full suite: buildingAnalysis tests; independent duplicate-F6 mutation"
+    },
+    {
+      "id": "R15",
+      "requirement": "Source/provenance/method/unit mismatches rejected at aggregation boundary",
+      "result": "PASS",
+      "evidence": "probes.cjs and buildingAnalysis.test.js; runtime cache integration failure is R13"
+    },
+    {
+      "id": "R16",
+      "requirement": "Functional/access classifications remain provisional",
+      "result": "PASS",
+      "evidence": "558 native export records, source probes and browser modes; no owner promotion"
+    },
+    {
+      "id": "R17",
+      "requirement": "Overlapping category unions not added across categories",
+      "result": "PASS",
+      "evidence": "buildingAnalysis.js collection null/nonadditive flags; full-suite allocation tests"
+    },
+    {
+      "id": "R18",
+      "requirement": "Exclusive/shared allocation conserves semantic union",
+      "result": "PASS",
+      "evidence": "Independent per-floor sums and actual-artifact building allocation test"
+    },
+    {
+      "id": "R19",
+      "requirement": "A/E/F and historical F0 model remain unavailable",
+      "result": "PASS",
+      "evidence": "Native exports all null; browser metric switching; injected numeric unsupported-metric test"
+    },
+    {
+      "id": "R20",
+      "requirement": "Units, methodology, calculation and verification status, provenance retained",
+      "result": "PASS",
+      "evidence": "All 27 export fields cross-compared for 558 records; late-invalidity exception R13/R31"
+    },
+    {
+      "id": "R21",
+      "requirement": "Stage 3 dashboard controls and map modes remain usable",
+      "result": "PASS",
+      "evidence": "14+8+32+3 regression scenarios completed, with integration voice wait disclosed"
+    },
+    {
+      "id": "R22",
+      "requirement": "Building values and status reflect current validation evidence",
+      "result": "FAIL",
+      "evidence": "S4-AR-01: simultaneous F6 checksum alert and COMPLETE VERIFIED building result"
+    },
+    {
+      "id": "R23",
+      "requirement": "Eight-floor comparison charts remain available",
+      "result": "PASS",
+      "evidence": "stage4-settled: all eight rows and shared floor controls; remediation: rows simultaneously visible"
+    },
+    {
+      "id": "R24",
+      "requirement": "Cross-floor category highlights select exact source membership",
+      "result": "PASS",
+      "evidence": "stage4-settled: C unknown, D mixed/unknown on F0/F1/F6; all-floor source data checks"
+    },
+    {
+      "id": "R25",
+      "requirement": "Ordinary floor changes clear stale analytical highlights",
+      "result": "PASS",
+      "evidence": "stage4-settled: repeated floor switches and return; integration stale-response cancellation"
+    },
+    {
+      "id": "R26",
+      "requirement": "Same-floor category selection preserves room/search/camera/routes",
+      "result": "PASS",
+      "evidence": "stage4-settled and integration-settled: unchanged camera, correspondence and route state"
+    },
+    {
+      "id": "R27",
+      "requirement": "Existing room search and representative routes remain usable",
+      "result": "PASS",
+      "evidence": "Live F1/F3 routes and native map picking; 18 historical failures remain explicit S4-AR-03"
+    },
+    {
+      "id": "R28",
+      "requirement": "Existing floor/map controls authoritative including F-All",
+      "result": "PASS",
+      "evidence": "All comparison buttons share App floor state; all-floor-result.json: F-All then F7"
+    },
+    {
+      "id": "R29",
+      "requirement": "Compact/expanded/mobile layouts usable",
+      "result": "PASS",
+      "evidence": "Six viewport sizes 320x568 through 1440x1000, touch, resize, collapse and reachable map controls"
+    },
+    {
+      "id": "R30",
+      "requirement": "Sampled keyboard/focus/ARIA/contrast behavior acceptable",
+      "result": "PASS",
+      "evidence": "Native tab/radio/select keyboard tests; F-All 3px visible outline; dark selected-tab ratio 9.792:1; screenshots. Not full assistive-technology certification."
+    },
+    {
+      "id": "R31",
+      "requirement": "Exports derive from currently validated dashboard records",
+      "result": "FAIL",
+      "evidence": "S4-AR-01: same cached report is used, but remains exportable after a detected current source failure"
+    },
+    {
+      "id": "R32",
+      "requirement": "Numeric export precision preserved",
+      "result": "PASS",
+      "evidence": "558 native CSV/JSON records equal independent values; no display rounding in export"
+    },
+    {
+      "id": "R33",
+      "requirement": "Null export values never substituted with zero",
+      "result": "PASS",
+      "evidence": "Native CSV explicit null token parses as JSON null; unsupported metrics remain null"
+    },
+    {
+      "id": "R34",
+      "requirement": "Partial records contain included/excluded floors and reasons",
+      "result": "PASS",
+      "evidence": "Actual initial F6 fault download and mutation cases; late failure does not create partial record (R13/R31)"
+    },
+    {
+      "id": "R35",
+      "requirement": "Provisional/unavailable statuses preserved in exports",
+      "result": "PASS",
+      "evidence": "Native cross-format comparison and actual exporter tests"
+    },
+    {
+      "id": "R36",
+      "requirement": "Export source identifiers/checksums/method/provenance retained",
+      "result": "PASS",
+      "evidence": "export-comparison.json: every field cross-compared, not just numeric totals"
+    },
+    {
+      "id": "R37",
+      "requirement": "CSV commas, quotes and embedded newlines round-trip",
+      "result": "PASS",
+      "evidence": "Actual serializer probes parsed with Python csv; quoted/multiline sample preserved"
+    },
+    {
+      "id": "R38",
+      "requirement": "Spreadsheet formula protection across spreadsheet import behavior",
+      "result": "NOT VERIFIED",
+      "evidence": "S4-AR-04: tested prefix guards pass; leading LF not prefixed; no spreadsheet-runtime import test"
+    },
+    {
+      "id": "R39",
+      "requirement": "Unchanged inputs serialize deterministically",
+      "result": "PASS",
+      "evidence": "Repeated actual CSV/JSON serializer calls are byte-identical"
+    },
+    {
+      "id": "R40",
+      "requirement": "Native downloads valid and match displayed quantities",
+      "result": "PASS",
+      "evidence": "Native browser streams, parsed CSV/JSON and data-value comparisons; current validity exception R31"
+    },
+    {
+      "id": "R41",
+      "requirement": "Full automated suite executed with raw output",
+      "result": "PASS",
+      "evidence": "full-tests.log/full-tests.json; 465 total, 447 passed, 18 failed, zero skipped; exit 1 accurately retained"
+    },
+    {
+      "id": "R42",
+      "requirement": "Each failing identity and mechanism compared with pre-Stage4 baseline",
+      "result": "PASS",
+      "evidence": "REGRESSION-COMPARISON.md and regression-details.json: all 18 match error and source site"
+    },
+    {
+      "id": "R43",
+      "requirement": "No new/missing/changed baseline test statuses or silent test repairs",
+      "result": "PASS",
+      "evidence": "434 baseline identities unchanged; 31 new passing tests; original test file hashes unchanged"
+    },
+    {
+      "id": "R44",
+      "requirement": "Reported 77 successful browser scenarios reproducible with unchanged assertions and timing",
+      "result": "FAIL",
+      "evidence": "S4-AR-02: original suites abort on voice discovery race; all 77 complete only with disclosed audit wait in two suites"
+    },
+    {
+      "id": "R45",
+      "requirement": "Browser counts, screenshots and console errors captured",
+      "result": "PASS",
+      "evidence": "browser-results.json; 79 final scenarios: 78 pass, one fail; 89 raw observations: 85 pass, four fail"
+    },
+    {
+      "id": "R46",
+      "requirement": "Local production build and warnings recorded",
+      "result": "PASS",
+      "evidence": "npm run build exit 0; 1044 modules, 19.67s; same three JS bundle bytes/hashes as Stage 4"
+    },
+    {
+      "id": "R47",
+      "requirement": "Stage 2 artifact, calculation manifest and protected inputs authenticated",
+      "result": "PASS",
+      "evidence": "SHA-256, canonical manifest-derived calculation version, source/register/support hashes; historical Stage 1 app edits disclosed"
+    },
+    {
+      "id": "R48",
+      "requirement": "All 1,610 source identities accounted for",
+      "result": "PASS",
+      "evidence": "F0..F7 counts 148/355/243/288/199/149/138/90; row IDs and geometry fingerprints verified"
+    },
+    {
+      "id": "R49",
+      "requirement": "Known F0 owner mismatch and owner-authority limitations retained",
+      "result": "PASS",
+      "evidence": "F0 actual a3de5bee… vs expected be9de3a4…; owner_source_status mismatch; no authority promotion"
+    },
+    {
+      "id": "R50",
+      "requirement": "Formal findings/readiness and evidence deliverables",
+      "result": "PASS",
+      "evidence": "ACCEPTANCE-REPORT.md, STAGE-5-READINESS.md, this matrix and FILES.md"
+    },
+    {
+      "id": "R51",
+      "requirement": "Audit makes no implementation/test/config changes and starts no Stage 5",
+      "result": "PASS",
+      "evidence": "1185 existing repository files unchanged; generated outputs and host Git metadata disclosed; no commit/push/deploy"
+    }
+  ]
+}

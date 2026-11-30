@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "case": "keyboard room search and repeated selection replace chart highlight with verified source feature",
+      "status": "passed"
+    },
+    {
+      "case": "existing Floor Above and Below Analysis remains functional and unchanged by dashboard selections",
+      "status": "passed"
+    },
+    {
+      "case": "keyboard donut allocation, shared contributors, unknown/mixed access, empty search and combined-floor state",
+      "status": "passed"
+    },
+    {
+      "case": "live route calculation, floor switching, dashboard selection and close preserve routing state",
+      "status": "passed"
+    },
+    {
+      "case": "loading state and cancelled stale floor response cannot overwrite current analysis",
+      "status": "passed"
+    },
+    {
+      "case": "corrupt analytical artifact withholds all results and retry recovers",
+      "status": "passed"
+    },
+    {
+      "case": "initial catalog network failure has an actionable error and successful retry",
+      "status": "passed"
+    },
+    {
+      "case": "touch collapse, expand, coverage selection and drag resize; essential camera control stays reachable",
+      "status": "passed"
+    }
+  ],
+  "errors": []
+}

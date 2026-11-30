@@ -1,0 +1,5 @@
+{
+  "original_script": "docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source.cjs",
+  "change": "Output directory and console capture only; scenario unchanged. Added strict assertions against stale complete result and expected partial coverage.",
+  "passed": true
+}

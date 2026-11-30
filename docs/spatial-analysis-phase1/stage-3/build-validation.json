@@ -1,0 +1,16 @@
+{
+  "command": "npm run build",
+  "exit_code": 0,
+  "vite_version": "5.4.21",
+  "transformed_modules": 1037,
+  "duration_seconds": 38.5,
+  "warnings": [
+    "Existing Vite CJS Node API deprecation",
+    "Existing JavaScript chunks exceed the 500 kB warning threshold"
+  ],
+  "production_activation": false,
+  "production_launcher_present": false,
+  "production_artifact_fetch_url_present": false,
+  "stage2_audit_artifact_in_dist": false,
+  "deployment_performed": false
+}

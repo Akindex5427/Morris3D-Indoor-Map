@@ -1,0 +1,1002 @@
+{
+  "options": {
+    "maxSnapDistanceMeters": 50,
+    "nodeToleranceMeters": 0.05,
+    "validationSampleStepMeters": 0.5,
+    "simplifyCollinearPoints": false
+  },
+  "anchors": [
+    {
+      "id": "introduction:rooms:FID:15",
+      "source": "introduction:rooms:FID:15",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "information desk",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.2207591673617,
+            "lat": 37.71543602617717
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557947837689135,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 127,
+          "anchorRole": "endroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 127,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:16",
+      "source": "introduction:rooms:FID:16",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "information desk",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22076138027157,
+            "lat": 37.71537129703692
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557947837689135,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 127,
+          "anchorRole": "endroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 127,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:17",
+      "source": "introduction:rooms:FID:17",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "information desk",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22074516862484,
+            "lat": 37.715407892208276
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557947837689135,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 127,
+          "anchorRole": "endroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 127,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:18",
+      "source": "introduction:rooms:FID:18",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "information desk",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22073007201381,
+            "lat": 37.71540511389786
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557947837689135,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 127,
+          "anchorRole": "endroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 127,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:19",
+      "source": "introduction:rooms:FID:19",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "information desk",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22073105743382,
+            "lat": 37.715430733965185
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557947837689135,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 127,
+          "anchorRole": "endroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 127,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:20",
+      "source": "introduction:rooms:FID:20",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "information desk",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.2207163768318,
+            "lat": 37.71540782025875
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557947837689135,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 127,
+          "anchorRole": "endroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 127,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:21",
+      "source": "introduction:rooms:FID:21",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "information desk",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22073337664008,
+            "lat": 37.715377045781096
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557947837689135,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 127,
+          "anchorRole": "endroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 127,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:87",
+      "source": "introduction:rooms:FID:87",
+      "target": {
+        "coordinates": {
+          "lat": 37.715043956683424,
+          "lng": -89.22045346311371
+        },
+        "debug": {
+          "roomName": "center for teaching excellence",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22040636549714,
+            "lat": 37.71507796698858
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            },
+            "distanceMeters": 1.1626296525900317,
+            "componentId": 0,
+            "nodeId": "n77"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 138,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22044027:37.71504437",
+          "coordinates": {
+            "lng": -89.22044027069259,
+            "lat": 37.71504436739452
+          },
+          "featureId": 138,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 1.5631493999848143e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "introduction:rooms:FID:147",
+      "source": "introduction:rooms:FID:147",
+      "target": {
+        "coordinates": {
+          "lat": 37.71504479937819,
+          "lng": -89.22050919074745
+        },
+        "debug": {
+          "roomName": "university honors",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22068396016753,
+            "lat": 37.71510659845965
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71504479937819,
+              "lng": -89.22050919074745
+            },
+            "distanceMeters": 1.688257374283136,
+            "componentId": 0,
+            "nodeId": "n66"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 124,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22052835:37.71504417",
+          "coordinates": {
+            "lng": -89.22052834598013,
+            "lat": 37.71504417328312
+          },
+          "featureId": 124,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 1.2451163620551947e-7,
+      "graph_sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:17",
+      "source": "current:rooms:OBJECTID:17",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.2207591673617,
+            "lat": 37.71543602617717
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 56,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:18",
+      "source": "current:rooms:OBJECTID:18",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22076138027157,
+            "lat": 37.71537129703692
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 56,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:19",
+      "source": "current:rooms:OBJECTID:19",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22074516862484,
+            "lat": 37.715407892208276
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 56,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:20",
+      "source": "current:rooms:OBJECTID:20",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22073007201381,
+            "lat": 37.71540511389786
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 56,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:21",
+      "source": "current:rooms:OBJECTID:21",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22073105743382,
+            "lat": 37.715430733965185
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 56,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:22",
+      "source": "current:rooms:OBJECTID:22",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.2207163768318,
+            "lat": 37.71540782025875
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 56,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:23",
+      "source": "current:rooms:OBJECTID:23",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22073337664008,
+            "lat": 37.715377045781096
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22070872:37.71540435",
+          "coordinates": {
+            "lng": -89.22070872005993,
+            "lat": 37.715404350157826
+          },
+          "featureId": 56,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 9.15971895966971e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:98",
+      "source": "current:rooms:OBJECTID:98",
+      "target": {
+        "coordinates": {
+          "lat": 37.715043956683424,
+          "lng": -89.22045346311371
+        },
+        "debug": {
+          "roomName": "University Honors (0181)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22040636549714,
+            "lat": 37.71507796698858
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            },
+            "distanceMeters": 1.162629294378038,
+            "componentId": 0,
+            "nodeId": "n101"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 138,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22044027:37.71504437",
+          "coordinates": {
+            "lng": -89.22044027069259,
+            "lat": 37.71504436739452
+          },
+          "featureId": 138,
+          "role": "startroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 1.5631493999848143e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    },
+    {
+      "id": "current:rooms:OBJECTID:164",
+      "source": "current:rooms:OBJECTID:164",
+      "target": {
+        "coordinates": {
+          "lat": 37.71504479937819,
+          "lng": -89.22050919074745
+        },
+        "debug": {
+          "roomName": "Center for Teaching Excellence (0110)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22068396016753,
+            "lat": 37.71510659845965
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71504479937819,
+              "lng": -89.22050919074745
+            },
+            "distanceMeters": 1.6882568542012801,
+            "componentId": 0,
+            "nodeId": "n28"
+          },
+          "anchorCount": 2,
+          "anchorFeatureId": 124,
+          "anchorRole": "startroom"
+        }
+      },
+      "encoded_candidates": [
+        {
+          "key": "-89.22052835:37.71504417",
+          "coordinates": {
+            "lng": -89.22052834598013,
+            "lat": 37.71504417328312
+          },
+          "featureId": 124,
+          "role": "startroom"
+        },
+        {
+          "key": "-89.22052835:37.71504415",
+          "coordinates": {
+            "lng": -89.2205283451783,
+            "lat": 37.715044147147815
+          },
+          "featureId": 184,
+          "role": "endroom"
+        }
+      ],
+      "distance_to_current_centerlines_m": 1.2451163620551947e-7,
+      "graph_sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "actual_door_verified": false
+    }
+  ],
+  "pairs": [
+    {
+      "label": "fixed historical Honors versus current named Honors98",
+      "a": {
+        "lng": -89.22052834598013,
+        "lat": 37.71504417328312
+      },
+      "b": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "displacement_m": 6.60303281426056,
+      "delta_longitude_degrees": 0.00007488286641432751,
+      "delta_latitude_degrees": -2.165996946246196e-7,
+      "historical_tolerance_degrees": 0.00005,
+      "within_original_coordinate_tolerance": false
+    },
+    {
+      "label": "fixed historical Honors versus current same-footprint CTE164",
+      "a": {
+        "lng": -89.22052834598013,
+        "lat": 37.71504417328312
+      },
+      "b": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "displacement_m": 1.6904909327092694,
+      "delta_longitude_degrees": 0.00001915523267825847,
+      "delta_latitude_degrees": 6.260950726755254e-7,
+      "historical_tolerance_degrees": 0.00005,
+      "within_original_coordinate_tolerance": true
+    },
+    {
+      "label": "historical CTE resolved target versus current same-footprint Honors98",
+      "a": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "b": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "displacement_m": 0,
+      "delta_longitude_degrees": 0,
+      "delta_latitude_degrees": 0,
+      "historical_tolerance_degrees": 0.00005,
+      "within_original_coordinate_tolerance": true
+    },
+    {
+      "label": "historical CTE resolved target versus current named CTE164",
+      "a": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "b": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "displacement_m": 4.914817358934642,
+      "delta_longitude_degrees": -0.00005572763373606904,
+      "delta_latitude_degrees": 8.42694767300145e-7,
+      "historical_tolerance_degrees": 0.00005,
+      "within_original_coordinate_tolerance": false
+    },
+    {
+      "label": "historical desk first match versus current desk17",
+      "a": {
+        "lat": 37.71540458842678,
+        "lng": -89.22070127905445
+      },
+      "b": {
+        "lat": 37.71540458842678,
+        "lng": -89.22070127905445
+      },
+      "displacement_m": 0,
+      "delta_longitude_degrees": 0,
+      "delta_latitude_degrees": 0,
+      "historical_tolerance_degrees": 0.00005,
+      "within_original_coordinate_tolerance": true
+    }
+  ],
+  "fixed_honors_assertion": {
+    "lng": -89.22052834598013,
+    "lat": 37.71504417328312
+  },
+  "graph_provenance": {
+    "historical": {
+      "available": true,
+      "sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "git_blob": "afb9e235c20a5cda9b9995d89c5ba47b348c9fe1",
+      "snapshot": "review-evidence/contexts/introduction/public/room_level_1_centerlines.geojson.snapshot"
+    },
+    "current": {
+      "available": true,
+      "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "git_blob": "6354f628777c61f6ee7dc5dabfcde194e47eefd6",
+      "snapshot": "review-evidence/contexts/current/public/room_level_1_centerlines.geojson.snapshot"
+    }
+  },
+  "qualification": "Encoded line endpoints and graph snaps are not surveyed doors. getRoomCentroid uses arithmetic exterior-ring vertex mean; feature centroids in geometry-comparison use projected area centroid."
+}

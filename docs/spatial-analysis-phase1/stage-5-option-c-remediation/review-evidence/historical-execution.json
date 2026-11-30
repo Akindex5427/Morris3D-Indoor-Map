@@ -1,0 +1,18 @@
+{
+  "command": [
+    "node",
+    "node_modules/vitest/vitest.mjs",
+    "run",
+    "--cache=false",
+    "src/utils/routeAnchors.test.js",
+    "-t",
+    "S5-H1[012]",
+    "--reporter=verbose",
+    "--reporter=json",
+    "--outputFile=docs/spatial-analysis-phase1/stage-5-option-c-remediation/historical-tests.json"
+  ],
+  "started": "2026-11-21T14:29:26.970Z",
+  "ended": "2026-11-21T14:29:37.022Z",
+  "exit": 0,
+  "error": null
+}

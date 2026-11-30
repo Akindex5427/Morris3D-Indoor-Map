@@ -1,0 +1,123 @@
+
+ RUN  v2.1.9 C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap
+
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H10 uses the encoded anchor for the western historical Honors footprint (F1 OBJECTID 164)
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H11 routes the first historical desk component to the western historical Honors footprint (17 to 164) without crossing obstacles
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H12 keeps the first-desk route to the eastern historical CTE footprint (17 to 98) on the graph and stops at its anchor
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > selects and routes to OBJECTID 98: 'University Honors (0181)'
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > selects and routes to OBJECTID 164: 'Center for Teaching Excellence (0110)'
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > keeps current Honors98 and CTE164 identities, geometries and selected graph approaches distinct
+ ✓ src/utils/routeAnchors.test.js > room_basement routing anchors > routes national union catalog from the connected basement centerline component
+ ✓ src/utils/routeAnchors.test.js > room_level_3 routing anchors > uses the encoded centerline anchor for Lerner music studio
+ × src/utils/routeAnchors.test.js > room_level_3 routing anchors > routes SIU Press to Lerner music studio on the level-3 centerline graph
+   → Unable to find room "siu press" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > room_level_4 centerline routing > uses encoded centerline anchors for level-4 group study compartments
+ ✓ src/utils/routeAnchors.test.js > room_level_4 centerline routing > keeps level-4 routes on the dedicated centerline graph
+ × src/utils/routeAnchors.test.js > room_level_4 centerline routing > routes from level 1 to F4 geospatial resources through the matching elevator component
+   → Unable to find room "circulation desk" in the requested dataset.
+ × src/utils/routeAnchors.test.js > room_level_5 centerline routing > normalizes level-5 room name variants to explicit centerline anchors
+   → Unable to find room "study group 0580b" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > room_level_5 centerline routing > falls back to the level-5 centerline graph when walkable validation rejects the floor
+ ✓ src/utils/routeAnchors.test.js > room_level_6 centerline routing > uses encoded centerline anchors for level-6 rooms
+ ✓ src/utils/routeAnchors.test.js > room_level_6 centerline routing > returns a graph polyline for level-6 routes that stays on the centerline network
+ ✓ src/utils/routeAnchors.test.js > room_level_7 centerline routing > uses the classroom 0752-side anchor when classroom 0752 is selected
+ ✓ src/utils/routeAnchors.test.js > room_level_7 centerline routing > keeps Center for Learning Support Services routes attached to the full centerline
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > uses door_anchor array property and snaps it to the graph
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > uses access_point object property { lng, lat }
+ × src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > inline anchor takes precedence over an explicit centerline anchor
+   → Unable to find room "University honors" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > falls through to the next tier when inline anchor coordinate is invalid
+ × src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > never returns the old room_centroid source when no anchor index is provided
+   → Unable to find room "information desk" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > returns geometry_anchor for a centerline-only floor with no obstacle data
+ × src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > geometry-derived anchor routes without crossing obstacles
+   → Unable to find room "information desk" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > returns centroid fallback for start role when geometry snap finds nothing
+
+ Test Files  1 failed (1)
+      Tests  6 failed | 20 passed (26)
+   Start at  09:36:17
+   Duration  5.43s (transform 651ms, setup 0ms, collect 4.21s, tests 591ms, environment 0ms, prepare 179ms)
+
+JSON report written to C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/docs/spatial-analysis-phase1/stage-5-option-c-remediation/anchors-tests.json
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 6 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_3 routing anchors > routes SIU Press to Lerner music studio on the level-3 centerline graph
+Error: Unable to find room "siu press" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:359:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_4 centerline routing > routes from level 1 to F4 geospatial resources through the matching elevator component
+Error: Unable to find room "circulation desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:445:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_5 centerline routing > normalizes level-5 room name variants to explicit centerline anchors
+Error: Unable to find room "study group 0580b" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:492:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > inline anchor takes precedence over an explicit centerline anchor
+Error: Unable to find room "University honors" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:739:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > never returns the old room_centroid source when no anchor index is provided
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:786:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > geometry-derived anchor routes without crossing obstacles
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:822:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
+

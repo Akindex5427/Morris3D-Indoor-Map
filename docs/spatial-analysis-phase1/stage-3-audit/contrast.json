@@ -1,0 +1,16 @@
+{
+  "element": "Function",
+  "foreground": "rgb(91, 135, 182)",
+  "background": "rgba(17, 29, 41, 0.92)",
+  "opaque_parent": "rgb(23, 42, 58)",
+  "composite_background": [
+    17.48,
+    30.04,
+    42.36
+  ],
+  "font_size": "13px",
+  "font_weight": "650",
+  "contrast_ratio": 4.487405568091394,
+  "method": "sRGB relative luminance; actual translucent button composited over opaque tab strip",
+  "full_accessibility_certification": false
+}

@@ -1,0 +1,14 @@
+
+ RUN  v2.1.9 C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap
+
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H10 uses the encoded anchor for the western historical Honors footprint (F1 OBJECTID 164)
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H11 routes the first historical desk component to the western historical Honors footprint (17 to 164) without crossing obstacles
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H12 keeps the first-desk route to the eastern historical CTE footprint (17 to 98) on the graph and stops at its anchor
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 23 skipped (26)
+   Start at  08:29:27
+   Duration  8.98s (transform 1.17s, setup 0ms, collect 7.58s, tests 463ms, environment 0ms, prepare 322ms)
+
+JSON report written to C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/docs/spatial-analysis-phase1/stage-5-option-c-remediation/historical-tests.json
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m

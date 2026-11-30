@@ -1,0 +1,549 @@
+{
+  "stage": 2,
+  "branch": "feature/spatial-analysis-phase1",
+  "head": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+  "baseline_commit": "c7d3b5ca17266527eec266a3b4bb122568b2cc9e",
+  "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+  "integrity": {
+    "protected_files_checked": 173,
+    "protected_files_unchanged": true,
+    "pre_stage2_files_checked": 997,
+    "only_preexisting_change": "package.json: add proj4 2.22.0",
+    "all_8_source_files_byte_identical_to_master": true,
+    "source_files": [
+      {
+        "floor": 0,
+        "path": "public/rooms-basement-WGS.geojson",
+        "sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+        "byte_identical_to_master": true
+      },
+      {
+        "floor": 1,
+        "path": "public/rooms-level-01-WGS.geojson",
+        "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+        "byte_identical_to_master": true
+      },
+      {
+        "floor": 2,
+        "path": "public/rooms-level-02-WGS.geojson",
+        "sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+        "byte_identical_to_master": true
+      },
+      {
+        "floor": 3,
+        "path": "public/rooms-level-03-WGS.geojson",
+        "sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+        "byte_identical_to_master": true
+      },
+      {
+        "floor": 4,
+        "path": "public/rooms-level-04-WGS.geojson",
+        "sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+        "byte_identical_to_master": true
+      },
+      {
+        "floor": 5,
+        "path": "public/rooms-level-5-WGS.geojson",
+        "sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+        "byte_identical_to_master": true
+      },
+      {
+        "floor": 6,
+        "path": "public/rooms-level-6-WGS.geojson",
+        "sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+        "byte_identical_to_master": true
+      },
+      {
+        "floor": 7,
+        "path": "public/rooms-level-7-WGS.geojson",
+        "sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+        "byte_identical_to_master": true
+      }
+    ],
+    "stage1_evidence_and_tests_unchanged": true,
+    "production_activation": false,
+    "historical_F0_meaning_matches": 42,
+    "current_FID96_predecessor_FID": 97
+  },
+  "tests": {
+    "master": {
+      "files": 39,
+      "passed": 303,
+      "failed": 18,
+      "pending": 0
+    },
+    "stage1": {
+      "files": 41,
+      "passed": 333,
+      "failed": 18,
+      "pending": 0
+    },
+    "stage2": {
+      "files": 43,
+      "passed": 385,
+      "failed": 18,
+      "pending": 0
+    },
+    "numerical": {
+      "files": 2,
+      "passed": 52,
+      "failed": 0,
+      "pending": 0
+    }
+  },
+  "same_existing_test_statuses": {
+    "master": 321,
+    "stage1": 351
+  },
+  "additional_regressions": 0,
+  "failure_counts_by_file": {
+    "src/spaceAnalytics/floorSynchronization.test.js": 6,
+    "src/spaceAnalytics/relationships.test.js": 1,
+    "src/utils/featureColors.test.js": 2,
+    "src/utils/routeAnchors.test.js": 9
+  },
+  "failures": [
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization finds every removed/added feature and the separate height-only change",
+      "failure": "AssertionError: expected [ 137, 138, 139, 140, 146 ] to deeply equal [ 137, 138, 139, 140 ]",
+      "same_as_master": true,
+      "cause": "Expected removed F6 IDs [137,138,139,140]; current delta also removes 146. Expected added [147,148,149,150] no longer describe current [151,152,153,154,156]."
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization assesses the owner replacement without mutating either export or any unrelated floor",
+      "failure": "AssertionError: expected [ '6:1610', '6:1611', '6:1612', …(2) ] to deeply equal [ '6:1609', '6:1610', '6:1611', …(2) ]",
+      "same_as_master": true,
+      "cause": "Test expects combined added IDs 1609–1613; current new combined features use [1610,1611,1612,1614,1615]. The old combined snapshot no longer describes the current export."
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization confirms owner-export elevations and flags differing XY without duplicate footprints",
+      "failure": "AssertionError: expected [ '152', '153', '154', '151', '156' ] to deeply equal [ '147', '148', '149', '150', '146' ]",
+      "same_as_master": true,
+      "cause": "Best individual-floor overlap IDs are [152,153,154,151,156], not historical [147,148,149,150,146]; later height assertions are not reached."
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization validates all 138 F6 footprints, keeps partitions searchable, and leaves mismatched display links unresolved",
+      "failure": "TypeError: Cannot read properties of undefined (reading 'match_status')",
+      "same_as_master": true,
+      "cause": "A hardcoded combined display ID 1609 no longer exists; dereferencing its missing display link throws. This test passes its earlier 138-feature geometry/catalog checks before failing."
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization preserves unrelated owner-approved classifications and all approval payloads during version migration",
+      "failure": "Error: Unrelated floor source changed",
+      "same_as_master": true,
+      "cause": "The F6-only metadata migration correctly rejects an unrelated F0 source change: old metadata uses 20b36e… while current F0 is a3de5b… ."
+    },
+    {
+      "file": "src/spaceAnalytics/floorSynchronization.test.js",
+      "name": "targeted F6 geometry synchronization keeps booth metadata provisional, records zero enclosed rooms, and blocks allocated area without a zone",
+      "failure": "AssertionError: expected false to be true // Object.is equality",
+      "same_as_master": true,
+      "cause": "metadata.f6-sync.v1.json carries obsolete F0 and F6 source versions/IDs. Validation returns false before the booth-specific assertions execute."
+    },
+    {
+      "file": "src/spaceAnalytics/relationships.test.js",
+      "name": "real Morris Library cases retains the authoritative inventory and reconciles positive intersections with the reviewed F6 update",
+      "failure": "AssertionError: expected [ …(791) ] to deeply equal [ …(790) ]",
+      "same_as_master": true,
+      "cause": "The current 791 positive-intersection IDs are compared to 790 historical Stage 2A/F6 audit IDs. Sources now differ at F0/F6; snapshots and IDs are stale. Do not replace expected counts without reviewing identity/topology changes."
+    },
+    {
+      "file": "src/utils/featureColors.test.js",
+      "name": "featureColors restores missing level-6 room colors from the all-floor dataset",
+      "failure": "AssertionError: expected 2 to be +0 // Object.is equality",
+      "same_as_master": true,
+      "cause": "F6 OBJECTIDs 143 (Emergency Exit Only) and 144 (Emergency Exit) have no recovered color. The fallback finds neither a colored bounding-box/name match nor an emergency-exit name rule. This is a baseline display-data/fallback gap, not a Stage 1 change."
+    },
+    {
+      "file": "src/utils/featureColors.test.js",
+      "name": "featureColors restores missing level-2 display colors from the all-floor dataset",
+      "failure": "AssertionError: expected 1 to be +0 // Object.is equality",
+      "same_as_master": true,
+      "cause": "F2 OBJECTID 266 (Emergency Exit) has no recovered color. The fallback finds neither a colored bounding-box/name match nor an emergency-exit name rule. This is a baseline display-data/fallback gap, not a Stage 1 change."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_1 routing anchors uses the encoded centerline anchor for University honors",
+      "failure": "Error: Unable to find room \"University honors\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_1 routing anchors routes University honors to its centerline anchor without crossing obstacles",
+      "failure": "Error: Unable to find room \"information desk\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_1 routing anchors keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "failure": "Error: Unable to find room \"information desk\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_3 routing anchors routes SIU Press to Lerner music studio on the level-3 centerline graph",
+      "failure": "Error: Unable to find room \"siu press\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_4 centerline routing routes from level 1 to F4 geospatial resources through the matching elevator component",
+      "failure": "Error: Unable to find room \"circulation desk\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "room_level_5 centerline routing normalizes level-5 room name variants to explicit centerline anchors",
+      "failure": "Error: Unable to find room \"study group 0580b\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "inline door anchor on room polygon properties inline anchor takes precedence over an explicit centerline anchor",
+      "failure": "Error: Unable to find room \"University honors\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "geometry-derived anchor as universal fallback never returns the old room_centroid source when no anchor index is provided",
+      "failure": "Error: Unable to find room \"information desk\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    },
+    {
+      "file": "src/utils/routeAnchors.test.js",
+      "name": "geometry-derived anchor as universal fallback geometry-derived anchor routes without crossing obstacles",
+      "failure": "Error: Unable to find room \"information desk\" in the requested dataset.",
+      "same_as_master": true,
+      "cause": "The test getRoom helper requires exact lowercase source names and throws before routing executes. Current names/labels changed; this failure does not demonstrate that the route algorithm failed, nor does it validate the unexecuted route assertions."
+    }
+  ],
+  "new_tests": [
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates dissolves within categories and retains ambiguous cross-category allocation",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates retains unknown/mixed access and never converts restriction to an obstruction",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates accounts for triple-category overlap exactly once in the shared bucket",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates rejects precedence on provisional features and incomplete/duplicated rules",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates applies explicitly verified precedence with area conservation",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates requires complete source-bound footprint evidence and flags outside geometry",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates returns unavailable net area for mixed shelves and a measured net only for complete physical evidence",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates withholds net area for ambiguous components, provisional walkability and unbound inventories",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 category allocation and evidence gates keeps F0-P01 conditional, source-bound and separate from physical walkability",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics rejects changed source bytes before matching IDs or names",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics rejects a geometry-fingerprint mismatch even when IDs are unchanged",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics measures valid geometry without promoting provisional owner categories",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics keeps candidate footprint out of category totals and makes gross unavailable without evidence",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics supports a verified complete footprint when independently bound evidence is supplied",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics retains F0 checksum conflict and returns no historical area as a current metric",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics excludes invalid features explicitly and reports partial coverage without repairing them",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaEngine.test.js",
+      "name": "Stage 2 provenance and integrated metrics binds all real F0-F7 sources and refuses stale source substitution",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references matches the independent PROJ UTM example after shifting central meridian to zone 16",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references has exact central-meridian false easting and equatorial northing",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references matches independent numerical integration of WGS84 meridian distance",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references round-trips local source point -89.2211",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references round-trips local source point -89.2205",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references round-trips local source point -89.2198",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references measures a known 100 by 60 metre rectangle after geographic conversion",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references converges when edge sampling is doubled and preserves the original geometry",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references accepts absent CRS only with valid local lon/lat coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 projection and numerical references rejects swapped axes, distant coordinates and non-finite positions",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects unclosed without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects self crossing without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects degenerate without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects hole outside shell without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects overlapping holes without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects overlapping MultiPolygon parts without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects empty polygon without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects empty MultiPolygon without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations rejects non-finite without repairing coordinates",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations accepts reversed winding with a warning, and measures a hole analytically",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations retains tiny valid holes and disjoint multipolygon parts",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations distinguishes raw sum, union, intersection and difference",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations does not double-count nested, duplicate or boundary-touching polygons",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations subtracts holes and keeps large coordinate arithmetic stable",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations refuses invalid clipping inputs instead of using polyclip implicit repair",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations measures a concave L and an island inside a polygon hole without filling the hole",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 topology and boolean operations preserves elevation-distinct identities while reporting horizontal containment",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F+0 and converges with twice as many edge samples",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F1 and converges with twice as many edge samples",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F2 and converges with twice as many edge samples",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F3 and converges with twice as many edge samples",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F4 and converges with twice as many edge samples",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F5 and converges with twice as many edge samples",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F6 and converges with twice as many edge samples",
+      "status": "passed"
+    },
+    {
+      "file": "src/spaceAnalytics/areaGeometry.test.js",
+      "name": "Stage 2 current-source projection convergence validates F7 and converges with twice as many edge samples",
+      "status": "passed"
+    }
+  ],
+  "stage2_test_file_sha256": {
+    "src/spaceAnalytics/areaEngine.test.js": "6ddeeab5a8a2e5652e604ed18b05bd3a0a0dc3dc09504677f51f6feea7d9878e",
+    "src/spaceAnalytics/areaGeometry.test.js": "59e6f189b315b81a51bc1ae44edc4411c2abfaf9eb95b1a8832d8283c4f815b9"
+  },
+  "generated_artifact_sha256": {
+    "data/space-analytics/phase1/area-analysis.json": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+    "docs/spatial-analysis-phase1/stage-2/source-provenance.json": "6aa7eeb293935c4e7b904c5c9e87bc10ba4eca71d0806312d872a78b3ea7c2a8",
+    "docs/spatial-analysis-phase1/stage-2/geometry-validation.json": "e081c5b9a5a988e6026cfa3bffd7775a64952c8b6dace57d4a22d11c1c71e0da",
+    "docs/spatial-analysis-phase1/stage-2/metric-availability.json": "c0b92a1eb9234ea01963257879cec73ae9c4b97e9b707fb7fd435b3657c733fc",
+    "docs/spatial-analysis-phase1/stage-2/unresolved-issues.json": "a7cdcb089ca97afcd1d1e8a1a9c9ef26e2fcebfb3f4d3dd775c78bd1247c6485",
+    "docs/spatial-analysis-phase1/stage-2/METRIC-AVAILABILITY.md": "38ffd4259898658e7aa77c6fc8c64ddb91e3d5d04874f91e2ab6bcb381adcb3a"
+  },
+  "raw_results": {
+    "master": {
+      "path": ".tmp/stage1-readiness/master-tests-corrected.json",
+      "sha256": "4cce8f028b02f5bcd0035ce06297493be56a7949887c2584c01f479c578ca43d"
+    },
+    "stage1": {
+      "path": ".tmp/stage1-readiness/stage1-tests.json",
+      "sha256": "5c6ffe63e490aa74432bc81236961044b0822ac9551a72af1b35df00768e4968"
+    },
+    "stage2": {
+      "path": ".tmp/stage2-regression-tests.json",
+      "sha256": "07b3f7ef7f58581486d7d77fe1584cd09c5b3343defe09439aa1c0b401e127ab"
+    },
+    "numerical": {
+      "path": ".tmp/stage2-numerical-tests.json",
+      "sha256": "deae4fc9d7f9176aa3f4a5e08082a5d15e63abdc57ac38ca941dc3137551f3ac"
+    }
+  },
+  "environment": {
+    "node": "v22.18.0",
+    "shared_baseline_dependencies": {
+      "vitest": "2.1.9",
+      "vite": "5.4.21",
+      "esbuild": "0.21.5",
+      "jsts": "2.7.1",
+      "polyclip-ts": "0.16.8",
+      "d3-geo": "1.7.1"
+    },
+    "geometry_dependencies": {
+      "proj4": "2.22.0",
+      "mgrs": "1.0.0",
+      "wkt-parser": "1.6.0",
+      "jsts": "2.7.1",
+      "polyclip-ts": "0.16.8",
+      "bignumber.js": "9.3.1",
+      "splaytree-ts": "1.0.2"
+    }
+  },
+  "limitations": [
+    "Baseline comparison reuses SHA-256-verified Stage 1 raw master/Stage 1 runs in the same Node and shared dependency versions.",
+    "The full suite still has 18 established baseline failures. No live browser or manual accessibility certification is implied."
+  ]
+}

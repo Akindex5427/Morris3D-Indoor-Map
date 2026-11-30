@@ -1,0 +1,48 @@
+{
+  "scope": "Option C technical regression fixtures only; no occupancy, public approach, surveyed entrance or accessibility certification",
+  "authorization": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/AUTHORIZATION.md",
+  "sourceRevision": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+  "historicalRevision": "12dcc27c78e28215a287d60346dcf737d17c3382",
+  "sourcePath": "public/rooms-level-01-WGS.geojson",
+  "floor": 1,
+  "idField": "OBJECTID",
+  "sourceHashes": {
+    "public/rooms-level-01-WGS.geojson": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+    "public/room_level_1_centerlines.geojson": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+    "public/room_level_1_walkable.geojson": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff",
+    "public/room_level_1_obstacle_buffered.geojson": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99"
+  },
+  "physical": {
+    "deskFirst": {
+      "objectId": 17,
+      "historicalFid": 15,
+      "geometrySha256": "3cb60280f332c4ccc8f238cad7cdc18d75de237c5279b011f70d7eefb882190c",
+      "anchorFeatureId": 56,
+      "anchorRole": "startroom",
+      "raw": { "lng": -89.22070872005993, "lat": 37.715404350157826 },
+      "resolved": { "lng": -89.22070127905445, "lat": 37.71540458842678 }
+    },
+    "west": {
+      "objectId": 164,
+      "historicalFid": 147,
+      "geometrySha256": "c7b7f717c64da112e935682cdee149f6b8d67823a0a70b2b8c41291499e88a39",
+      "anchorFeatureId": 124,
+      "anchorRole": "startroom",
+      "raw": { "lng": -89.22052834598013, "lat": 37.71504417328312 },
+      "resolved": { "lng": -89.22050919074745, "lat": 37.71504479937819 }
+    },
+    "east": {
+      "objectId": 98,
+      "historicalFid": 87,
+      "geometrySha256": "2f1a26f77585a558874150352e88caee45b10c30c69ec2f057558fb6ed7e428a",
+      "anchorFeatureId": 138,
+      "anchorRole": "startroom",
+      "raw": { "lng": -89.22044027069259, "lat": 37.71504436739452 },
+      "resolved": { "lng": -89.22045346311371, "lat": 37.715043956683424 }
+    }
+  },
+  "currentNames": [
+    { "objectId": 98, "name": "University Honors (0181)", "physicalKey": "east" },
+    { "objectId": 164, "name": "Center for Teaching Excellence (0110)", "physicalKey": "west" }
+  ]
+}

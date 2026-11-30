@@ -1,0 +1,125 @@
+{
+  "samples": [
+    {
+      "name": "sample-00",
+      "text": "=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "0cea0b5086e96b1220be621835d79eced51ccc2f9fbf58f44dbc5b67b0243811"
+    },
+    {
+      "name": "sample-01",
+      "text": "+1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "1a5924ea95066b5cac5fb6928dddbe703dad44cb4a3103486fd6285b926eca22"
+    },
+    {
+      "name": "sample-02",
+      "text": "-1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "d47fd51c5c52e2fd671493e8b08009362e22644df2aca551138e8359db9e3936"
+    },
+    {
+      "name": "sample-03",
+      "text": "@SUM(1,1)",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "fb64e1b4228c796989902347e6138e21edd2524ca611c7a687fbca153b581bd4"
+    },
+    {
+      "name": "sample-04",
+      "text": " =1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "adf205d6f7ceef996c055a6878754b5020417b260aef45a543d4a09065e16ff5"
+    },
+    {
+      "name": "sample-05",
+      "text": "   =1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "3ca97b0e6d36f4e7154f33438152a5b1b7a90ded2db46bbf3922be8401e8eed0"
+    },
+    {
+      "name": "sample-06",
+      "text": "\t=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "c36e25ed52ec6559f882e035704d70c1ce15f33049dae520e0d06675019d84da"
+    },
+    {
+      "name": "sample-07",
+      "text": "\r=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "6287e55acb6ad0a65b67bcb2aeaa91f05124b4ab624c454657effcf44c25ce1a"
+    },
+    {
+      "name": "sample-08",
+      "text": "\n=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "579ebff33c15d03102f30c91c6e62d9c09a4f4b9241ddfd064154a70a940c44f"
+    },
+    {
+      "name": "sample-09",
+      "text": "\r\n=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "0cde3810fa5341c6f68c391438b560607c552c2b233ac0417cb51dff108723b9"
+    },
+    {
+      "name": "sample-10",
+      "text": " \t=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "0ffd641f252de41fc624faffdc922ea838555c195f3efead902adcac6ce2d658"
+    },
+    {
+      "name": "sample-11",
+      "text": "\n\t=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "359bd6ad8512dccceae6567c3fe9df169d3b9b76432cd24f50a62a6efb24a4f4"
+    },
+    {
+      "name": "sample-12",
+      "text": "\"\r\n=1+1",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "f8045d7be1ab5001d146d13aa1c68df90235785594de1569e4b30f9933c58fee"
+    },
+    {
+      "name": "sample-13",
+      "text": "x,\"=1+1\"\r\ny",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "daee8e2e53d7aee9278ee868027bbdce8f85ac3808069dda26bd9a9412484ec7"
+    },
+    {
+      "name": "sample-14",
+      "text": "A, \"quoted\"\nline",
+      "field": "metric_name",
+      "row": 2,
+      "column": 4,
+      "sha256": "ca0d42b8ba0ab7fc7e0420e1b4ab6b3b14f4cf34b166430642ae8811f0a6c352"
+    }
+  ],
+  "threat_model": "Authenticated immutable artifact and native exports contain controlled metric/category/provenance strings. These in-memory presentation-field mutations probe the serializer boundary for future untrusted text, without changing scientific results. Only benign arithmetic formulas; no external links/DDE/macros."
+}

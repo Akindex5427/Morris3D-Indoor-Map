@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/jsts/org/locationtech/jts/geom/Location.js"],
+  "sourcesContent": ["import IllegalArgumentException from '../../../../java/lang/IllegalArgumentException'\nexport default class Location {\n  static toLocationSymbol(locationValue) {\n    switch (locationValue) {\n    case Location.EXTERIOR:\n      return 'e'\n    case Location.BOUNDARY:\n      return 'b'\n    case Location.INTERIOR:\n      return 'i'\n    case Location.NONE:\n      return '-'\n    }\n    throw new IllegalArgumentException('Unknown location value: ' + locationValue)\n  }\n}\nLocation.INTERIOR = 0\nLocation.BOUNDARY = 1\nLocation.EXTERIOR = 2\nLocation.NONE = -1\n"],
+  "mappings": ";;;;;AACA,IAAqB,WAArB,MAAqB,UAAS;AAAA,EAC5B,OAAO,iBAAiB,eAAe;AACrC,YAAQ,eAAe;AAAA,MACvB,KAAK,UAAS;AACZ,eAAO;AAAA,MACT,KAAK,UAAS;AACZ,eAAO;AAAA,MACT,KAAK,UAAS;AACZ,eAAO;AAAA,MACT,KAAK,UAAS;AACZ,eAAO;AAAA,IACT;AACA,UAAM,IAAI,yBAAyB,6BAA6B,aAAa;AAAA,EAC/E;AACF;AACA,SAAS,WAAW;AACpB,SAAS,WAAW;AACpB,SAAS,WAAW;AACpB,SAAS,OAAO;",
+  "names": []
+}

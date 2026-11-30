@@ -1,0 +1,302 @@
+{
+  "schema_version": "morris-floor-area-classification/v1",
+  "importer_version": "owner-reconciliation/v1",
+  "input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+  "implementation_sha256": {
+    "src/spaceAnalytics/classificationSchema.js": "b40e86d9d13c3fed7d94c7c2254140cd176762b4a9156ca36deb5cd3ef986561",
+    "src/spaceAnalytics/ownerClassificationRules.js": "5b49081dbc865ddb3d6bc40a4e200918a21d5e2776098f0f7ccc34a3acf5a765",
+    "src/spaceAnalytics/ownerReconciliation.js": "cb88206a0cd8a6669655f9e87bb95c8243d96269e21110cdab6c627c8cb4c361",
+    "scripts/reconcileOwnerRegisters.mjs": "4c85698ea7435e03b6f4f06548dafe712d7baaa0b298e16e5aa7a162226d3f3d",
+    "scripts/reconcile-owner-registers.cjs": "6556d10541a1d152a88ffeabc8f6d03da6f73f3a069729d4d2c04ddf8bdfe279"
+  },
+  "methodology": {
+    "identity": "Floor + authoritative dataset + ID + exact normalized name (or supplied geometry fingerprint); source checksums gate verified binding. Names normalize case and whitespace only. No fuzzy or OBJECTID-only approvals.",
+    "fingerprint": "SHA-256 of key-sorted JSON geometry, including type, holes, coordinates, order and Z; exact representation fingerprint, not geometric equivalence.",
+    "coverage": "Distinct features linked to owner-confirmed whole-feature assertions; includes explicitly provisional ID-plus-name matches. Version-verified coverage is reported separately.",
+    "unresolved": "Feature has at least one unknown independent dimension. This is not an unknown-use count or an area.",
+    "geometry": "Stage 1 records fingerprints only. Topology, CRS, area and footprint validation are deferred; zero mismatches with absent references does not establish geometry equality."
+  },
+  "floors": [
+    {
+      "floor": 0,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 148,
+      "owner_decisions": 12,
+      "model_rules": 2,
+      "owner_status_inventory": {
+        "historical_interpretation_documented_not_reconfirmed": 12
+      },
+      "normalized_status_inventory": {
+        "historical_interpretation": 12
+      },
+      "features_covered_by_confirmed_decisions": 0,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 0,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 12,
+      "policy_only_decisions": 0,
+      "unresolved_classifications": 148,
+      "features_without_confirmed_decision_binding": 148,
+      "unresolved_by_dimension": {
+        "functional": 148,
+        "access": 148,
+        "physical": 148,
+        "accessibility": 148,
+        "area_role": 148
+      },
+      "source_version_mismatches": 1,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    },
+    {
+      "floor": 1,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 355,
+      "owner_decisions": 88,
+      "model_rules": 0,
+      "owner_status_inventory": {
+        "owner_confirmed": 83,
+        "owner_confirmed_access_unknown": 1,
+        "owner_confirmed_history_current_geometry_pending": 1,
+        "owner_confirmed_partial": 1,
+        "owner_confirmed_revised": 1,
+        "owner_confirmed_source_availability_values_pending": 1
+      },
+      "normalized_status_inventory": {
+        "historical_interpretation": 1,
+        "owner_confirmed": 85,
+        "provisional": 2
+      },
+      "features_covered_by_confirmed_decisions": 348,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 1,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 21,
+      "policy_only_decisions": 6,
+      "unresolved_classifications": 349,
+      "features_without_confirmed_decision_binding": 7,
+      "unresolved_by_dimension": {
+        "functional": 12,
+        "access": 308,
+        "physical": 74,
+        "accessibility": 312,
+        "area_role": 187
+      },
+      "source_version_mismatches": 0,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    },
+    {
+      "floor": 2,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 243,
+      "owner_decisions": 9,
+      "model_rules": 0,
+      "owner_status_inventory": {
+        "owner_confirmed": 8,
+        "owner_confirmed_pending_geometry_validation": 1
+      },
+      "normalized_status_inventory": {
+        "owner_confirmed": 9
+      },
+      "features_covered_by_confirmed_decisions": 12,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 0,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 0,
+      "policy_only_decisions": 0,
+      "unresolved_classifications": 243,
+      "features_without_confirmed_decision_binding": 231,
+      "unresolved_by_dimension": {
+        "functional": 235,
+        "access": 233,
+        "physical": 243,
+        "accessibility": 240,
+        "area_role": 231
+      },
+      "source_version_mismatches": 0,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    },
+    {
+      "floor": 3,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 288,
+      "owner_decisions": 13,
+      "model_rules": 0,
+      "owner_status_inventory": {
+        "owner_confirmed": 12,
+        "owner_confirmed_function_access_pending": 1
+      },
+      "normalized_status_inventory": {
+        "owner_confirmed": 13
+      },
+      "features_covered_by_confirmed_decisions": 18,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 0,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 3,
+      "policy_only_decisions": 0,
+      "unresolved_classifications": 288,
+      "features_without_confirmed_decision_binding": 270,
+      "unresolved_by_dimension": {
+        "functional": 275,
+        "access": 270,
+        "physical": 287,
+        "accessibility": 285,
+        "area_role": 275
+      },
+      "source_version_mismatches": 0,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    },
+    {
+      "floor": 4,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 199,
+      "owner_decisions": 10,
+      "model_rules": 0,
+      "owner_status_inventory": {
+        "owner_confirmed": 10
+      },
+      "normalized_status_inventory": {
+        "owner_confirmed": 10
+      },
+      "features_covered_by_confirmed_decisions": 30,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 0,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 0,
+      "policy_only_decisions": 0,
+      "unresolved_classifications": 199,
+      "features_without_confirmed_decision_binding": 169,
+      "unresolved_by_dimension": {
+        "functional": 172,
+        "access": 169,
+        "physical": 194,
+        "accessibility": 196,
+        "area_role": 173
+      },
+      "source_version_mismatches": 0,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    },
+    {
+      "floor": 5,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 149,
+      "owner_decisions": 8,
+      "model_rules": 0,
+      "owner_status_inventory": {
+        "owner_confirmed": 8
+      },
+      "normalized_status_inventory": {
+        "owner_confirmed": 8
+      },
+      "features_covered_by_confirmed_decisions": 120,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 0,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 0,
+      "policy_only_decisions": 0,
+      "unresolved_classifications": 149,
+      "features_without_confirmed_decision_binding": 29,
+      "unresolved_by_dimension": {
+        "functional": 30,
+        "access": 30,
+        "physical": 43,
+        "accessibility": 147,
+        "area_role": 132
+      },
+      "source_version_mismatches": 0,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    },
+    {
+      "floor": 6,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 138,
+      "owner_decisions": 7,
+      "model_rules": 0,
+      "owner_status_inventory": {
+        "owner_confirmed": 7
+      },
+      "normalized_status_inventory": {
+        "owner_confirmed": 7
+      },
+      "features_covered_by_confirmed_decisions": 19,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 0,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 1,
+      "policy_only_decisions": 0,
+      "unresolved_classifications": 138,
+      "features_without_confirmed_decision_binding": 119,
+      "unresolved_by_dimension": {
+        "functional": 130,
+        "access": 119,
+        "physical": 134,
+        "accessibility": 134,
+        "area_role": 129
+      },
+      "source_version_mismatches": 0,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    },
+    {
+      "floor": 7,
+      "import_status": "reconciled_with_review_items",
+      "source_features": 90,
+      "owner_decisions": 5,
+      "model_rules": 0,
+      "owner_status_inventory": {
+        "owner_confirmed": 5
+      },
+      "normalized_status_inventory": {
+        "owner_confirmed": 5
+      },
+      "features_covered_by_confirmed_decisions": 60,
+      "features_with_version_verified_confirmed_binding": 0,
+      "unmatched_decisions": 0,
+      "ambiguous_decisions": 0,
+      "pending_identity_decisions": 0,
+      "policy_only_decisions": 0,
+      "unresolved_classifications": 90,
+      "features_without_confirmed_decision_binding": 30,
+      "unresolved_by_dimension": {
+        "functional": 35,
+        "access": 30,
+        "physical": 41,
+        "accessibility": 87,
+        "area_role": 81
+      },
+      "source_version_mismatches": 0,
+      "geometry_mismatches": 0,
+      "geometry_reference_status": "not_comparable_no_reference_fingerprints",
+      "duplicate_source_identifiers": 0,
+      "conflicting_dimensions": 0
+    }
+  ],
+  "totals": {
+    "source_features": 1610,
+    "owner_decisions": 152,
+    "assertions": 160,
+    "issues": 240
+  },
+  "production_activation": false,
+  "geometry_analysis_performed": false
+}

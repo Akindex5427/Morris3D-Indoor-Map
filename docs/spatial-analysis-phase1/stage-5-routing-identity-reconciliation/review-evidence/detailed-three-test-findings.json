@@ -1,0 +1,71 @@
+{
+  "findings": [
+    {
+      "id": "S5-H10",
+      "title": "room_level_1 routing anchors uses the encoded centerline anchor for University honors",
+      "line": 168,
+      "first_failure": "Unable to find room \"University honors\" in the requested dataset.",
+      "historical_location": "Western larger southern footprint, original individual FID 147; later individual OBJECTID 164; combined OBJECTID 287.",
+      "current_same_footprint": "Individual OBJECTID 164, Center for Teaching Excellence (0110).",
+      "current_same_name": "Individual OBJECTID 98, University Honors (0181), eastern smaller southern footprint.",
+      "assertions": [
+        "target.debug.source equals level1_centerline_anchor",
+        "target coordinate exists; absolute longitude and latitude differences from (-89.22052834598013, 37.71504417328312) each ≤ 0.00005 degrees",
+        "target longitude differs exactly from getRoomCentroid(room).lng",
+        "target latitude differs exactly from getRoomCentroid(room).lat"
+      ],
+      "intent": "Select an explicit encoded anchor near the old Honors physical location, avoiding centroid coordinates. The named lookup and fixed physical reference jointly constrain the historical case.",
+      "decision": "Choose whether Honors means the old western footprint or the currently named eastern destination; approve the corresponding anchor rule and disposition of the fixed-coordinate assertion.",
+      "difference": "Same-footprint resolved anchor is unchanged and 1.690491 m from the fixed reference, within the original per-axis tolerance. Current named Honors is 6.603033 m away and fails the original longitude tolerance.",
+      "risk": "A name-only change silently switches physical destination; loosening the tolerance masks that change.",
+      "original_assertions_reached": false,
+      "acceptance_disposition": "INCONCLUSIVE",
+      "owner_decision": "UNDECIDED"
+    },
+    {
+      "id": "S5-H11",
+      "title": "room_level_1 routing anchors routes University honors to its centerline anchor without crossing obstacles",
+      "line": 188,
+      "first_failure": "Unable to find room \"information desk\" in the requested dataset.",
+      "historical_location": "First information-desk Polygon FID 15 to western Honors FID 147; no union of the seven desk features.",
+      "current_same_footprint": "Start individual OBJECTID 17 (one of 17–23); destination OBJECTID 164, CTE (0110).",
+      "current_same_name": "Desk group 17–23 has a longer current name; named Honors is OBJECTID 98, eastern footprint.",
+      "assertions": [
+        "result.success equals true",
+        "every rendered segment is valid and has intersectsObstacle false",
+        "finalGraphEnd exists; its longitude and latitude each differ from endTarget.coordinates by at most 0.00005 degrees"
+      ],
+      "intent": "Route from the first desk feature to the old Honors resolved graph approach; test route success, supplied diagnostics, and endpoint consistency.",
+      "decision": "Inherit the H10 destination interpretation; establish the intended start/approach in common space and preserve the route/obstacle/endpoint contract.",
+      "difference": "Desk resolved coordinate is unchanged. Keeping the old footprint retains the western destination anchor; following current Honors moves the resolved endpoint 4.914817 m eastward.",
+      "risk": "Changing only the desk lookup reveals a second obsolete destination lookup; substituting both by name can validate a different route while leaving H10 inconsistent.",
+      "original_assertions_reached": false,
+      "acceptance_disposition": "INCONCLUSIVE",
+      "owner_decision": "UNDECIDED"
+    },
+    {
+      "id": "S5-H12",
+      "title": "room_level_1 routing anchors keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "line": 218,
+      "first_failure": "Unable to find room \"information desk\" in the requested dataset.",
+      "historical_location": "First desk Polygon FID 15 to eastern CTE FID 87; combined CTE OBJECTID 227 is corroborating evidence.",
+      "current_same_footprint": "Start OBJECTID 17; destination OBJECTID 98, University Honors (0181).",
+      "current_same_name": "Center for Teaching Excellence (0110), OBJECTID 164, western larger footprint.",
+      "assertions": [
+        "startTarget.coordinates exists",
+        "endTarget.debug.source equals level1_centerline_anchor",
+        "result.success equals true",
+        "every rendered segment is valid and has intersectsObstacle false",
+        "finalGraphEnd exists; its longitude and latitude each differ from endTarget.coordinates by at most 0.00005 degrees"
+      ],
+      "intent": "Select the explicit historical CTE centerline approach and stop on the graph there. The body checks endpoint consistency but contains no separate assertion for a surveyed doorway or graph-edge membership.",
+      "decision": "Choose the eastern historical CTE footprint or western current named CTE, identify the allowed service approach, and approve the endpoint rule and historical-test disposition.",
+      "difference": "Historical CTE resolved anchor equals current Honors anchor exactly. Following current CTE changes the endpoint by 4.914817 m. No H10-style fixed literal is present in H12.",
+      "risk": "A route to current CTE can pass generic assertions while never exercising the old eastern destination; source label authority alone does not settle historical coverage.",
+      "original_assertions_reached": false,
+      "acceptance_disposition": "INCONCLUSIVE",
+      "owner_decision": "UNDECIDED"
+    }
+  ],
+  "preserved_original_evidence": "three-test-findings.json"
+}

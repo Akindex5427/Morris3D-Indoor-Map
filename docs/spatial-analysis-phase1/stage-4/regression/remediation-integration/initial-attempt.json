@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "name": "Analytical mode radios support native keyboard navigation",
+      "status": "passed"
+    },
+    {
+      "name": "New thematic layers follow F1/F3 in the existing two-floor route without changing route or camera",
+      "status": "passed",
+      "memberships": [
+        {
+          "floor": 1,
+          "themed_features": 355
+        },
+        {
+          "floor": 3,
+          "themed_features": 288
+        }
+      ],
+      "deck_count": 2
+    },
+    {
+      "name": "Execution failure",
+      "status": "failed",
+      "error": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.sa-summary-selection') to be visible\u001b[22m\n\n    at eval (<anonymous>:80:49)"
+    }
+  ],
+  "errors": []
+}

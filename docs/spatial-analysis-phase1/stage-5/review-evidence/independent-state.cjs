@@ -1,0 +1,43 @@
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const out='docs/spatial-analysis-phase1/stage-5/review-evidence';
+const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
+const canonical=x=>JSON.stringify(x,(_k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
+const code=require('esbuild').buildSync({stdin:{contents:`export {createSourceVerificationState} from './src/spaceAnalytics/sourceVerificationState'; export {verifyBuildingSource} from './src/spaceAnalytics/buildingSource'; export {aggregateBuildingAnalysis,buildingRecord} from './src/spaceAnalytics/buildingAnalysis';`,resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'cjs'}).outputFiles[0].text;
+const Module=require('node:module'),m=new Module(__filename,module);m.paths=module.paths;m._compile(code,__filename);
+const {createSourceVerificationState,verifyBuildingSource,aggregateBuildingAnalysis,buildingRecord}=m.exports;
+const artifact=read('data/space-analytics/phase1/area-analysis.json'),manifest=read('docs/spatial-analysis-phase1/stage-2/source-provenance.json');
+const artifactHash=hash(fs.readFileSync('data/space-analytics/phase1/area-analysis.json'));
+assert.equal(artifactHash,'4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb');assert.deepEqual(artifact.manifest,manifest);
+const {calculation_version,...inputs}=manifest;assert.equal(calculation_version,`${manifest.engine_version}:sha256:${hash(canonical(inputs))}`);
+for(const key of ['implementation_sha256','supporting_evidence_sha256'])for(const[p,h]of Object.entries(manifest[key]))assert.equal(hash(fs.readFileSync(p)),h);
+assert.equal(hash(fs.readFileSync('package.json')),manifest.package_sha256);assert.equal(hash(fs.readFileSync('data/space-analytics/phase1/owner-reconciliation.json')),manifest.reconciliation_sha256);
+const bytes=artifact.floors.map(f=>fs.readFileSync('public'+f.provenance.source_dataset));
+const sourceRecords=artifact.floors.map((f,i)=>{const s=manifest.sources.find(s=>s.floor===i),geo=JSON.parse(bytes[i].toString().replace(/^\uFEFF/,''));
+ assert.equal(hash(bytes[i]),s.source_sha256);assert.equal(hash(fs.readFileSync(s.register_path)),s.register_sha256);
+ assert.equal(f.features.length,geo.features.length);assert.equal(new Set(f.features.map(r=>r.feature_id)).size,f.features.length);
+ for(const[rindex,r]of f.features.entries()){assert.equal(r.source_row,rindex);assert.equal(r.geometry_fingerprint,hash(canonical(geo.features[rindex].geometry)));}
+ return {floor:i,count:f.features.length,source_sha256:s.source_sha256,register_sha256:s.register_sha256,value:f.metrics.B.value};});
+const results=[],record=(id,input,expected,actual)=>{results.push({id,input,expected,actual,status:'PASS'});};
+const deferred=()=>{let resolve;return {promise:new Promise(r=>resolve=r),resolve:v=>resolve(v)};};
+(async()=>{
+ const proofs=await Promise.all(artifact.floors.map((f,i)=>verifyBuildingSource(f,bytes[i])));
+ function context(){let rows;const store=createSourceVerificationState(next=>rows=next),initial=store.reset(sourceRecords.map(s=>s.floor));initial.forEach(t=>store.settle(t,proofs[t.floor]));
+  return {store,initial,b:()=>buildingRecord(aggregateBuildingAnalysis({floorResults:artifact.floors,manifest,checks:rows,artifactSha256:artifactHash}),'B')};}
+ const partial=h=>{assert.equal(h.b().completeness,'PARTIAL');assert.deepEqual(h.b().included_floors,[0,1,2,3,4,5,7]);assert(Math.abs(h.b().value-30814.653632913716)<1e-7);};
+ let h=context();assert.equal(h.b().completeness,'COMPLETE');h.store.begin(6);partial(h);record('H01','Authenticated floors then begin F6','Old proof excluded immediately',h.b());
+ h=context();let gate=deferred(),old=h.store.begin(6),late=gate.promise.then(row=>h.store.settle(old,row)),fresh=h.store.begin(6);
+ h.store.settle(fresh,{state:'error',message:'new checksum failure'});gate.resolve(proofs[6]);assert.equal(await late,false);partial(h);record('H02','Old success delivered after newer failure','Old completion rejected',h.b());
+ h=context();gate=deferred();old=h.store.begin(6);late=gate.promise.then(row=>h.store.settle(old,row));fresh=h.store.begin(6);h.store.settle(fresh,proofs[6]);
+ gate.resolve({state:'error',message:'superseded failure'});assert.equal(await late,false);assert.equal(h.b().completeness,'COMPLETE');record('H03','Old failure delivered after newer success','New success remains authoritative',h.b());
+ h=context();old=h.store.begin(6);h.store.cancel(old);assert.equal(h.store.settle(old,proofs[6]),false);partial(h);record('H04','Cancel pending request then attempt publication','Interrupted proof stays excluded',h.b());
+ h=context();old=h.store.begin(6);const retry=h.store.reset(sourceRecords.map(s=>s.floor));assert.equal(h.store.settle(old,proofs[6]),false);
+ assert.equal(h.b().value,null);retry.forEach(t=>h.store.settle(t,{state:'error',message:'all unavailable'}));assert.equal(h.b().completeness,'UNAVAILABLE');record('H05','Retry supersedes outstanding request; all checks fail','Null and UNAVAILABLE',h.b());
+ h=context();fresh=h.store.begin(6);h.store.settle(fresh,{state:'error',message:'selected failure'});assert.equal(h.store.settle(h.initial[6],proofs[6]),false);partial(h);record('H06','Delayed initial building proof after selected failure','Initial proof cannot overwrite selected failure',h.b());
+ const bad=structuredClone(artifact.floors[6]);bad.features[0].geometry_fingerprint='0'.repeat(64);
+ let error;try{await verifyBuildingSource(bad,bytes[6]);}catch(e){error=e.message;}assert.match(error,/geometry fingerprint mismatch/);
+ h=context();fresh=h.store.begin(6);h.store.settle(fresh,{state:'error',message:error});partial(h);record('H07','In-memory expected fingerprint changed; authentic source bytes retained','Fingerprint validation rejects; affected contribution excluded',{error,coverage:h.b(),scope:'Actual validator/store/aggregator harness; no production artifact hash bypass or file edit.'});
+ let checksum;try{await verifyBuildingSource(artifact.floors[6],Buffer.concat([bytes[6],Buffer.from(' ')]));}catch(e){checksum=e.message;}assert.match(checksum,/checksum mismatch/);
+ record('H08','Valid JSON with trailing whitespace changes source checksum','Checksum rejection',{error:checksum});
+ fs.writeFileSync(out+'/independent-state.json',JSON.stringify({artifactHash,calculation_version,methodology:manifest.methodology,sourceRecords,identities:sourceRecords.reduce((n,s)=>n+s.count,0),f0_owner:manifest.sources[0],results},null,2)+'\n');console.log(`${results.length} independent state/provenance probes passed.`);
+})().catch(e=>{fs.writeFileSync(out+'/independent-state-error.log',e.stack);console.error(e);process.exitCode=1;});

@@ -1,0 +1,196 @@
+{
+  "hash": "5c14fe09",
+  "configHash": "a052b204",
+  "lockfileHash": "32cb5a18",
+  "browserHash": "15e4c7d9",
+  "optimized": {
+    "react-map-gl": {
+      "src": "../../../../../../../node_modules/react-map-gl/dist/esm/index.js",
+      "file": "react-map-gl.js",
+      "fileHash": "5b67888a",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../../../../../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "4676574e",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../../../../../../node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "7455a25f",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../../../../../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "93f06b8a",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../../../../../../node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "73033950",
+      "needsInterop": true
+    },
+    "@deck.gl/core": {
+      "src": "../../../../../../../node_modules/@deck.gl/core/dist/esm/index.js",
+      "file": "@deck__gl_core.js",
+      "fileHash": "959420da",
+      "needsInterop": false
+    },
+    "@deck.gl/extensions": {
+      "src": "../../../../../../../node_modules/@deck.gl/extensions/dist/esm/index.js",
+      "file": "@deck__gl_extensions.js",
+      "fileHash": "0b53842c",
+      "needsInterop": false
+    },
+    "@deck.gl/layers": {
+      "src": "../../../../../../../node_modules/@deck.gl/layers/dist/esm/index.js",
+      "file": "@deck__gl_layers.js",
+      "fileHash": "ac0781eb",
+      "needsInterop": false
+    },
+    "@deck.gl/mesh-layers": {
+      "src": "../../../../../../../node_modules/@deck.gl/mesh-layers/dist/esm/index.js",
+      "file": "@deck__gl_mesh-layers.js",
+      "fileHash": "f2649ce9",
+      "needsInterop": false
+    },
+    "@deck.gl/react": {
+      "src": "../../../../../../../node_modules/@deck.gl/react/dist/esm/index.js",
+      "file": "@deck__gl_react.js",
+      "fileHash": "221f5bd4",
+      "needsInterop": false
+    },
+    "@luma.gl/core": {
+      "src": "../../../../../../../node_modules/@luma.gl/core/dist/esm/index.js",
+      "file": "@luma__gl_core.js",
+      "fileHash": "38913b9c",
+      "needsInterop": false
+    },
+    "@turf/buffer": {
+      "src": "../../../../../../../node_modules/@turf/buffer/dist/esm/index.js",
+      "file": "@turf_buffer.js",
+      "fileHash": "6a8bf000",
+      "needsInterop": false
+    },
+    "@turf/difference": {
+      "src": "../../../../../../../node_modules/@turf/difference/dist/esm/index.js",
+      "file": "@turf_difference.js",
+      "fileHash": "f0bd23c7",
+      "needsInterop": false
+    },
+    "@turf/helpers": {
+      "src": "../../../../../../../node_modules/@turf/helpers/dist/esm/index.js",
+      "file": "@turf_helpers.js",
+      "fileHash": "c8c95241",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/algorithm/Centroid": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/algorithm/Centroid.js",
+      "file": "jsts_org_locationtech_jts_algorithm_Centroid.js",
+      "fileHash": "5cbda9db",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/algorithm/InteriorPointArea": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/algorithm/InteriorPointArea.js",
+      "file": "jsts_org_locationtech_jts_algorithm_InteriorPointArea.js",
+      "fileHash": "83c9a3cf",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/algorithm/locate/SimplePointInAreaLocator": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/algorithm/locate/SimplePointInAreaLocator.js",
+      "file": "jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js",
+      "fileHash": "1b1f32e3",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/geom/Coordinate": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/geom/Coordinate.js",
+      "file": "jsts_org_locationtech_jts_geom_Coordinate.js",
+      "fileHash": "c9aeebda",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/geom/Location": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/geom/Location.js",
+      "file": "jsts_org_locationtech_jts_geom_Location.js",
+      "fileHash": "ea48a988",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/io/GeoJSONReader": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/io/GeoJSONReader.js",
+      "file": "jsts_org_locationtech_jts_io_GeoJSONReader.js",
+      "fileHash": "bc6527ee",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/operation/distance/DistanceOp": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/operation/distance/DistanceOp.js",
+      "file": "jsts_org_locationtech_jts_operation_distance_DistanceOp.js",
+      "fileHash": "ab1bbb23",
+      "needsInterop": false
+    },
+    "jsts/org/locationtech/jts/operation/valid/IsValidOp": {
+      "src": "../../../../../../../node_modules/jsts/org/locationtech/jts/operation/valid/IsValidOp.js",
+      "file": "jsts_org_locationtech_jts_operation_valid_IsValidOp.js",
+      "fileHash": "f3cac3aa",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../../../../../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "9ce94e32",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-TDI4SO3D": {
+      "file": "chunk-TDI4SO3D.js"
+    },
+    "mapbox-gl-OFVRS5QY": {
+      "file": "mapbox-gl-OFVRS5QY.js"
+    },
+    "chunk-IIGTLTCP": {
+      "file": "chunk-IIGTLTCP.js"
+    },
+    "chunk-QPZ4Y7HS": {
+      "file": "chunk-QPZ4Y7HS.js"
+    },
+    "chunk-5ZBS4CJZ": {
+      "file": "chunk-5ZBS4CJZ.js"
+    },
+    "chunk-2XCQEYA5": {
+      "file": "chunk-2XCQEYA5.js"
+    },
+    "chunk-5WGY4LOE": {
+      "file": "chunk-5WGY4LOE.js"
+    },
+    "chunk-R7J3RT3O": {
+      "file": "chunk-R7J3RT3O.js"
+    },
+    "chunk-D34KQRR6": {
+      "file": "chunk-D34KQRR6.js"
+    },
+    "chunk-PKBKRYSG": {
+      "file": "chunk-PKBKRYSG.js"
+    },
+    "chunk-V35X3KKK": {
+      "file": "chunk-V35X3KKK.js"
+    },
+    "chunk-YFD2NGAP": {
+      "file": "chunk-YFD2NGAP.js"
+    },
+    "chunk-YQIB75HO": {
+      "file": "chunk-YQIB75HO.js"
+    },
+    "chunk-LWNH3KMV": {
+      "file": "chunk-LWNH3KMV.js"
+    },
+    "chunk-Z74VXSLY": {
+      "file": "chunk-Z74VXSLY.js"
+    },
+    "chunk-DC5AMYBS": {
+      "file": "chunk-DC5AMYBS.js"
+    }
+  }
+}

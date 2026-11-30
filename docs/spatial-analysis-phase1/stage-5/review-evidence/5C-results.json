@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "suites": [
+    {
+      "path": "docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\5C-browser\\browser-validation.json",
+      "passed": 14
+    },
+    {
+      "path": "docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\5C-remediation\\remediation-browser.json",
+      "passed": 32
+    },
+    {
+      "path": "docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\5C-remediation-integration\\remediation-integration.json",
+      "passed": 3
+    },
+    {
+      "path": "docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\5C-final-qa\\results.json",
+      "passed": 4
+    },
+    {
+      "path": "docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\cross-browser\\results.json",
+      "passed": 4
+    }
+  ],
+  "harness_setup_failures_retained": 4
+}

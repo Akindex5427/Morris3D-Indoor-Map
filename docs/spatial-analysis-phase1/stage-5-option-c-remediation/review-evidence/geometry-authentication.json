@@ -1,0 +1,70 @@
+{
+  "revision": "12dcc27c78e28215a287d60346dcf737d17c3382",
+  "historical_source_sha256": "6c000b3ddb0827f29f058c583a46717a15d38ed1b719d57c488fd1c5021927dc",
+  "current_source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+  "pairs": [
+    {
+      "historical_fid": 147,
+      "current_objectid": 164,
+      "historical_name": "university honors",
+      "current_name": "Center for Teaching Excellence (0110)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 87,
+      "current_objectid": 98,
+      "historical_name": "center for teaching excellence",
+      "current_name": "University Honors (0181)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 15,
+      "current_objectid": 17,
+      "historical_name": "information desk",
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 16,
+      "current_objectid": 18,
+      "historical_name": "information desk",
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 17,
+      "current_objectid": 19,
+      "historical_name": "information desk",
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 18,
+      "current_objectid": 20,
+      "historical_name": "information desk",
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 19,
+      "current_objectid": 21,
+      "historical_name": "information desk",
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 20,
+      "current_objectid": 22,
+      "historical_name": "information desk",
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "exact_geometry_equal": true
+    },
+    {
+      "historical_fid": 21,
+      "current_objectid": 23,
+      "historical_name": "information desk",
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "exact_geometry_equal": true
+    }
+  ]
+}

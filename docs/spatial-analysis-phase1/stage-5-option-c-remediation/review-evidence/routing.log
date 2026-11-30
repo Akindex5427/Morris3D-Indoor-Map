@@ -1,0 +1,1522 @@
+
+ RUN  v2.1.9 C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates straight and turn instructions from polyline geometry
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '-90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Start. (bearing 90°)
+      2. [straight] Continue straight for 9 meters. (bearing 90°)
+      3. [turn] Turn left toward Destination. (bearing 0°)
+      4. [straight] Your destination, Destination, is just ahead. (bearing 0°)
+      5. [arrival] You have arrived at Destination.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > folds a single nearby landmark into the turn instruction for short segments
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '-90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → 1 selected
+      Browsing Room | side: left | seg: 0 | dist: 0.0m | along: 8.8m
+  instructions → 4 steps
+      1. [start] Start at Start. (bearing 90°)
+      2. [turn] Turn left after Browsing Room on your left, toward Destination. (bearing 0°)
+      3. [straight] Your destination, Destination, is just ahead. (bearing 0°)
+      4. [arrival] You have arrived at Destination.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > produces 'At X, turn' when a landmark is within 5 m of the turn point
+[RouteInstructions] same-floor – floor F2
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '-90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → 1 selected
+      Corner Desk | side: left | seg: 1 | dist: 0.9m | along: 36.3m
+  instructions → 4 steps
+      1. [start] Start at Library Entrance. (bearing 90°)
+      2. [turn] At Corner Desk, turn left toward Reading Room. (bearing 0°)
+      3. [straight] Continue toward Reading Room. (bearing 0°)
+      4. [arrival] You have arrived at Reading Room.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > emits a 'between X and Y' straight instruction when two landmarks flank the route
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '-90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → 2 selected
+      Room A | side: left | seg: 0 | dist: 0.0m | along: 17.6m
+      Room B | side: right | seg: 0 | dist: 0.0m | along: 44.0m
+  instructions → 5 steps
+      1. [start] Start at Start. (bearing 90°)
+      2. [straight] Continue straight between Room A on your left and Room B on your right. (bearing 90°)
+      3. [turn] Turn left toward End. (bearing 0°)
+      4. [straight] Continue toward End. (bearing 0°)
+      5. [arrival] You have arrived at End.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > derives landmark sides from route geometry when side metadata is absent
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → 2 selected
+      North Stack | side: left | seg: 0 | dist: 0.0m | along: 30.8m
+      South Stack | side: right | seg: 0 | dist: 0.0m | along: 30.8m
+  instructions → 3 steps
+      1. [start] Start at Start. (bearing 90°)
+      2. [straight] Continue straight between North Stack on your left and South Stack on your right toward End. (bearing 90°)
+      3. [arrival] You have arrived at End.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > uses route order to say a turn happens after passing a nearby landmark
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'right',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → 1 selected
+      Study Area | side: left | seg: 0 | dist: 0.0m | along: 15.0m
+  instructions → 4 steps
+      1. [start] Start at Start. (bearing 90°)
+      2. [turn] Turn right after Study Area on your left, toward End. (bearing 180°)
+      3. [straight] Continue toward End. (bearing 180°)
+      4. [arrival] You have arrived at End.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > describes the arrival location with a nearby room when one exists
+[RouteInstructions] same-floor – floor F3
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → 1 selected
+      Window Alcove | side: left | seg: 0 | dist: 1.1m | along: 34.3m
+  instructions → 3 steps
+      1. [start] Start at Lobby. (bearing 90°)
+      2. [straight] Continue straight toward Periodicals. (bearing 90°)
+      3. [arrival] You have arrived at Periodicals, with Window Alcove on your left.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > uses graph topology to describe intersection turn choice
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'right',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at start. (bearing 0°)
+      2. [straight] Continue straight for 11 meters. (bearing 0°)
+      3. [turn] Turn right toward Destination. (bearing 90°)
+      4. [straight] Your destination, Destination, is just ahead. (bearing 90°)
+      5. [arrival] You have arrived at Destination.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > uses displayed render coordinates for turn detection
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → none
+  instructions → 3 steps
+      1. [start] Start at Start. (bearing 57.7°)
+      2. [straight] Continue straight toward End. (bearing 57.7°)
+      3. [arrival] You have arrived at End.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates a slight turn instruction for visible bends above the minor threshold
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '-46.7° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'slight-left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Start. (bearing 90°)
+      2. [straight] Continue straight for 9 meters. (bearing 90°)
+      3. [turn] Bear slightly left toward End. (bearing 43.3°)
+      4. [straight] Your destination, End, is just ahead. (bearing 43.3°)
+      5. [arrival] You have arrived at End.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates vertical connector instructions for elevators and stairs
+[RouteInstructions] multi-floor – floor F1
+  coordinates → { rendered: undefined, simplified: undefined }
+  turns → { detected: undefined, angles: undefined, classified: undefined }
+  landmarks → none
+  instructions → 1 steps
+      1. [vertical] Take the elevator to Floor 7.
+  vertical connector → {
+    connectorType: 'elevator',
+    fromFloor: '1',
+    toFloor: '7',
+    fromAccessPoint: { lng: -89.22, lat: 37.715 }
+  }
+[RouteInstructions] multi-floor – floor F1
+  coordinates → { rendered: undefined, simplified: undefined }
+  turns → { detected: undefined, angles: undefined, classified: undefined }
+  landmarks → none
+  instructions → 1 steps
+      1. [vertical] Take the elevator to Floor 7.
+  vertical connector → {
+    connectorType: 'accessible',
+    connectorName: 'Accessible Connector',
+    fromFloor: '1',
+    toFloor: '7',
+    fromAccessPoint: { lng: -89.22, lat: 37.715 }
+  }
+[RouteInstructions] multi-floor – floor undefined
+  coordinates → { rendered: undefined, simplified: undefined }
+  turns → { detected: undefined, angles: undefined, classified: undefined }
+  landmarks → none
+  instructions → 1 steps
+      1. [vertical] Take the stairs to Floor 7. An elevator route is also available from route preferences.
+  vertical connector → [
+    {
+      type: 'vertical-transition',
+      connectorType: 'stairs',
+      availableConnectorTypes: [ 'stairs', 'elevator' ],
+      fromFloor: '1',
+      toFloor: '7',
+      fromAccessPoint: { lng: -89.22, lat: 37.715 }
+    }
+  ]
+  floor segments → []
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates 'between X and Y' when landmarks with explicit sides flank the route
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → 2 selected
+      Maps Collection | side: left | seg: 0 | dist: 2.2m | along: 44.0m
+      Serials Reading | side: right | seg: 0 | dist: 2.2m | along: 44.0m
+  instructions → 3 steps
+      1. [start] Start at Entrance. (bearing 90°)
+      2. [straight] Continue straight between Maps Collection on your left and Serials Reading on your right toward Exit. (bearing 90°)
+      3. [arrival] You have arrived at Exit.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates 'Pass X on your right' for a single right-side landmark
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → 1 selected
+      Current Periodicals | side: right | seg: 0 | dist: 2.2m | along: 44.0m
+  instructions → 3 steps
+      1. [start] Start at Entrance. (bearing 90°)
+      2. [straight] Pass Current Periodicals on your right, then continue toward Exit. (bearing 90°)
+      3. [arrival] You have arrived at Exit.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates 'Pass X on your left' for a single left-side landmark
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → 1 selected
+      Reference Desk | side: left | seg: 0 | dist: 2.2m | along: 44.0m
+  instructions → 3 steps
+      1. [start] Start at Entrance. (bearing 90°)
+      2. [straight] Pass Reference Desk on your left, then continue toward Exit. (bearing 90°)
+      3. [arrival] You have arrived at Exit.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > prefers the closest visible opposite-side corridor pair
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → 4 selected
+      Near Left | side: left | seg: 0 | dist: 1.1m | along: 40.5m
+      Far Left | side: left | seg: 0 | dist: 4.3m | along: 44.0m
+      Far Right | side: right | seg: 0 | dist: 4.3m | along: 44.0m
+      Near Right | side: right | seg: 0 | dist: 1.1m | along: 47.5m
+  instructions → 3 steps
+      1. [start] Start at Entrance. (bearing 90°)
+      2. [straight] Continue straight between Near Left on your left and Near Right on your right toward Exit. (bearing 90°)
+      3. [arrival] You have arrived at Exit.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates exactly one turn instruction for a route with collinear graph-node noise
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 5, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '-90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Entrance. (bearing 90°)
+      2. [straight] Continue straight for 79 meters. (bearing 90°)
+      3. [turn] Turn left toward Archive. (bearing 0°)
+      4. [straight] Continue toward Archive. (bearing 0°)
+      5. [arrival] You have arrived at Archive.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates exactly two turn instructions for an L-then-L route with intermediate noise
+[RouteInstructions] same-floor – floor F2
+  coordinates → { rendered: 5, simplified: 4 }
+  turns → {
+    detected: 2,
+    angles: [ '-90.0° → ', '90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      },
+      {
+        waypointIndex: 2,
+        turnDirection: 'right',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 7 steps
+      1. [start] Start at Lobby. (bearing 90°)
+      2. [straight] Continue straight for 62 meters. (bearing 90°)
+      3. [turn] Turn left. (bearing 0°)
+      4. [straight] Continue straight for 22 meters. (bearing 0°)
+      5. [turn] Turn right toward Reading Room. (bearing 90°)
+      6. [straight] Continue toward Reading Room. (bearing 90°)
+      7. [arrival] You have arrived at Reading Room.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates 'Continue toward [dest]' on a long final approach (no landmarks)
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'right',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Lobby. (bearing 90°)
+      2. [straight] Continue straight for 44 meters. (bearing 90°)
+      3. [turn] Turn right toward Special Collections. (bearing 180°)
+      4. [straight] Continue toward Special Collections. (bearing 180°)
+      5. [arrival] You have arrived at Special Collections.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > uses the selected end room name in the final approach and arrival
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 3, simplified: 3 }
+  turns → {
+    detected: 1,
+    angles: [ '90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'right',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Lobby. (bearing 90°)
+      2. [straight] Continue straight for 44 meters. (bearing 90°)
+      3. [turn] Turn right toward Special Collections. (bearing 180°)
+      4. [straight] Continue toward Special Collections. (bearing 180°)
+      5. [arrival] You have arrived at Special Collections.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates 'Your destination is just ahead' on a short final approach
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → none
+  instructions → 3 steps
+      1. [start] Start at Hallway. (bearing 0°)
+      2. [straight] Your destination, Reading Room, is just ahead. (bearing 0°)
+      3. [arrival] You have arrived at Reading Room.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates 'Continue … toward [dest]' with a corridor pair on long final approach
+[RouteInstructions] same-floor – floor F1
+  coordinates → { rendered: 2, simplified: 2 }
+  turns → { detected: 0, angles: [], classified: [] }
+  landmarks → 2 selected
+      Maps Collection | side: left | seg: 0 | dist: 2.2m | along: 35.2m
+      Serials Reading | side: right | seg: 0 | dist: 2.2m | along: 35.2m
+  instructions → 3 steps
+      1. [start] Start at Entrance. (bearing 90°)
+      2. [straight] Continue straight between Maps Collection on your left and Serials Reading on your right toward Archive. (bearing 90°)
+      3. [arrival] You have arrived at Archive.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > generates exactly three turn instructions for a Z-shaped route
+[RouteInstructions] same-floor – floor F3
+  coordinates → { rendered: 5, simplified: 5 }
+  turns → {
+    detected: 3,
+    angles: [ '90.0° → ', '-90.0° → ', '90.0° → ' ],
+    classified: [
+      {
+        waypointIndex: 1,
+        turnDirection: 'right',
+        intersectionChoice: null,
+        nearestLandmark: null
+      },
+      {
+        waypointIndex: 2,
+        turnDirection: 'left',
+        intersectionChoice: null,
+        nearestLandmark: null
+      },
+      {
+        waypointIndex: 3,
+        turnDirection: 'right',
+        intersectionChoice: null,
+        nearestLandmark: null
+      }
+    ]
+  }
+  landmarks → none
+  instructions → 9 steps
+      1. [start] Start at Start. (bearing 90°)
+      2. [straight] Continue straight for 44 meters. (bearing 90°)
+      3. [turn] Turn right. (bearing 180°)
+      4. [straight] Continue straight for 11 meters. (bearing 180°)
+      5. [turn] Turn left. (bearing 90°)
+      6. [straight] Continue straight for 53 meters. (bearing 90°)
+      7. [turn] Turn right toward End. (bearing 180°)
+      8. [straight] Your destination, End, is just ahead. (bearing 180°)
+      9. [arrival] You have arrived at End.
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > uses real connector name in approach and exit instructions
+[RouteInstructions] multi-floor – floor undefined
+  coordinates → { rendered: undefined, simplified: undefined }
+  turns → { detected: undefined, angles: undefined, classified: undefined }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Reading Room. (bearing 90°)
+      2. [straight] Continue straight toward the staircase. (bearing 90°)
+      3. [vertical] Take the staircase to Floor 3.
+      4. [straight] Exit on Floor 3 and continue straight toward Special Collections. (bearing 90°)
+      5. [arrival] You have arrived at Special Collections.
+  vertical connector → [
+    {
+      type: 'vertical-transition',
+      connectorType: 'stairs',
+      connectorId: 'stairs-1',
+      connectorName: 'Main Staircase',
+      fromFloor: '1',
+      toFloor: '3',
+      fromAccessPoint: { lng: -89.2201, lat: 37.715 },
+      toAccessPoint: { lng: -89.2201, lat: 37.715 },
+      instruction: ''
+    }
+  ]
+  floor segments → [
+    {
+      floorId: 'F1',
+      renderedRouteCoordinateCount: 2,
+      simplifiedRouteCoordinateCount: 2,
+      orderedRouteCoordinates: [ [Object], [Object] ],
+      computedBearings: [ [Object] ],
+      computedTurnAngles: [],
+      classifiedTurnDirections: [],
+      meaningfulTurnCount: 0,
+      landmarksByTurn: [],
+      instructionCount: 2
+    },
+    {
+      floorId: 'F3',
+      renderedRouteCoordinateCount: 2,
+      simplifiedRouteCoordinateCount: 2,
+      orderedRouteCoordinates: [ [Object], [Object] ],
+      computedBearings: [ [Object] ],
+      computedTurnAngles: [],
+      classifiedTurnDirections: [],
+      meaningfulTurnCount: 0,
+      landmarksByTurn: [],
+      instructionCount: 2
+    }
+  ]
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > uses landmarks only from the active floor segment
+[RouteInstructions] multi-floor – floor undefined
+  coordinates → { rendered: undefined, simplified: undefined }
+  turns → { detected: undefined, angles: undefined, classified: undefined }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Lobby. (bearing 90°)
+      2. [straight] Continue straight toward the staircase. (bearing 90°)
+      3. [vertical] Take the staircase to Floor 7.
+      4. [straight] Exit on Floor 7 and pass Floor Seven Desk on your left, then continue toward Archive. (bearing 90°)
+      5. [arrival] You have arrived at Archive.
+  vertical connector → [
+    {
+      type: 'vertical-transition',
+      connectorType: 'stairs',
+      connectorName: 'stair case',
+      fromFloor: '1',
+      toFloor: '7',
+      fromAccessPoint: { lng: -89.2201, lat: 37.715 },
+      toAccessPoint: { lng: -89.2201, lat: 37.715 }
+    }
+  ]
+  floor segments → [
+    {
+      floorId: 'F1',
+      renderedRouteCoordinateCount: 2,
+      simplifiedRouteCoordinateCount: 2,
+      orderedRouteCoordinates: [ [Object], [Object] ],
+      computedBearings: [ [Object] ],
+      computedTurnAngles: [],
+      classifiedTurnDirections: [],
+      meaningfulTurnCount: 0,
+      landmarksByTurn: [],
+      instructionCount: 2
+    },
+    {
+      floorId: 'F7',
+      renderedRouteCoordinateCount: 2,
+      simplifiedRouteCoordinateCount: 2,
+      orderedRouteCoordinates: [ [Object], [Object] ],
+      computedBearings: [ [Object] ],
+      computedTurnAngles: [],
+      classifiedTurnDirections: [],
+      meaningfulTurnCount: 0,
+      landmarksByTurn: [],
+      instructionCount: 2
+    }
+  ]
+
+stdout | src/utils/routeInstructions.test.js > routeInstructions > emits 'Proceed to the stairs' for a short final approach to the connector
+[RouteInstructions] multi-floor – floor undefined
+  coordinates → { rendered: undefined, simplified: undefined }
+  turns → { detected: undefined, angles: undefined, classified: undefined }
+  landmarks → none
+  instructions → 5 steps
+      1. [start] Start at Lobby. (bearing 0°)
+      2. [straight] Proceed to the elevator. (bearing 0°)
+      3. [vertical] Take the elevator to Floor 3.
+      4. [straight] Exit on Floor 3 and continue straight toward Archive. (bearing 90°)
+      5. [arrival] You have arrived at Archive.
+  vertical connector → [
+    {
+      type: 'vertical-transition',
+      connectorType: 'elevator',
+      connectorId: 'lift-1',
+      connectorName: 'Main Elevator',
+      fromFloor: '1',
+      toFloor: '3',
+      fromAccessPoint: { lng: -89.2201, lat: 37.71508 },
+      toAccessPoint: { lng: -89.2201, lat: 37.71508 },
+      instruction: ''
+    }
+  ]
+  floor segments → [
+    {
+      floorId: 'F1',
+      renderedRouteCoordinateCount: 2,
+      simplifiedRouteCoordinateCount: 2,
+      orderedRouteCoordinates: [ [Object], [Object] ],
+      computedBearings: [ [Object] ],
+      computedTurnAngles: [],
+      classifiedTurnDirections: [],
+      meaningfulTurnCount: 0,
+      landmarksByTurn: [],
+      instructionCount: 2
+    },
+    {
+      floorId: 'F3',
+      renderedRouteCoordinateCount: 2,
+      simplifiedRouteCoordinateCount: 2,
+      orderedRouteCoordinates: [ [Object], [Object] ],
+      computedBearings: [ [Object] ],
+      computedTurnAngles: [],
+      classifiedTurnDirections: [],
+      meaningfulTurnCount: 0,
+      landmarksByTurn: [],
+      instructionCount: 2
+    }
+  ]
+
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > classifies dynamic turn angles from route geometry
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates straight and turn instructions from polyline geometry
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > folds a single nearby landmark into the turn instruction for short segments
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > produces 'At X, turn' when a landmark is within 5 m of the turn point
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > emits a 'between X and Y' straight instruction when two landmarks flank the route
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > derives landmark sides from route geometry when side metadata is absent
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > uses route order to say a turn happens after passing a nearby landmark
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > describes the arrival location with a nearby room when one exists
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > uses graph topology to describe intersection turn choice
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > uses displayed render coordinates for turn detection
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates a slight turn instruction for visible bends above the minor threshold
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates vertical connector instructions for elevators and stairs
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates 'between X and Y' when landmarks with explicit sides flank the route
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates 'Pass X on your right' for a single right-side landmark
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates 'Pass X on your left' for a single left-side landmark
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > prefers the closest visible opposite-side corridor pair
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates exactly one turn instruction for a route with collinear graph-node noise
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates exactly two turn instructions for an L-then-L route with intermediate noise
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates 'Continue toward [dest]' on a long final approach (no landmarks)
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > uses the selected end room name in the final approach and arrival
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates 'Your destination is just ahead' on a short final approach
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates 'Continue … toward [dest]' with a corridor pair on long final approach
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > generates exactly three turn instructions for a Z-shaped route
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > uses real connector name in approach and exit instructions
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > uses landmarks only from the active floor segment
+ ✓ src/utils/routeInstructions.test.js > routeInstructions > emits 'Proceed to the stairs' for a short final approach to the connector
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F0
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F1
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F2
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F3
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F4
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F5
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F6
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > indexes every identifiable valid feature on F7
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > retains duplicate names as separate identifiable features across floors
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > retains all nine unnamed features by their actual identifiers
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > normalizes case, whitespace, punctuation, accents and partial numbers
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > ranks exact matches before partial names and never truncates results to eight
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > reports missing attributes and invalid geometry without manufacturing names
+ ✓ src/utils/roomCatalog.test.js > authoritative room catalog > disambiguates repeated identifiers without displaying invented IDs
+ ✓ src/utils/roomCatalog.test.js > shared asynchronous room sources > shares in-flight loads and completes all eight floors despite out-of-order responses
+ ✓ src/utils/roomCatalog.test.js > shared asynchronous room sources > exposes failed floors and retries only missing sources without combined-export substitution
+ ✓ src/utils/roomCatalog.test.js > shared asynchronous room sources > updates the index when a source reloads and rejects a stale publication
+stdout | routing/multiFloorRouter.test.ts > multi-floor routing orchestration > builds stair connectors and returns horizontal plus symbolic vertical segments
+[MultiFloorRoute] startFloor 1
+[MultiFloorRoute] destinationFloor 7
+[MultiFloorRoute] candidate vertical connectors found {
+  totalConnectors: 1,
+  usableConnectors: 1,
+  connectors: [
+    {
+      id: 'stairs-1-1',
+      type: 'stairs',
+      floors: [Array],
+      accessPoints: [Object],
+      accessPointOptions: [Object],
+      featureKeysByFloor: [Object],
+      name: 'stairs area',
+      debug: [Object]
+    }
+  ]
+}
+[MultiFloorRoute] selected vertical connector {
+  id: 'stairs-1-1',
+  type: 'stairs',
+  floors: [ '1', '7' ],
+  accessPoints: {
+    '1': { lng: -89.220002, lat: 37.709998 },
+    '7': { lng: -89.220012, lat: 37.710007999999995 }
+  },
+  accessPointOptions: { '1': [ [Object] ], '7': [ [Object] ] },
+  featureKeysByFloor: { '1': [ 'stairs area' ], '7': [ 'stair case' ] },
+  name: 'stairs area',
+  debug: { featureCount: 2, snapDistances: { '1': 1, '7': 1 } }
+}
+[MultiFloorRoute] selected elevator ID null
+[MultiFloorRoute] continuity diagnostics {
+  connectorId: 'stairs-1-1',
+  connectorType: 'stairs',
+  originFloorElevatorNode: null,
+  destinationFloorElevatorNode: null,
+  originFloorRouteEndNode: null,
+  destinationFloorRouteStartNode: null,
+  routeNodeCountBeforeElevator: 2,
+  routeNodeCountAfterElevator: 2,
+  centerlineContinuity: {
+    originRouteEndsAtConnector: true,
+    destinationRouteStartsAtConnector: true
+  },
+  selectedConnectorAccessPoints: {
+    '1': { lng: -89.220002, lat: 37.709998 },
+    '7': { lng: -89.220012, lat: 37.710007999999995 }
+  },
+  connectorAccessOptionCounts: { '1': 1, '7': 1 },
+  startFloorRouteDistance: 200,
+  destinationFloorRouteDistance: 202,
+  verticalTransitionFloors: [ '1', '7' ],
+  totalCost: 2000000582
+}
+[MultiFloorRoute] start floor route distance 200
+[MultiFloorRoute] destination floor route distance 202
+[MultiFloorRoute] vertical transition floors [ '1', '7' ]
+[MultiFloorRoute] final route segments generated [
+  {
+    floorId: '1',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 200,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 200,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  },
+  {
+    type: 'vertical-transition',
+    connectorType: 'stairs',
+    connectorId: 'stairs-1-1',
+    connectorName: 'stairs area',
+    fromFloor: '1',
+    toFloor: '7',
+    fromAccessPoint: { lng: -89.220002, lat: 37.709998 },
+    toAccessPoint: { lng: -89.220012, lat: 37.710007999999995 },
+    instruction: 'Take the stairs from Floor 1 to Floor 7',
+    availableConnectorTypes: [ 'stairs' ]
+  },
+  {
+    floorId: '7',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 202,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 202,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  }
+]
+
+stdout | routing/multiFloorRouter.test.ts > multi-floor routing orchestration > selects an elevator by default when one connects both route floors
+[MultiFloorRoute] startFloor 1
+[MultiFloorRoute] destinationFloor 7
+[MultiFloorRoute] candidate vertical connectors found {
+  totalConnectors: 2,
+  usableConnectors: 2,
+  connectors: [
+    {
+      id: 'elevator-2-2',
+      type: 'elevator',
+      floors: [Array],
+      accessPoints: [Object],
+      accessPointOptions: [Object],
+      featureKeysByFloor: [Object],
+      name: 'elevator',
+      debug: [Object]
+    },
+    {
+      id: 'stairs-1-1',
+      type: 'stairs',
+      floors: [Array],
+      accessPoints: [Object],
+      accessPointOptions: [Object],
+      featureKeysByFloor: [Object],
+      name: 'stairs area',
+      debug: [Object]
+    }
+  ]
+}
+[MultiFloorRoute] selected vertical connector {
+  id: 'elevator-2-2',
+  type: 'elevator',
+  floors: [ '1', '7' ],
+  accessPoints: {
+    '1': { lng: -89.22500199999999, lat: 37.714998 },
+    '7': { lng: -89.22501199999999, lat: 37.715008 }
+  },
+  accessPointOptions: { '1': [ [Object] ], '7': [ [Object] ] },
+  featureKeysByFloor: { '1': [ 'elevator' ], '7': [ 'elevator' ] },
+  name: 'elevator',
+  debug: { featureCount: 2, snapDistances: { '1': 1, '7': 1 } }
+}
+[MultiFloorRoute] selected elevator ID elevator-2-2
+[MultiFloorRoute] continuity diagnostics {
+  connectorId: 'elevator-2-2',
+  connectorType: 'elevator',
+  originFloorElevatorNode: null,
+  destinationFloorElevatorNode: null,
+  originFloorRouteEndNode: null,
+  destinationFloorRouteStartNode: null,
+  routeNodeCountBeforeElevator: 2,
+  routeNodeCountAfterElevator: 2,
+  centerlineContinuity: {
+    originRouteEndsAtConnector: true,
+    destinationRouteStartsAtConnector: true
+  },
+  selectedConnectorAccessPoints: {
+    '1': { lng: -89.22500199999999, lat: 37.714998 },
+    '7': { lng: -89.22501199999999, lat: 37.715008 }
+  },
+  connectorAccessOptionCounts: { '1': 1, '7': 1 },
+  startFloorRouteDistance: 800,
+  destinationFloorRouteDistance: 1202,
+  verticalTransitionFloors: [ '1', '7' ],
+  totalCost: 2182
+}
+[MultiFloorRoute] start floor route distance 800
+[MultiFloorRoute] destination floor route distance 1202
+[MultiFloorRoute] vertical transition floors [ '1', '7' ]
+[MultiFloorRoute] final route segments generated [
+  {
+    floorId: '1',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 800,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 800,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  },
+  {
+    type: 'vertical-transition',
+    connectorType: 'elevator',
+    connectorId: 'elevator-2-2',
+    connectorName: 'elevator',
+    fromFloor: '1',
+    toFloor: '7',
+    fromAccessPoint: { lng: -89.22500199999999, lat: 37.714998 },
+    toAccessPoint: { lng: -89.22501199999999, lat: 37.715008 },
+    instruction: 'Take the elevator from Floor 1 to Floor 7',
+    availableConnectorTypes: [ 'elevator', 'stairs' ]
+  },
+  {
+    floorId: '7',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 1202,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 1202,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  }
+]
+
+stdout | routing/multiFloorRouter.test.ts > multi-floor routing orchestration > recomputes and enforces connector-bound horizontal endpoints
+[MultiFloorRoute] startFloor 1
+[MultiFloorRoute] destinationFloor 4
+[MultiFloorRoute] candidate vertical connectors found {
+  totalConnectors: 1,
+  usableConnectors: 1,
+  connectors: [
+    {
+      id: 'elevator-1-1',
+      type: 'elevator',
+      floors: [Array],
+      accessPoints: [Object],
+      accessPointOptions: [Object],
+      featureKeysByFloor: [Object],
+      name: 'elevator',
+      debug: [Object]
+    }
+  ]
+}
+[MultiFloorRoute] selected vertical connector {
+  id: 'elevator-1-1',
+  type: 'elevator',
+  floors: [ '1', '4' ],
+  accessPoints: {
+    '1': { lng: -89.22500199999999, lat: 37.714998 },
+    '4': { lng: -89.22501199999999, lat: 37.715008 }
+  },
+  accessPointOptions: { '1': [ [Object] ], '4': [ [Object] ] },
+  featureKeysByFloor: { '1': [ 'elevator' ], '4': [ 'elevator' ] },
+  name: 'elevator',
+  debug: { featureCount: 2, snapDistances: { '1': 1, '4': 1 } }
+}
+[MultiFloorRoute] selected elevator ID elevator-1-1
+[MultiFloorRoute] continuity diagnostics {
+  connectorId: 'elevator-1-1',
+  connectorType: 'elevator',
+  originFloorElevatorNode: null,
+  destinationFloorElevatorNode: null,
+  originFloorRouteEndNode: null,
+  destinationFloorRouteStartNode: null,
+  routeNodeCountBeforeElevator: 2,
+  routeNodeCountAfterElevator: 2,
+  centerlineContinuity: {
+    originRouteEndsAtConnector: true,
+    destinationRouteStartsAtConnector: true
+  },
+  selectedConnectorAccessPoints: {
+    '1': { lng: -89.22500199999999, lat: 37.714998 },
+    '4': { lng: -89.22501199999999, lat: 37.715008 }
+  },
+  connectorAccessOptionCounts: { '1': 1, '4': 1 },
+  startFloorRouteDistance: 800,
+  destinationFloorRouteDistance: 1202,
+  verticalTransitionFloors: [ '1', '4' ],
+  totalCost: 2092
+}
+[MultiFloorRoute] start floor route distance 800
+[MultiFloorRoute] destination floor route distance 1202
+[MultiFloorRoute] vertical transition floors [ '1', '4' ]
+[MultiFloorRoute] final route segments generated [
+  {
+    floorId: '1',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 800,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 800,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  },
+  {
+    type: 'vertical-transition',
+    connectorType: 'elevator',
+    connectorId: 'elevator-1-1',
+    connectorName: 'elevator',
+    fromFloor: '1',
+    toFloor: '4',
+    fromAccessPoint: { lng: -89.22500199999999, lat: 37.714998 },
+    toAccessPoint: { lng: -89.22501199999999, lat: 37.715008 },
+    instruction: 'Take the elevator from Floor 1 to Floor 4',
+    availableConnectorTypes: [ 'elevator' ]
+  },
+  {
+    floorId: '4',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 1202,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 1202,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  }
+]
+
+stdout | routing/multiFloorRouter.test.ts > multi-floor routing orchestration > allows explicit stairs-first routing to override the default elevator preference
+[MultiFloorRoute] startFloor 1
+[MultiFloorRoute] destinationFloor 7
+[MultiFloorRoute] candidate vertical connectors found {
+  totalConnectors: 2,
+  usableConnectors: 2,
+  connectors: [
+    {
+      id: 'stairs-1-1',
+      type: 'stairs',
+      floors: [Array],
+      accessPoints: [Object],
+      accessPointOptions: [Object],
+      featureKeysByFloor: [Object],
+      name: 'stairs area',
+      debug: [Object]
+    },
+    {
+      id: 'elevator-2-2',
+      type: 'elevator',
+      floors: [Array],
+      accessPoints: [Object],
+      accessPointOptions: [Object],
+      featureKeysByFloor: [Object],
+      name: 'elevator',
+      debug: [Object]
+    }
+  ]
+}
+[MultiFloorRoute] selected vertical connector {
+  id: 'stairs-1-1',
+  type: 'stairs',
+  floors: [ '1', '7' ],
+  accessPoints: {
+    '1': { lng: -89.220002, lat: 37.709998 },
+    '7': { lng: -89.220012, lat: 37.710007999999995 }
+  },
+  accessPointOptions: { '1': [ [Object] ], '7': [ [Object] ] },
+  featureKeysByFloor: { '1': [ 'stairs area' ], '7': [ 'stair case' ] },
+  name: 'stairs area',
+  debug: { featureCount: 2, snapDistances: { '1': 1, '7': 1 } }
+}
+[MultiFloorRoute] selected elevator ID null
+[MultiFloorRoute] continuity diagnostics {
+  connectorId: 'stairs-1-1',
+  connectorType: 'stairs',
+  originFloorElevatorNode: null,
+  destinationFloorElevatorNode: null,
+  originFloorRouteEndNode: null,
+  destinationFloorRouteStartNode: null,
+  routeNodeCountBeforeElevator: 2,
+  routeNodeCountAfterElevator: 2,
+  centerlineContinuity: {
+    originRouteEndsAtConnector: true,
+    destinationRouteStartsAtConnector: true
+  },
+  selectedConnectorAccessPoints: {
+    '1': { lng: -89.220002, lat: 37.709998 },
+    '7': { lng: -89.220012, lat: 37.710007999999995 }
+  },
+  connectorAccessOptionCounts: { '1': 1, '7': 1 },
+  startFloorRouteDistance: 200,
+  destinationFloorRouteDistance: 202,
+  verticalTransitionFloors: [ '1', '7' ],
+  totalCost: 582
+}
+[MultiFloorRoute] start floor route distance 200
+[MultiFloorRoute] destination floor route distance 202
+[MultiFloorRoute] vertical transition floors [ '1', '7' ]
+[MultiFloorRoute] final route segments generated [
+  {
+    floorId: '1',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 200,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 200,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  },
+  {
+    type: 'vertical-transition',
+    connectorType: 'stairs',
+    connectorId: 'stairs-1-1',
+    connectorName: 'stairs area',
+    fromFloor: '1',
+    toFloor: '7',
+    fromAccessPoint: { lng: -89.220002, lat: 37.709998 },
+    toAccessPoint: { lng: -89.220012, lat: 37.710007999999995 },
+    instruction: 'Take the stairs from Floor 1 to Floor 7',
+    availableConnectorTypes: [ 'elevator', 'stairs' ]
+  },
+  {
+    floorId: '7',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 202,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 202,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  }
+]
+
+stdout | routing/multiFloorRouter.test.ts > multi-floor routing orchestration > falls back to stairs when no elevator connects both route floors
+[MultiFloorRoute] startFloor 1
+[MultiFloorRoute] destinationFloor 7
+[MultiFloorRoute] candidate vertical connectors found {
+  totalConnectors: 1,
+  usableConnectors: 1,
+  connectors: [
+    {
+      id: 'stairs-1-1',
+      type: 'stairs',
+      floors: [Array],
+      accessPoints: [Object],
+      accessPointOptions: [Object],
+      featureKeysByFloor: [Object],
+      name: 'stairs area',
+      debug: [Object]
+    }
+  ]
+}
+[MultiFloorRoute] selected vertical connector {
+  id: 'stairs-1-1',
+  type: 'stairs',
+  floors: [ '1', '7' ],
+  accessPoints: {
+    '1': { lng: -89.220002, lat: 37.709998 },
+    '7': { lng: -89.220012, lat: 37.710007999999995 }
+  },
+  accessPointOptions: { '1': [ [Object] ], '7': [ [Object] ] },
+  featureKeysByFloor: { '1': [ 'stairs area' ], '7': [ 'stair case' ] },
+  name: 'stairs area',
+  debug: { featureCount: 2, snapDistances: { '1': 1, '7': 1 } }
+}
+[MultiFloorRoute] selected elevator ID null
+[MultiFloorRoute] continuity diagnostics {
+  connectorId: 'stairs-1-1',
+  connectorType: 'stairs',
+  originFloorElevatorNode: null,
+  destinationFloorElevatorNode: null,
+  originFloorRouteEndNode: null,
+  destinationFloorRouteStartNode: null,
+  routeNodeCountBeforeElevator: 2,
+  routeNodeCountAfterElevator: 2,
+  centerlineContinuity: {
+    originRouteEndsAtConnector: true,
+    destinationRouteStartsAtConnector: true
+  },
+  selectedConnectorAccessPoints: {
+    '1': { lng: -89.220002, lat: 37.709998 },
+    '7': { lng: -89.220012, lat: 37.710007999999995 }
+  },
+  connectorAccessOptionCounts: { '1': 1, '7': 1 },
+  startFloorRouteDistance: 200,
+  destinationFloorRouteDistance: 202,
+  verticalTransitionFloors: [ '1', '7' ],
+  totalCost: 2000000582
+}
+[MultiFloorRoute] start floor route distance 200
+[MultiFloorRoute] destination floor route distance 202
+[MultiFloorRoute] vertical transition floors [ '1', '7' ]
+[MultiFloorRoute] final route segments generated [
+  {
+    floorId: '1',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 200,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 200,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  },
+  {
+    type: 'vertical-transition',
+    connectorType: 'stairs',
+    connectorId: 'stairs-1-1',
+    connectorName: 'stairs area',
+    fromFloor: '1',
+    toFloor: '7',
+    fromAccessPoint: { lng: -89.220002, lat: 37.709998 },
+    toAccessPoint: { lng: -89.220012, lat: 37.710007999999995 },
+    instruction: 'Take the stairs from Floor 1 to Floor 7',
+    availableConnectorTypes: [ 'stairs' ]
+  },
+  {
+    floorId: '7',
+    type: 'horizontal',
+    coordinates: [ [Object], [Object] ],
+    renderCoordinates: [ [Object], [Object] ],
+    distance: 202,
+    waypointCount: 2,
+    route: {
+      success: true,
+      coordinates: [Array],
+      renderCoordinates: [Array],
+      distance: 202,
+      waypointCount: 2,
+      debug: [Object]
+    }
+  }
+]
+
+ ✓ routing/multiFloorRouter.test.ts > multi-floor routing orchestration > delegates same-floor routes directly to the existing floor router
+ ✓ routing/multiFloorRouter.test.ts > multi-floor routing orchestration > builds stair connectors and returns horizontal plus symbolic vertical segments
+ ✓ routing/multiFloorRouter.test.ts > multi-floor routing orchestration > selects an elevator by default when one connects both route floors
+ ✓ routing/multiFloorRouter.test.ts > multi-floor routing orchestration > recomputes and enforces connector-bound horizontal endpoints
+ ✓ routing/multiFloorRouter.test.ts > multi-floor routing orchestration > allows explicit stairs-first routing to override the default elevator preference
+ ✓ routing/multiFloorRouter.test.ts > multi-floor routing orchestration > falls back to stairs when no elevator connects both route floors
+ ✓ routing/multiFloorRouter.test.ts > centerline graph endpoint snapping > merges visually connected endpoints within the configured node tolerance
+ ✓ src/utils/routeProximity.test.js > filled polygon route proximity in local meters > returns zero for a route wholly inside a large room
+ ✓ src/utils/routeProximity.test.js > filled polygon route proximity in local meters > treats a polygon hole as outside, not a room
+ ✓ src/utils/routeProximity.test.js > filled polygon route proximity in local meters > finds the nearest multipart component
+ ✓ src/utils/routeProximity.test.js > filled polygon route proximity in local meters > handles a concave notch without treating its bounding box as filled
+ ✓ src/utils/routeProximity.test.js > filled polygon route proximity in local meters > rejects an invalid self-intersection
+ ✓ src/utils/routeProximity.test.js > filled polygon route proximity in local meters > reuses cached geometry results without aliasing a new route
+ ✓ src/utils/routeLabelIdentity.test.js > route label provenance > keeps identical names separate within and across floors, and survives renaming
+ ✓ src/utils/routeLabelIdentity.test.js > route label provenance > maps reversed export order and independent IDs by exact floor/footprint
+ ✓ src/utils/routeLabelIdentity.test.js > route label provenance > does not guess an ambiguous, shifted, or wrong-floor match
+ ✓ src/utils/routeLabelIdentity.test.js > route label provenance > retains catalog row disambiguation for duplicate source IDs
+ ✓ src/utils/routeLabelIdentity.test.js > route label provenance > allows the measured nine-decimal export rounding without changing either geometry
+ ✓ src/utils/routeLabelIdentity.test.js > route label provenance > does not deduplicate two nearby rooms or exclude an endpoint namesake by name
+stdout | src/utils/routeLandmarks.test.js > routeLandmarks > finds nearby rooms and assigns side from route travel direction
+[Landmarks:candidates] 1 item(s)
+  ┌─────────┬─────────────────┬────────┬─────┬──────────┬──────────┐
+  │ (index) │ name            │ side   │ seg │ dist     │ along    │
+  ├─────────┼─────────────────┼────────┼─────┼──────────┼──────────┤
+  │ 0       │ 'Browsing Room' │ 'left' │ 0   │ '1.67 m' │ '7.04 m' │
+  └─────────┴─────────────────┴────────┴─────┴──────────┴──────────┘
+[Landmarks:candidates by segment]
+  segment 0
+    ┌─────────┬─────────────────┬────────┬─────────┬────────────────┬─────────────┬───────────┬──────────┬──────────┬───────────┐
+    │ (index) │ name            │ side   │ segment │ distanceMeters │ alongMeters │ routeLng  │ routeLat │ labelLng │ labelLat  │
+    ├─────────┼─────────────────┼────────┼─────────┼────────────────┼─────────────┼───────────┼──────────┼──────────┼───────────┤
+    │ 0       │ 'Browsing Room' │ 'left' │ 0       │ 1.67           │ 7.04        │ -89.22022 │ 37.715   │ -89.2202 │ 37.715025 │
+    └─────────┴─────────────────┴────────┴─────────┴────────────────┴─────────────┴───────────┴──────────┴──────────┴───────────┘
+[Landmarks:deduped] 1 item(s)
+  ┌─────────┬─────────────────┬────────┬─────┬──────────┬──────────┐
+  │ (index) │ name            │ side   │ seg │ dist     │ along    │
+  ├─────────┼─────────────────┼────────┼─────┼──────────┼──────────┤
+  │ 0       │ 'Browsing Room' │ 'left' │ 0   │ '1.67 m' │ '7.04 m' │
+  └─────────┴─────────────────┴────────┴─────┴──────────┴──────────┘
+[Landmarks:selected] 1 item(s)
+  ┌─────────┬─────────────────┬────────┬─────┬──────────┬──────────┐
+  │ (index) │ name            │ side   │ seg │ dist     │ along    │
+  ├─────────┼─────────────────┼────────┼─────┼──────────┼──────────┤
+  │ 0       │ 'Browsing Room' │ 'left' │ 0   │ '1.67 m' │ '7.04 m' │
+  └─────────┴─────────────────┴────────┴─────┴──────────┴──────────┘
+[Landmarks:selected by segment]
+  segment 0
+    ┌─────────┬─────────────────┬────────┬─────────┬────────────────┬─────────────┬───────────┬──────────┬──────────┬───────────┐
+    │ (index) │ name            │ side   │ segment │ distanceMeters │ alongMeters │ routeLng  │ routeLat │ labelLng │ labelLat  │
+    ├─────────┼─────────────────┼────────┼─────────┼────────────────┼─────────────┼───────────┼──────────┼──────────┼───────────┤
+    │ 0       │ 'Browsing Room' │ 'left' │ 0       │ 1.67           │ 7.04        │ -89.22022 │ 37.715   │ -89.2202 │ 37.715025 │
+    └─────────┴─────────────────┴────────┴─────────┴────────────────┴─────────────┴───────────┴──────────┴──────────┴───────────┘
+
+stdout | src/utils/routeLandmarks.test.js > routeLandmarks > excludes start and destination rooms from normal landmark detection
+[Landmarks:candidates by segment]
+  none
+[Landmarks:selected by segment]
+  none
+
+stdout | src/utils/routeLandmarks.test.js > routeLandmarks > returns both sides of a corridor when rooms flank the route on left and right
+[Landmarks:candidates] 2 item(s)
+  ┌─────────┬────────────────┬─────────┬─────┬──────────┬───────────┐
+  │ (index) │ name           │ side    │ seg │ dist     │ along     │
+  ├─────────┼────────────────┼─────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Journals A–D' │ 'left'  │ 0   │ '2.23 m' │ '17.61 m' │
+  │ 1       │ 'Journals E–H' │ 'right' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴────────────────┴─────────┴─────┴──────────┴───────────┘
+[Landmarks:candidates by segment]
+  segment 0
+    ┌─────────┬────────────────┬─────────┬─────────┬────────────────┬─────────────┬──────────┬──────────┬──────────┬──────────┐
+    │ (index) │ name           │ side    │ segment │ distanceMeters │ alongMeters │ routeLng │ routeLat │ labelLng │ labelLat │
+    ├─────────┼────────────────┼─────────┼─────────┼────────────────┼─────────────┼──────────┼──────────┼──────────┼──────────┤
+    │ 0       │ 'Journals A–D' │ 'left'  │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.71505 │
+    │ 1       │ 'Journals E–H' │ 'right' │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.71495 │
+    └─────────┴────────────────┴─────────┴─────────┴────────────────┴─────────────┴──────────┴──────────┴──────────┴──────────┘
+[Landmarks:deduped] 2 item(s)
+  ┌─────────┬────────────────┬─────────┬─────┬──────────┬───────────┐
+  │ (index) │ name           │ side    │ seg │ dist     │ along     │
+  ├─────────┼────────────────┼─────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Journals A–D' │ 'left'  │ 0   │ '2.23 m' │ '17.61 m' │
+  │ 1       │ 'Journals E–H' │ 'right' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴────────────────┴─────────┴─────┴──────────┴───────────┘
+[Landmarks:selected] 2 item(s)
+  ┌─────────┬────────────────┬─────────┬─────┬──────────┬───────────┐
+  │ (index) │ name           │ side    │ seg │ dist     │ along     │
+  ├─────────┼────────────────┼─────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Journals A–D' │ 'left'  │ 0   │ '2.23 m' │ '17.61 m' │
+  │ 1       │ 'Journals E–H' │ 'right' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴────────────────┴─────────┴─────┴──────────┴───────────┘
+[Landmarks:selected by segment]
+  segment 0
+    ┌─────────┬────────────────┬─────────┬─────────┬────────────────┬─────────────┬──────────┬──────────┬──────────┬──────────┐
+    │ (index) │ name           │ side    │ segment │ distanceMeters │ alongMeters │ routeLng │ routeLat │ labelLng │ labelLat │
+    ├─────────┼────────────────┼─────────┼─────────┼────────────────┼─────────────┼──────────┼──────────┼──────────┼──────────┤
+    │ 0       │ 'Journals A–D' │ 'left'  │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.71505 │
+    │ 1       │ 'Journals E–H' │ 'right' │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.71495 │
+    └─────────┴────────────────┴─────────┴─────────┴────────────────┴─────────────┴──────────┴──────────┴──────────┴──────────┘
+
+stdout | src/utils/routeLandmarks.test.js > routeLandmarks > returns only one landmark when a single room is near the route on one side
+[Landmarks:candidates] 1 item(s)
+  ┌─────────┬─────────────────────┬────────┬─────┬──────────┬───────────┐
+  │ (index) │ name                │ side   │ seg │ dist     │ along     │
+  ├─────────┼─────────────────────┼────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Reference Section' │ 'left' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴─────────────────────┴────────┴─────┴──────────┴───────────┘
+[Landmarks:candidates by segment]
+  segment 0
+    ┌─────────┬─────────────────────┬────────┬─────────┬────────────────┬─────────────┬──────────┬──────────┬──────────┬───────────┐
+    │ (index) │ name                │ side   │ segment │ distanceMeters │ alongMeters │ routeLng │ routeLat │ labelLng │ labelLat  │
+    ├─────────┼─────────────────────┼────────┼─────────┼────────────────┼─────────────┼──────────┼──────────┼──────────┼───────────┤
+    │ 0       │ 'Reference Section' │ 'left' │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.715045 │
+    └─────────┴─────────────────────┴────────┴─────────┴────────────────┴─────────────┴──────────┴──────────┴──────────┴───────────┘
+[Landmarks:deduped] 1 item(s)
+  ┌─────────┬─────────────────────┬────────┬─────┬──────────┬───────────┐
+  │ (index) │ name                │ side   │ seg │ dist     │ along     │
+  ├─────────┼─────────────────────┼────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Reference Section' │ 'left' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴─────────────────────┴────────┴─────┴──────────┴───────────┘
+[Landmarks:selected] 1 item(s)
+  ┌─────────┬─────────────────────┬────────┬─────┬──────────┬───────────┐
+  │ (index) │ name                │ side   │ seg │ dist     │ along     │
+  ├─────────┼─────────────────────┼────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Reference Section' │ 'left' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴─────────────────────┴────────┴─────┴──────────┴───────────┘
+[Landmarks:selected by segment]
+  segment 0
+    ┌─────────┬─────────────────────┬────────┬─────────┬────────────────┬─────────────┬──────────┬──────────┬──────────┬───────────┐
+    │ (index) │ name                │ side   │ segment │ distanceMeters │ alongMeters │ routeLng │ routeLat │ labelLng │ labelLat  │
+    ├─────────┼─────────────────────┼────────┼─────────┼────────────────┼─────────────┼──────────┼──────────┼──────────┼───────────┤
+    │ 0       │ 'Reference Section' │ 'left' │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.715045 │
+    └─────────┴─────────────────────┴────────┴─────────┴────────────────┴─────────────┴──────────┴──────────┴──────────┴───────────┘
+
+stdout | src/utils/routeLandmarks.test.js > routeLandmarks > uses a polygon interior anchor for labels instead of the route access point
+[Landmarks:candidates] 1 item(s)
+  ┌─────────┬───────────────────────┬────────┬─────┬──────────┬───────────┐
+  │ (index) │ name                  │ side   │ seg │ dist     │ along     │
+  ├─────────┼───────────────────────┼────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Route Adjacent Room' │ 'left' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴───────────────────────┴────────┴─────┴──────────┴───────────┘
+[Landmarks:candidates by segment]
+  segment 0
+    ┌─────────┬───────────────────────┬────────┬─────────┬────────────────┬─────────────┬──────────┬──────────┬──────────┬──────────┐
+    │ (index) │ name                  │ side   │ segment │ distanceMeters │ alongMeters │ routeLng │ routeLat │ labelLng │ labelLat │
+    ├─────────┼───────────────────────┼────────┼─────────┼────────────────┼─────────────┼──────────┼──────────┼──────────┼──────────┤
+    │ 0       │ 'Route Adjacent Room' │ 'left' │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.71505 │
+    └─────────┴───────────────────────┴────────┴─────────┴────────────────┴─────────────┴──────────┴──────────┴──────────┴──────────┘
+[Landmarks:deduped] 1 item(s)
+  ┌─────────┬───────────────────────┬────────┬─────┬──────────┬───────────┐
+  │ (index) │ name                  │ side   │ seg │ dist     │ along     │
+  ├─────────┼───────────────────────┼────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Route Adjacent Room' │ 'left' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴───────────────────────┴────────┴─────┴──────────┴───────────┘
+[Landmarks:selected] 1 item(s)
+  ┌─────────┬───────────────────────┬────────┬─────┬──────────┬───────────┐
+  │ (index) │ name                  │ side   │ seg │ dist     │ along     │
+  ├─────────┼───────────────────────┼────────┼─────┼──────────┼───────────┤
+  │ 0       │ 'Route Adjacent Room' │ 'left' │ 0   │ '2.23 m' │ '17.61 m' │
+  └─────────┴───────────────────────┴────────┴─────┴──────────┴───────────┘
+[Landmarks:selected by segment]
+  segment 0
+    ┌─────────┬───────────────────────┬────────┬─────────┬────────────────┬─────────────┬──────────┬──────────┬──────────┬──────────┐
+    │ (index) │ name                  │ side   │ segment │ distanceMeters │ alongMeters │ routeLng │ routeLat │ labelLng │ labelLat │
+    ├─────────┼───────────────────────┼────────┼─────────┼────────────────┼─────────────┼──────────┼──────────┼──────────┼──────────┤
+    │ 0       │ 'Route Adjacent Room' │ 'left' │ 0       │ 2.23           │ 17.61       │ -89.2204 │ 37.715   │ -89.2203 │ 37.71505 │
+    └─────────┴───────────────────────┴────────┴─────────┴────────────────┴─────────────┴──────────┴──────────┴──────────┴──────────┘
+
+stdout | src/utils/routeLandmarks.test.js > routeLandmarks > excludes generic structure and stairs area features from landmarks
+[Landmarks:candidates] 1 item(s)
+  ┌─────────┬────────────────┬────────┬─────┬──────────┬──────────┐
+  │ (index) │ name           │ side   │ seg │ dist     │ along    │
+  ├─────────┼────────────────┼────────┼─────┼──────────┼──────────┤
+  │ 0       │ 'Music Scores' │ 'left' │ 0   │ '1.11 m' │ '9.69 m' │
+  └─────────┴────────────────┴────────┴─────┴──────────┴──────────┘
+[Landmarks:candidates by segment]
+  segment 0
+    ┌─────────┬────────────────┬────────┬─────────┬────────────────┬─────────────┬───────────┬──────────┬───────────┬──────────┐
+    │ (index) │ name           │ side   │ segment │ distanceMeters │ alongMeters │ routeLng  │ routeLat │ labelLng  │ labelLat │
+    ├─────────┼────────────────┼────────┼─────────┼────────────────┼─────────────┼───────────┼──────────┼───────────┼──────────┤
+    │ 0       │ 'Music Scores' │ 'left' │ 0       │ 1.11           │ 9.69        │ -89.22019 │ 37.715   │ -89.22018 │ 37.71502 │
+    └─────────┴────────────────┴────────┴─────────┴────────────────┴─────────────┴───────────┴──────────┴───────────┴──────────┘
+[Landmarks:deduped] 1 item(s)
+  ┌─────────┬────────────────┬────────┬─────┬──────────┬──────────┐
+  │ (index) │ name           │ side   │ seg │ dist     │ along    │
+  ├─────────┼────────────────┼────────┼─────┼──────────┼──────────┤
+  │ 0       │ 'Music Scores' │ 'left' │ 0   │ '1.11 m' │ '9.69 m' │
+  └─────────┴────────────────┴────────┴─────┴──────────┴──────────┘
+[Landmarks:selected] 1 item(s)
+  ┌─────────┬────────────────┬────────┬─────┬──────────┬──────────┐
+  │ (index) │ name           │ side   │ seg │ dist     │ along    │
+  ├─────────┼────────────────┼────────┼─────┼──────────┼──────────┤
+  │ 0       │ 'Music Scores' │ 'left' │ 0   │ '1.11 m' │ '9.69 m' │
+  └─────────┴────────────────┴────────┴─────┴──────────┴──────────┘
+[Landmarks:selected by segment]
+  segment 0
+    ┌─────────┬────────────────┬────────┬─────────┬────────────────┬─────────────┬───────────┬──────────┬───────────┬──────────┐
+    │ (index) │ name           │ side   │ segment │ distanceMeters │ alongMeters │ routeLng  │ routeLat │ labelLng  │ labelLat │
+    ├─────────┼────────────────┼────────┼─────────┼────────────────┼─────────────┼───────────┼──────────┼───────────┼──────────┤
+    │ 0       │ 'Music Scores' │ 'left' │ 0       │ 1.11           │ 9.69        │ -89.22019 │ 37.715   │ -89.22018 │ 37.71502 │
+    └─────────┴────────────────┴────────┴─────────┴────────────────┴─────────────┴───────────┴──────────┴───────────┴──────────┘
+
+ ✓ src/utils/routeLandmarks.test.js > routeLandmarks > finds nearby rooms and assigns side from route travel direction
+ ✓ src/utils/routeLandmarks.test.js > routeLandmarks > excludes start and destination rooms from normal landmark detection
+ ✓ src/utils/routeLandmarks.test.js > routeLandmarks > returns both sides of a corridor when rooms flank the route on left and right
+ ✓ src/utils/routeLandmarks.test.js > routeLandmarks > returns only one landmark when a single room is near the route on one side
+ ✓ src/utils/routeLandmarks.test.js > routeLandmarks > uses a polygon interior anchor for labels instead of the route access point
+ ✓ src/utils/routeLandmarks.test.js > routeLandmarks > excludes generic structure and stairs area features from landmarks
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H10 uses the encoded anchor for the western historical Honors footprint (F1 OBJECTID 164)
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H11 routes the first historical desk component to the western historical Honors footprint (17 to 164) without crossing obstacles
+ ✓ src/utils/routeAnchors.test.js > room_level_1 routing anchors > S5-H12 keeps the first-desk route to the eastern historical CTE footprint (17 to 98) on the graph and stops at its anchor
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > selects and routes to OBJECTID 98: 'University Honors (0181)'
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > selects and routes to OBJECTID 164: 'Center for Teaching Excellence (0110)'
+ ✓ src/utils/routeAnchors.test.js > room_level_1 current source names (version-specific, not occupancy certification) > keeps current Honors98 and CTE164 identities, geometries and selected graph approaches distinct
+ ✓ src/utils/routeAnchors.test.js > room_basement routing anchors > routes national union catalog from the connected basement centerline component
+ ✓ src/utils/routeAnchors.test.js > room_level_3 routing anchors > uses the encoded centerline anchor for Lerner music studio
+ × src/utils/routeAnchors.test.js > room_level_3 routing anchors > routes SIU Press to Lerner music studio on the level-3 centerline graph
+   → Unable to find room "siu press" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > room_level_4 centerline routing > uses encoded centerline anchors for level-4 group study compartments
+ ✓ src/utils/routeAnchors.test.js > room_level_4 centerline routing > keeps level-4 routes on the dedicated centerline graph
+ × src/utils/routeAnchors.test.js > room_level_4 centerline routing > routes from level 1 to F4 geospatial resources through the matching elevator component
+   → Unable to find room "circulation desk" in the requested dataset.
+ × src/utils/routeAnchors.test.js > room_level_5 centerline routing > normalizes level-5 room name variants to explicit centerline anchors
+   → Unable to find room "study group 0580b" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > room_level_5 centerline routing > falls back to the level-5 centerline graph when walkable validation rejects the floor
+ ✓ src/utils/routeAnchors.test.js > room_level_6 centerline routing > uses encoded centerline anchors for level-6 rooms
+ ✓ src/utils/routeAnchors.test.js > room_level_6 centerline routing > returns a graph polyline for level-6 routes that stays on the centerline network
+ ✓ src/utils/routeAnchors.test.js > room_level_7 centerline routing > uses the classroom 0752-side anchor when classroom 0752 is selected
+ ✓ src/utils/routeAnchors.test.js > room_level_7 centerline routing > keeps Center for Learning Support Services routes attached to the full centerline
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > uses door_anchor array property and snaps it to the graph
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > uses access_point object property { lng, lat }
+ × src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > inline anchor takes precedence over an explicit centerline anchor
+   → Unable to find room "University honors" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > falls through to the next tier when inline anchor coordinate is invalid
+ × src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > never returns the old room_centroid source when no anchor index is provided
+   → Unable to find room "information desk" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > returns geometry_anchor for a centerline-only floor with no obstacle data
+ × src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > geometry-derived anchor routes without crossing obstacles
+   → Unable to find room "information desk" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > returns centroid fallback for start role when geometry snap finds nothing
+
+ Test Files  1 failed | 6 passed (7)
+      Tests  6 failed | 88 passed (94)
+   Start at  16:08:11
+   Duration  7.41s (transform 1.82s, setup 0ms, collect 12.94s, tests 1.04s, environment 1ms, prepare 3.27s)
+
+JSON report written to C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/docs/spatial-analysis-phase1/stage-5-option-c-remediation/routing-tests.json
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 6 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_3 routing anchors > routes SIU Press to Lerner music studio on the level-3 centerline graph
+Error: Unable to find room "siu press" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:359:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_4 centerline routing > routes from level 1 to F4 geospatial resources through the matching elevator component
+Error: Unable to find room "circulation desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:445:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_5 centerline routing > normalizes level-5 room name variants to explicit centerline anchors
+Error: Unable to find room "study group 0580b" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:492:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > inline anchor takes precedence over an explicit centerline anchor
+Error: Unable to find room "University honors" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:739:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > never returns the old room_centroid source when no anchor index is provided
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:786:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > geometry-derived anchor routes without crossing obstacles
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:157:11
+    155| 
+    156|   if (!room) {
+    157|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    158|   }
+    159| 
+ ❯ src/utils/routeAnchors.test.js:822:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
+

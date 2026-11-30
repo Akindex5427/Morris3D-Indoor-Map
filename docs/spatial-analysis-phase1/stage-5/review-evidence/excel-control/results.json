@@ -1,0 +1,9 @@
+﻿{
+    "file":  "positive-control.csv",
+    "excel_version":  "16.0",
+    "columns":  27,
+    "has_formula":  true,
+    "formula":  "=1+1",
+    "value":  2,
+    "text":  "2"
+}

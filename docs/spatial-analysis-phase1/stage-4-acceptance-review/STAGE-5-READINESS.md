@@ -1,0 +1,13 @@
+# Stage 5 readiness
+
+**NOT READY. Stage 4 acceptance is FAIL. One blocking finding: S4-AR-01 (HIGH).**
+
+Before progression, obtain separate Stage 4 remediation authorization for the stale building-validation defect. A current floor checksum failure must promptly invalidate its building contribution and every affected export, or withhold them while revalidating. Acceptance evidence must reproduce the late failure, show explicit partial/unavailable status and exclusion reasons, verify both download formats, and prove restoration only after successful source verification. Re-run relevant regression and integrity checks without rewriting protected geometry or the historical baseline to obtain green results.
+
+S4-AR-02 is a nonblocking reproducibility defect in the browser harness. Its eventual repair must preserve the original analytical assertions and explicitly await native voice initialization. The audit's separate settled replays provide qualified evidence, not permission to modify existing scripts. S4-AR-04 leaves broad spreadsheet import safety unverified; define supported import behavior and add the corresponding evidence. S4-AR-05 requires remote audit records only if historical push/deployment inactivity must be certified. S4-AR-06 preserves scientific and owner-authority limits.
+
+The 18 historical test failures are acceptable as explicitly retained Stage 5 QA risks once the new blocker is remediated and progression is authorized. None of the 18 acquired a new failure mechanism. They are not waived, suppressed, or classified as successful tests, and are not approval of production routing. Stage 5 should address all six F6 synchronization cases, the relationship inventory case, two feature-color cases and nine routing-anchor cases individually. Source/fixture expectations and owner authority must be reconciled before any authorized code, test or data repair; do not make destructive fixture updates merely to satisfy old names or counts.
+
+Recommended later Stage 5 scope: regression and asynchronous validation transitions; precise partial-result and export checks; the enumerated historical failures; routing fallback warnings; mobile/keyboard/assistive-technology coverage; supported spreadsheet import behavior; production bundle and feature-gate verification. Acceptance criteria should retain authenticated source hashes, all 1610 identities, provisional C/D, unavailable A/E/F/F0 metrics, the F0 owner mismatch, and a documented disposition for every failed test. No deployment is implied.
+
+This document is a readiness recommendation only. No remediation, Stage 5 implementation, commit, push, merge or production deployment has been performed. Await explicit authorization.

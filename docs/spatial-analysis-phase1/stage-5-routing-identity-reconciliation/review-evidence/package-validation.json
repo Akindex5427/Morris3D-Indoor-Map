@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "required_reports": [
+    "INVESTIGATION-REPORT.md",
+    "HISTORICAL-CURRENT-IDENTITY-MATRIX.md",
+    "ROUTING-ANCHOR-RECONCILIATION.md",
+    "THREE-TEST-ROOT-CAUSE.md",
+    "VISUAL-COMPARISON.md",
+    "OWNER-DECISION-WORKSHEET.md",
+    "OPTIONS-AND-RISKS.md",
+    "REMEDIATION-SPECIFICATION.md",
+    "SOURCE-INTEGRITY.md",
+    "FILES.md"
+  ],
+  "required_json": [
+    "historical-current-crosswalk.json",
+    "geometry-comparison.json",
+    "anchor-comparison.json",
+    "routing-probes.json",
+    "three-test-findings.json",
+    "owner-decision-options.json",
+    "source-integrity.json",
+    "files-manifest.json"
+  ],
+  "approval_fields_undecided": 33,
+  "original_three_tests": "all failed; assertions not reached",
+  "independent_probes": {
+    "PASS": 14,
+    "FAIL": 3,
+    "INCONCLUSIVE": 0
+  },
+  "figures": [
+    {
+      "path": "review-evidence/figures/figure-1-historical-f1.png",
+      "width": 3600,
+      "height": 3000,
+      "svg": "review-evidence/figures/figure-1-historical-f1.svg"
+    },
+    {
+      "path": "review-evidence/figures/figure-2-current-f1.png",
+      "width": 3600,
+      "height": 3000,
+      "svg": "review-evidence/figures/figure-2-current-f1.svg"
+    },
+    {
+      "path": "review-evidence/figures/figure-3-footprint-overlay.png",
+      "width": 3600,
+      "height": 3000,
+      "svg": "review-evidence/figures/figure-3-footprint-overlay.svg"
+    },
+    {
+      "path": "review-evidence/figures/figure-4-anchor-comparison.png",
+      "width": 4800,
+      "height": 2700,
+      "svg": "review-evidence/figures/figure-4-anchor-comparison.svg"
+    },
+    {
+      "path": "review-evidence/figures/figure-5-candidate-routes.png",
+      "width": 5100,
+      "height": 3000,
+      "svg": "review-evidence/figures/figure-5-candidate-routes.svg"
+    },
+    {
+      "path": "review-evidence/figures/owner-side-by-side.png",
+      "width": 5100,
+      "height": 3000,
+      "svg": "review-evidence/figures/owner-side-by-side.svg"
+    }
+  ],
+  "checks": [
+    "91 historical/context snapshots reauthenticated against Git",
+    "22 geometry comparisons checked for expected individual exact / combined near-exact relationship",
+    "17 recorded assertion outcomes recounted without rewriting failures",
+    "original focused suite 23/14/9 preserved",
+    "1610 source identities independently verified",
+    "all original and protected file hashes compared",
+    "all report links resolve",
+    "six PNG/SVG pairs and minimum high-resolution dimensions validated"
+  ],
+  "historical_scope": "Complete reachable evidence; original pre-import authorship, actual organizational change, surveyed doors and owner contract interpretation remain unavailable/unresolved as disclosed."
+}

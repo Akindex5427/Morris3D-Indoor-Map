@@ -1,0 +1,1821 @@
+{
+  "same_footprint_anchor_distances": [
+    {
+      "from": "introduction:rooms:FID:147",
+      "to": "current:rooms:OBJECTID:164",
+      "distance_m": 0
+    },
+    {
+      "from": "introduction:rooms:FID:87",
+      "to": "current:rooms:OBJECTID:98",
+      "distance_m": 0
+    },
+    {
+      "from": "introduction:rooms:FID:15",
+      "to": "current:rooms:OBJECTID:17",
+      "distance_m": 0
+    }
+  ],
+  "failed_probe_followup": [
+    {
+      "id": "P05-historical-fixed-Honors-anchor-current-graph",
+      "original_result": "FAIL",
+      "failed_assertions": [
+        {
+          "assertion": "Final graph endpoint within0.01m of selected anchor",
+          "result": "FAIL"
+        }
+      ],
+      "selected_coordinate": {
+        "lng": -89.22052834598013,
+        "lat": 37.71504417328312
+      },
+      "snapped_coordinate": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "final_coordinate": {
+        "lat": 37.71504479937819,
+        "lng": -89.22050919074745
+      },
+      "snap_distance_to_final_m": 0,
+      "raw_coordinate_to_final_m": 1.6904909327092694,
+      "documented_snap_contract_result": "PASS",
+      "interpretation": "Raw historical encoded coordinate snaps1.69049m, as did historical resolution; not a newly moved physical destination."
+    },
+    {
+      "id": "P08-geometry-fallback-Honors",
+      "original_result": "FAIL",
+      "failed_assertions": [
+        {
+          "assertion": "Final graph endpoint within0.01m of selected anchor",
+          "result": "FAIL"
+        }
+      ],
+      "selected_coordinate": {
+        "lng": -89.22040636549714,
+        "lat": 37.71507796698858
+      },
+      "snapped_coordinate": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "final_coordinate": {
+        "lat": 37.715043956683424,
+        "lng": -89.22045346311371
+      },
+      "snap_distance_to_final_m": 0,
+      "raw_coordinate_to_final_m": 5.612350889666912,
+      "documented_snap_contract_result": "PASS",
+      "interpretation": "Empty-index probe falls through to documented raw centroid fallback; route then snaps5.61m/12.74m to graph. Exact raw-target equality is not its documented guarantee. No synthetic endpoint PASS replaces the retained failed probe."
+    },
+    {
+      "id": "P09-geometry-fallback-CTE",
+      "original_result": "FAIL",
+      "failed_assertions": [
+        {
+          "assertion": "Final graph endpoint within0.01m of selected anchor",
+          "result": "FAIL"
+        }
+      ],
+      "selected_coordinate": {
+        "lng": -89.22068396016753,
+        "lat": 37.71510659845965
+      },
+      "snapped_coordinate": {
+        "lat": 37.71522102972672,
+        "lng": -89.22067319276746
+      },
+      "final_coordinate": {
+        "lat": 37.71522102972672,
+        "lng": -89.22067319276746
+      },
+      "snap_distance_to_final_m": 0,
+      "raw_coordinate_to_final_m": 12.737200170867085,
+      "documented_snap_contract_result": "PASS",
+      "interpretation": "Empty-index probe falls through to documented raw centroid fallback; route then snaps5.61m/12.74m to graph. Exact raw-target equality is not its documented guarantee. No synthetic endpoint PASS replaces the retained failed probe."
+    }
+  ],
+  "source_identity_authentication": {
+    "count": 1610,
+    "unique": 1610,
+    "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb"
+  },
+  "graph_labels": {
+    "introduction": {
+      "count": 44,
+      "features": [
+        {
+          "properties": {
+            "OBJECTID": 124,
+            "Shape_Length": 42.794598462915985,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "classroom 0174"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22071041397477,
+            37.71521680539502
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 125,
+            "Shape_Length": 27.15439875927988,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "browsing room"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.2205181853063,
+            37.715246937279794
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 126,
+            "Shape_Length": 48.16508425347933,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "printers"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22053280495464,
+            37.71535904379952
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 127,
+            "Shape_Length": 62.75059136469525,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "information desk"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22070872005993,
+            37.715404350157826
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 128,
+            "Shape_Length": 84.73871138623299,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "saluki tech window"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22086838694986,
+            37.715437970638945
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 129,
+            "Shape_Length": 73.01210813391955,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "delyte's cafe"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22034138154261,
+            37.71551022964449
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 130,
+            "Shape_Length": 48.67582761868931,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "circulation desk"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22044037600304,
+            37.71541294282147
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 131,
+            "Shape_Length": 77.36072448802794,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "vending"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22021282049376,
+            37.71546292429061
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 132,
+            "Shape_Length": 86.19458400471412,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "hall of presidents and chancellors"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22017163137602,
+            37.71541468229316
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 134,
+            "Shape_Length": 84.44228705642796,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "special collections research center reading room"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22013149999685,
+            37.715463293130775
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 135,
+            "Shape_Length": 96.11866082292777,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "computer lab 0139"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22000486320486,
+            37.7154600733723
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 137,
+            "Shape_Length": 92.39840660474803,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "john c guyon auditorium"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22006727042589,
+            37.71550833623419
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 138,
+            "Shape_Length": 44.91508924175002,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "classroom 0174"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22071041397477,
+            37.71521680539502
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 139,
+            "Shape_Length": 63.8402111703082,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "information desk"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22070872005993,
+            37.715404350157826
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 141,
+            "Shape_Length": 88.43193388359721,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "saluki tech window"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22086838694986,
+            37.715437970638945
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 142,
+            "Shape_Length": 29.27488955904552,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "browsing room"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.2205181853063,
+            37.715246937279794
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 143,
+            "Shape_Length": 60.53847608154611,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "printers"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22059524977641,
+            37.715359240398456
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 144,
+            "Shape_Length": 50.8096765205421,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "circulation desk"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22044037600304,
+            37.71541294282147
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 145,
+            "Shape_Length": 75.14595716842955,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "delytes cafe"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22034138154261,
+            37.71551022964449
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 146,
+            "Shape_Length": 79.49457349983224,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "vending"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22021282049376,
+            37.71546292429061
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 147,
+            "Shape_Length": 88.32843302454624,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "hall of presidents and chancellors"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22017163137602,
+            37.71541468229316
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 148,
+            "Shape_Length": 86.57613605376747,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "special collections research center reading room"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22013149999685,
+            37.715463293130775
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 149,
+            "Shape_Length": 98.252509787655,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "computer lab 0139"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22000486320486,
+            37.7154600733723
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 150,
+            "Shape_Length": 94.5322555193839,
+            "name": null,
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "john c guyon auditorium"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22006727042589,
+            37.71550833623419
+          ]
+        }
+      ]
+    },
+    "before_rename": {
+      "count": 52,
+      "features": [
+        {
+          "properties": {
+            "OBJECTID": 124,
+            "Shape_Length": 42.794598462915985,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "classroom 0174"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22071041397477,
+            37.71521680539502
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 125,
+            "Shape_Length": 27.15439875927988,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "browsing room"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.2205181853063,
+            37.715246937279794
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 126,
+            "Shape_Length": 48.16508425347933,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "printers"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22053280495464,
+            37.71535904379952
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 127,
+            "Shape_Length": 62.75059136469525,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "information desk"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22070872005993,
+            37.715404350157826
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 128,
+            "Shape_Length": 84.73871138623299,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "saluki tech window"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22086838694986,
+            37.715437970638945
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 129,
+            "Shape_Length": 73.01210813391955,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "delyte's cafe"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22034138154261,
+            37.71551022964449
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 130,
+            "Shape_Length": 48.67582761868931,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "circulation desk"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22044037600304,
+            37.71541294282147
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 131,
+            "Shape_Length": 77.36072448802794,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "vending"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22021282049376,
+            37.71546292429061
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 132,
+            "Shape_Length": 86.19458400471412,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "hall of presidents and chancellors"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22017163137602,
+            37.71541468229316
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 134,
+            "Shape_Length": 84.44228705642796,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "special collections research center reading room"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22013149999685,
+            37.715463293130775
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 135,
+            "Shape_Length": 96.11866082292777,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "computer lab 0139"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22000486320486,
+            37.7154600733723
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 137,
+            "Shape_Length": 92.39840660474803,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "university honors",
+            "endroom": "john c guyon auditorium"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22006727042589,
+            37.71550833623419
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 138,
+            "Shape_Length": 44.91508924175002,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "classroom 0174"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22071041397477,
+            37.71521680539502
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 139,
+            "Shape_Length": 63.8402111703082,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "information desk"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22070872005993,
+            37.715404350157826
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 141,
+            "Shape_Length": 88.43193388359721,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "saluki tech window"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22086838694986,
+            37.715437970638945
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 142,
+            "Shape_Length": 29.27488955904552,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "browsing room"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.2205181853063,
+            37.715246937279794
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 143,
+            "Shape_Length": 60.53847608154611,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "printers"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22059524977641,
+            37.715359240398456
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 144,
+            "Shape_Length": 50.8096765205421,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "circulation desk"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22044037600304,
+            37.71541294282147
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 145,
+            "Shape_Length": 75.14595716842955,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "delytes cafe"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22034138154261,
+            37.71551022964449
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 146,
+            "Shape_Length": 79.49457349983224,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "vending"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22021282049376,
+            37.71546292429061
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 147,
+            "Shape_Length": 88.32843302454624,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "hall of presidents and chancellors"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22017163137602,
+            37.71541468229316
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 148,
+            "Shape_Length": 86.57613605376747,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "special collections research center reading room"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22013149999685,
+            37.715463293130775
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 149,
+            "Shape_Length": 98.252509787655,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "computer lab 0139"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22000486320486,
+            37.7154600733723
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 150,
+            "Shape_Length": 94.5322555193839,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "center for teaching excellence",
+            "endroom": "john c guyon auditorium"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22006727042589,
+            37.71550833623419
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 151,
+            "Shape_Length": 20.248290039471527,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "elevator",
+            "endroom": "center for teaching excellence"
+          },
+          "first": [
+            -89.22043092104205,
+            37.715156058997096
+          ],
+          "last": [
+            -89.22044027069259,
+            37.71504436739452
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 152,
+            "Shape_Length": 19.63998862881842,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "elevator",
+            "endroom": "university honors"
+          },
+          "first": [
+            -89.22043092104205,
+            37.715156058997096
+          ],
+          "last": [
+            -89.22052834598013,
+            37.71504417328312
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 174,
+            "Shape_Length": 62.615068252117474,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "front entrance",
+            "endroom": "center for teaching excellence"
+          },
+          "first": [
+            -89.2204856234417,
+            37.715576760006776
+          ],
+          "last": [
+            -89.22044027084182,
+            37.71504426648426
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 184,
+            "Shape_Length": 62.64454633461944,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "front desk",
+            "endroom": "university honors"
+          },
+          "first": [
+            -89.22048512780435,
+            37.71557675963279
+          ],
+          "last": [
+            -89.2205283451783,
+            37.715044147147815
+          ]
+        }
+      ]
+    },
+    "current": {
+      "count": 52,
+      "features": [
+        {
+          "properties": {
+            "OBJECTID": 56,
+            "Shape_Length": 23.67995572805719,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Danielle C. Baker Research & Information Desk (0161)",
+            "endroom": "Access Services (0130) & Offices"
+          },
+          "first": [
+            -89.22070872005993,
+            37.715404350157826
+          ],
+          "last": [
+            -89.22044037600304,
+            37.71541294282147
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 124,
+            "Shape_Length": 42.794598462915985,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "classroom 0174"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22071041397477,
+            37.71521680539502
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 125,
+            "Shape_Length": 27.15439875927988,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "browsing room"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.2205181853063,
+            37.715246937279794
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 126,
+            "Shape_Length": 48.16508425347933,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "printers"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22053280495464,
+            37.71535904379952
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 127,
+            "Shape_Length": 62.75059136469525,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "Danielle C. Baker Research & Information Desk (0161)"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22070872005993,
+            37.715404350157826
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 128,
+            "Shape_Length": 84.73871138623299,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": null
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22086838694986,
+            37.715437970638945
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 129,
+            "Shape_Length": 73.01210813391955,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "delyte's cafe"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22034138154261,
+            37.71551022964449
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 130,
+            "Shape_Length": 48.67582761868931,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "Access Services (0130) & Offices"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22044037600304,
+            37.71541294282147
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 131,
+            "Shape_Length": 77.36072448802794,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "vending"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22021282049376,
+            37.71546292429061
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 132,
+            "Shape_Length": 86.19458400471412,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "hall of presidents and chancellors"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22017163137602,
+            37.71541468229316
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 134,
+            "Shape_Length": 84.44228705642796,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "special collections research center reading room"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22013149999685,
+            37.715463293130775
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 135,
+            "Shape_Length": 96.11866082292777,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "computer lab 0139"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22000486320486,
+            37.7154600733723
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 137,
+            "Shape_Length": 92.39840660474803,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Center for Teaching Excellence (0110)",
+            "endroom": "john c guyon auditorium"
+          },
+          "first": [
+            -89.22052834598013,
+            37.71504417328312
+          ],
+          "last": [
+            -89.22006727042589,
+            37.71550833623419
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 138,
+            "Shape_Length": 44.91508924175002,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "classroom 0174"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22071041397477,
+            37.71521680539502
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 139,
+            "Shape_Length": 63.8402111703082,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "Danielle C. Baker Research & Information Desk (0161)"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22070872005993,
+            37.715404350157826
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 141,
+            "Shape_Length": 88.43193388359721,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": null
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22086838694986,
+            37.715437970638945
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 142,
+            "Shape_Length": 29.27488955904552,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "browsing room"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.2205181853063,
+            37.715246937279794
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 143,
+            "Shape_Length": 60.53847608154611,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "printers"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22059524977641,
+            37.715359240398456
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 144,
+            "Shape_Length": 50.8096765205421,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "Access Services (0130) & Offices"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22044037600304,
+            37.71541294282147
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 145,
+            "Shape_Length": 75.14595716842955,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "delytes cafe"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22034138154261,
+            37.71551022964449
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 146,
+            "Shape_Length": 79.49457349983224,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "vending"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22021282049376,
+            37.71546292429061
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 147,
+            "Shape_Length": 88.32843302454624,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "hall of presidents and chancellors"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22017163137602,
+            37.71541468229316
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 148,
+            "Shape_Length": 86.57613605376747,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "special collections research center reading room"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22013149999685,
+            37.715463293130775
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 149,
+            "Shape_Length": 98.252509787655,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "computer lab 0139"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22000486320486,
+            37.7154600733723
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 150,
+            "Shape_Length": 94.5322555193839,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "University Honors (0181)",
+            "endroom": "john c guyon auditorium"
+          },
+          "first": [
+            -89.22044027069259,
+            37.71504436739452
+          ],
+          "last": [
+            -89.22006727042589,
+            37.71550833623419
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 151,
+            "Shape_Length": 20.248290039471527,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "elevator",
+            "endroom": "center for teaching excellence"
+          },
+          "first": [
+            -89.22043092104205,
+            37.715156058997096
+          ],
+          "last": [
+            -89.22044027069259,
+            37.71504436739452
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 152,
+            "Shape_Length": 19.63998862881842,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "elevator",
+            "endroom": "Center for Teaching Excellence (0110)"
+          },
+          "first": [
+            -89.22043092104205,
+            37.715156058997096
+          ],
+          "last": [
+            -89.22052834598013,
+            37.71504417328312
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 174,
+            "Shape_Length": 62.615068252117474,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "front entrance",
+            "endroom": "center for teaching excellence"
+          },
+          "first": [
+            -89.2204856234417,
+            37.715576760006776
+          ],
+          "last": [
+            -89.22044027084182,
+            37.71504426648426
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 176,
+            "Shape_Length": 45.91044211392265,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Danielle C. Baker Research & Information Desk (0161)",
+            "endroom": "vending"
+          },
+          "first": [
+            -89.22070872005993,
+            37.715404350157826
+          ],
+          "last": [
+            -89.220220532698,
+            37.71546080759967
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 177,
+            "Shape_Length": 58.53506267549847,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Danielle C. Baker Research & Information Desk (0161)",
+            "endroom": "hall of presidents and chancellors"
+          },
+          "first": [
+            -89.22070872005993,
+            37.715404350157826
+          ],
+          "last": [
+            -89.22017152021381,
+            37.71541468320265
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 178,
+            "Shape_Length": 31.41463982654465,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Danielle C. Baker Research & Information Desk (0161)",
+            "endroom": "browsing room"
+          },
+          "first": [
+            -89.22070872005993,
+            37.715404350157826
+          ],
+          "last": [
+            -89.22051916549475,
+            37.715243885366974
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 179,
+            "Shape_Length": 11.18793758388987,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "Danielle C. Baker Research & Information Desk (0161)",
+            "endroom": "printers"
+          },
+          "first": [
+            -89.22070872005993,
+            37.715404350157826
+          ],
+          "last": [
+            -89.22059524977641,
+            37.715359240398456
+          ]
+        },
+        {
+          "properties": {
+            "OBJECTID": 184,
+            "Shape_Length": 62.64454633461944,
+            "name": "centerlines",
+            "type": null,
+            "width": null,
+            "level": null,
+            "startroom": "front entrance",
+            "endroom": "Center for Teaching Excellence (0110)"
+          },
+          "first": [
+            -89.22048512780435,
+            37.71557675963279
+          ],
+          "last": [
+            -89.2205283451783,
+            37.715044147147815
+          ]
+        }
+      ]
+    }
+  }
+}

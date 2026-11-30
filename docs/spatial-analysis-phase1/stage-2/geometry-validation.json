@@ -1,0 +1,680 @@
+{
+  "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+  "methodology": {
+    "version": "morris-horizontal-utm16/v1",
+    "source_crs": "OGC:CRS84",
+    "measurement_crs": "EPSG:32616",
+    "definition": "+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs",
+    "units": "m2",
+    "quantity": "2D horizontal projected grid area",
+    "precision": "IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2",
+    "absolute_tolerance_m2": 0.000001,
+    "relative_tolerance": 1e-9,
+    "max_source_edge_step_degrees": 0.00002,
+    "overlay_policy": "polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair",
+    "z_policy": "Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.",
+    "warning": "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used."
+  },
+  "floors": [
+    {
+      "floor": 0,
+      "provenance": {
+        "source_dataset": "/rooms-basement-WGS.geojson",
+        "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+        "register_path": "data/owner-verification/F0_owner_verification_register.json",
+        "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+        "owner_expected_source_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+        "owner_source_status": "mismatch",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22100347318637,
+          37.71494162788463,
+          -89.21993321766192,
+          37.71563433825588
+        ],
+        "positions": 1487,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 148,
+        "geometry_valid_count": 148,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 148,
+          "access": 148,
+          "physical": 148,
+          "area_role": 148
+        },
+        "historical_owner_meaning_matches": 42,
+        "unresolved_stage1_records": 100,
+        "footprint_status": "PROVISIONAL",
+        "positive_overlap_pairs": 177,
+        "overlap_review_pairs": 30,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 105,
+        "reviewed_inherited_issue_count": 5
+      },
+      "footprint_validation": {
+        "status": "PROVISIONAL",
+        "candidate_area_m2": 5630.92474451664,
+        "raw_candidate_sum_m2": 5630.924744516639,
+        "feature_ids": [
+          "/rooms-basement-WGS.geojson#F0:FID:121@a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4:081ec86d99f2d1685b18c95d4187591542671f1564c10fa16337b3f3b47fdd9a"
+        ],
+        "outside_features": [],
+        "outside_union_area_m2": 0,
+        "reasons": [
+          "Complete boundary evidence is not independently adopted for this exact current source and candidate set"
+        ],
+        "evidence": {
+          "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+          "feature_ids": [
+            "/rooms-basement-WGS.geojson#F0:FID:121@a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4:081ec86d99f2d1685b18c95d4187591542671f1564c10fa16337b3f3b47fdd9a"
+          ],
+          "complete_boundary_verified": false,
+          "owner_authoritative": false,
+          "evidence_refs": [
+            {
+              "path": "docs/space-analytics-stage-2b-f0/unclassified-residual-audit-2026-10-29/FOOTPRINT-VERIFICATION.json",
+              "sha256": "89a7882dfcc2a57de5240fdd3e2df9eb8d2349ecdec450bec1c52013d5cf63f8"
+            }
+          ],
+          "reason": "Historical footprint identity supported; current boundary completeness/applicability requires review"
+        }
+      },
+      "operation_audit": [],
+      "rejected_features": [],
+      "winding_warning_features": []
+    },
+    {
+      "floor": 1,
+      "provenance": {
+        "source_dataset": "/rooms-level-01-WGS.geojson",
+        "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+        "register_path": "data/owner-verification/F1_owner_verification_register.json",
+        "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+        "owner_expected_source_sha256": null,
+        "owner_source_status": "unverified",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22099750747458,
+          37.71498707446558,
+          -89.21984297290848,
+          37.71564109268222
+        ],
+        "positions": 4333,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 355,
+        "geometry_valid_count": 355,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 12,
+          "access": 308,
+          "physical": 74,
+          "area_role": 187
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 99,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 141,
+        "overlap_review_pairs": 141,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 100,
+        "reviewed_inherited_issue_count": 1
+      },
+      "footprint_validation": {
+        "status": "UNAVAILABLE",
+        "candidate_area_m2": null,
+        "reasons": [
+          "No independently established complete footprint candidate"
+        ],
+        "outside_features": []
+      },
+      "operation_audit": [],
+      "rejected_features": [],
+      "winding_warning_features": []
+    },
+    {
+      "floor": 2,
+      "provenance": {
+        "source_dataset": "/rooms-level-02-WGS.geojson",
+        "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+        "register_path": "data/owner-verification/F2_owner_verification_register.json",
+        "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+        "owner_expected_source_sha256": null,
+        "owner_source_status": "unverified",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22100230717314,
+          37.7149904833311,
+          -89.219931505473,
+          37.71552667666783
+        ],
+        "positions": 2172,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 243,
+        "geometry_valid_count": 243,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 235,
+          "access": 233,
+          "physical": 243,
+          "area_role": 231
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "PROVISIONAL",
+        "positive_overlap_pairs": 249,
+        "overlap_review_pairs": 7,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      },
+      "footprint_validation": {
+        "status": "PROVISIONAL",
+        "candidate_area_m2": 4335.906537076231,
+        "raw_candidate_sum_m2": 5099.22969008954,
+        "feature_ids": [
+          "/rooms-level-02-WGS.geojson#F2:OBJECTID:1@d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981:0dd12c6bbf9aa26517faea2ab41c2ec9fea95dcf62d39faac20fab7559daccb9",
+          "/rooms-level-02-WGS.geojson#F2:OBJECTID:3@d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981:05bacc0fbbac63f57ecca5c88f7a96094a3a875e8908d945762c6b3d98ca9d42"
+        ],
+        "outside_features": [],
+        "outside_union_area_m2": 0,
+        "reasons": [
+          "Complete boundary evidence is not independently adopted for this exact current source and candidate set"
+        ],
+        "evidence": null
+      },
+      "operation_audit": [],
+      "rejected_features": [],
+      "winding_warning_features": []
+    },
+    {
+      "floor": 3,
+      "provenance": {
+        "source_dataset": "/rooms-level-03-WGS.geojson",
+        "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+        "register_path": "data/owner-verification/F3_owner_verification_register.json",
+        "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+        "owner_expected_source_sha256": null,
+        "owner_source_status": "unverified",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22097698995348,
+          37.71501344928823,
+          -89.21993714599466,
+          37.715632432377696
+        ],
+        "positions": 2643,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 288,
+        "geometry_valid_count": 288,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 1,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 275,
+          "access": 270,
+          "physical": 287,
+          "area_role": 275
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 18,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 48,
+        "overlap_review_pairs": 48,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 19,
+        "reviewed_inherited_issue_count": 1
+      },
+      "footprint_validation": {
+        "status": "UNAVAILABLE",
+        "candidate_area_m2": null,
+        "reasons": [
+          "No independently established complete footprint candidate"
+        ],
+        "outside_features": []
+      },
+      "operation_audit": [],
+      "rejected_features": [],
+      "winding_warning_features": []
+    },
+    {
+      "floor": 4,
+      "provenance": {
+        "source_dataset": "/rooms-level-04-WGS.geojson",
+        "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+        "register_path": "data/owner-verification/F4_owner_verification_register.json",
+        "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+        "owner_expected_source_sha256": null,
+        "owner_source_status": "unverified",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22100067942584,
+          37.71499284402545,
+          -89.2199627318106,
+          37.7155318883496
+        ],
+        "positions": 1582,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 199,
+        "geometry_valid_count": 199,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 172,
+          "access": 169,
+          "physical": 194,
+          "area_role": 173
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 27,
+        "overlap_review_pairs": 27,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      },
+      "footprint_validation": {
+        "status": "UNAVAILABLE",
+        "candidate_area_m2": null,
+        "reasons": [
+          "No independently established complete footprint candidate"
+        ],
+        "outside_features": []
+      },
+      "operation_audit": [
+        {
+          "operation": "intersection",
+          "primary_failure": "Self-intersection",
+          "fallback": "JSTS OverlayOp floating precision, no snapping",
+          "primary_area_m2": 37.69708583330371,
+          "result_area_m2": 37.69708583330371,
+          "area_delta_m2": 0,
+          "source_geometry_modified": false
+        },
+        {
+          "operation": "intersection",
+          "primary_failure": "Self-intersection",
+          "fallback": "JSTS OverlayOp floating precision, no snapping",
+          "primary_area_m2": 37.69708583330371,
+          "result_area_m2": 37.69708583330371,
+          "area_delta_m2": 0,
+          "source_geometry_modified": false
+        }
+      ],
+      "rejected_features": [],
+      "winding_warning_features": []
+    },
+    {
+      "floor": 5,
+      "provenance": {
+        "source_dataset": "/rooms-level-5-WGS.geojson",
+        "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+        "register_path": "data/owner-verification/F5_owner_verification_register.json",
+        "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+        "owner_expected_source_sha256": null,
+        "owner_source_status": "unverified",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22109137872683,
+          37.71498924044892,
+          -89.21991058820161,
+          37.71553180591775
+        ],
+        "positions": 1304,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 149,
+        "geometry_valid_count": 149,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 30,
+          "access": 30,
+          "physical": 43,
+          "area_role": 132
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "PROVISIONAL",
+        "positive_overlap_pairs": 163,
+        "overlap_review_pairs": 15,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      },
+      "footprint_validation": {
+        "status": "PROVISIONAL",
+        "candidate_area_m2": 5697.771013230615,
+        "raw_candidate_sum_m2": 5697.771013230614,
+        "feature_ids": [
+          "/rooms-level-5-WGS.geojson#F5:OBJECTID:171@d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e:4395be604c91eb385e88916503a38f9089d8f66d2950fb9842d90ff5acff8ca6"
+        ],
+        "outside_features": [],
+        "outside_union_area_m2": 0,
+        "reasons": [
+          "Complete boundary evidence is not independently adopted for this exact current source and candidate set"
+        ],
+        "evidence": null
+      },
+      "operation_audit": [],
+      "rejected_features": [],
+      "winding_warning_features": []
+    },
+    {
+      "floor": 6,
+      "provenance": {
+        "source_dataset": "/rooms-level-6-WGS.geojson",
+        "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+        "register_path": "data/owner-verification/F6_owner_verification_register.json",
+        "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+        "owner_expected_source_sha256": null,
+        "owner_source_status": "unverified",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22108361279118,
+          37.71499329740383,
+          -89.21991862003856,
+          37.7155251559425
+        ],
+        "positions": 1448,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 138,
+        "geometry_valid_count": 138,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 130,
+          "access": 119,
+          "physical": 134,
+          "area_role": 129
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 3,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 15,
+        "overlap_review_pairs": 15,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 4,
+        "reviewed_inherited_issue_count": 1
+      },
+      "footprint_validation": {
+        "status": "UNAVAILABLE",
+        "candidate_area_m2": null,
+        "reasons": [
+          "No independently established complete footprint candidate"
+        ],
+        "outside_features": []
+      },
+      "operation_audit": [],
+      "rejected_features": [],
+      "winding_warning_features": []
+    },
+    {
+      "floor": 7,
+      "provenance": {
+        "source_dataset": "/rooms-level-7-WGS.geojson",
+        "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+        "register_path": "data/owner-verification/F7_owner_verification_register.json",
+        "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+        "owner_expected_source_sha256": null,
+        "owner_source_status": "unverified",
+        "reconciliation_input_version": "sha256:7d79396eaf1a72eb9c7f44b460e061d22f64eb8f694f634203bd68392718c40b",
+        "engine_version": "morris-area-engine/v1",
+        "method_version": "morris-horizontal-utm16/v1",
+        "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f"
+      },
+      "coordinate_validation": {
+        "status": "VERIFIED",
+        "declared_crs": null,
+        "interpretation": "WGS84 longitude,latitude in decimal degrees; GeoJSON convention and local-extent checks",
+        "bounds": [
+          -89.22108274591693,
+          37.7149940904607,
+          -89.21991833617095,
+          37.71552187572369
+        ],
+        "positions": 1364,
+        "evidence": [
+          "RFC7946 section 4",
+          "WGS source filenames",
+          "Morris site extent"
+        ],
+        "source_datum_accuracy": "Not independently surveyed; CRS interpretation does not certify source accuracy",
+        "reasons": [],
+        "warnings": [
+          "No crs member: RFC7946 convention applied, not an invalidity"
+        ]
+      },
+      "quality": {
+        "source_feature_count": 90,
+        "geometry_valid_count": 90,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 35,
+          "access": 30,
+          "physical": 41,
+          "area_role": 81
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 8,
+        "overlap_review_pairs": 8,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      },
+      "footprint_validation": {
+        "status": "UNAVAILABLE",
+        "candidate_area_m2": null,
+        "reasons": [
+          "No independently established complete footprint candidate"
+        ],
+        "outside_features": []
+      },
+      "operation_audit": [],
+      "rejected_features": [],
+      "winding_warning_features": []
+    }
+  ]
+}

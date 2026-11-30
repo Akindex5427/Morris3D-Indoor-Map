@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "engine": "firefox",
+      "version": "140.0.2",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": "PASS",
+      "errors": [],
+      "scope": "Analysis activation, complete aggregation, F6 navigation, keyboard tab, canvas presence and screenshot; not full Chromium regression parity"
+    },
+    {
+      "engine": "firefox",
+      "version": "140.0.2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": "PASS",
+      "errors": [],
+      "scope": "Analysis activation, complete aggregation, F6 navigation, keyboard tab, canvas presence and screenshot; not full Chromium regression parity"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.0",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "status": "PASS",
+      "errors": [],
+      "scope": "Analysis activation, complete aggregation, F6 navigation, keyboard tab, canvas presence and screenshot; not full Chromium regression parity"
+    },
+    {
+      "engine": "webkit",
+      "version": "26.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": "PASS",
+      "errors": [],
+      "scope": "Analysis activation, complete aggregation, F6 navigation, keyboard tab, canvas presence and screenshot; not full Chromium regression parity"
+    }
+  ]
+}

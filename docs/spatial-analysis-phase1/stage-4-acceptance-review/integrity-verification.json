@@ -1,0 +1,2316 @@
+{
+  "repository": {
+    "branch": "feature/spatial-analysis-phase1",
+    "head": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+    "pre_stage4": {
+      "modified": [
+        "src/components/SpatialAnalysisDashboard.jsx",
+        "src/hooks/useSpatialAnalysis.js"
+      ],
+      "added": [
+        "docs/spatial-analysis-phase1/stage-4/ANALYTICAL-RESULTS.md",
+        "docs/spatial-analysis-phase1/stage-4/ARCHITECTURE.md",
+        "docs/spatial-analysis-phase1/stage-4/AUTHORIZATION.md",
+        "docs/spatial-analysis-phase1/stage-4/BASELINE-DEPENDENCIES.md",
+        "docs/spatial-analysis-phase1/stage-4/EXPORT-SCHEMA.md",
+        "docs/spatial-analysis-phase1/stage-4/FILES.json",
+        "docs/spatial-analysis-phase1/stage-4/FILES.md",
+        "docs/spatial-analysis-phase1/stage-4/MASTER-SPECIFICATION.md",
+        "docs/spatial-analysis-phase1/stage-4/REPORT.md",
+        "docs/spatial-analysis-phase1/stage-4/TEST-RESULTS.md",
+        "docs/spatial-analysis-phase1/stage-4/authorization-provenance.json",
+        "docs/spatial-analysis-phase1/stage-4/baseline-verification.json",
+        "docs/spatial-analysis-phase1/stage-4/browser-export.csv",
+        "docs/spatial-analysis-phase1/stage-4/browser-export.json",
+        "docs/spatial-analysis-phase1/stage-4/browser-failure.png",
+        "docs/spatial-analysis-phase1/stage-4/browser-validation.json",
+        "docs/spatial-analysis-phase1/stage-4/build-validation.json",
+        "docs/spatial-analysis-phase1/stage-4/build.log",
+        "docs/spatial-analysis-phase1/stage-4/building-access-shared.png",
+        "docs/spatial-analysis-phase1/stage-4/building-coverage-desktop.png",
+        "docs/spatial-analysis-phase1/stage-4/building-dark.png",
+        "docs/spatial-analysis-phase1/stage-4/building-layout-1024x768.png",
+        "docs/spatial-analysis-phase1/stage-4/building-layout-1440x1000.png",
+        "docs/spatial-analysis-phase1/stage-4/building-layout-320x568.png",
+        "docs/spatial-analysis-phase1/stage-4/building-layout-390x844.png",
+        "docs/spatial-analysis-phase1/stage-4/building-layout-768x1024.png",
+        "docs/spatial-analysis-phase1/stage-4/building-layout-844x390.png",
+        "docs/spatial-analysis-phase1/stage-4/building-multifloor-route.png",
+        "docs/spatial-analysis-phase1/stage-4/building-partial-source-mismatch.png",
+        "docs/spatial-analysis-phase1/stage-4/focused-tests.json",
+        "docs/spatial-analysis-phase1/stage-4/full-tests-initial.json",
+        "docs/spatial-analysis-phase1/stage-4/full-tests.json",
+        "docs/spatial-analysis-phase1/stage-4/integrity-and-regression.json",
+        "docs/spatial-analysis-phase1/stage-4/partial-export.json",
+        "docs/spatial-analysis-phase1/stage-4/pre-stage4.json",
+        "docs/spatial-analysis-phase1/stage-4/regression/browser/browser-validation.json",
+        "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-dark.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-desktop.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-map-selection.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-mobile.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-access.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-mobile-touch.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/integration/integration-validation.json",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/initial-attempt.json",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/integration-remediation-failure.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/multi-floor-thematic-route.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/remediation-integration.json",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/compact-summary.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/comparison-eight-floors.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/dark-tab-contrast.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1024x768.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1440x1000.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-320x568.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-390x844.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-768x1024.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-844x390.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-access.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-functional.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-physical-unavailable.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F0.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F1.png",
+        "docs/spatial-analysis-phase1/stage-4/regression/remediation/remediation-browser.json",
+        "docs/spatial-analysis-phase1/stage-4/verify.py",
+        "review/spatial-analysis-stage4-baseline.cjs",
+        "review/spatial-analysis-stage4-browser.cjs",
+        "review/spatial-analysis-stage4-regression.cjs",
+        "src/components/BuildingAnalysisPanel.css",
+        "src/components/BuildingAnalysisPanel.jsx",
+        "src/components/BuildingAnalysisPanel.test.jsx",
+        "src/spaceAnalytics/__fixtures__/buildingAnalysisFixture.js",
+        "src/spaceAnalytics/analysisExports.js",
+        "src/spaceAnalytics/analysisExports.test.js",
+        "src/spaceAnalytics/buildingAnalysis.js",
+        "src/spaceAnalytics/buildingAnalysis.test.js",
+        "src/spaceAnalytics/buildingSource.js"
+      ],
+      "deleted": []
+    },
+    "stage4_declared_inventory_matches": true,
+    "audit_changes_outside_evidence": {
+      "modified": [],
+      "added": [],
+      "deleted": []
+    },
+    "git_changes_since_audit": {
+      "modified": [],
+      "added": [
+        ".git/objects/00/1fc7768d007a812d4577501134076b9664f8cb",
+        ".git/objects/00/cc45c1c3acc775278ce8a383779437694f8fa2",
+        ".git/objects/00/d4cbc1037d97560b7ea9ce56732d1435aa1434",
+        ".git/objects/01/7d96d4bf3856794bd2971adbe7ba6d078933a0",
+        ".git/objects/06/d8f6d4a74645a9c41516b40d42a54975ac4eef",
+        ".git/objects/07/755da1eb22845f9932ebe9090919c43c150d0b",
+        ".git/objects/07/c89fa3e719d45e0a8c088f4bc05d5bb805d6f9",
+        ".git/objects/08/ede2d6455494fd8452fd4fa303dc626d02e7e9",
+        ".git/objects/09/20ac072a1c762748e24d5e6ac1778ac30b821d",
+        ".git/objects/09/2b98daa776cacf2c377bbea6817aec38309d19",
+        ".git/objects/09/c446cd75c266e8fce4dedad4036671a2a49103",
+        ".git/objects/0a/43b7d3918cd268703c22da2d6eac7be85a7bb6",
+        ".git/objects/0c/21321b2cdc1cf50e642623f61dac284fcac729",
+        ".git/objects/0d/44fc7c0eb0117b202b1cefb337905177be49d2",
+        ".git/objects/11/0816457e5dc1769833bb399b4af1a74b51f8f1",
+        ".git/objects/12/8d99cbc5f5589f5c7b4624ad7f6c6aa413bd71",
+        ".git/objects/13/34c5165ac7adfd53f030d1cb3cb8a9f6b3c2be",
+        ".git/objects/1c/c91400e9425392b35174d2d04257fbc425970a",
+        ".git/objects/1d/7c0390f0f2fe83cc0c3f23d61a8f6a8097d6fb",
+        ".git/objects/20/886d501a8333c1cc76e4116484a4c33d5ee5a8",
+        ".git/objects/23/f6d9981952ec23c2d593d3221b2b1a6e9ddbfd",
+        ".git/objects/25/0a63635607d01f5859fc469f3d10ecc92c5089",
+        ".git/objects/26/cf7275cfa63ceb0496af32ff91d725ab38ed8b",
+        ".git/objects/27/4e40eb5f7e159bae97825496a90d823c68c712",
+        ".git/objects/27/d0b66fe250af847660f16e79f7356635e8f4fa",
+        ".git/objects/2a/5af6961e6a526491f5f421a5710a8cb0b0cd8f",
+        ".git/objects/2b/8d670258681f5a99cef7b5440f36c31abfe0a1",
+        ".git/objects/2d/e871282d2abc34f84e20987b0cafb0535f9ade",
+        ".git/objects/31/5d49577c84c0bdafea472299dd283dff43a2d9",
+        ".git/objects/33/530b3f3eec1120564bca1d39e0fe20c71d2029",
+        ".git/objects/35/7e705d9e1f78f9315a42bb8a4cd1db669237ec",
+        ".git/objects/37/81e302b00b5d40554cace4bbeed9a29db5dac6",
+        ".git/objects/3b/dcd0b134482e729d85099ed470a175a64046c5",
+        ".git/objects/3c/6803254648a2b9a130dac5e6f03134a7ca1d93",
+        ".git/objects/41/7b8482e39c8419d319f34c38636b6c1da0b919",
+        ".git/objects/45/584b016f24dcf669d53d3a02d47ab819e38ca1",
+        ".git/objects/45/707b2ce3e9aa1fb9c4eed95f387b452f5ec758",
+        ".git/objects/47/e347b387e9599e7247833646a7c05df424529f",
+        ".git/objects/4a/b9539a8075e661354c638e5a2a968ba0376b65",
+        ".git/objects/4b/339bc228023f6346604689b5a723b5954f07e3",
+        ".git/objects/4b/e8c959d726422bb0b709f9e09337ef52b875cf",
+        ".git/objects/4c/a8ff0ead1b7118549d24178a4e98946b52326f",
+        ".git/objects/4e/c7c81f77174d31095e79dc19db225709984b6c",
+        ".git/objects/53/c7c565fd094dd6cfda8d05d7a75ee6dc6be5f6",
+        ".git/objects/55/0e7e61e20b23c77d00d52cb6216a167a04aacd",
+        ".git/objects/57/f7dfa406d4f072213c115cbe8f4205f31070aa",
+        ".git/objects/5a/6fe164ea99227bb9e98213041aaeae80c6df09",
+        ".git/objects/5e/18c7770b45359041923c1483bb89a175e0f9e2",
+        ".git/objects/5f/e949df3cefbddab09b39d3d3b6e1b58e08fbe7",
+        ".git/objects/60/81abfa75196e98dbf243aa699b454f7daf6138",
+        ".git/objects/60/aaaa7d5db45e1e0d4e71b70d83812d33da455b",
+        ".git/objects/61/ec35dc6f8713ac83dc35464f6fa706ba359fbc",
+        ".git/objects/63/54196418a390f78c0fbb18ecb51c85f23d5a86",
+        ".git/objects/63/8f35ff29c6d49f1b60d41514e0619478ba6501",
+        ".git/objects/65/f24c542ba8dd464ace497d0166fb7abf120f31",
+        ".git/objects/6b/4fe03daf80288b4bcf1d7cd93d2c6098d6f25c",
+        ".git/objects/6e/071e1f909c10fcca0bca7da552b0bf896c77ea",
+        ".git/objects/70/a3882cce2d269565785ec88d44de5d3ac3f0dc",
+        ".git/objects/74/124ac87d82f105611fa2eb2ce7147938a70806",
+        ".git/objects/74/3e0a30f02297cb0b2558b505c3e7ad914673cc",
+        ".git/objects/77/11beefbe800c9effcd592302e8bccb75c79c0a",
+        ".git/objects/77/69e4740306cf828652b7b41bb1a422a61a74c8",
+        ".git/objects/78/4b9d04ae125ab3808a4ef927300c6d59dcf6f6",
+        ".git/objects/7b/bec4b2987ca2af8c9c15b045252420a30e5110",
+        ".git/objects/7c/7db3782a6a744c17c9735a0a1f301a2f2d35ea",
+        ".git/objects/7e/219af3070055004de3eb6e607028fe1060a579",
+        ".git/objects/7f/0d836c3728a39d693d9bba3bcd3a618e0f6aa5",
+        ".git/objects/83/87e513e015bbbda75a87bc24cbdab173e1b256",
+        ".git/objects/86/43c9c1724b4575dca9fb5ff4c85227162b820f",
+        ".git/objects/87/30720d494ef3e7cdd73bde9f439d68118b1db2",
+        ".git/objects/88/2ced0c981d7307abb9ab07d6bbd434977987b1",
+        ".git/objects/8c/b3fba5e41cd3c73653cf5d01961b83d804b5ca",
+        ".git/objects/8d/fc2af7cdc6642f7bbebda472561be4dd68a0b2",
+        ".git/objects/98/26b02eb6a7a0186b7068a5babc1a0afd75ea2a",
+        ".git/objects/98/a7d3bff02b362c6aba19530f63a7556a480f5a",
+        ".git/objects/99/fa60a0340130844c44c9769606140a87552396",
+        ".git/objects/9a/ae32019b9233a0a8b69de04d0cf6928717ffb8",
+        ".git/objects/a0/b083fe98de156745450568d5c6331f7ef03b74",
+        ".git/objects/a5/980bc63192f64051c763fcfe18664214fdd6b7",
+        ".git/objects/a6/9e53ec1cb87a459536aaef0d7f79239758154f",
+        ".git/objects/aa/096b8c5d2e06d52ce2774d20e8dd94ef2d76e8",
+        ".git/objects/ae/c56d8c20564af158a51c0a371b6e4c6a1cbc91",
+        ".git/objects/b1/84c8ee2b0c36c5c2899f3ddfa78f0c2e7ae85e",
+        ".git/objects/b3/e8f6044a2e615144ecb4ba9a717e5f9e185b9e",
+        ".git/objects/b5/a36d8312ec4542aa278d6d5b2f18d9625124b4",
+        ".git/objects/b6/3621909d383f9d8a6f3692fd40eae8aa4f7441",
+        ".git/objects/b8/9982e2b486f11c8b3e4672cd3ad626c75f649a",
+        ".git/objects/bb/f8a5380f93e27f6b1991e6fea03890555dafe6",
+        ".git/objects/c0/dc0244ec5be9e3badcc687f1b235c6ed6ded64",
+        ".git/objects/c3/93d1bb38ffdef9f2106f3165192180c74a395b",
+        ".git/objects/c4/1811dd76bfd73b6bd2c640ae411eb2a22cbae2",
+        ".git/objects/c5/3da5fc2092beeff001136f92d320204988113f",
+        ".git/objects/c8/71c0b4b7c91c1dc605cb83a8d600defe0f3d4b",
+        ".git/objects/ca/0d88ccd53376348db37d6c73b58178e1094104",
+        ".git/objects/ca/b59c3eef804e2fbef9827d9373a81ea0a8d0d5",
+        ".git/objects/cb/52642b6555c46ff7da49655a6130f1fb4196a8",
+        ".git/objects/cd/5881e7b76cfbd7528c368081f74367e53af182",
+        ".git/objects/ce/a2434925be539ab277b1e62996a614e1f494a9",
+        ".git/objects/cf/e3f550d4f5d3ec3d20f03e1c1b842327b454cb",
+        ".git/objects/d1/73ee142303221f9c2995c23f8df4b226ab927e",
+        ".git/objects/d3/8c51dd40e9c31008f2044c93e116e117ad84e8",
+        ".git/objects/d6/9bccebb9925d8b427c9ef4a8010eb55dd666c4",
+        ".git/objects/d7/5578638a51b08da03e766c93936e4b557db80f",
+        ".git/objects/d7/9327ce48abafc61ad1194096cf02820297e002",
+        ".git/objects/db/a967de6a9d60b68953a0976aa9a036d6f4c0b0",
+        ".git/objects/dc/4123d3285c4cf7f2a038e435d2f402786f3418",
+        ".git/objects/e0/ec1fc6a5b33f7b3415ab6d6171cef3d80cbd48",
+        ".git/objects/e2/496c84e9de4196e8edac659488cb9627a4357a",
+        ".git/objects/e3/a3463460c3265ef293405676895f6d79965f1c",
+        ".git/objects/e6/44ff39f7997eeb521c3d0db3c43a77f656a949",
+        ".git/objects/e9/e361c721ae74471f1de46aaf4cabb4470a2cb5",
+        ".git/objects/e9/ff852726bfeb6c1406e04d33c7a59c5cc4af4f",
+        ".git/objects/ea/9272707a7a492061296fe53293fbf6e97a425c",
+        ".git/objects/ec/e13f835486f19ff968fff26ebf706b1500b587",
+        ".git/objects/ef/2253a7b4a60b06aa4f05feee48390a4e44ec47",
+        ".git/objects/f0/949ac72cdc7fd83826334a6629679898e6f6d7",
+        ".git/objects/f0/d1b3118da927ceac388e569f17085dba92fc5e",
+        ".git/objects/f0/e6688b62fe72683d2fd7a34d5a577737fddd4f",
+        ".git/objects/f4/4419a06e47319b1e1a42fb2fbdb56caef67c9b",
+        ".git/objects/f5/aa56723ce2760a8a8f0efd7c2d17c8359615ed",
+        ".git/objects/f6/cc0557269cb7c6d1a08da04c60ef190a0a66c0",
+        ".git/objects/f9/bfbce5231167dec2c465c2fdc8f20d986a75fe",
+        ".git/objects/f9/e0f20fd53e5deeaf2ee4e71b075f9e16e29ccf",
+        ".git/objects/fc/3bb519ac327db8e9f429af3e02ec0a643e6fb7",
+        ".git/objects/fd/39e9fd1a86da262dc820f7e59147795bfd3b2e",
+        ".git/objects/ff/0654d5334c0dea9ce66e007ad38098229b87a2",
+        ".git/objects/ff/b7fe8d8ead801235324974acaf6f8c384194d7",
+        ".git/refs/codex/turn-diffs/captures/1794617095178/fed1ab35-77e6-44e8-a9ed-09d7f6e7d6a1/base"
+      ],
+      "deleted": [
+        ".git/refs/codex/turn-diffs/checkpoints/98c179e9e6a7e94e69f8e0ae8858312d/a248db6c22f7ca801cdf1d90fbf567d4/1793915091202/66fe242a-c04f-4075-ad63-15daf7b682f1"
+      ]
+    },
+    "git_changes_since_pre_stage4": {
+      "modified": [],
+      "added": [
+        ".git/objects/00/1fc7768d007a812d4577501134076b9664f8cb",
+        ".git/objects/00/cc45c1c3acc775278ce8a383779437694f8fa2",
+        ".git/objects/00/d4cbc1037d97560b7ea9ce56732d1435aa1434",
+        ".git/objects/01/7d96d4bf3856794bd2971adbe7ba6d078933a0",
+        ".git/objects/06/d8f6d4a74645a9c41516b40d42a54975ac4eef",
+        ".git/objects/07/755da1eb22845f9932ebe9090919c43c150d0b",
+        ".git/objects/07/c89fa3e719d45e0a8c088f4bc05d5bb805d6f9",
+        ".git/objects/08/ede2d6455494fd8452fd4fa303dc626d02e7e9",
+        ".git/objects/09/20ac072a1c762748e24d5e6ac1778ac30b821d",
+        ".git/objects/09/2b98daa776cacf2c377bbea6817aec38309d19",
+        ".git/objects/09/c446cd75c266e8fce4dedad4036671a2a49103",
+        ".git/objects/0a/43b7d3918cd268703c22da2d6eac7be85a7bb6",
+        ".git/objects/0c/21321b2cdc1cf50e642623f61dac284fcac729",
+        ".git/objects/0d/44fc7c0eb0117b202b1cefb337905177be49d2",
+        ".git/objects/11/0816457e5dc1769833bb399b4af1a74b51f8f1",
+        ".git/objects/12/8d99cbc5f5589f5c7b4624ad7f6c6aa413bd71",
+        ".git/objects/13/34c5165ac7adfd53f030d1cb3cb8a9f6b3c2be",
+        ".git/objects/1c/c91400e9425392b35174d2d04257fbc425970a",
+        ".git/objects/1d/7c0390f0f2fe83cc0c3f23d61a8f6a8097d6fb",
+        ".git/objects/20/886d501a8333c1cc76e4116484a4c33d5ee5a8",
+        ".git/objects/23/f6d9981952ec23c2d593d3221b2b1a6e9ddbfd",
+        ".git/objects/25/0a63635607d01f5859fc469f3d10ecc92c5089",
+        ".git/objects/26/cf7275cfa63ceb0496af32ff91d725ab38ed8b",
+        ".git/objects/27/4e40eb5f7e159bae97825496a90d823c68c712",
+        ".git/objects/27/d0b66fe250af847660f16e79f7356635e8f4fa",
+        ".git/objects/2a/5af6961e6a526491f5f421a5710a8cb0b0cd8f",
+        ".git/objects/2b/8d670258681f5a99cef7b5440f36c31abfe0a1",
+        ".git/objects/2d/e871282d2abc34f84e20987b0cafb0535f9ade",
+        ".git/objects/31/5d49577c84c0bdafea472299dd283dff43a2d9",
+        ".git/objects/33/530b3f3eec1120564bca1d39e0fe20c71d2029",
+        ".git/objects/35/7e705d9e1f78f9315a42bb8a4cd1db669237ec",
+        ".git/objects/37/81e302b00b5d40554cace4bbeed9a29db5dac6",
+        ".git/objects/3b/dcd0b134482e729d85099ed470a175a64046c5",
+        ".git/objects/3c/6803254648a2b9a130dac5e6f03134a7ca1d93",
+        ".git/objects/41/7b8482e39c8419d319f34c38636b6c1da0b919",
+        ".git/objects/45/584b016f24dcf669d53d3a02d47ab819e38ca1",
+        ".git/objects/45/707b2ce3e9aa1fb9c4eed95f387b452f5ec758",
+        ".git/objects/47/e347b387e9599e7247833646a7c05df424529f",
+        ".git/objects/4a/b9539a8075e661354c638e5a2a968ba0376b65",
+        ".git/objects/4b/339bc228023f6346604689b5a723b5954f07e3",
+        ".git/objects/4b/e8c959d726422bb0b709f9e09337ef52b875cf",
+        ".git/objects/4c/a8ff0ead1b7118549d24178a4e98946b52326f",
+        ".git/objects/4e/c7c81f77174d31095e79dc19db225709984b6c",
+        ".git/objects/53/c7c565fd094dd6cfda8d05d7a75ee6dc6be5f6",
+        ".git/objects/55/0e7e61e20b23c77d00d52cb6216a167a04aacd",
+        ".git/objects/57/f7dfa406d4f072213c115cbe8f4205f31070aa",
+        ".git/objects/5a/6fe164ea99227bb9e98213041aaeae80c6df09",
+        ".git/objects/5e/18c7770b45359041923c1483bb89a175e0f9e2",
+        ".git/objects/5f/e949df3cefbddab09b39d3d3b6e1b58e08fbe7",
+        ".git/objects/60/81abfa75196e98dbf243aa699b454f7daf6138",
+        ".git/objects/60/aaaa7d5db45e1e0d4e71b70d83812d33da455b",
+        ".git/objects/61/ec35dc6f8713ac83dc35464f6fa706ba359fbc",
+        ".git/objects/63/54196418a390f78c0fbb18ecb51c85f23d5a86",
+        ".git/objects/63/8f35ff29c6d49f1b60d41514e0619478ba6501",
+        ".git/objects/65/f24c542ba8dd464ace497d0166fb7abf120f31",
+        ".git/objects/6b/4fe03daf80288b4bcf1d7cd93d2c6098d6f25c",
+        ".git/objects/6e/071e1f909c10fcca0bca7da552b0bf896c77ea",
+        ".git/objects/70/a3882cce2d269565785ec88d44de5d3ac3f0dc",
+        ".git/objects/74/124ac87d82f105611fa2eb2ce7147938a70806",
+        ".git/objects/74/3e0a30f02297cb0b2558b505c3e7ad914673cc",
+        ".git/objects/77/11beefbe800c9effcd592302e8bccb75c79c0a",
+        ".git/objects/77/69e4740306cf828652b7b41bb1a422a61a74c8",
+        ".git/objects/78/4b9d04ae125ab3808a4ef927300c6d59dcf6f6",
+        ".git/objects/7b/bec4b2987ca2af8c9c15b045252420a30e5110",
+        ".git/objects/7c/7db3782a6a744c17c9735a0a1f301a2f2d35ea",
+        ".git/objects/7e/219af3070055004de3eb6e607028fe1060a579",
+        ".git/objects/7f/0d836c3728a39d693d9bba3bcd3a618e0f6aa5",
+        ".git/objects/83/87e513e015bbbda75a87bc24cbdab173e1b256",
+        ".git/objects/86/43c9c1724b4575dca9fb5ff4c85227162b820f",
+        ".git/objects/87/30720d494ef3e7cdd73bde9f439d68118b1db2",
+        ".git/objects/88/2ced0c981d7307abb9ab07d6bbd434977987b1",
+        ".git/objects/8c/b3fba5e41cd3c73653cf5d01961b83d804b5ca",
+        ".git/objects/8d/fc2af7cdc6642f7bbebda472561be4dd68a0b2",
+        ".git/objects/98/26b02eb6a7a0186b7068a5babc1a0afd75ea2a",
+        ".git/objects/98/a7d3bff02b362c6aba19530f63a7556a480f5a",
+        ".git/objects/99/fa60a0340130844c44c9769606140a87552396",
+        ".git/objects/9a/ae32019b9233a0a8b69de04d0cf6928717ffb8",
+        ".git/objects/a0/b083fe98de156745450568d5c6331f7ef03b74",
+        ".git/objects/a5/980bc63192f64051c763fcfe18664214fdd6b7",
+        ".git/objects/a6/9e53ec1cb87a459536aaef0d7f79239758154f",
+        ".git/objects/aa/096b8c5d2e06d52ce2774d20e8dd94ef2d76e8",
+        ".git/objects/ae/c56d8c20564af158a51c0a371b6e4c6a1cbc91",
+        ".git/objects/b1/84c8ee2b0c36c5c2899f3ddfa78f0c2e7ae85e",
+        ".git/objects/b3/e8f6044a2e615144ecb4ba9a717e5f9e185b9e",
+        ".git/objects/b5/a36d8312ec4542aa278d6d5b2f18d9625124b4",
+        ".git/objects/b6/3621909d383f9d8a6f3692fd40eae8aa4f7441",
+        ".git/objects/b8/9982e2b486f11c8b3e4672cd3ad626c75f649a",
+        ".git/objects/bb/f8a5380f93e27f6b1991e6fea03890555dafe6",
+        ".git/objects/c0/dc0244ec5be9e3badcc687f1b235c6ed6ded64",
+        ".git/objects/c3/93d1bb38ffdef9f2106f3165192180c74a395b",
+        ".git/objects/c4/1811dd76bfd73b6bd2c640ae411eb2a22cbae2",
+        ".git/objects/c5/3da5fc2092beeff001136f92d320204988113f",
+        ".git/objects/c8/71c0b4b7c91c1dc605cb83a8d600defe0f3d4b",
+        ".git/objects/ca/0d88ccd53376348db37d6c73b58178e1094104",
+        ".git/objects/ca/b59c3eef804e2fbef9827d9373a81ea0a8d0d5",
+        ".git/objects/cb/52642b6555c46ff7da49655a6130f1fb4196a8",
+        ".git/objects/cd/5881e7b76cfbd7528c368081f74367e53af182",
+        ".git/objects/ce/a2434925be539ab277b1e62996a614e1f494a9",
+        ".git/objects/cf/e3f550d4f5d3ec3d20f03e1c1b842327b454cb",
+        ".git/objects/d1/73ee142303221f9c2995c23f8df4b226ab927e",
+        ".git/objects/d3/8c51dd40e9c31008f2044c93e116e117ad84e8",
+        ".git/objects/d6/9bccebb9925d8b427c9ef4a8010eb55dd666c4",
+        ".git/objects/d7/5578638a51b08da03e766c93936e4b557db80f",
+        ".git/objects/d7/9327ce48abafc61ad1194096cf02820297e002",
+        ".git/objects/db/a967de6a9d60b68953a0976aa9a036d6f4c0b0",
+        ".git/objects/dc/4123d3285c4cf7f2a038e435d2f402786f3418",
+        ".git/objects/e0/ec1fc6a5b33f7b3415ab6d6171cef3d80cbd48",
+        ".git/objects/e2/496c84e9de4196e8edac659488cb9627a4357a",
+        ".git/objects/e3/a3463460c3265ef293405676895f6d79965f1c",
+        ".git/objects/e6/44ff39f7997eeb521c3d0db3c43a77f656a949",
+        ".git/objects/e9/e361c721ae74471f1de46aaf4cabb4470a2cb5",
+        ".git/objects/e9/ff852726bfeb6c1406e04d33c7a59c5cc4af4f",
+        ".git/objects/ea/9272707a7a492061296fe53293fbf6e97a425c",
+        ".git/objects/ec/e13f835486f19ff968fff26ebf706b1500b587",
+        ".git/objects/ef/2253a7b4a60b06aa4f05feee48390a4e44ec47",
+        ".git/objects/f0/949ac72cdc7fd83826334a6629679898e6f6d7",
+        ".git/objects/f0/d1b3118da927ceac388e569f17085dba92fc5e",
+        ".git/objects/f0/e6688b62fe72683d2fd7a34d5a577737fddd4f",
+        ".git/objects/f4/4419a06e47319b1e1a42fb2fbdb56caef67c9b",
+        ".git/objects/f5/aa56723ce2760a8a8f0efd7c2d17c8359615ed",
+        ".git/objects/f6/cc0557269cb7c6d1a08da04c60ef190a0a66c0",
+        ".git/objects/f9/bfbce5231167dec2c465c2fdc8f20d986a75fe",
+        ".git/objects/f9/e0f20fd53e5deeaf2ee4e71b075f9e16e29ccf",
+        ".git/objects/fc/3bb519ac327db8e9f429af3e02ec0a643e6fb7",
+        ".git/objects/fd/39e9fd1a86da262dc820f7e59147795bfd3b2e",
+        ".git/objects/ff/0654d5334c0dea9ce66e007ad38098229b87a2",
+        ".git/objects/ff/b7fe8d8ead801235324974acaf6f8c384194d7",
+        ".git/refs/codex/turn-diffs/captures/1794617095178/fed1ab35-77e6-44e8-a9ed-09d7f6e7d6a1/base"
+      ],
+      "deleted": [
+        ".git/refs/codex/turn-diffs/checkpoints/98c179e9e6a7e94e69f8e0ae8858312d/a248db6c22f7ca801cdf1d90fbf567d4/1793915091202/66fe242a-c04f-4075-ad63-15daf7b682f1"
+      ]
+    },
+    "protected_input_count": 173,
+    "differences_from_original_stage1_snapshot": [
+      "src/App.jsx",
+      "src/components/Map3D.jsx",
+      "src/components/MultiFloorRouteTimeline.jsx"
+    ],
+    "stage1_snapshot_differences_already_present_pre_stage4": true,
+    "protected_data_or_geometry_failures": [],
+    "pre_audit_files": 1185,
+    "git_files": 3030,
+    "status_porcelain": "M package.json\n M src/App.jsx\n M src/components/Map3D.jsx\n M src/components/MultiFloorRouteTimeline.jsx\n?? data/space-analytics/phase1/area-analysis.json\n?? data/space-analytics/phase1/owner-reconciliation.json\n?? docs/spatial-analysis-phase1/stage-1-review/READINESS.md\n?? docs/spatial-analysis-phase1/stage-1-review/TEST-FAILURES.md\n?? docs/spatial-analysis-phase1/stage-1-review/baseline-manifest.json\n?? docs/spatial-analysis-phase1/stage-1-review/reproduce.py\n?? docs/spatial-analysis-phase1/stage-1-review/source-review.json\n?? docs/spatial-analysis-phase1/stage-1-review/test-comparison.json\n?? docs/spatial-analysis-phase1/stage-1/ARCHITECTURE.md\n?? docs/spatial-analysis-phase1/stage-1/DATA-CONTRACT.md\n?? docs/spatial-analysis-phase1/stage-1/RECONCILIATION.md\n?? docs/spatial-analysis-phase1/stage-1/STAGE-1-REPORT.md\n?? docs/spatial-analysis-phase1/stage-1/protected-inputs.json\n?? docs/spatial-analysis-phase1/stage-1/reconciliation-report.json\n?? docs/spatial-analysis-phase1/stage-1/unresolved-issues.json\n?? docs/spatial-analysis-phase1/stage-1/validation.json\n?? docs/spatial-analysis-phase1/stage-2/MEASUREMENT-CONTRACT.md\n?? docs/spatial-analysis-phase1/stage-2/METRIC-AVAILABILITY.md\n?? docs/spatial-analysis-phase1/stage-2/STAGE-2-REPORT.md\n?? docs/spatial-analysis-phase1/stage-2/geometry-validation.json\n?? docs/spatial-analysis-phase1/stage-2/metric-availability.json\n?? docs/spatial-analysis-phase1/stage-2/pre-stage2-inputs.json\n?? docs/spatial-analysis-phase1/stage-2/source-provenance.json\n?? docs/spatial-analysis-phase1/stage-2/unresolved-issues.json\n?? docs/spatial-analysis-phase1/stage-2/validation.json\n?? docs/spatial-analysis-phase1/stage-2/verify.py\n?? docs/spatial-analysis-phase1/stage-3-audit/AUDIT-FILES.json\n?? docs/spatial-analysis-phase1/stage-3-audit/AUDIT.md\n?? docs/spatial-analysis-phase1/stage-3-audit/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-3-audit/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-3-audit/build.log\n?? docs/spatial-analysis-phase1/stage-3-audit/check.py\n?? docs/spatial-analysis-phase1/stage-3-audit/clear-search.png\n?? docs/spatial-analysis-phase1/stage-3-audit/collapsed-summary.png\n?? docs/spatial-analysis-phase1/stage-3-audit/contrast.cjs\n?? docs/spatial-analysis-phase1/stage-3-audit/contrast.json\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-3-audit/full-tests.json\n?? docs/spatial-analysis-phase1/stage-3-audit/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-3-audit/integrity-and-regression.json\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-3-audit/observations.json\n?? docs/spatial-analysis-phase1/stage-3-audit/pre-audit.json\n?? docs/spatial-analysis-phase1/stage-3-audit/probe.cjs\n?? docs/spatial-analysis-phase1/stage-3-audit/run-saved.cjs\n?? docs/spatial-analysis-phase1/stage-3-remediation/FILES.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/FILES.md\n?? docs/spatial-analysis-phase1/stage-3-remediation/REPORT.md\n?? docs/spatial-analysis-phase1/stage-3-remediation/STAGE-3-INDEPENDENT-REVIEW.zip\n?? docs/spatial-analysis-phase1/stage-3-remediation/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-3-remediation/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/build-validation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/build.log\n?? docs/spatial-analysis-phase1/stage-3-remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/full-tests.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/integrity-and-regression.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/pre-remediation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/run-saved.cjs\n?? docs/spatial-analysis-phase1/stage-3-remediation/verify.py\n?? docs/spatial-analysis-phase1/stage-3/FILES.json\n?? docs/spatial-analysis-phase1/stage-3/STAGE-3-REPORT.md\n?? docs/spatial-analysis-phase1/stage-3/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-3/build-validation.json\n?? docs/spatial-analysis-phase1/stage-3/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-3/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-3/pre-stage3-inputs.json\n?? docs/spatial-analysis-phase1/stage-3/validation.json\n?? docs/spatial-analysis-phase1/stage-3/verify.py\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/build.log\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/full-tests.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/full-tests.log\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/integrity-verification.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/all-floor-result.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/all-floor.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/all-floor.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/build-execution.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/build-verification.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/collect.py\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/export-comparison.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/independent-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/independent-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration/integration-failure.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/pre-audit.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/probes.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/regression-details.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation-integration/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/repository-comparison.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/run.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/source-and-export-probes.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-failure.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-dark.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/partial-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-failure.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source-result.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/tests-execution.json\n?? docs/spatial-analysis-phase1/stage-4/ANALYTICAL-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-4/ARCHITECTURE.md\n?? docs/spatial-analysis-phase1/stage-4/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-4/BASELINE-DEPENDENCIES.md\n?? docs/spatial-analysis-phase1/stage-4/EXPORT-SCHEMA.md\n?? docs/spatial-analysis-phase1/stage-4/FILES.json\n?? docs/spatial-analysis-phase1/stage-4/FILES.md\n?? docs/spatial-analysis-phase1/stage-4/MASTER-SPECIFICATION.md\n?? docs/spatial-analysis-phase1/stage-4/REPORT.md\n?? docs/spatial-analysis-phase1/stage-4/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-4/authorization-provenance.json\n?? docs/spatial-analysis-phase1/stage-4/baseline-verification.json\n?? docs/spatial-analysis-phase1/stage-4/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4/browser-failure.png\n?? docs/spatial-analysis-phase1/stage-4/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4/build-validation.json\n?? docs/spatial-analysis-phase1/stage-4/build.log\n?? docs/spatial-analysis-phase1/stage-4/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-4/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4/building-dark.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-4/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-4/focused-tests.json\n?? docs/spatial-analysis-phase1/stage-4/full-tests-initial.json\n?? docs/spatial-analysis-phase1/stage-4/full-tests.json\n?? docs/spatial-analysis-phase1/stage-4/integrity-and-regression.json\n?? docs/spatial-analysis-phase1/stage-4/partial-export.json\n?? docs/spatial-analysis-phase1/stage-4/pre-stage4.json\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-4/regression/integration/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/initial-attempt.json\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/integration-remediation-failure.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-4/verify.py\n?? review/spatial-analysis-browser.cjs\n?? review/spatial-analysis-integration.cjs\n?? review/spatial-analysis-remediation-integration.cjs\n?? review/spatial-analysis-remediation.cjs\n?? review/spatial-analysis-server.cjs\n?? review/spatial-analysis-stage4-baseline.cjs\n?? review/spatial-analysis-stage4-browser.cjs\n?? review/spatial-analysis-stage4-regression.cjs\n?? scripts/analyze-area-engine.cjs\n?? scripts/analyzeAreaEngine.mjs\n?? scripts/reconcile-owner-registers.cjs\n?? scripts/reconcileOwnerRegisters.mjs\n?? src/components/BuildingAnalysisPanel.css\n?? src/components/BuildingAnalysisPanel.jsx\n?? src/components/BuildingAnalysisPanel.test.jsx\n?? src/components/SpatialAnalysisDashboard.css\n?? src/components/SpatialAnalysisDashboard.jsx\n?? src/components/SpatialAnalysisDashboard.test.jsx\n?? src/hooks/useSpatialAnalysis.js\n?? src/layers/spatialAnalysisLayers.js\n?? src/layers/spatialAnalysisLayers.test.js\n?? src/spaceAnalytics/__fixtures__/buildingAnalysisFixture.js\n?? src/spaceAnalytics/analysisExports.js\n?? src/spaceAnalytics/analysisExports.test.js\n?? src/spaceAnalytics/analyticalStyles.js\n?? src/spaceAnalytics/areaAllocation.js\n?? src/spaceAnalytics/areaEngine.js\n?? src/spaceAnalytics/areaEngine.test.js\n?? src/spaceAnalytics/areaGeometry.js\n?? src/spaceAnalytics/areaGeometry.test.js\n?? src/spaceAnalytics/buildingAnalysis.js\n?? src/spaceAnalytics/buildingAnalysis.test.js\n?? src/spaceAnalytics/buildingSource.js\n?? src/spaceAnalytics/classificationSchema.js\n?? src/spaceAnalytics/classificationSchema.test.js\n?? src/spaceAnalytics/dashboardData.js\n?? src/spaceAnalytics/dashboardData.test.js\n?? src/spaceAnalytics/dashboardModes.js\n?? src/spaceAnalytics/dashboardRemediation.test.jsx\n?? src/spaceAnalytics/ownerClassificationRules.js\n?? src/spaceAnalytics/ownerReconciliation.js\n?? src/spaceAnalytics/ownerReconciliation.test.js",
+    "untracked_at_audit_start": [
+      "data/space-analytics/phase1/area-analysis.json",
+      "data/space-analytics/phase1/owner-reconciliation.json",
+      "docs/spatial-analysis-phase1/stage-1-review/READINESS.md",
+      "docs/spatial-analysis-phase1/stage-1-review/TEST-FAILURES.md",
+      "docs/spatial-analysis-phase1/stage-1-review/baseline-manifest.json",
+      "docs/spatial-analysis-phase1/stage-1-review/reproduce.py",
+      "docs/spatial-analysis-phase1/stage-1-review/source-review.json",
+      "docs/spatial-analysis-phase1/stage-1-review/test-comparison.json",
+      "docs/spatial-analysis-phase1/stage-1/ARCHITECTURE.md",
+      "docs/spatial-analysis-phase1/stage-1/DATA-CONTRACT.md",
+      "docs/spatial-analysis-phase1/stage-1/RECONCILIATION.md",
+      "docs/spatial-analysis-phase1/stage-1/STAGE-1-REPORT.md",
+      "docs/spatial-analysis-phase1/stage-1/protected-inputs.json",
+      "docs/spatial-analysis-phase1/stage-1/reconciliation-report.json",
+      "docs/spatial-analysis-phase1/stage-1/unresolved-issues.json",
+      "docs/spatial-analysis-phase1/stage-1/validation.json",
+      "docs/spatial-analysis-phase1/stage-2/MEASUREMENT-CONTRACT.md",
+      "docs/spatial-analysis-phase1/stage-2/METRIC-AVAILABILITY.md",
+      "docs/spatial-analysis-phase1/stage-2/STAGE-2-REPORT.md",
+      "docs/spatial-analysis-phase1/stage-2/geometry-validation.json",
+      "docs/spatial-analysis-phase1/stage-2/metric-availability.json",
+      "docs/spatial-analysis-phase1/stage-2/pre-stage2-inputs.json",
+      "docs/spatial-analysis-phase1/stage-2/source-provenance.json",
+      "docs/spatial-analysis-phase1/stage-2/unresolved-issues.json",
+      "docs/spatial-analysis-phase1/stage-2/validation.json",
+      "docs/spatial-analysis-phase1/stage-2/verify.py",
+      "docs/spatial-analysis-phase1/stage-3-audit/AUDIT-FILES.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/AUDIT.md",
+      "docs/spatial-analysis-phase1/stage-3-audit/TEST-RESULTS.md",
+      "docs/spatial-analysis-phase1/stage-3-audit/browser-validation.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/build.log",
+      "docs/spatial-analysis-phase1/stage-3-audit/check.py",
+      "docs/spatial-analysis-phase1/stage-3-audit/clear-search.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/collapsed-summary.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/contrast.cjs",
+      "docs/spatial-analysis-phase1/stage-3-audit/contrast.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/dashboard-access.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/dashboard-dark.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/dashboard-desktop.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/dashboard-map-selection.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/dashboard-mobile-touch.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/dashboard-mobile.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/full-tests.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/integration-validation.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/integrity-and-regression.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/layout-1024x768.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/layout-320x568.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/layout-390x844.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/layout-768x1024.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/layout-844x390.png",
+      "docs/spatial-analysis-phase1/stage-3-audit/observations.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/pre-audit.json",
+      "docs/spatial-analysis-phase1/stage-3-audit/probe.cjs",
+      "docs/spatial-analysis-phase1/stage-3-audit/run-saved.cjs",
+      "docs/spatial-analysis-phase1/stage-3-remediation/FILES.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/FILES.md",
+      "docs/spatial-analysis-phase1/stage-3-remediation/REPORT.md",
+      "docs/spatial-analysis-phase1/stage-3-remediation/STAGE-3-INDEPENDENT-REVIEW.zip",
+      "docs/spatial-analysis-phase1/stage-3-remediation/TEST-RESULTS.md",
+      "docs/spatial-analysis-phase1/stage-3-remediation/browser-validation.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/build-validation.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/build.log",
+      "docs/spatial-analysis-phase1/stage-3-remediation/compact-summary.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/comparison-eight-floors.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/dark-tab-contrast.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/dashboard-access.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/dashboard-dark.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/dashboard-desktop.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/dashboard-map-selection.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/dashboard-mobile-touch.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/dashboard-mobile.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/full-tests.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/integration-validation.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/integrity-and-regression.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/layout-1024x768.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/layout-1440x1000.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/layout-320x568.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/layout-390x844.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/layout-768x1024.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/layout-844x390.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/mode-access.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/mode-functional.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/mode-physical-unavailable.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/mode-verification-F0.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/mode-verification-F1.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/multi-floor-thematic-route.png",
+      "docs/spatial-analysis-phase1/stage-3-remediation/pre-remediation.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/remediation-browser.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/remediation-integration.json",
+      "docs/spatial-analysis-phase1/stage-3-remediation/run-saved.cjs",
+      "docs/spatial-analysis-phase1/stage-3-remediation/verify.py",
+      "docs/spatial-analysis-phase1/stage-3/FILES.json",
+      "docs/spatial-analysis-phase1/stage-3/STAGE-3-REPORT.md",
+      "docs/spatial-analysis-phase1/stage-3/browser-validation.json",
+      "docs/spatial-analysis-phase1/stage-3/build-validation.json",
+      "docs/spatial-analysis-phase1/stage-3/dashboard-access.png",
+      "docs/spatial-analysis-phase1/stage-3/dashboard-dark.png",
+      "docs/spatial-analysis-phase1/stage-3/dashboard-desktop.png",
+      "docs/spatial-analysis-phase1/stage-3/dashboard-map-selection.png",
+      "docs/spatial-analysis-phase1/stage-3/dashboard-mobile-touch.png",
+      "docs/spatial-analysis-phase1/stage-3/dashboard-mobile.png",
+      "docs/spatial-analysis-phase1/stage-3/integration-validation.json",
+      "docs/spatial-analysis-phase1/stage-3/pre-stage3-inputs.json",
+      "docs/spatial-analysis-phase1/stage-3/validation.json",
+      "docs/spatial-analysis-phase1/stage-3/verify.py",
+      "docs/spatial-analysis-phase1/stage-4/ANALYTICAL-RESULTS.md",
+      "docs/spatial-analysis-phase1/stage-4/ARCHITECTURE.md",
+      "docs/spatial-analysis-phase1/stage-4/AUTHORIZATION.md",
+      "docs/spatial-analysis-phase1/stage-4/BASELINE-DEPENDENCIES.md",
+      "docs/spatial-analysis-phase1/stage-4/EXPORT-SCHEMA.md",
+      "docs/spatial-analysis-phase1/stage-4/FILES.json",
+      "docs/spatial-analysis-phase1/stage-4/FILES.md",
+      "docs/spatial-analysis-phase1/stage-4/MASTER-SPECIFICATION.md",
+      "docs/spatial-analysis-phase1/stage-4/REPORT.md",
+      "docs/spatial-analysis-phase1/stage-4/TEST-RESULTS.md",
+      "docs/spatial-analysis-phase1/stage-4/authorization-provenance.json",
+      "docs/spatial-analysis-phase1/stage-4/baseline-verification.json",
+      "docs/spatial-analysis-phase1/stage-4/browser-export.csv",
+      "docs/spatial-analysis-phase1/stage-4/browser-export.json",
+      "docs/spatial-analysis-phase1/stage-4/browser-failure.png",
+      "docs/spatial-analysis-phase1/stage-4/browser-validation.json",
+      "docs/spatial-analysis-phase1/stage-4/build-validation.json",
+      "docs/spatial-analysis-phase1/stage-4/build.log",
+      "docs/spatial-analysis-phase1/stage-4/building-access-shared.png",
+      "docs/spatial-analysis-phase1/stage-4/building-coverage-desktop.png",
+      "docs/spatial-analysis-phase1/stage-4/building-dark.png",
+      "docs/spatial-analysis-phase1/stage-4/building-layout-1024x768.png",
+      "docs/spatial-analysis-phase1/stage-4/building-layout-1440x1000.png",
+      "docs/spatial-analysis-phase1/stage-4/building-layout-320x568.png",
+      "docs/spatial-analysis-phase1/stage-4/building-layout-390x844.png",
+      "docs/spatial-analysis-phase1/stage-4/building-layout-768x1024.png",
+      "docs/spatial-analysis-phase1/stage-4/building-layout-844x390.png",
+      "docs/spatial-analysis-phase1/stage-4/building-multifloor-route.png",
+      "docs/spatial-analysis-phase1/stage-4/building-partial-source-mismatch.png",
+      "docs/spatial-analysis-phase1/stage-4/focused-tests.json",
+      "docs/spatial-analysis-phase1/stage-4/full-tests-initial.json",
+      "docs/spatial-analysis-phase1/stage-4/full-tests.json",
+      "docs/spatial-analysis-phase1/stage-4/integrity-and-regression.json",
+      "docs/spatial-analysis-phase1/stage-4/partial-export.json",
+      "docs/spatial-analysis-phase1/stage-4/pre-stage4.json",
+      "docs/spatial-analysis-phase1/stage-4/regression/browser/browser-validation.json",
+      "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-dark.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-desktop.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-map-selection.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-mobile.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-access.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-mobile-touch.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/integration/integration-validation.json",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/initial-attempt.json",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/integration-remediation-failure.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/multi-floor-thematic-route.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/remediation-integration.json",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/compact-summary.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/comparison-eight-floors.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/dark-tab-contrast.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1024x768.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1440x1000.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-320x568.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-390x844.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-768x1024.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-844x390.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-access.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-functional.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-physical-unavailable.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F0.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F1.png",
+      "docs/spatial-analysis-phase1/stage-4/regression/remediation/remediation-browser.json",
+      "docs/spatial-analysis-phase1/stage-4/verify.py",
+      "review/spatial-analysis-browser.cjs",
+      "review/spatial-analysis-integration.cjs",
+      "review/spatial-analysis-remediation-integration.cjs",
+      "review/spatial-analysis-remediation.cjs",
+      "review/spatial-analysis-server.cjs",
+      "review/spatial-analysis-stage4-baseline.cjs",
+      "review/spatial-analysis-stage4-browser.cjs",
+      "review/spatial-analysis-stage4-regression.cjs",
+      "scripts/analyze-area-engine.cjs",
+      "scripts/analyzeAreaEngine.mjs",
+      "scripts/reconcile-owner-registers.cjs",
+      "scripts/reconcileOwnerRegisters.mjs",
+      "src/components/BuildingAnalysisPanel.css",
+      "src/components/BuildingAnalysisPanel.jsx",
+      "src/components/BuildingAnalysisPanel.test.jsx",
+      "src/components/SpatialAnalysisDashboard.css",
+      "src/components/SpatialAnalysisDashboard.jsx",
+      "src/components/SpatialAnalysisDashboard.test.jsx",
+      "src/hooks/useSpatialAnalysis.js",
+      "src/layers/spatialAnalysisLayers.js",
+      "src/layers/spatialAnalysisLayers.test.js",
+      "src/spaceAnalytics/__fixtures__/buildingAnalysisFixture.js",
+      "src/spaceAnalytics/analysisExports.js",
+      "src/spaceAnalytics/analysisExports.test.js",
+      "src/spaceAnalytics/analyticalStyles.js",
+      "src/spaceAnalytics/areaAllocation.js",
+      "src/spaceAnalytics/areaEngine.js",
+      "src/spaceAnalytics/areaEngine.test.js",
+      "src/spaceAnalytics/areaGeometry.js",
+      "src/spaceAnalytics/areaGeometry.test.js",
+      "src/spaceAnalytics/buildingAnalysis.js",
+      "src/spaceAnalytics/buildingAnalysis.test.js",
+      "src/spaceAnalytics/buildingSource.js",
+      "src/spaceAnalytics/classificationSchema.js",
+      "src/spaceAnalytics/classificationSchema.test.js",
+      "src/spaceAnalytics/dashboardData.js",
+      "src/spaceAnalytics/dashboardData.test.js",
+      "src/spaceAnalytics/dashboardModes.js",
+      "src/spaceAnalytics/dashboardRemediation.test.jsx",
+      "src/spaceAnalytics/ownerClassificationRules.js",
+      "src/spaceAnalytics/ownerReconciliation.js",
+      "src/spaceAnalytics/ownerReconciliation.test.js"
+    ],
+    "remote_push_or_deployment_history": "Not independently verifiable from local hashes; no push, merge or deployment command performed in this audit.",
+    "ignored_generated_outputs": "dist/** and node_modules/.vite/** are build/test/server outputs; not part of source snapshot. No dependency install performed."
+  },
+  "independent_probes": {
+    "identities": [
+      {
+        "floor": 0,
+        "identities": 148,
+        "sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4"
+      },
+      {
+        "floor": 1,
+        "identities": 355,
+        "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+      },
+      {
+        "floor": 2,
+        "identities": 243,
+        "sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981"
+      },
+      {
+        "floor": 3,
+        "identities": 288,
+        "sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6"
+      },
+      {
+        "floor": 4,
+        "identities": 199,
+        "sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514"
+      },
+      {
+        "floor": 5,
+        "identities": 149,
+        "sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e"
+      },
+      {
+        "floor": 6,
+        "identities": 138,
+        "sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33"
+      },
+      {
+        "floor": 7,
+        "identities": 90,
+        "sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d"
+      }
+    ],
+    "total_identities": 1610,
+    "coverage": {
+      "scope": "building",
+      "floor": null,
+      "metric_id": "B",
+      "metric_name": "Mapped horizontal floor-level coverage",
+      "component": "scalar",
+      "category": null,
+      "value": 35106.92340311711,
+      "units": "m2",
+      "calculation_status": "VERIFIED",
+      "verification_status": "VERIFIED",
+      "owner_authoritative": false,
+      "completeness": "COMPLETE",
+      "required_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "included_floors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "excluded_floors": [],
+      "additive_across_floors": true,
+      "additive_across_categories": false,
+      "methodology": {
+        "version": "morris-horizontal-utm16/v1",
+        "source_crs": "OGC:CRS84",
+        "measurement_crs": "EPSG:32616",
+        "definition": "+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs",
+        "units": "m2",
+        "quantity": "2D horizontal projected grid area",
+        "precision": "IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2",
+        "absolute_tolerance_m2": 1e-06,
+        "relative_tolerance": 1e-09,
+        "max_source_edge_step_degrees": 2e-05,
+        "overlay_policy": "polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair",
+        "z_policy": "Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.",
+        "warning": "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+        "aggregation": "Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.",
+        "accounting": "Stage 2 metric contract."
+      },
+      "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+      "artifact_schema_version": "morris-area-analysis/v1",
+      "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+      "aggregation_version": "morris-building-analysis/v1",
+      "sources": [
+        {
+          "floor": 0,
+          "source_dataset": "/rooms-basement-WGS.geojson",
+          "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+          "register_path": "data/owner-verification/F0_owner_verification_register.json",
+          "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+          "expected_owner_source_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+          "owner_source_status": "mismatch"
+        },
+        {
+          "floor": 1,
+          "source_dataset": "/rooms-level-01-WGS.geojson",
+          "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+          "register_path": "data/owner-verification/F1_owner_verification_register.json",
+          "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+          "expected_owner_source_sha256": null,
+          "owner_source_status": "unverified"
+        },
+        {
+          "floor": 2,
+          "source_dataset": "/rooms-level-02-WGS.geojson",
+          "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+          "register_path": "data/owner-verification/F2_owner_verification_register.json",
+          "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+          "expected_owner_source_sha256": null,
+          "owner_source_status": "unverified"
+        },
+        {
+          "floor": 3,
+          "source_dataset": "/rooms-level-03-WGS.geojson",
+          "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+          "register_path": "data/owner-verification/F3_owner_verification_register.json",
+          "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+          "expected_owner_source_sha256": null,
+          "owner_source_status": "unverified"
+        },
+        {
+          "floor": 4,
+          "source_dataset": "/rooms-level-04-WGS.geojson",
+          "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+          "register_path": "data/owner-verification/F4_owner_verification_register.json",
+          "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+          "expected_owner_source_sha256": null,
+          "owner_source_status": "unverified"
+        },
+        {
+          "floor": 5,
+          "source_dataset": "/rooms-level-5-WGS.geojson",
+          "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+          "register_path": "data/owner-verification/F5_owner_verification_register.json",
+          "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+          "expected_owner_source_sha256": null,
+          "owner_source_status": "unverified"
+        },
+        {
+          "floor": 6,
+          "source_dataset": "/rooms-level-6-WGS.geojson",
+          "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+          "register_path": "data/owner-verification/F6_owner_verification_register.json",
+          "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+          "expected_owner_source_sha256": null,
+          "owner_source_status": "unverified"
+        },
+        {
+          "floor": 7,
+          "source_dataset": "/rooms-level-7-WGS.geojson",
+          "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+          "register_path": "data/owner-verification/F7_owner_verification_register.json",
+          "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+          "expected_owner_source_sha256": null,
+          "owner_source_status": "unverified"
+        }
+      ],
+      "contributions": [
+        {
+          "floor": 0,
+          "value": 5630.92474451664,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-basement-WGS.geojson",
+          "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B"
+          ]
+        },
+        {
+          "floor": 1,
+          "value": 5569.212031039911,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-level-01-WGS.geojson",
+          "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B"
+          ]
+        },
+        {
+          "floor": 2,
+          "value": 4335.906537076231,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-level-02-WGS.geojson",
+          "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B"
+          ]
+        },
+        {
+          "floor": 3,
+          "value": 2883.862927776302,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-level-03-WGS.geojson",
+          "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B"
+          ]
+        },
+        {
+          "floor": 4,
+          "value": 2384.5888022828735,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-level-04-WGS.geojson",
+          "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B"
+          ]
+        },
+        {
+          "floor": 5,
+          "value": 5697.771013230615,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-level-5-WGS.geojson",
+          "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B"
+          ]
+        },
+        {
+          "floor": 6,
+          "value": 4292.269770203395,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-level-6-WGS.geojson",
+          "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/6/metrics/B"
+          ]
+        },
+        {
+          "floor": 7,
+          "value": 4312.387576991141,
+          "metric_id": "B",
+          "component": "scalar",
+          "category": null,
+          "source_dataset": "/rooms-level-7-WGS.geojson",
+          "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "verification_status": "VERIFIED",
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+          ]
+        }
+      ],
+      "provenance_references": [
+        "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B",
+        "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B",
+        "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B",
+        "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B",
+        "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B",
+        "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B",
+        "data/space-analytics/phase1/area-analysis.json#/floors/6/metrics/B",
+        "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+      ],
+      "warnings": [
+        "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used."
+      ],
+      "data_quality_limitations": [
+        "Horizontal projected grid area; not actual 3D surface or survey ground area.",
+        "Technical verification does not establish owner authority or complete building footprints.",
+        "Public/restricted access does not establish physical accessibility, obstruction or walkability.",
+        "Historical F0 uncovered area is not a current verified measurement.",
+        "2D horizontal grid area only; no inferred 3D surface area or volume.",
+        "All source features and elevation distinctions retained, even when horizontal footprints dissolve together.",
+        "No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval."
+      ]
+    },
+    "cases": [
+      {
+        "name": "missing",
+        "result": {
+          "scope": "building",
+          "floor": null,
+          "metric_id": "B",
+          "metric_name": "Mapped horizontal floor-level coverage",
+          "component": "scalar",
+          "category": null,
+          "value": 30814.653632913716,
+          "units": "m2",
+          "calculation_status": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "owner_authoritative": false,
+          "completeness": "PARTIAL",
+          "required_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "included_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "excluded_floors": [
+            {
+              "floor": 6,
+              "reasons": [
+                "Floor analytical result is missing."
+              ]
+            }
+          ],
+          "additive_across_floors": true,
+          "additive_across_categories": false,
+          "methodology": {
+            "version": "morris-horizontal-utm16/v1",
+            "source_crs": "OGC:CRS84",
+            "measurement_crs": "EPSG:32616",
+            "definition": "+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs",
+            "units": "m2",
+            "quantity": "2D horizontal projected grid area",
+            "precision": "IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2",
+            "absolute_tolerance_m2": 1e-06,
+            "relative_tolerance": 1e-09,
+            "max_source_edge_step_degrees": 2e-05,
+            "overlay_policy": "polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair",
+            "z_policy": "Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.",
+            "warning": "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "aggregation": "Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.",
+            "accounting": "Stage 2 metric contract."
+          },
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "artifact_schema_version": "morris-area-analysis/v1",
+          "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+          "aggregation_version": "morris-building-analysis/v1",
+          "sources": [
+            {
+              "floor": 0,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "register_path": "data/owner-verification/F0_owner_verification_register.json",
+              "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+              "expected_owner_source_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+              "owner_source_status": "mismatch"
+            },
+            {
+              "floor": 1,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "register_path": "data/owner-verification/F1_owner_verification_register.json",
+              "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 2,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "register_path": "data/owner-verification/F2_owner_verification_register.json",
+              "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 3,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "register_path": "data/owner-verification/F3_owner_verification_register.json",
+              "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 4,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "register_path": "data/owner-verification/F4_owner_verification_register.json",
+              "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 5,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "register_path": "data/owner-verification/F5_owner_verification_register.json",
+              "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 6,
+              "source_dataset": "/rooms-level-6-WGS.geojson",
+              "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+              "register_path": "data/owner-verification/F6_owner_verification_register.json",
+              "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 7,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "register_path": "data/owner-verification/F7_owner_verification_register.json",
+              "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            }
+          ],
+          "contributions": [
+            {
+              "floor": 0,
+              "value": 5630.92474451664,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B"
+              ]
+            },
+            {
+              "floor": 1,
+              "value": 5569.212031039911,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B"
+              ]
+            },
+            {
+              "floor": 2,
+              "value": 4335.906537076231,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B"
+              ]
+            },
+            {
+              "floor": 3,
+              "value": 2883.862927776302,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B"
+              ]
+            },
+            {
+              "floor": 4,
+              "value": 2384.5888022828735,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B"
+              ]
+            },
+            {
+              "floor": 5,
+              "value": 5697.771013230615,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B"
+              ]
+            },
+            {
+              "floor": 7,
+              "value": 4312.387576991141,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+              ]
+            }
+          ],
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+          ],
+          "warnings": [
+            "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "Floor analytical result is missing.",
+            "Partial result: excluded floors are not zero and are not included in the value."
+          ],
+          "data_quality_limitations": [
+            "Horizontal projected grid area; not actual 3D surface or survey ground area.",
+            "Technical verification does not establish owner authority or complete building footprints.",
+            "Public/restricted access does not establish physical accessibility, obstruction or walkability.",
+            "Historical F0 uncovered area is not a current verified measurement.",
+            "2D horizontal grid area only; no inferred 3D surface area or volume.",
+            "All source features and elevation distinctions retained, even when horizontal footprints dissolve together.",
+            "No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval."
+          ]
+        }
+      },
+      {
+        "name": "duplicate",
+        "result": {
+          "scope": "building",
+          "floor": null,
+          "metric_id": "B",
+          "metric_name": "Mapped horizontal floor-level coverage",
+          "component": "scalar",
+          "category": null,
+          "value": 30814.653632913716,
+          "units": "m2",
+          "calculation_status": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "owner_authoritative": false,
+          "completeness": "PARTIAL",
+          "required_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "included_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "excluded_floors": [
+            {
+              "floor": 6,
+              "reasons": [
+                "Floor analytical result is missing.",
+                "Duplicate floor result or source verification; floor excluded to prevent double counting."
+              ]
+            }
+          ],
+          "additive_across_floors": true,
+          "additive_across_categories": false,
+          "methodology": {
+            "version": "morris-horizontal-utm16/v1",
+            "source_crs": "OGC:CRS84",
+            "measurement_crs": "EPSG:32616",
+            "definition": "+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs",
+            "units": "m2",
+            "quantity": "2D horizontal projected grid area",
+            "precision": "IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2",
+            "absolute_tolerance_m2": 1e-06,
+            "relative_tolerance": 1e-09,
+            "max_source_edge_step_degrees": 2e-05,
+            "overlay_policy": "polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair",
+            "z_policy": "Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.",
+            "warning": "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "aggregation": "Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.",
+            "accounting": "Stage 2 metric contract."
+          },
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "artifact_schema_version": "morris-area-analysis/v1",
+          "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+          "aggregation_version": "morris-building-analysis/v1",
+          "sources": [
+            {
+              "floor": 0,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "register_path": "data/owner-verification/F0_owner_verification_register.json",
+              "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+              "expected_owner_source_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+              "owner_source_status": "mismatch"
+            },
+            {
+              "floor": 1,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "register_path": "data/owner-verification/F1_owner_verification_register.json",
+              "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 2,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "register_path": "data/owner-verification/F2_owner_verification_register.json",
+              "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 3,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "register_path": "data/owner-verification/F3_owner_verification_register.json",
+              "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 4,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "register_path": "data/owner-verification/F4_owner_verification_register.json",
+              "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 5,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "register_path": "data/owner-verification/F5_owner_verification_register.json",
+              "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 6,
+              "source_dataset": "/rooms-level-6-WGS.geojson",
+              "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+              "register_path": "data/owner-verification/F6_owner_verification_register.json",
+              "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 7,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "register_path": "data/owner-verification/F7_owner_verification_register.json",
+              "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            }
+          ],
+          "contributions": [
+            {
+              "floor": 0,
+              "value": 5630.92474451664,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B"
+              ]
+            },
+            {
+              "floor": 1,
+              "value": 5569.212031039911,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B"
+              ]
+            },
+            {
+              "floor": 2,
+              "value": 4335.906537076231,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B"
+              ]
+            },
+            {
+              "floor": 3,
+              "value": 2883.862927776302,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B"
+              ]
+            },
+            {
+              "floor": 4,
+              "value": 2384.5888022828735,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B"
+              ]
+            },
+            {
+              "floor": 5,
+              "value": 5697.771013230615,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B"
+              ]
+            },
+            {
+              "floor": 7,
+              "value": 4312.387576991141,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+              ]
+            }
+          ],
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+          ],
+          "warnings": [
+            "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "Floor analytical result is missing.",
+            "Duplicate floor result or source verification; floor excluded to prevent double counting.",
+            "Partial result: excluded floors are not zero and are not included in the value."
+          ],
+          "data_quality_limitations": [
+            "Horizontal projected grid area; not actual 3D surface or survey ground area.",
+            "Technical verification does not establish owner authority or complete building footprints.",
+            "Public/restricted access does not establish physical accessibility, obstruction or walkability.",
+            "Historical F0 uncovered area is not a current verified measurement.",
+            "2D horizontal grid area only; no inferred 3D surface area or volume.",
+            "All source features and elevation distinctions retained, even when horizontal footprints dissolve together.",
+            "No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval."
+          ]
+        }
+      },
+      {
+        "name": "hash",
+        "result": {
+          "scope": "building",
+          "floor": null,
+          "metric_id": "B",
+          "metric_name": "Mapped horizontal floor-level coverage",
+          "component": "scalar",
+          "category": null,
+          "value": 30814.653632913716,
+          "units": "m2",
+          "calculation_status": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "owner_authoritative": false,
+          "completeness": "PARTIAL",
+          "required_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "included_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "excluded_floors": [
+            {
+              "floor": 6,
+              "reasons": [
+                "Source dataset/version checksum mismatch."
+              ]
+            }
+          ],
+          "additive_across_floors": true,
+          "additive_across_categories": false,
+          "methodology": {
+            "version": "morris-horizontal-utm16/v1",
+            "source_crs": "OGC:CRS84",
+            "measurement_crs": "EPSG:32616",
+            "definition": "+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs",
+            "units": "m2",
+            "quantity": "2D horizontal projected grid area",
+            "precision": "IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2",
+            "absolute_tolerance_m2": 1e-06,
+            "relative_tolerance": 1e-09,
+            "max_source_edge_step_degrees": 2e-05,
+            "overlay_policy": "polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair",
+            "z_policy": "Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.",
+            "warning": "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "aggregation": "Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.",
+            "accounting": "Stage 2 metric contract."
+          },
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "artifact_schema_version": "morris-area-analysis/v1",
+          "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+          "aggregation_version": "morris-building-analysis/v1",
+          "sources": [
+            {
+              "floor": 0,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "register_path": "data/owner-verification/F0_owner_verification_register.json",
+              "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+              "expected_owner_source_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+              "owner_source_status": "mismatch"
+            },
+            {
+              "floor": 1,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "register_path": "data/owner-verification/F1_owner_verification_register.json",
+              "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 2,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "register_path": "data/owner-verification/F2_owner_verification_register.json",
+              "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 3,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "register_path": "data/owner-verification/F3_owner_verification_register.json",
+              "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 4,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "register_path": "data/owner-verification/F4_owner_verification_register.json",
+              "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 5,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "register_path": "data/owner-verification/F5_owner_verification_register.json",
+              "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 6,
+              "source_dataset": "/rooms-level-6-WGS.geojson",
+              "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+              "register_path": "data/owner-verification/F6_owner_verification_register.json",
+              "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 7,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "register_path": "data/owner-verification/F7_owner_verification_register.json",
+              "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            }
+          ],
+          "contributions": [
+            {
+              "floor": 0,
+              "value": 5630.92474451664,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B"
+              ]
+            },
+            {
+              "floor": 1,
+              "value": 5569.212031039911,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B"
+              ]
+            },
+            {
+              "floor": 2,
+              "value": 4335.906537076231,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B"
+              ]
+            },
+            {
+              "floor": 3,
+              "value": 2883.862927776302,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B"
+              ]
+            },
+            {
+              "floor": 4,
+              "value": 2384.5888022828735,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B"
+              ]
+            },
+            {
+              "floor": 5,
+              "value": 5697.771013230615,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B"
+              ]
+            },
+            {
+              "floor": 7,
+              "value": 4312.387576991141,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+              ]
+            }
+          ],
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/6/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+          ],
+          "warnings": [
+            "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "Source dataset/version checksum mismatch.",
+            "Partial result: excluded floors are not zero and are not included in the value."
+          ],
+          "data_quality_limitations": [
+            "Horizontal projected grid area; not actual 3D surface or survey ground area.",
+            "Technical verification does not establish owner authority or complete building footprints.",
+            "Public/restricted access does not establish physical accessibility, obstruction or walkability.",
+            "Historical F0 uncovered area is not a current verified measurement.",
+            "2D horizontal grid area only; no inferred 3D surface area or volume.",
+            "All source features and elevation distinctions retained, even when horizontal footprints dissolve together.",
+            "No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval."
+          ]
+        }
+      },
+      {
+        "name": "units",
+        "result": {
+          "scope": "building",
+          "floor": null,
+          "metric_id": "B",
+          "metric_name": "Mapped horizontal floor-level coverage",
+          "component": "scalar",
+          "category": null,
+          "value": 30814.653632913716,
+          "units": "m2",
+          "calculation_status": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "owner_authoritative": false,
+          "completeness": "PARTIAL",
+          "required_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "included_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "excluded_floors": [
+            {
+              "floor": 6,
+              "reasons": [
+                "Incompatible metric units."
+              ]
+            }
+          ],
+          "additive_across_floors": true,
+          "additive_across_categories": false,
+          "methodology": {
+            "version": "morris-horizontal-utm16/v1",
+            "source_crs": "OGC:CRS84",
+            "measurement_crs": "EPSG:32616",
+            "definition": "+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs",
+            "units": "m2",
+            "quantity": "2D horizontal projected grid area",
+            "precision": "IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2",
+            "absolute_tolerance_m2": 1e-06,
+            "relative_tolerance": 1e-09,
+            "max_source_edge_step_degrees": 2e-05,
+            "overlay_policy": "polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair",
+            "z_policy": "Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.",
+            "warning": "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "aggregation": "Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.",
+            "accounting": "Stage 2 metric contract."
+          },
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "artifact_schema_version": "morris-area-analysis/v1",
+          "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+          "aggregation_version": "morris-building-analysis/v1",
+          "sources": [
+            {
+              "floor": 0,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "register_path": "data/owner-verification/F0_owner_verification_register.json",
+              "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+              "expected_owner_source_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+              "owner_source_status": "mismatch"
+            },
+            {
+              "floor": 1,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "register_path": "data/owner-verification/F1_owner_verification_register.json",
+              "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 2,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "register_path": "data/owner-verification/F2_owner_verification_register.json",
+              "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 3,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "register_path": "data/owner-verification/F3_owner_verification_register.json",
+              "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 4,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "register_path": "data/owner-verification/F4_owner_verification_register.json",
+              "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 5,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "register_path": "data/owner-verification/F5_owner_verification_register.json",
+              "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 6,
+              "source_dataset": "/rooms-level-6-WGS.geojson",
+              "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+              "register_path": "data/owner-verification/F6_owner_verification_register.json",
+              "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 7,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "register_path": "data/owner-verification/F7_owner_verification_register.json",
+              "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            }
+          ],
+          "contributions": [
+            {
+              "floor": 0,
+              "value": 5630.92474451664,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B"
+              ]
+            },
+            {
+              "floor": 1,
+              "value": 5569.212031039911,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B"
+              ]
+            },
+            {
+              "floor": 2,
+              "value": 4335.906537076231,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B"
+              ]
+            },
+            {
+              "floor": 3,
+              "value": 2883.862927776302,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B"
+              ]
+            },
+            {
+              "floor": 4,
+              "value": 2384.5888022828735,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B"
+              ]
+            },
+            {
+              "floor": 5,
+              "value": 5697.771013230615,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B"
+              ]
+            },
+            {
+              "floor": 7,
+              "value": 4312.387576991141,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+              ]
+            }
+          ],
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/6/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+          ],
+          "warnings": [
+            "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "Incompatible metric units.",
+            "Partial result: excluded floors are not zero and are not included in the value."
+          ],
+          "data_quality_limitations": [
+            "Horizontal projected grid area; not actual 3D surface or survey ground area.",
+            "Technical verification does not establish owner authority or complete building footprints.",
+            "Public/restricted access does not establish physical accessibility, obstruction or walkability.",
+            "Historical F0 uncovered area is not a current verified measurement.",
+            "2D horizontal grid area only; no inferred 3D surface area or volume.",
+            "All source features and elevation distinctions retained, even when horizontal footprints dissolve together.",
+            "No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval."
+          ]
+        }
+      },
+      {
+        "name": "method",
+        "result": {
+          "scope": "building",
+          "floor": null,
+          "metric_id": "B",
+          "metric_name": "Mapped horizontal floor-level coverage",
+          "component": "scalar",
+          "category": null,
+          "value": 30814.653632913716,
+          "units": "m2",
+          "calculation_status": "VERIFIED",
+          "verification_status": "VERIFIED",
+          "owner_authoritative": false,
+          "completeness": "PARTIAL",
+          "required_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "included_floors": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "excluded_floors": [
+            {
+              "floor": 6,
+              "reasons": [
+                "Incompatible metric methodology."
+              ]
+            }
+          ],
+          "additive_across_floors": true,
+          "additive_across_categories": false,
+          "methodology": {
+            "version": "morris-horizontal-utm16/v1",
+            "source_crs": "OGC:CRS84",
+            "measurement_crs": "EPSG:32616",
+            "definition": "+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs",
+            "units": "m2",
+            "quantity": "2D horizontal projected grid area",
+            "precision": "IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2",
+            "absolute_tolerance_m2": 1e-06,
+            "relative_tolerance": 1e-09,
+            "max_source_edge_step_degrees": 2e-05,
+            "overlay_policy": "polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair",
+            "z_policy": "Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.",
+            "warning": "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "aggregation": "Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.",
+            "accounting": "Stage 2 metric contract."
+          },
+          "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+          "artifact_schema_version": "morris-area-analysis/v1",
+          "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+          "aggregation_version": "morris-building-analysis/v1",
+          "sources": [
+            {
+              "floor": 0,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "register_path": "data/owner-verification/F0_owner_verification_register.json",
+              "register_sha256": "1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8",
+              "expected_owner_source_sha256": "be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76",
+              "owner_source_status": "mismatch"
+            },
+            {
+              "floor": 1,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "register_path": "data/owner-verification/F1_owner_verification_register.json",
+              "register_sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 2,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "register_path": "data/owner-verification/F2_owner_verification_register.json",
+              "register_sha256": "c2eb5d5d5c160045185257dea9c1b3064a00a4d19aaa282f7716a6d15011572c",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 3,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "register_path": "data/owner-verification/F3_owner_verification_register.json",
+              "register_sha256": "b72fc79be9ef24939e996999acc06ca559ca4719c4ebad28c5c8f8e4c7f69bf4",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 4,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "register_path": "data/owner-verification/F4_owner_verification_register.json",
+              "register_sha256": "c06acaf857cc2d7412390c996e15332729af1f4bbecd08308feaf3cae84126d1",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 5,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "register_path": "data/owner-verification/F5_owner_verification_register.json",
+              "register_sha256": "d50fa92afdac157dc017c6335256a1ada852b8e79099b1569cab02d73ae5a82b",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 6,
+              "source_dataset": "/rooms-level-6-WGS.geojson",
+              "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+              "register_path": "data/owner-verification/F6_owner_verification_register.json",
+              "register_sha256": "a0e23928f2ed2ce8e182c5f465e392aa33552d229479a2d63ad5fc2a8662ea1d",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            },
+            {
+              "floor": 7,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "register_path": "data/owner-verification/F7_owner_verification_register.json",
+              "register_sha256": "fc5251ddfa00e1e1a674a8dd68d074aeb6844665db7039575d540acfc0729e9e",
+              "expected_owner_source_sha256": null,
+              "owner_source_status": "unverified"
+            }
+          ],
+          "contributions": [
+            {
+              "floor": 0,
+              "value": 5630.92474451664,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-basement-WGS.geojson",
+              "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B"
+              ]
+            },
+            {
+              "floor": 1,
+              "value": 5569.212031039911,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-01-WGS.geojson",
+              "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B"
+              ]
+            },
+            {
+              "floor": 2,
+              "value": 4335.906537076231,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-02-WGS.geojson",
+              "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B"
+              ]
+            },
+            {
+              "floor": 3,
+              "value": 2883.862927776302,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-03-WGS.geojson",
+              "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B"
+              ]
+            },
+            {
+              "floor": 4,
+              "value": 2384.5888022828735,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-04-WGS.geojson",
+              "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B"
+              ]
+            },
+            {
+              "floor": 5,
+              "value": 5697.771013230615,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-5-WGS.geojson",
+              "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B"
+              ]
+            },
+            {
+              "floor": 7,
+              "value": 4312.387576991141,
+              "metric_id": "B",
+              "component": "scalar",
+              "category": null,
+              "source_dataset": "/rooms-level-7-WGS.geojson",
+              "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+              "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+              "verification_status": "VERIFIED",
+              "provenance_references": [
+                "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+              ]
+            }
+          ],
+          "provenance_references": [
+            "data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/1/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/2/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/3/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/4/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/5/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/6/metrics/B",
+            "data/space-analytics/phase1/area-analysis.json#/floors/7/metrics/B"
+          ],
+          "warnings": [
+            "Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.",
+            "Incompatible metric methodology.",
+            "Partial result: excluded floors are not zero and are not included in the value."
+          ],
+          "data_quality_limitations": [
+            "Horizontal projected grid area; not actual 3D surface or survey ground area.",
+            "Technical verification does not establish owner authority or complete building footprints.",
+            "Public/restricted access does not establish physical accessibility, obstruction or walkability.",
+            "Historical F0 uncovered area is not a current verified measurement.",
+            "2D horizontal grid area only; no inferred 3D surface area or volume.",
+            "All source features and elevation distinctions retained, even when horizontal footprints dissolve together.",
+            "No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval."
+          ]
+        }
+      }
+    ],
+    "deterministic": true,
+    "injections": [
+      {
+        "input": "=1+1",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      },
+      {
+        "input": "+1+1",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'+1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      },
+      {
+        "input": "-1+1",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'-1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      },
+      {
+        "input": "@SUM(1,1)",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'@SUM(1,1)\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      },
+      {
+        "input": "\t=1+1",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'\t=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      },
+      {
+        "input": "\r=1+1",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"'\r=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      },
+      {
+        "input": "\n=1+1",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"\n=1+1\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      },
+      {
+        "input": "A, \"quoted\"\nnext",
+        "csv": "\"scope\",\"floor\",\"metric_id\",\"metric_name\",\"component\",\"category\",\"value\",\"units\",\"calculation_status\",\"verification_status\",\"owner_authoritative\",\"completeness\",\"required_floors\",\"included_floors\",\"excluded_floors\",\"additive_across_floors\",\"additive_across_categories\",\"methodology\",\"calculation_version\",\"artifact_schema_version\",\"artifact_sha256\",\"aggregation_version\",\"sources\",\"contributions\",\"provenance_references\",\"warnings\",\"data_quality_limitations\"\r\n\"floor\",\"0\",\"A\",\"A, \"\"quoted\"\"\nnext\",\"scalar\",\"null\",\"null\",\"m2\",\"UNAVAILABLE\",\"UNAVAILABLE\",\"false\",\"UNAVAILABLE\",\"[0]\",\"[]\",\"[{\"\"floor\"\":0,\"\"reasons\"\":[\"\"Validated complete floor footprints are unavailable.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\"]}]\",\"false\",\"false\",\"{\"\"version\"\":\"\"morris-horizontal-utm16/v1\"\",\"\"source_crs\"\":\"\"OGC:CRS84\"\",\"\"measurement_crs\"\":\"\"EPSG:32616\"\",\"\"definition\"\":\"\"+proj=utm +zone=16 +datum=WGS84 +units=m +no_defs\"\",\"\"units\"\":\"\"m2\"\",\"\"quantity\"\":\"\"2D horizontal projected grid area\"\",\"\"precision\"\":\"\"IEEE-754 binary64; unrounded calculations; suggested display 0.01 m2\"\",\"\"absolute_tolerance_m2\"\":0.000001,\"\"relative_tolerance\"\":1e-9,\"\"max_source_edge_step_degrees\"\":0.00002,\"\"overlay_policy\"\":\"\"polyclip-ts with strict output validation; audited JSTS floating overlay retry on failure, without snapping or source repair\"\",\"\"z_policy\"\":\"\"Preserve source Z and elevation metadata; exclude Z from horizontal area, never merge source identities.\"\",\"\"warning\"\":\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"aggregation\"\":\"\"Sum saved comparable values across distinct floor identities; no cross-floor XY dissolve.\"\",\"\"accounting\"\":\"\"Stage 2 metric contract.\"\"}\",\"morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f\",\"morris-area-analysis/v1\",\"4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb\",\"morris-building-analysis/v1\",\"[{\"\"floor\"\":0,\"\"source_dataset\"\":\"\"/rooms-basement-WGS.geojson\"\",\"\"source_sha256\"\":\"\"a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4\"\",\"\"register_path\"\":\"\"data/owner-verification/F0_owner_verification_register.json\"\",\"\"register_sha256\"\":\"\"1b6db4754cdcaa68c07685f809e88fe1d15f208633b2bfe807a0fbeb1d3542a8\"\",\"\"expected_owner_source_sha256\"\":\"\"be9de3a44bb6e38defad78d02ab5576d4811f026638a613e18cb60d383568c76\"\",\"\"owner_source_status\"\":\"\"mismatch\"\"}]\",\"[]\",\"[\"\"data/space-analytics/phase1/area-analysis.json#/floors/0/metrics/A\"\"]\",\"[\"\"Grid area is not ground/surface area, survey certification, or owner approval. No Shape_Area values are used.\"\",\"\"Complete boundary evidence is not independently adopted for this exact current source and candidate set\"\",\"\"Validated complete floor footprints are unavailable.\"\"]\",\"[\"\"Horizontal projected grid area; not actual 3D surface or survey ground area.\"\",\"\"Technical verification does not establish owner authority or complete building footprints.\"\",\"\"Public/restricted access does not establish physical accessibility, obstruction or walkability.\"\",\"\"Historical F0 uncovered area is not a current verified measurement.\"\",\"\"2D horizontal grid area only; no inferred 3D surface area or volume.\"\",\"\"All source features and elevation distinctions retained, even when horizontal footprints dissolve together.\"\",\"\"No inferred wheelchair accessibility, route connectivity, physical obstruction percentage or owner approval.\"\"]\"\r\n"
+      }
+    ],
+    "f0_owner_source_status": "mismatch"
+  },
+  "exports": [
+    {
+      "directory": "stage4",
+      "records": 558,
+      "all_csv_json_fields_equal": true,
+      "values_match_independent_export": true
+    },
+    {
+      "directory": "stage4-settled",
+      "records": 558,
+      "all_csv_json_fields_equal": true,
+      "values_match_independent_export": true
+    }
+  ],
+  "build": {
+    "execution": {
+      "command": "npm run build",
+      "exit_code": 0,
+      "error": null
+    },
+    "bundles": [
+      {
+        "path": "dist/assets/index-Disoxw6i.js",
+        "bytes": 1549395,
+        "sha256": "a429a9e1cb961d8375c634c443d876a87adfb273c3480cb489b4ef890be81965"
+      },
+      {
+        "path": "dist/assets/mapbox-gl-Dx6OxmNj.js",
+        "bytes": 1677627,
+        "sha256": "e39057d7d71db849049bc0035d2c9c2a17b94d63cfc608f84bb10606e74772d4"
+      },
+      {
+        "path": "dist/assets/roomCorrespondence.worker-ErcRmtyW.js",
+        "bytes": 273741,
+        "sha256": "2dbe5dd697a21cdf2b16d5632acb1782b49f5b3dec5dae561ebff9346d25d6a6"
+      }
+    ],
+    "matches_stage4_bundles": true,
+    "production_activation": false,
+    "launcher_or_artifact_fetch_in_bundles": false,
+    "artifact_copied": false
+  },
+  "limitations": [
+    "F0 owner-source checksum mismatch retained.",
+    "Technical verification is not owner authority.",
+    "Runtime stale validation finding is separately recorded; preserved source bytes do not imply runtime correctness."
+  ]
+}

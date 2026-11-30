@@ -1,0 +1,968 @@
+{
+  "ledger": [
+    {
+      "group": "runtime",
+      "id": "R01",
+      "assertion": "Eight genuine sources produce COMPLETE with correct memberships and full-precision native exports",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R02",
+      "assertion": "Pending F6 withholds old proof and prevents native downloads",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R03",
+      "assertion": "Wrong F6 bytes produce PARTIAL; no stale COMPLETE DOM commit observed after floor transition",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R04",
+      "assertion": "Navigate directly to a different floor; invalid F6 contribution remains excluded",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R05",
+      "assertion": "All-floor view retains current partial membership",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R06",
+      "assertion": "Fresh genuine F6 verification restores COMPLETE",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R07",
+      "assertion": "Older delayed success cannot repair newer failed proof",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R08",
+      "assertion": "Older delayed failure cannot replace newer success",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R09-404",
+      "assertion": "Transport failure excludes only failed F6 and preserves current native export state",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R09-503",
+      "assertion": "Transport failure excludes only failed F6 and preserves current native export state",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R09-abort",
+      "assertion": "Transport failure excludes only failed F6 and preserves current native export state",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "runtime",
+      "id": "R10",
+      "assertion": "Zero valid sources produce UNAVAILABLE/null in both formats, never zero",
+      "result": "PASS",
+      "evidence": "review-evidence/runtime-final/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-7",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-0",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-6",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-2",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-5",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-3",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-4",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-floor-1",
+      "assertion": "Correct floor area and exact thematic membership via alternating dashboard and comparison controls",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-modes",
+      "assertion": "Access/Verification have labeled provenance; Physical has no fabricated analytical geometry; F-All is explicit",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-selection-overlap",
+      "assertion": "Search selects authenticated source; above/below candidate and rendered overlap survive mode change; clear removes selection",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-route-shortest",
+      "assertion": "Source-named endpoints, requested connector, floor/mode preservation, recalculation and clear",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-route-stairs_first",
+      "assertion": "Source-named endpoints, requested connector, floor/mode preservation, recalculation and clear",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-route-elevator_first",
+      "assertion": "Source-named endpoints, requested connector, floor/mode preservation, recalculation and clear",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-keyboard",
+      "assertion": "Native tabs/radios, visible focus, keyboard resize, Escape and focus restoration",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "integration",
+      "id": "UI-camera-touch",
+      "assertion": "Zoom/reset, mobile tap collapse/expand and labeled controls in both themes",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/results.json"
+    },
+    {
+      "group": "engine smoke",
+      "id": "firefox-1440",
+      "assertion": "Activation, total, F6, keyboard tab and visual sample only.",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/engines.json"
+    },
+    {
+      "group": "engine smoke",
+      "id": "firefox-390",
+      "assertion": "Activation, total, F6, keyboard tab and visual sample only.",
+      "result": "PASS",
+      "evidence": "review-evidence/ui/engines.json"
+    },
+    {
+      "group": "engine smoke",
+      "id": "webkit-1440",
+      "assertion": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim.",
+      "result": "PASS",
+      "evidence": "review-evidence/resume-engines.json"
+    },
+    {
+      "group": "engine smoke",
+      "id": "webkit-390",
+      "assertion": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim.",
+      "result": "PASS",
+      "evidence": "review-evidence/resume-engines.json"
+    },
+    {
+      "group": "performance",
+      "id": "30-cycle/performance",
+      "assertion": "Activation, floor/mode switches, aggregation disclosure, native exports, thirty panel cycles and refresh complete; absolute timings recorded",
+      "result": "PASS",
+      "evidence": "performance.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-1",
+      "assertion": "Complete mapped coverage sum and all eight comparison values match validated Stage 2 inputs",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-2",
+      "assertion": "Native CSV/JSON downloads preserve displayed values, null unavailable metrics, provisional categories and provenance",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-3",
+      "assertion": "All F0–F7 comparison buttons update the existing shared application floor state",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-4",
+      "assertion": "Building category selection preserves existing room search, camera and Floor Above/Below Analysis",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-5",
+      "assertion": "Cross-floor C unknown comparisons highlight exact source membership, including proven absent categories",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-6",
+      "assertion": "Cross-floor D mixed comparisons highlight exact source membership, including proven absent categories",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-7",
+      "assertion": "Cross-floor D unknown comparisons highlight exact source membership, including proven absent categories",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-8",
+      "assertion": "Exclusive allocation and shared/ambiguous comparison remain separate from overlapping category unions",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-9",
+      "assertion": "Ordinary floor changes clear stale analytical selection, including when returning to the previous floor",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-10",
+      "assertion": "Unsupported area metrics are null/unavailable; quality counts do not imply complete floor footprints",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-11",
+      "assertion": "Live two-floor routing and timeline survive building comparison floor/category selections",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-12",
+      "assertion": "Responsive building comparison: 320x568, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-13",
+      "assertion": "Responsive building comparison: 390x844, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-14",
+      "assertion": "Responsive building comparison: 768x1024, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-15",
+      "assertion": "Responsive building comparison: 1024x768, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-16",
+      "assertion": "Responsive building comparison: 1440x1000, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-17",
+      "assertion": "Responsive building comparison: 844x390, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-18",
+      "assertion": "Building comparison remains usable in the existing dark theme",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-19",
+      "assertion": "A real source checksum mismatch excludes F6 and propagates a disclosed partial value to display and export",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-2-20",
+      "assertion": "Retry verifies the restored source and replaces the partial result with the complete coverage aggregate",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-1",
+      "assertion": "Complete mapped coverage sum and all eight comparison values match validated Stage 2 inputs",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-2",
+      "assertion": "Native CSV/JSON downloads preserve displayed values, null unavailable metrics, provisional categories and provenance",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-3",
+      "assertion": "All F0–F7 comparison buttons update the existing shared application floor state",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-4",
+      "assertion": "Building category selection preserves existing room search, camera and Floor Above/Below Analysis",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-5",
+      "assertion": "Cross-floor C unknown comparisons highlight exact source membership, including proven absent categories",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-6",
+      "assertion": "Cross-floor D mixed comparisons highlight exact source membership, including proven absent categories",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-7",
+      "assertion": "Cross-floor D unknown comparisons highlight exact source membership, including proven absent categories",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-8",
+      "assertion": "Exclusive allocation and shared/ambiguous comparison remain separate from overlapping category unions",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-9",
+      "assertion": "Ordinary floor changes clear stale analytical selection, including when returning to the previous floor",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-10",
+      "assertion": "Unsupported area metrics are null/unavailable; quality counts do not imply complete floor footprints",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-11",
+      "assertion": "Live two-floor routing and timeline survive building comparison floor/category selections",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-12",
+      "assertion": "Responsive building comparison: 320x568, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-13",
+      "assertion": "Responsive building comparison: 390x844, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-14",
+      "assertion": "Responsive building comparison: 768x1024, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-15",
+      "assertion": "Responsive building comparison: 1024x768, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-16",
+      "assertion": "Responsive building comparison: 1440x1000, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-17",
+      "assertion": "Responsive building comparison: 844x390, touch selection, keyboard focus, collapse/expand and reachable map control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-18",
+      "assertion": "Building comparison remains usable in the existing dark theme",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-19",
+      "assertion": "A real source checksum mismatch excludes F6 and propagates a disclosed partial value to display and export",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "stage4-3-20",
+      "assertion": "Retry verifies the restored source and replaces the partial result with the complete coverage aggregate",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-stage4-3/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-1",
+      "assertion": "{'case': 'keyboard room search and repeated selection replace chart highlight with verified source feature', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-2",
+      "assertion": "{'case': 'existing Floor Above and Below Analysis remains functional and unchanged by dashboard selections', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-3",
+      "assertion": "{'case': 'keyboard donut allocation, shared contributors, unknown/mixed access, empty search and combined-floor state', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-4",
+      "assertion": "{'case': 'live route calculation, floor switching, dashboard selection and close preserve routing state', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-5",
+      "assertion": "{'case': 'loading state and cancelled stale floor response cannot overwrite current analysis', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-6",
+      "assertion": "{'case': 'corrupt analytical artifact withholds all results and retry recovers', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-7",
+      "assertion": "{'case': 'initial catalog network failure has an actionable error and successful retry', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-1-8",
+      "assertion": "{'case': 'touch collapse, expand, coverage selection and drag resize; essential camera control stays reachable', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-1/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-1",
+      "assertion": "{'case': 'keyboard room search and repeated selection replace chart highlight with verified source feature', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-2",
+      "assertion": "{'case': 'existing Floor Above and Below Analysis remains functional and unchanged by dashboard selections', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-3",
+      "assertion": "{'case': 'keyboard donut allocation, shared contributors, unknown/mixed access, empty search and combined-floor state', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-4",
+      "assertion": "{'case': 'live route calculation, floor switching, dashboard selection and close preserve routing state', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-5",
+      "assertion": "{'case': 'loading state and cancelled stale floor response cannot overwrite current analysis', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-6",
+      "assertion": "{'case': 'corrupt analytical artifact withholds all results and retry recovers', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-7",
+      "assertion": "{'case': 'initial catalog network failure has an actionable error and successful retry', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "integration-2-8",
+      "assertion": "{'case': 'touch collapse, expand, coverage selection and drag resize; essential camera control stays reachable', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-integration-2/integration-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-1",
+      "assertion": "{'case': 'coverage and category selections highlight exact artifact membership without moving camera', 'category': 'auditorium', 'count': 4}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-2",
+      "assertion": "{'case': 'keyboard tabs, keyboard/pointer resizing and source provenance disclosure', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-3",
+      "assertion": "{'case': 'native map click updates analytical feature details', 'catalog_key': '/rooms-level-01-WGS.geojson#F1:OBJECTID:239'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-4",
+      "assertion": "{'case': 'F0 measured coverage from Stage 2', 'value': 5630.92474451664}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-5",
+      "assertion": "{'case': 'F1 measured coverage from Stage 2', 'value': 5569.212031039911}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-6",
+      "assertion": "{'case': 'F2 measured coverage from Stage 2', 'value': 4335.906537076231}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-7",
+      "assertion": "{'case': 'F3 measured coverage from Stage 2', 'value': 2883.862927776302}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-8",
+      "assertion": "{'case': 'F4 measured coverage from Stage 2', 'value': 2384.5888022828735}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-9",
+      "assertion": "{'case': 'F5 measured coverage from Stage 2', 'value': 5697.771013230615}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-10",
+      "assertion": "{'case': 'F6 measured coverage from Stage 2', 'value': 4292.269770203395}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-11",
+      "assertion": "{'case': 'F7 measured coverage from Stage 2', 'value': 4312.387576991141}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-12",
+      "assertion": "{'case': 'source mismatch withholds measurements and highlights; retry recovers', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-13",
+      "assertion": "{'case': '390px responsive layout, vertical keyboard resize, Escape and restored launcher focus', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "dashboard-1-14",
+      "assertion": "{'case': 'existing dark theme applies to analytical panel and preserves verified metrics', 'status': 'passed'}",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-dashboard-1/browser-validation.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-1",
+      "assertion": "All eight comparison values and VERIFIED labels match Stage 2; all rows simultaneously visible",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-2",
+      "assertion": "Comparison selects a floor through the existing application floor control",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-3",
+      "assertion": "F0 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-4",
+      "assertion": "F0 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-5",
+      "assertion": "F1 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-6",
+      "assertion": "F1 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-7",
+      "assertion": "F2 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-8",
+      "assertion": "F2 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-9",
+      "assertion": "F3 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-10",
+      "assertion": "F3 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-11",
+      "assertion": "F4 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-12",
+      "assertion": "F4 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-13",
+      "assertion": "F5 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-14",
+      "assertion": "F5 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-15",
+      "assertion": "F6 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-16",
+      "assertion": "F6 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-17",
+      "assertion": "F7 Function: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-18",
+      "assertion": "F7 Access: exact thematic membership, stable chart/donut/map/legend colors, PROVISIONAL, camera preserved",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-19",
+      "assertion": "Physical mode is explicitly UNAVAILABLE and creates no analytical geometry",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-20",
+      "assertion": "F0 verification uses explicit assertion or historical fingerprint evidence; no technical-to-owner promotion",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-21",
+      "assertion": "F1 verification uses explicit assertion or historical fingerprint evidence; no technical-to-owner promotion",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-22",
+      "assertion": "Collapsed summary retains actual floor, coverage, mode, statuses and warnings",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-23",
+      "assertion": "D1: room-search clear removes analytical details, selection and all temporary layers",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-24",
+      "assertion": "D4: all tab targets persist with matching roles, labels and hidden state; keyboard navigation works",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-25",
+      "assertion": "D5: actual composited dark selected-tab contrast exceeds 4.5:1",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-26",
+      "assertion": "Responsive interactions 320x568: donut, touch selection, mode, collapse/expand and map controls",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-27",
+      "assertion": "Responsive interactions 390x844: donut, touch selection, mode, collapse/expand and map controls",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-28",
+      "assertion": "Responsive interactions 768x1024: donut, touch selection, mode, collapse/expand and map controls",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-29",
+      "assertion": "Responsive interactions 1024x768: donut, touch selection, mode, collapse/expand and map controls",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-30",
+      "assertion": "Responsive interactions 1440x1000: donut, touch selection, mode, collapse/expand and map controls",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-31",
+      "assertion": "Responsive interactions 844x390: donut, touch selection, mode, collapse/expand and map controls",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-1-32",
+      "assertion": "Comparison source mismatch withholds only affected value without substituting zero; retry restores eight verified rows",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-1/remediation-browser.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-integration-1-1",
+      "assertion": "Analytical mode radios support native keyboard navigation",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-integration-1/remediation-integration.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-integration-1-2",
+      "assertion": "New thematic layers follow F1/F3 in the existing two-floor route without changing route or camera",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-integration-1/remediation-integration.json"
+    },
+    {
+      "group": "supporting replay",
+      "id": "remediation-integration-1-3",
+      "assertion": "Native map picking through verification theme updates details/compact selection; closing restores map and preserves multi-floor route",
+      "result": "PASS",
+      "evidence": "review-evidence/replay-remediation-integration-1/remediation-integration.json"
+    }
+  ],
+  "independent_groups": 32,
+  "independent_additional_mobile_replay": 1,
+  "supporting_distinct": 77,
+  "supporting_executions": 105,
+  "scope": "Counts refer to selected completed suites; earlier failed attempts remain explicitly retained, not erased."
+}

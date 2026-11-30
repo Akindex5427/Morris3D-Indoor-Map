@@ -31,6 +31,7 @@ const floorRoleLabel = (panel) => {
 };
 
 const MultiFloorRoutePanelMap = ({
+  spatialAnalysisFeatures, onSpatialFeatureSelect,
   authoritativeFeatures,
   correspondenceFeatures, correspondenceMatch, overlapFocusRequest,
   panel,
@@ -76,6 +77,8 @@ const MultiFloorRoutePanelMap = ({
 
   return (
     <Map3D
+      spatialAnalysisFeatures={spatialAnalysisFeatures}
+      onRoomSelect={onSpatialFeatureSelect}
       authoritativeFeatures={authoritativeFeatures}
       correspondenceFeatures={correspondenceFeatures} correspondenceMatch={correspondenceMatch} overlapFocusRequest={overlapFocusRequest}
       selectedFloor={panel.floorId}
@@ -128,6 +131,7 @@ const MultiFloorRoutePanelMap = ({
 };
 
 const MultiFloorRouteTimeline = ({
+  spatialAnalysisFeatures, onSpatialFeatureSelect,
   authoritativeFeatures,
   correspondenceFeatures, correspondenceMatch, overlapFocusRequest,
   route,
@@ -246,6 +250,8 @@ const MultiFloorRouteTimeline = ({
                 </div>
                 <div className="route-timeline-map">
                   <MultiFloorRoutePanelMap
+                    spatialAnalysisFeatures={spatialAnalysisFeatures}
+                    onSpatialFeatureSelect={onSpatialFeatureSelect}
                     authoritativeFeatures={authoritativeFeatures}
                     correspondenceFeatures={correspondenceFeatures} correspondenceMatch={correspondenceMatch} overlapFocusRequest={overlapFocusRequest}
                     panel={panel}

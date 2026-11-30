@@ -1,0 +1,17 @@
+{
+  "command": [
+    "npm",
+    "test",
+    "--",
+    "--run",
+    "--cache=false",
+    "src/utils/routeAnchors.test.js",
+    "--reporter=verbose",
+    "--reporter=json",
+    "--outputFile=docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/existing-route-tests.json"
+  ],
+  "start": "2026-11-16T19:57:21.445Z",
+  "end": "2026-11-16T19:57:27.716Z",
+  "exit": 1,
+  "error": null
+}

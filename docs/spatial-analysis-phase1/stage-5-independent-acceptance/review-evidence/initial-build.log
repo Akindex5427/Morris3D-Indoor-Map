@@ -1,0 +1,16 @@
+
+> indoor-map-3d@0.1.0 build
+> vite build --outDir docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 1045 modules transformed.
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+x Build failed in 47.98s
+error during build:
+UNKNOWN: unknown error, copyfile 'C:\Users\ChristDNA\Downloads\Morris3D-IndoorMap\public\rooms-all-WGS-v6.geojson' -> 'C:\Users\ChristDNA\Downloads\Morris3D-IndoorMap\docs\spatial-analysis-phase1\stage-5-independent-acceptance\review-evidence\production-build\rooms-all-WGS-v6.geojson'
+    at Object.copyFileSync (node:fs:3085:11)
+    at copyDir (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:17098:19)
+    at prepareOutDir (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:65764:7)
+    at build (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:65711:7)
+    at async CAC.<anonymous> (file:///C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/node_modules/vite/dist/node/cli.js:829:5)

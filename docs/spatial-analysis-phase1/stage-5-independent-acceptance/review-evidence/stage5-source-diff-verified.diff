@@ -1,0 +1,32 @@
+--- a/review/spatial-analysis-integration.cjs
++++ b/review/spatial-analysis-integration.cjs
+@@ -37,6 +37,13 @@
+ 
+     await page.getByRole('button', { name: 'Rooms Above & Below', exact: true }).click();
+     await page.locator('.correspondence-reference').waitFor({ timeout: 60000 });
++    // Native voice discovery updates the panel asynchronously. Capture only
++    // after both the native capability and its rendered idle state are ready.
++    await page.waitForFunction(() =>
++      window.speechSynthesis?.getVoices().some(voice => voice.localService && /^en(?:-|$)/i.test(voice.lang)) &&
++      document.querySelector('.analysis-speech-status')?.textContent.includes('Audio starts only when requested'),
++    null, { timeout: 60000 });
++    assert.equal(await page.getByRole('button', { name: 'Listen to Analysis', exact: true }).isEnabled(), true);
+     const correspondenceText = await page.locator('#panel-correspondence').innerText();
+     await page.locator('.sa-coverage').click();
+     assert.equal(await page.locator('#panel-correspondence').innerText(), correspondenceText);
+--- a/review/spatial-analysis-stage4-browser.cjs
++++ b/review/spatial-analysis-stage4-browser.cjs
+@@ -56,6 +56,13 @@
+     await search.fill('0174');await search.press('ArrowDown');await search.press('Enter');
+     await page.locator('.sa-feature-detail h3').filter({hasText:'Classroom 0174'}).waitFor();
+     await page.getByRole('button',{name:'Rooms Above & Below',exact:true}).click();await page.locator('.correspondence-reference').waitFor({timeout:60000});
++    // Native voice discovery updates the panel asynchronously. Capture only
++    // after both the native capability and its rendered idle state are ready.
++    await page.waitForFunction(() =>
++      window.speechSynthesis?.getVoices().some(voice => voice.localService && /^en(?:-|$)/i.test(voice.lang)) &&
++      document.querySelector('.analysis-speech-status')?.textContent.includes('Audio starts only when requested'),
++    null, { timeout: 60000 });
++    assert.equal(await page.getByRole('button', { name: 'Listen to Analysis', exact: true }).isEnabled(), true);
+     const correspondence=await page.locator('#panel-correspondence').innerText();
+     const before=await camera();await page.locator('#sa-building-metric').selectOption('C');
+     const category=artifact.floors[1].metrics.C.categories.find(c=>c.feature_ids.length>0).category;

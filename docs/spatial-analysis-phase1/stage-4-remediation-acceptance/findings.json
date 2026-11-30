@@ -1,0 +1,104 @@
+{
+  "verdict": "PASS",
+  "s4_ar_01": "VERIFIED RESOLVED",
+  "stage5_readiness": "READY",
+  "stage5_authorized": false,
+  "blocking_findings": [],
+  "findings": [
+    {
+      "id": "S4-AR-01",
+      "severity": "HIGH",
+      "status": "VERIFIED RESOLVED",
+      "requirement": "Current source proof invalidation, asynchronous safety and exports",
+      "reproduction": "Original stale-source.cjs reproduced with output redirection and console capture. Separate B01-B15 probes cover pending, late corruption, navigation, races, failures, retry and geometry identity. H01-H08 independently exercise real proof-store/validator/aggregation code with deferred completions.",
+      "expected": "F6 excluded on pending/failure; partial 30814.653632913716 m² for seven valid floors; recovery only after fresh success; no old completion may restore invalid proof.",
+      "actual": "Original stale_complete_result is false. Independent native CSV/JSON and display agree at complete, partial and unavailable states. Superseded publication attempts return false. No new blocking failure observed.",
+      "source": "src/hooks/useSpatialAnalysis.js:27, :36, :50, :64, :80, :97, :140; src/spaceAnalytics/sourceVerificationState.js:14, :22, :28, :33",
+      "evidence": [
+        "review-evidence/original-reproduction/validation.json",
+        "review-evidence/independent-state.json",
+        "browser-results.json",
+        "export-comparison.json"
+      ],
+      "recommendation": "Close S4-AR-01 within the reviewed scope; retain transition/race tests for future authorized QA.",
+      "blocks_s4_ar_01_closure": false,
+      "blocks_stage4_acceptance": false,
+      "blocks_stage5_readiness": false
+    },
+    {
+      "id": "S4-AR-02",
+      "severity": "MEDIUM",
+      "status": "OPEN — NONBLOCKING",
+      "requirement": "Repeatable browser regression harness",
+      "reproduction": "The existing scripts compare whole correspondence-panel text while native local voice discovery can update its narration status. Original acceptance evidence retains three failures; current replay reuses the documented voice-ready wait before the same assertions.",
+      "expected": "Deterministic verification of stable analytical state without a device-voice timing race.",
+      "actual": "77 existing scenarios pass with the disclosed wait in Stage4 and integration suites. No unqualified clean original-timing pass is claimed and no existing script was repaired.",
+      "source": "review/spatial-analysis-stage4-browser.cjs:59, :63; review/spatial-analysis-integration.cjs:40, :42; src/utils/analysisSpeech.js:12, :70",
+      "evidence": [
+        "browser-results.json",
+        "review-evidence/run.cjs",
+        "../stage-4-acceptance-review/review-evidence/stage4-initial/browser-validation.json"
+      ],
+      "recommendation": "Retain as an explicit Stage 5 QA risk and authorize a focused harness correction separately; does not invalidate the independently authored closure probes.",
+      "blocks_s4_ar_01_closure": false,
+      "blocks_stage4_acceptance": false,
+      "blocks_stage5_readiness": false
+    },
+    {
+      "id": "S4-AR-03",
+      "severity": "MEDIUM",
+      "status": "OPEN — NONBLOCKING",
+      "requirement": "Historical automated regressions and Stage 5 risk disposition",
+      "reproduction": "Run the complete npm test command recorded in review-evidence/tests-execution.json; compare path/fullName, first error and first project failure site against both baselines.",
+      "expected": "No new or changed failure mechanisms introduced by remediation; all historical risks remain visible.",
+      "actual": "456 passed / 18 failed / 0 skipped. All 465 pre-remediation identities retain statuses, nine new tests pass, all 18 errors/sites match, and no historical failure unexpectedly passes. Six F6 synchronization, one relationship, two feature-color and nine routing-anchor cases remain.",
+      "source": "src/spaceAnalytics/floorSynchronization.test.js; src/spaceAnalytics/relationships.test.js:73; src/utils/featureColors.test.js:50, :86; src/utils/routeAnchors.test.js:151; exact sites in regression-details.json",
+      "evidence": [
+        "REGRESSION-COMPARISON.md",
+        "review-evidence/regression-details.json",
+        "full-tests.json"
+      ],
+      "recommendation": "Carry all 18 as named Stage 5 QA work items under explicit authorization. Reconcile fixtures/identities and authority before changes; no waiver, suppression or production-routing approval.",
+      "blocks_s4_ar_01_closure": false,
+      "blocks_stage4_acceptance": false,
+      "blocks_stage5_readiness": false
+    },
+    {
+      "id": "S4-AR-04",
+      "severity": "LOW",
+      "status": "OPEN — NONBLOCKING",
+      "requirement": "Spreadsheet import/formula-safety boundary",
+      "reproduction": "Existing serializer prefixes =, +, -, @, tab and CR text; its rule omits leading LF. Original independent source-and-export-probes.json retains the leading-LF case. Current serializer bytes are unchanged.",
+      "expected": "Clearly scoped spreadsheet import protection with product/import evidence before broader safety claims.",
+      "actual": "Native CSV/JSON correctness and current verification consistency pass. No spreadsheet-runtime import certification was performed; no new evidence establishes a more serious exploit. Protected source metadata remains pinned.",
+      "source": "src/spaceAnalytics/analysisExports.js:29, :31",
+      "evidence": [
+        "export-comparison.json",
+        "integrity-verification.json",
+        "../stage-4-acceptance-review/review-evidence/source-and-export-probes.json"
+      ],
+      "recommendation": "Preserve the concern, define supported spreadsheet imports, and obtain separate authorization for additional tests or changes. Not a blocker to source-state remediation acceptance.",
+      "blocks_s4_ar_01_closure": false,
+      "blocks_stage4_acceptance": false,
+      "blocks_stage5_readiness": false
+    },
+    {
+      "id": "S4-RAC-01",
+      "severity": "INFORMATIONAL",
+      "status": "DOCUMENTED — NONBLOCKING",
+      "requirement": "Evidence inventory and provenance",
+      "reproduction": "Compare the current pre-audit files with remediation FILES.md, then CRC-test the two ZIPs and hash each entry against its existing evidence path without extracting files.",
+      "expected": "Every preexisting evidence container is identified and its payload traceable.",
+      "actual": "evidence.zip and review-evidence.zip were present before this audit but absent from the prior 92-file inventory. Both archives open, pass CRC checks and contain byte-identical existing evidence. Their creation provenance was not inferred; no implementation discrepancy results.",
+      "source": "docs/spatial-analysis-phase1/stage-4-remediation/FILES.md; evidence.zip; review-evidence.zip",
+      "evidence": [
+        "review-evidence/preexisting-archives.json",
+        "review-evidence/pre-audit.json"
+      ],
+      "recommendation": "Include these containers in future evidence inventories. Preserve the previous inventory rather than rewriting it.",
+      "blocks_s4_ar_01_closure": false,
+      "blocks_stage4_acceptance": false,
+      "blocks_stage5_readiness": false
+    }
+  ]
+}

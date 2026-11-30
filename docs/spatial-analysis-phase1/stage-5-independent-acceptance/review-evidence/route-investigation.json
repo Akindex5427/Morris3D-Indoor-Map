@@ -1,0 +1,5928 @@
+{
+  "endpoints": [
+    {
+      "floor": 1,
+      "id": 17,
+      "name": "Danielle C. Baker Research & Information Desk (0161)",
+      "target": {
+        "coordinates": {
+          "lat": 37.71540458842678,
+          "lng": -89.22070127905445
+        },
+        "debug": {
+          "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.2207591673617,
+            "lat": 37.71543602617717
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "distanceMeters": 0.6557945817306854,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 56,
+          "anchorRole": "startroom"
+        }
+      }
+    },
+    {
+      "floor": 1,
+      "id": 98,
+      "name": "University Honors (0181)",
+      "target": {
+        "coordinates": {
+          "lat": 37.715043956683424,
+          "lng": -89.22045346311371
+        },
+        "debug": {
+          "roomName": "University Honors (0181)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22040636549714,
+            "lat": 37.71507796698858
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            },
+            "distanceMeters": 1.162629294378038,
+            "componentId": 0,
+            "nodeId": "n101"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 138,
+          "anchorRole": "startroom"
+        }
+      }
+    },
+    {
+      "floor": 1,
+      "id": 164,
+      "name": "Center for Teaching Excellence (0110)",
+      "target": {
+        "coordinates": {
+          "lat": 37.71504479937819,
+          "lng": -89.22050919074745
+        },
+        "debug": {
+          "roomName": "Center for Teaching Excellence (0110)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22068396016753,
+            "lat": 37.71510659845965
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71504479937819,
+              "lng": -89.22050919074745
+            },
+            "distanceMeters": 1.6882568542012801,
+            "componentId": 0,
+            "nodeId": "n28"
+          },
+          "anchorCount": 2,
+          "anchorFeatureId": 124,
+          "anchorRole": "startroom"
+        }
+      }
+    },
+    {
+      "floor": 1,
+      "id": 240,
+      "name": "Access Services (0130) & Offices",
+      "target": {
+        "coordinates": {
+          "lat": 37.715412604888655,
+          "lng": -89.22045092945515
+        },
+        "debug": {
+          "roomName": "Access Services (0130) & Offices",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22041266815225,
+            "lat": 37.71539136282784
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 1,
+          "postExtensionAdded": false,
+          "source": "level1_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.715412604888655,
+              "lng": -89.22045092945515
+            },
+            "distanceMeters": 0.9301023551713304,
+            "componentId": 0,
+            "nodeId": "n27"
+          },
+          "anchorCount": 2,
+          "anchorFeatureId": 56,
+          "anchorRole": "endroom"
+        }
+      }
+    },
+    {
+      "floor": 3,
+      "id": 239,
+      "name": "Southern Illinois University Press (0362)",
+      "target": {
+        "coordinates": {
+          "lat": 37.71533992585299,
+          "lng": -89.22064705674669
+        },
+        "debug": {
+          "roomName": "Southern Illinois University Press (0362)",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22080112708593,
+            "lat": 37.71534016933192
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 3,
+          "postExtensionAdded": false,
+          "source": "level3_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71533992585299,
+              "lng": -89.22064705674669
+            },
+            "distanceMeters": 0.6550383281662508,
+            "componentId": 0,
+            "nodeId": "n0"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 1,
+          "anchorRole": "startroom"
+        }
+      }
+    },
+    {
+      "floor": 3,
+      "id": 270,
+      "name": "Lerner Music Studio",
+      "target": {
+        "coordinates": {
+          "lat": 37.7152790989656,
+          "lng": -89.22047044871648
+        },
+        "debug": {
+          "roomName": "Lerner Music Studio",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22037882017632,
+            "lat": 37.71526916027323
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 3,
+          "postExtensionAdded": false,
+          "source": "level3_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.7152790989656,
+              "lng": -89.22047044871648
+            },
+            "distanceMeters": 5.196758653144696,
+            "componentId": 0,
+            "nodeId": "n14"
+          },
+          "anchorCount": 4,
+          "anchorFeatureId": 1,
+          "anchorRole": "endroom"
+        }
+      }
+    },
+    {
+      "floor": 4,
+      "id": 4,
+      "name": "Geospatial Resources",
+      "target": {
+        "coordinates": {
+          "lat": 37.715387842448266,
+          "lng": -89.22057716887987
+        },
+        "debug": {
+          "roomName": "Geospatial Resources",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22062361085808,
+            "lat": 37.71538735148031
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 4,
+          "postExtensionAdded": false,
+          "source": "level4_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.715387842448266,
+              "lng": -89.22057716887987
+            },
+            "distanceMeters": 0,
+            "componentId": 1,
+            "nodeId": "n20"
+          },
+          "anchorCount": 1,
+          "anchorFeatureId": 34,
+          "anchorRole": "endroom"
+        }
+      }
+    },
+    {
+      "floor": 5,
+      "id": 121,
+      "name": "Faculty Research 0580B",
+      "target": {
+        "coordinates": {
+          "lat": 37.71504298426115,
+          "lng": -89.2208489564595
+        },
+        "debug": {
+          "roomName": "Faculty Research 0580B",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.22086576223936,
+            "lat": 37.71503946181311
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 5,
+          "postExtensionAdded": false,
+          "source": "level5_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71504298426115,
+              "lng": -89.2208489564595
+            },
+            "distanceMeters": 0,
+            "componentId": 0,
+            "nodeId": "n27"
+          },
+          "anchorCount": 2,
+          "anchorFeatureId": 3,
+          "anchorRole": "startroom"
+        }
+      }
+    },
+    {
+      "floor": 5,
+      "id": 138,
+      "name": "Group Study 0510A",
+      "target": {
+        "coordinates": {
+          "lat": 37.71504636712799,
+          "lng": -89.22025433429044
+        },
+        "debug": {
+          "roomName": "Group Study 0510A",
+          "geometryType": "Polygon",
+          "centroid": {
+            "lng": -89.2202368126124,
+            "lat": 37.71504261200148
+          },
+          "hasGeographicGeometry": true,
+          "floorId": 5,
+          "postExtensionAdded": false,
+          "source": "level5_centerline_anchor",
+          "snappedTarget": {
+            "kind": "node",
+            "point": {
+              "lat": 37.71504636712799,
+              "lng": -89.22025433429044
+            },
+            "distanceMeters": 0,
+            "componentId": 0,
+            "nodeId": "n63"
+          },
+          "anchorCount": 2,
+          "anchorFeatureId": 5,
+          "anchorRole": "endroom"
+        }
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "route-F1-17-98",
+      "requirement": "Authenticated current-ID route succeeds; nonempty rendered segments avoid configured obstacles; final graph target is preserved",
+      "status": "PASS",
+      "evidence": {
+        "source_ids": [
+          17,
+          98
+        ],
+        "start": {
+          "coordinates": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "debug": {
+            "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.2207591673617,
+              "lat": 37.71543602617717
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              "distanceMeters": 0.6557945817306854,
+              "componentId": 0,
+              "nodeId": "n0"
+            },
+            "anchorCount": 1,
+            "anchorFeatureId": 56,
+            "anchorRole": "startroom"
+          }
+        },
+        "end": {
+          "coordinates": {
+            "lat": 37.715043956683424,
+            "lng": -89.22045346311371
+          },
+          "debug": {
+            "roomName": "University Honors (0181)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22040636549714,
+              "lat": 37.71507796698858
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              },
+              "distanceMeters": 1.162629294378038,
+              "componentId": 0,
+              "nodeId": "n101"
+            },
+            "anchorCount": 1,
+            "anchorFeatureId": 138,
+            "anchorRole": "startroom"
+          }
+        },
+        "route": {
+          "success": true,
+          "coordinates": [
+            {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            {
+              "lat": 37.71540463696667,
+              "lng": -89.2206997631811
+            },
+            {
+              "lat": 37.715404685653354,
+              "lng": -89.22069824272326
+            },
+            {
+              "lat": 37.71540474716586,
+              "lng": -89.22069632172195
+            },
+            {
+              "lat": 37.715404817251255,
+              "lng": -89.22069413299457
+            },
+            {
+              "lat": 37.71540500098601,
+              "lng": -89.22068839506156
+            },
+            {
+              "lat": 37.71540503753726,
+              "lng": -89.22068725358642
+            },
+            {
+              "lat": 37.71540516575565,
+              "lng": -89.22068324939816
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71532854637357,
+              "lng": -89.22066430847786
+            },
+            {
+              "lat": 37.71523700180514,
+              "lng": -89.22061067475558
+            },
+            {
+              "lat": 37.715226069662926,
+              "lng": -89.22060427009545
+            },
+            {
+              "lat": 37.71522596009893,
+              "lng": -89.22058787794654
+            },
+            {
+              "lat": 37.71522577712086,
+              "lng": -89.2205605021313
+            },
+            {
+              "lat": 37.71522549757881,
+              "lng": -89.22051867913164
+            },
+            {
+              "lat": 37.71522542276239,
+              "lng": -89.22050748565735
+            },
+            {
+              "lat": 37.7152253540556,
+              "lng": -89.22049720625952
+            },
+            {
+              "lat": 37.715198768462045,
+              "lng": -89.22049692540739
+            },
+            {
+              "lat": 37.71517189391271,
+              "lng": -89.22048627801045
+            },
+            {
+              "lat": 37.715156183039696,
+              "lng": -89.22048005399624
+            },
+            {
+              "lat": 37.71515151717395,
+              "lng": -89.22047998936104
+            },
+            {
+              "lat": 37.71504317758253,
+              "lng": -89.22047848855671
+            },
+            {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            }
+          ],
+          "renderCoordinates": [
+            {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            {
+              "lat": 37.71540463696667,
+              "lng": -89.2206997631811
+            },
+            {
+              "lat": 37.715404685653354,
+              "lng": -89.22069824272326
+            },
+            {
+              "lat": 37.71540474716586,
+              "lng": -89.22069632172195
+            },
+            {
+              "lat": 37.715404817251255,
+              "lng": -89.22069413299457
+            },
+            {
+              "lat": 37.71540500098601,
+              "lng": -89.22068839506156
+            },
+            {
+              "lat": 37.71540503753726,
+              "lng": -89.22068725358642
+            },
+            {
+              "lat": 37.71540516575565,
+              "lng": -89.22068324939816
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71532854637357,
+              "lng": -89.22066430847786
+            },
+            {
+              "lat": 37.71523700180514,
+              "lng": -89.22061067475558
+            },
+            {
+              "lat": 37.715226069662926,
+              "lng": -89.22060427009545
+            },
+            {
+              "lat": 37.71522596009893,
+              "lng": -89.22058787794654
+            },
+            {
+              "lat": 37.71522577712086,
+              "lng": -89.2205605021313
+            },
+            {
+              "lat": 37.71522549757881,
+              "lng": -89.22051867913164
+            },
+            {
+              "lat": 37.71522542276239,
+              "lng": -89.22050748565735
+            },
+            {
+              "lat": 37.7152253540556,
+              "lng": -89.22049720625952
+            },
+            {
+              "lat": 37.715198768462045,
+              "lng": -89.22049692540739
+            },
+            {
+              "lat": 37.71517189391271,
+              "lng": -89.22048627801045
+            },
+            {
+              "lat": 37.715156183039696,
+              "lng": -89.22048005399624
+            },
+            {
+              "lat": 37.71515151717395,
+              "lng": -89.22047998936104
+            },
+            {
+              "lat": 37.71504317758253,
+              "lng": -89.22047848855671
+            },
+            {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            }
+          ],
+          "distance": 55.74,
+          "waypointCount": 25,
+          "debug": {
+            "startSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              "distanceMeters": 2.0338257741512859e-10,
+              "componentId": 0,
+              "nodeId": "n0"
+            },
+            "endSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              },
+              "distanceMeters": 7.694024435175488e-11,
+              "componentId": 0,
+              "nodeId": "n101"
+            },
+            "graphNodeIds": [
+              "n0",
+              "n1",
+              "n2",
+              "n3",
+              "n4",
+              "n5",
+              "n6",
+              "n7",
+              "n8",
+              "n114",
+              "n113",
+              "n150",
+              "n110",
+              "n37",
+              "n36",
+              "n35",
+              "n34",
+              "n33",
+              "n32",
+              "n31",
+              "n125",
+              "n104",
+              "n103",
+              "n102",
+              "n101"
+            ],
+            "graphCoordinates": [
+              {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              {
+                "lat": 37.71540463696667,
+                "lng": -89.2206997631811
+              },
+              {
+                "lat": 37.715404685653354,
+                "lng": -89.22069824272326
+              },
+              {
+                "lat": 37.71540474716586,
+                "lng": -89.22069632172195
+              },
+              {
+                "lat": 37.715404817251255,
+                "lng": -89.22069413299457
+              },
+              {
+                "lat": 37.71540500098601,
+                "lng": -89.22068839506156
+              },
+              {
+                "lat": 37.71540503753726,
+                "lng": -89.22068725358642
+              },
+              {
+                "lat": 37.71540516575565,
+                "lng": -89.22068324939816
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71532854637357,
+                "lng": -89.22066430847786
+              },
+              {
+                "lat": 37.71523700180514,
+                "lng": -89.22061067475558
+              },
+              {
+                "lat": 37.715226069662926,
+                "lng": -89.22060427009545
+              },
+              {
+                "lat": 37.71522596009893,
+                "lng": -89.22058787794654
+              },
+              {
+                "lat": 37.71522577712086,
+                "lng": -89.2205605021313
+              },
+              {
+                "lat": 37.71522549757881,
+                "lng": -89.22051867913164
+              },
+              {
+                "lat": 37.71522542276239,
+                "lng": -89.22050748565735
+              },
+              {
+                "lat": 37.7152253540556,
+                "lng": -89.22049720625952
+              },
+              {
+                "lat": 37.715198768462045,
+                "lng": -89.22049692540739
+              },
+              {
+                "lat": 37.71517189391271,
+                "lng": -89.22048627801045
+              },
+              {
+                "lat": 37.715156183039696,
+                "lng": -89.22048005399624
+              },
+              {
+                "lat": 37.71515151717395,
+                "lng": -89.22047998936104
+              },
+              {
+                "lat": 37.71504317758253,
+                "lng": -89.22047848855671
+              },
+              {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              }
+            ],
+            "renderedCoordinates": [
+              {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              {
+                "lat": 37.71540463696667,
+                "lng": -89.2206997631811
+              },
+              {
+                "lat": 37.715404685653354,
+                "lng": -89.22069824272326
+              },
+              {
+                "lat": 37.71540474716586,
+                "lng": -89.22069632172195
+              },
+              {
+                "lat": 37.715404817251255,
+                "lng": -89.22069413299457
+              },
+              {
+                "lat": 37.71540500098601,
+                "lng": -89.22068839506156
+              },
+              {
+                "lat": 37.71540503753726,
+                "lng": -89.22068725358642
+              },
+              {
+                "lat": 37.71540516575565,
+                "lng": -89.22068324939816
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71532854637357,
+                "lng": -89.22066430847786
+              },
+              {
+                "lat": 37.71523700180514,
+                "lng": -89.22061067475558
+              },
+              {
+                "lat": 37.715226069662926,
+                "lng": -89.22060427009545
+              },
+              {
+                "lat": 37.71522596009893,
+                "lng": -89.22058787794654
+              },
+              {
+                "lat": 37.71522577712086,
+                "lng": -89.2205605021313
+              },
+              {
+                "lat": 37.71522549757881,
+                "lng": -89.22051867913164
+              },
+              {
+                "lat": 37.71522542276239,
+                "lng": -89.22050748565735
+              },
+              {
+                "lat": 37.7152253540556,
+                "lng": -89.22049720625952
+              },
+              {
+                "lat": 37.715198768462045,
+                "lng": -89.22049692540739
+              },
+              {
+                "lat": 37.71517189391271,
+                "lng": -89.22048627801045
+              },
+              {
+                "lat": 37.715156183039696,
+                "lng": -89.22048005399624
+              },
+              {
+                "lat": 37.71515151717395,
+                "lng": -89.22047998936104
+              },
+              {
+                "lat": 37.71504317758253,
+                "lng": -89.22047848855671
+              },
+              {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              }
+            ],
+            "validationFallbackUsed": false,
+            "finalGraphStart": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "finalGraphEnd": {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            },
+            "renderedSegments": [
+              {
+                "segmentIndex": 0,
+                "start": {
+                  "lat": 37.71540458842678,
+                  "lng": -89.22070127905445
+                },
+                "end": {
+                  "lat": 37.71540463696667,
+                  "lng": -89.2206997631811
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 1,
+                "start": {
+                  "lat": 37.71540463696667,
+                  "lng": -89.2206997631811
+                },
+                "end": {
+                  "lat": 37.715404685653354,
+                  "lng": -89.22069824272326
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 2,
+                "start": {
+                  "lat": 37.715404685653354,
+                  "lng": -89.22069824272326
+                },
+                "end": {
+                  "lat": 37.71540474716586,
+                  "lng": -89.22069632172195
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 3,
+                "start": {
+                  "lat": 37.71540474716586,
+                  "lng": -89.22069632172195
+                },
+                "end": {
+                  "lat": 37.715404817251255,
+                  "lng": -89.22069413299457
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 4,
+                "start": {
+                  "lat": 37.715404817251255,
+                  "lng": -89.22069413299457
+                },
+                "end": {
+                  "lat": 37.71540500098601,
+                  "lng": -89.22068839506156
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 5,
+                "start": {
+                  "lat": 37.71540500098601,
+                  "lng": -89.22068839506156
+                },
+                "end": {
+                  "lat": 37.71540503753726,
+                  "lng": -89.22068725358642
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 6,
+                "start": {
+                  "lat": 37.71540503753726,
+                  "lng": -89.22068725358642
+                },
+                "end": {
+                  "lat": 37.71540516575565,
+                  "lng": -89.22068324939816
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 7,
+                "start": {
+                  "lat": 37.71540516575565,
+                  "lng": -89.22068324939816
+                },
+                "end": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 8,
+                "start": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "end": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 9,
+                "start": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "end": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 10,
+                "start": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "end": {
+                  "lat": 37.71532854637357,
+                  "lng": -89.22066430847786
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 11,
+                "start": {
+                  "lat": 37.71532854637357,
+                  "lng": -89.22066430847786
+                },
+                "end": {
+                  "lat": 37.71523700180514,
+                  "lng": -89.22061067475558
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 12,
+                "start": {
+                  "lat": 37.71523700180514,
+                  "lng": -89.22061067475558
+                },
+                "end": {
+                  "lat": 37.715226069662926,
+                  "lng": -89.22060427009545
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 13,
+                "start": {
+                  "lat": 37.715226069662926,
+                  "lng": -89.22060427009545
+                },
+                "end": {
+                  "lat": 37.71522596009893,
+                  "lng": -89.22058787794654
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 14,
+                "start": {
+                  "lat": 37.71522596009893,
+                  "lng": -89.22058787794654
+                },
+                "end": {
+                  "lat": 37.71522577712086,
+                  "lng": -89.2205605021313
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 15,
+                "start": {
+                  "lat": 37.71522577712086,
+                  "lng": -89.2205605021313
+                },
+                "end": {
+                  "lat": 37.71522549757881,
+                  "lng": -89.22051867913164
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 16,
+                "start": {
+                  "lat": 37.71522549757881,
+                  "lng": -89.22051867913164
+                },
+                "end": {
+                  "lat": 37.71522542276239,
+                  "lng": -89.22050748565735
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 17,
+                "start": {
+                  "lat": 37.71522542276239,
+                  "lng": -89.22050748565735
+                },
+                "end": {
+                  "lat": 37.7152253540556,
+                  "lng": -89.22049720625952
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 18,
+                "start": {
+                  "lat": 37.7152253540556,
+                  "lng": -89.22049720625952
+                },
+                "end": {
+                  "lat": 37.715198768462045,
+                  "lng": -89.22049692540739
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 19,
+                "start": {
+                  "lat": 37.715198768462045,
+                  "lng": -89.22049692540739
+                },
+                "end": {
+                  "lat": 37.71517189391271,
+                  "lng": -89.22048627801045
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 20,
+                "start": {
+                  "lat": 37.71517189391271,
+                  "lng": -89.22048627801045
+                },
+                "end": {
+                  "lat": 37.715156183039696,
+                  "lng": -89.22048005399624
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 21,
+                "start": {
+                  "lat": 37.715156183039696,
+                  "lng": -89.22048005399624
+                },
+                "end": {
+                  "lat": 37.71515151717395,
+                  "lng": -89.22047998936104
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 22,
+                "start": {
+                  "lat": 37.71515151717395,
+                  "lng": -89.22047998936104
+                },
+                "end": {
+                  "lat": 37.71504317758253,
+                  "lng": -89.22047848855671
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 23,
+                "start": {
+                  "lat": 37.71504317758253,
+                  "lng": -89.22047848855671
+                },
+                "end": {
+                  "lat": 37.715043956683424,
+                  "lng": -89.22045346311371
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "route-F1-17-164",
+      "requirement": "Authenticated current-ID route succeeds; nonempty rendered segments avoid configured obstacles; final graph target is preserved",
+      "status": "PASS",
+      "evidence": {
+        "source_ids": [
+          17,
+          164
+        ],
+        "start": {
+          "coordinates": {
+            "lat": 37.71540458842678,
+            "lng": -89.22070127905445
+          },
+          "debug": {
+            "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.2207591673617,
+              "lat": 37.71543602617717
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              "distanceMeters": 0.6557945817306854,
+              "componentId": 0,
+              "nodeId": "n0"
+            },
+            "anchorCount": 1,
+            "anchorFeatureId": 56,
+            "anchorRole": "startroom"
+          }
+        },
+        "end": {
+          "coordinates": {
+            "lat": 37.71504479937819,
+            "lng": -89.22050919074745
+          },
+          "debug": {
+            "roomName": "Center for Teaching Excellence (0110)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22068396016753,
+              "lat": 37.71510659845965
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71504479937819,
+                "lng": -89.22050919074745
+              },
+              "distanceMeters": 1.6882568542012801,
+              "componentId": 0,
+              "nodeId": "n28"
+            },
+            "anchorCount": 2,
+            "anchorFeatureId": 124,
+            "anchorRole": "startroom"
+          }
+        },
+        "route": {
+          "success": true,
+          "coordinates": [
+            {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            {
+              "lat": 37.71540463696667,
+              "lng": -89.2206997631811
+            },
+            {
+              "lat": 37.715404685653354,
+              "lng": -89.22069824272326
+            },
+            {
+              "lat": 37.71540474716586,
+              "lng": -89.22069632172195
+            },
+            {
+              "lat": 37.715404817251255,
+              "lng": -89.22069413299457
+            },
+            {
+              "lat": 37.71540500098601,
+              "lng": -89.22068839506156
+            },
+            {
+              "lat": 37.71540503753726,
+              "lng": -89.22068725358642
+            },
+            {
+              "lat": 37.71540516575565,
+              "lng": -89.22068324939816
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71532854637357,
+              "lng": -89.22066430847786
+            },
+            {
+              "lat": 37.71523700180514,
+              "lng": -89.22061067475558
+            },
+            {
+              "lat": 37.715226069662926,
+              "lng": -89.22060427009545
+            },
+            {
+              "lat": 37.71522596009893,
+              "lng": -89.22058787794654
+            },
+            {
+              "lat": 37.71522577712086,
+              "lng": -89.2205605021313
+            },
+            {
+              "lat": 37.71522549757881,
+              "lng": -89.22051867913164
+            },
+            {
+              "lat": 37.71522542276239,
+              "lng": -89.22050748565735
+            },
+            {
+              "lat": 37.7152253540556,
+              "lng": -89.22049720625952
+            },
+            {
+              "lat": 37.715198768462045,
+              "lng": -89.22049692540739
+            },
+            {
+              "lat": 37.71504525328214,
+              "lng": -89.22049530366188
+            },
+            {
+              "lat": 37.715045172506876,
+              "lng": -89.22049777496237
+            },
+            {
+              "lat": 37.71504479937819,
+              "lng": -89.22050919074745
+            }
+          ],
+          "renderCoordinates": [
+            {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            {
+              "lat": 37.71540463696667,
+              "lng": -89.2206997631811
+            },
+            {
+              "lat": 37.715404685653354,
+              "lng": -89.22069824272326
+            },
+            {
+              "lat": 37.71540474716586,
+              "lng": -89.22069632172195
+            },
+            {
+              "lat": 37.715404817251255,
+              "lng": -89.22069413299457
+            },
+            {
+              "lat": 37.71540500098601,
+              "lng": -89.22068839506156
+            },
+            {
+              "lat": 37.71540503753726,
+              "lng": -89.22068725358642
+            },
+            {
+              "lat": 37.71540516575565,
+              "lng": -89.22068324939816
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71532854637357,
+              "lng": -89.22066430847786
+            },
+            {
+              "lat": 37.71523700180514,
+              "lng": -89.22061067475558
+            },
+            {
+              "lat": 37.715226069662926,
+              "lng": -89.22060427009545
+            },
+            {
+              "lat": 37.71522596009893,
+              "lng": -89.22058787794654
+            },
+            {
+              "lat": 37.71522577712086,
+              "lng": -89.2205605021313
+            },
+            {
+              "lat": 37.71522549757881,
+              "lng": -89.22051867913164
+            },
+            {
+              "lat": 37.71522542276239,
+              "lng": -89.22050748565735
+            },
+            {
+              "lat": 37.7152253540556,
+              "lng": -89.22049720625952
+            },
+            {
+              "lat": 37.715198768462045,
+              "lng": -89.22049692540739
+            },
+            {
+              "lat": 37.71504525328214,
+              "lng": -89.22049530366188
+            },
+            {
+              "lat": 37.715045172506876,
+              "lng": -89.22049777496237
+            },
+            {
+              "lat": 37.71504479937819,
+              "lng": -89.22050919074745
+            }
+          ],
+          "distance": 54.3,
+          "waypointCount": 23,
+          "debug": {
+            "startSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              "distanceMeters": 2.0338257741512859e-10,
+              "componentId": 0,
+              "nodeId": "n0"
+            },
+            "endSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71504479937819,
+                "lng": -89.22050919074745
+              },
+              "distanceMeters": 5.310801993816962e-10,
+              "componentId": 0,
+              "nodeId": "n28"
+            },
+            "graphNodeIds": [
+              "n0",
+              "n1",
+              "n2",
+              "n3",
+              "n4",
+              "n5",
+              "n6",
+              "n7",
+              "n8",
+              "n114",
+              "n113",
+              "n150",
+              "n110",
+              "n37",
+              "n36",
+              "n35",
+              "n34",
+              "n33",
+              "n32",
+              "n31",
+              "n30",
+              "n29",
+              "n28"
+            ],
+            "graphCoordinates": [
+              {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              {
+                "lat": 37.71540463696667,
+                "lng": -89.2206997631811
+              },
+              {
+                "lat": 37.715404685653354,
+                "lng": -89.22069824272326
+              },
+              {
+                "lat": 37.71540474716586,
+                "lng": -89.22069632172195
+              },
+              {
+                "lat": 37.715404817251255,
+                "lng": -89.22069413299457
+              },
+              {
+                "lat": 37.71540500098601,
+                "lng": -89.22068839506156
+              },
+              {
+                "lat": 37.71540503753726,
+                "lng": -89.22068725358642
+              },
+              {
+                "lat": 37.71540516575565,
+                "lng": -89.22068324939816
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71532854637357,
+                "lng": -89.22066430847786
+              },
+              {
+                "lat": 37.71523700180514,
+                "lng": -89.22061067475558
+              },
+              {
+                "lat": 37.715226069662926,
+                "lng": -89.22060427009545
+              },
+              {
+                "lat": 37.71522596009893,
+                "lng": -89.22058787794654
+              },
+              {
+                "lat": 37.71522577712086,
+                "lng": -89.2205605021313
+              },
+              {
+                "lat": 37.71522549757881,
+                "lng": -89.22051867913164
+              },
+              {
+                "lat": 37.71522542276239,
+                "lng": -89.22050748565735
+              },
+              {
+                "lat": 37.7152253540556,
+                "lng": -89.22049720625952
+              },
+              {
+                "lat": 37.715198768462045,
+                "lng": -89.22049692540739
+              },
+              {
+                "lat": 37.71504525328214,
+                "lng": -89.22049530366188
+              },
+              {
+                "lat": 37.715045172506876,
+                "lng": -89.22049777496237
+              },
+              {
+                "lat": 37.71504479937819,
+                "lng": -89.22050919074745
+              }
+            ],
+            "renderedCoordinates": [
+              {
+                "lat": 37.71540458842678,
+                "lng": -89.22070127905445
+              },
+              {
+                "lat": 37.71540463696667,
+                "lng": -89.2206997631811
+              },
+              {
+                "lat": 37.715404685653354,
+                "lng": -89.22069824272326
+              },
+              {
+                "lat": 37.71540474716586,
+                "lng": -89.22069632172195
+              },
+              {
+                "lat": 37.715404817251255,
+                "lng": -89.22069413299457
+              },
+              {
+                "lat": 37.71540500098601,
+                "lng": -89.22068839506156
+              },
+              {
+                "lat": 37.71540503753726,
+                "lng": -89.22068725358642
+              },
+              {
+                "lat": 37.71540516575565,
+                "lng": -89.22068324939816
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71532854637357,
+                "lng": -89.22066430847786
+              },
+              {
+                "lat": 37.71523700180514,
+                "lng": -89.22061067475558
+              },
+              {
+                "lat": 37.715226069662926,
+                "lng": -89.22060427009545
+              },
+              {
+                "lat": 37.71522596009893,
+                "lng": -89.22058787794654
+              },
+              {
+                "lat": 37.71522577712086,
+                "lng": -89.2205605021313
+              },
+              {
+                "lat": 37.71522549757881,
+                "lng": -89.22051867913164
+              },
+              {
+                "lat": 37.71522542276239,
+                "lng": -89.22050748565735
+              },
+              {
+                "lat": 37.7152253540556,
+                "lng": -89.22049720625952
+              },
+              {
+                "lat": 37.715198768462045,
+                "lng": -89.22049692540739
+              },
+              {
+                "lat": 37.71504525328214,
+                "lng": -89.22049530366188
+              },
+              {
+                "lat": 37.715045172506876,
+                "lng": -89.22049777496237
+              },
+              {
+                "lat": 37.71504479937819,
+                "lng": -89.22050919074745
+              }
+            ],
+            "validationFallbackUsed": false,
+            "finalGraphStart": {
+              "lat": 37.71540458842678,
+              "lng": -89.22070127905445
+            },
+            "finalGraphEnd": {
+              "lat": 37.71504479937819,
+              "lng": -89.22050919074745
+            },
+            "renderedSegments": [
+              {
+                "segmentIndex": 0,
+                "start": {
+                  "lat": 37.71540458842678,
+                  "lng": -89.22070127905445
+                },
+                "end": {
+                  "lat": 37.71540463696667,
+                  "lng": -89.2206997631811
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 1,
+                "start": {
+                  "lat": 37.71540463696667,
+                  "lng": -89.2206997631811
+                },
+                "end": {
+                  "lat": 37.715404685653354,
+                  "lng": -89.22069824272326
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 2,
+                "start": {
+                  "lat": 37.715404685653354,
+                  "lng": -89.22069824272326
+                },
+                "end": {
+                  "lat": 37.71540474716586,
+                  "lng": -89.22069632172195
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 3,
+                "start": {
+                  "lat": 37.71540474716586,
+                  "lng": -89.22069632172195
+                },
+                "end": {
+                  "lat": 37.715404817251255,
+                  "lng": -89.22069413299457
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 4,
+                "start": {
+                  "lat": 37.715404817251255,
+                  "lng": -89.22069413299457
+                },
+                "end": {
+                  "lat": 37.71540500098601,
+                  "lng": -89.22068839506156
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 5,
+                "start": {
+                  "lat": 37.71540500098601,
+                  "lng": -89.22068839506156
+                },
+                "end": {
+                  "lat": 37.71540503753726,
+                  "lng": -89.22068725358642
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 6,
+                "start": {
+                  "lat": 37.71540503753726,
+                  "lng": -89.22068725358642
+                },
+                "end": {
+                  "lat": 37.71540516575565,
+                  "lng": -89.22068324939816
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 7,
+                "start": {
+                  "lat": 37.71540516575565,
+                  "lng": -89.22068324939816
+                },
+                "end": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 8,
+                "start": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "end": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 9,
+                "start": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "end": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 10,
+                "start": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "end": {
+                  "lat": 37.71532854637357,
+                  "lng": -89.22066430847786
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 11,
+                "start": {
+                  "lat": 37.71532854637357,
+                  "lng": -89.22066430847786
+                },
+                "end": {
+                  "lat": 37.71523700180514,
+                  "lng": -89.22061067475558
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 12,
+                "start": {
+                  "lat": 37.71523700180514,
+                  "lng": -89.22061067475558
+                },
+                "end": {
+                  "lat": 37.715226069662926,
+                  "lng": -89.22060427009545
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 13,
+                "start": {
+                  "lat": 37.715226069662926,
+                  "lng": -89.22060427009545
+                },
+                "end": {
+                  "lat": 37.71522596009893,
+                  "lng": -89.22058787794654
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 14,
+                "start": {
+                  "lat": 37.71522596009893,
+                  "lng": -89.22058787794654
+                },
+                "end": {
+                  "lat": 37.71522577712086,
+                  "lng": -89.2205605021313
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 15,
+                "start": {
+                  "lat": 37.71522577712086,
+                  "lng": -89.2205605021313
+                },
+                "end": {
+                  "lat": 37.71522549757881,
+                  "lng": -89.22051867913164
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 16,
+                "start": {
+                  "lat": 37.71522549757881,
+                  "lng": -89.22051867913164
+                },
+                "end": {
+                  "lat": 37.71522542276239,
+                  "lng": -89.22050748565735
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 17,
+                "start": {
+                  "lat": 37.71522542276239,
+                  "lng": -89.22050748565735
+                },
+                "end": {
+                  "lat": 37.7152253540556,
+                  "lng": -89.22049720625952
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 18,
+                "start": {
+                  "lat": 37.7152253540556,
+                  "lng": -89.22049720625952
+                },
+                "end": {
+                  "lat": 37.715198768462045,
+                  "lng": -89.22049692540739
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 19,
+                "start": {
+                  "lat": 37.715198768462045,
+                  "lng": -89.22049692540739
+                },
+                "end": {
+                  "lat": 37.71504525328214,
+                  "lng": -89.22049530366188
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 20,
+                "start": {
+                  "lat": 37.71504525328214,
+                  "lng": -89.22049530366188
+                },
+                "end": {
+                  "lat": 37.715045172506876,
+                  "lng": -89.22049777496237
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 21,
+                "start": {
+                  "lat": 37.715045172506876,
+                  "lng": -89.22049777496237
+                },
+                "end": {
+                  "lat": 37.71504479937819,
+                  "lng": -89.22050919074745
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "route-F3-239-270",
+      "requirement": "Authenticated current-ID route succeeds; nonempty rendered segments avoid configured obstacles; final graph target is preserved",
+      "status": "PASS",
+      "evidence": {
+        "source_ids": [
+          239,
+          270
+        ],
+        "start": {
+          "coordinates": {
+            "lat": 37.71533992585299,
+            "lng": -89.22064705674669
+          },
+          "debug": {
+            "roomName": "Southern Illinois University Press (0362)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22080112708593,
+              "lat": 37.71534016933192
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 3,
+            "postExtensionAdded": false,
+            "source": "level3_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71533992585299,
+                "lng": -89.22064705674669
+              },
+              "distanceMeters": 0.6550383281662508,
+              "componentId": 0,
+              "nodeId": "n0"
+            },
+            "anchorCount": 1,
+            "anchorFeatureId": 1,
+            "anchorRole": "startroom"
+          }
+        },
+        "end": {
+          "coordinates": {
+            "lat": 37.7152790989656,
+            "lng": -89.22047044871648
+          },
+          "debug": {
+            "roomName": "Lerner Music Studio",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22037882017632,
+              "lat": 37.71526916027323
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 3,
+            "postExtensionAdded": false,
+            "source": "level3_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.7152790989656,
+                "lng": -89.22047044871648
+              },
+              "distanceMeters": 5.196758653144696,
+              "componentId": 0,
+              "nodeId": "n14"
+            },
+            "anchorCount": 4,
+            "anchorFeatureId": 1,
+            "anchorRole": "endroom"
+          }
+        },
+        "route": {
+          "success": true,
+          "coordinates": [
+            {
+              "lat": 37.71533992585299,
+              "lng": -89.22064705674669
+            },
+            {
+              "lat": 37.715339934876276,
+              "lng": -89.22064489286647
+            },
+            {
+              "lat": 37.7153399247663,
+              "lng": -89.22064364883593
+            },
+            {
+              "lat": 37.71533996163843,
+              "lng": -89.22063847502109
+            },
+            {
+              "lat": 37.71533998587853,
+              "lng": -89.22063266198916
+            },
+            {
+              "lat": 37.71534001773352,
+              "lng": -89.22062502282876
+            },
+            {
+              "lat": 37.715340057880084,
+              "lng": -89.2206153952593
+            },
+            {
+              "lat": 37.715340080757315,
+              "lng": -89.22060990905835
+            },
+            {
+              "lat": 37.71534010411701,
+              "lng": -89.22060439047642
+            },
+            {
+              "lat": 37.71534012390273,
+              "lng": -89.22059956233372
+            },
+            {
+              "lat": 37.7153400684008,
+              "lng": -89.22059164849846
+            },
+            {
+              "lat": 37.71534042687768,
+              "lng": -89.22052690575052
+            },
+            {
+              "lat": 37.71534044755561,
+              "lng": -89.2205219469655
+            },
+            {
+              "lat": 37.71534048763899,
+              "lng": -89.22051233454896
+            },
+            {
+              "lat": 37.71534064131606,
+              "lng": -89.22047548116883
+            },
+            {
+              "lat": 37.71527907610204,
+              "lng": -89.22047410693975
+            },
+            {
+              "lat": 37.7152790989656,
+              "lng": -89.22047044871648
+            }
+          ],
+          "renderCoordinates": [
+            {
+              "lat": 37.71533992585299,
+              "lng": -89.22064705674669
+            },
+            {
+              "lat": 37.715339934876276,
+              "lng": -89.22064489286647
+            },
+            {
+              "lat": 37.7153399247663,
+              "lng": -89.22064364883593
+            },
+            {
+              "lat": 37.71533996163843,
+              "lng": -89.22063847502109
+            },
+            {
+              "lat": 37.71533998587853,
+              "lng": -89.22063266198916
+            },
+            {
+              "lat": 37.71534001773352,
+              "lng": -89.22062502282876
+            },
+            {
+              "lat": 37.715340057880084,
+              "lng": -89.2206153952593
+            },
+            {
+              "lat": 37.715340080757315,
+              "lng": -89.22060990905835
+            },
+            {
+              "lat": 37.71534010411701,
+              "lng": -89.22060439047642
+            },
+            {
+              "lat": 37.71534012390273,
+              "lng": -89.22059956233372
+            },
+            {
+              "lat": 37.7153400684008,
+              "lng": -89.22059164849846
+            },
+            {
+              "lat": 37.71534042687768,
+              "lng": -89.22052690575052
+            },
+            {
+              "lat": 37.71534044755561,
+              "lng": -89.2205219469655
+            },
+            {
+              "lat": 37.71534048763899,
+              "lng": -89.22051233454896
+            },
+            {
+              "lat": 37.71534064131606,
+              "lng": -89.22047548116883
+            },
+            {
+              "lat": 37.71527907610204,
+              "lng": -89.22047410693975
+            },
+            {
+              "lat": 37.7152790989656,
+              "lng": -89.22047044871648
+            }
+          ],
+          "distance": 22.21,
+          "waypointCount": 17,
+          "debug": {
+            "startSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71533992585299,
+                "lng": -89.22064705674669
+              },
+              "distanceMeters": 6.220871364213963e-10,
+              "componentId": 0,
+              "nodeId": "n0"
+            },
+            "endSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.7152790989656,
+                "lng": -89.22047044871648
+              },
+              "distanceMeters": 1.6778886745284772e-10,
+              "componentId": 0,
+              "nodeId": "n14"
+            },
+            "graphNodeIds": [
+              "n0",
+              "n1",
+              "n52",
+              "n3",
+              "n4",
+              "n5",
+              "n6",
+              "n7",
+              "n35",
+              "n8",
+              "n65",
+              "n9",
+              "n10",
+              "n11",
+              "n12",
+              "n13",
+              "n14"
+            ],
+            "graphCoordinates": [
+              {
+                "lat": 37.71533992585299,
+                "lng": -89.22064705674669
+              },
+              {
+                "lat": 37.715339934876276,
+                "lng": -89.22064489286647
+              },
+              {
+                "lat": 37.7153399247663,
+                "lng": -89.22064364883593
+              },
+              {
+                "lat": 37.71533996163843,
+                "lng": -89.22063847502109
+              },
+              {
+                "lat": 37.71533998587853,
+                "lng": -89.22063266198916
+              },
+              {
+                "lat": 37.71534001773352,
+                "lng": -89.22062502282876
+              },
+              {
+                "lat": 37.715340057880084,
+                "lng": -89.2206153952593
+              },
+              {
+                "lat": 37.715340080757315,
+                "lng": -89.22060990905835
+              },
+              {
+                "lat": 37.71534010411701,
+                "lng": -89.22060439047642
+              },
+              {
+                "lat": 37.71534012390273,
+                "lng": -89.22059956233372
+              },
+              {
+                "lat": 37.7153400684008,
+                "lng": -89.22059164849846
+              },
+              {
+                "lat": 37.71534042687768,
+                "lng": -89.22052690575052
+              },
+              {
+                "lat": 37.71534044755561,
+                "lng": -89.2205219469655
+              },
+              {
+                "lat": 37.71534048763899,
+                "lng": -89.22051233454896
+              },
+              {
+                "lat": 37.71534064131606,
+                "lng": -89.22047548116883
+              },
+              {
+                "lat": 37.71527907610204,
+                "lng": -89.22047410693975
+              },
+              {
+                "lat": 37.7152790989656,
+                "lng": -89.22047044871648
+              }
+            ],
+            "renderedCoordinates": [
+              {
+                "lat": 37.71533992585299,
+                "lng": -89.22064705674669
+              },
+              {
+                "lat": 37.715339934876276,
+                "lng": -89.22064489286647
+              },
+              {
+                "lat": 37.7153399247663,
+                "lng": -89.22064364883593
+              },
+              {
+                "lat": 37.71533996163843,
+                "lng": -89.22063847502109
+              },
+              {
+                "lat": 37.71533998587853,
+                "lng": -89.22063266198916
+              },
+              {
+                "lat": 37.71534001773352,
+                "lng": -89.22062502282876
+              },
+              {
+                "lat": 37.715340057880084,
+                "lng": -89.2206153952593
+              },
+              {
+                "lat": 37.715340080757315,
+                "lng": -89.22060990905835
+              },
+              {
+                "lat": 37.71534010411701,
+                "lng": -89.22060439047642
+              },
+              {
+                "lat": 37.71534012390273,
+                "lng": -89.22059956233372
+              },
+              {
+                "lat": 37.7153400684008,
+                "lng": -89.22059164849846
+              },
+              {
+                "lat": 37.71534042687768,
+                "lng": -89.22052690575052
+              },
+              {
+                "lat": 37.71534044755561,
+                "lng": -89.2205219469655
+              },
+              {
+                "lat": 37.71534048763899,
+                "lng": -89.22051233454896
+              },
+              {
+                "lat": 37.71534064131606,
+                "lng": -89.22047548116883
+              },
+              {
+                "lat": 37.71527907610204,
+                "lng": -89.22047410693975
+              },
+              {
+                "lat": 37.7152790989656,
+                "lng": -89.22047044871648
+              }
+            ],
+            "validationFallbackUsed": false,
+            "finalGraphStart": {
+              "lat": 37.71533992585299,
+              "lng": -89.22064705674669
+            },
+            "finalGraphEnd": {
+              "lat": 37.7152790989656,
+              "lng": -89.22047044871648
+            },
+            "renderedSegments": [
+              {
+                "segmentIndex": 0,
+                "start": {
+                  "lat": 37.71533992585299,
+                  "lng": -89.22064705674669
+                },
+                "end": {
+                  "lat": 37.715339934876276,
+                  "lng": -89.22064489286647
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 1,
+                "start": {
+                  "lat": 37.715339934876276,
+                  "lng": -89.22064489286647
+                },
+                "end": {
+                  "lat": 37.7153399247663,
+                  "lng": -89.22064364883593
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 2,
+                "start": {
+                  "lat": 37.7153399247663,
+                  "lng": -89.22064364883593
+                },
+                "end": {
+                  "lat": 37.71533996163843,
+                  "lng": -89.22063847502109
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 3,
+                "start": {
+                  "lat": 37.71533996163843,
+                  "lng": -89.22063847502109
+                },
+                "end": {
+                  "lat": 37.71533998587853,
+                  "lng": -89.22063266198916
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 4,
+                "start": {
+                  "lat": 37.71533998587853,
+                  "lng": -89.22063266198916
+                },
+                "end": {
+                  "lat": 37.71534001773352,
+                  "lng": -89.22062502282876
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 5,
+                "start": {
+                  "lat": 37.71534001773352,
+                  "lng": -89.22062502282876
+                },
+                "end": {
+                  "lat": 37.715340057880084,
+                  "lng": -89.2206153952593
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 6,
+                "start": {
+                  "lat": 37.715340057880084,
+                  "lng": -89.2206153952593
+                },
+                "end": {
+                  "lat": 37.715340080757315,
+                  "lng": -89.22060990905835
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 7,
+                "start": {
+                  "lat": 37.715340080757315,
+                  "lng": -89.22060990905835
+                },
+                "end": {
+                  "lat": 37.71534010411701,
+                  "lng": -89.22060439047642
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 8,
+                "start": {
+                  "lat": 37.71534010411701,
+                  "lng": -89.22060439047642
+                },
+                "end": {
+                  "lat": 37.71534012390273,
+                  "lng": -89.22059956233372
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 9,
+                "start": {
+                  "lat": 37.71534012390273,
+                  "lng": -89.22059956233372
+                },
+                "end": {
+                  "lat": 37.7153400684008,
+                  "lng": -89.22059164849846
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 10,
+                "start": {
+                  "lat": 37.7153400684008,
+                  "lng": -89.22059164849846
+                },
+                "end": {
+                  "lat": 37.71534042687768,
+                  "lng": -89.22052690575052
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 11,
+                "start": {
+                  "lat": 37.71534042687768,
+                  "lng": -89.22052690575052
+                },
+                "end": {
+                  "lat": 37.71534044755561,
+                  "lng": -89.2205219469655
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 12,
+                "start": {
+                  "lat": 37.71534044755561,
+                  "lng": -89.2205219469655
+                },
+                "end": {
+                  "lat": 37.71534048763899,
+                  "lng": -89.22051233454896
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 13,
+                "start": {
+                  "lat": 37.71534048763899,
+                  "lng": -89.22051233454896
+                },
+                "end": {
+                  "lat": 37.71534064131606,
+                  "lng": -89.22047548116883
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 14,
+                "start": {
+                  "lat": 37.71534064131606,
+                  "lng": -89.22047548116883
+                },
+                "end": {
+                  "lat": 37.71527907610204,
+                  "lng": -89.22047410693975
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 15,
+                "start": {
+                  "lat": 37.71527907610204,
+                  "lng": -89.22047410693975
+                },
+                "end": {
+                  "lat": 37.7152790989656,
+                  "lng": -89.22047044871648
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "route-F5-138-121",
+      "requirement": "Authenticated current-ID route succeeds; nonempty rendered segments avoid configured obstacles; final graph target is preserved",
+      "status": "PASS",
+      "evidence": {
+        "source_ids": [
+          138,
+          121
+        ],
+        "start": {
+          "coordinates": {
+            "lat": 37.71504636712799,
+            "lng": -89.22025433429044
+          },
+          "debug": {
+            "roomName": "Group Study 0510A",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.2202368126124,
+              "lat": 37.71504261200148
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 5,
+            "postExtensionAdded": false,
+            "source": "level5_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71504636712799,
+                "lng": -89.22025433429044
+              },
+              "distanceMeters": 0,
+              "componentId": 0,
+              "nodeId": "n63"
+            },
+            "anchorCount": 2,
+            "anchorFeatureId": 5,
+            "anchorRole": "endroom"
+          }
+        },
+        "end": {
+          "coordinates": {
+            "lat": 37.71504298426115,
+            "lng": -89.2208489564595
+          },
+          "debug": {
+            "roomName": "Faculty Research 0580B",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22086576223936,
+              "lat": 37.71503946181311
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 5,
+            "postExtensionAdded": false,
+            "source": "level5_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71504298426115,
+                "lng": -89.2208489564595
+              },
+              "distanceMeters": 0,
+              "componentId": 0,
+              "nodeId": "n27"
+            },
+            "anchorCount": 2,
+            "anchorFeatureId": 3,
+            "anchorRole": "startroom"
+          }
+        },
+        "route": {
+          "success": true,
+          "coordinates": [
+            {
+              "lat": 37.71504636712799,
+              "lng": -89.22025433429044
+            },
+            {
+              "lat": 37.715047423959156,
+              "lng": -89.22025432954625
+            },
+            {
+              "lat": 37.71504804742222,
+              "lng": -89.22025432674748
+            },
+            {
+              "lat": 37.71504939526368,
+              "lng": -89.22025432069691
+            },
+            {
+              "lat": 37.71505554613204,
+              "lng": -89.22025429308522
+            },
+            {
+              "lat": 37.71507516279593,
+              "lng": -89.22025420502459
+            },
+            {
+              "lat": 37.71507508861341,
+              "lng": -89.22028038522859
+            },
+            {
+              "lat": 37.71507471063834,
+              "lng": -89.2204136907814
+            },
+            {
+              "lat": 37.715074662659454,
+              "lng": -89.22043071123203
+            },
+            {
+              "lat": 37.71507452473388,
+              "lng": -89.22047938738584
+            },
+            {
+              "lat": 37.715073999996655,
+              "lng": -89.2206645755965
+            },
+            {
+              "lat": 37.71507389687296,
+              "lng": -89.2207009696072
+            },
+            {
+              "lat": 37.715073890702,
+              "lng": -89.22070314743752
+            },
+            {
+              "lat": 37.71506728881329,
+              "lng": -89.22078098534928
+            },
+            {
+              "lat": 37.71506603030053,
+              "lng": -89.22079622444176
+            },
+            {
+              "lat": 37.715063463030056,
+              "lng": -89.22082731103337
+            },
+            {
+              "lat": 37.71506333344529,
+              "lng": -89.22082888015063
+            },
+            {
+              "lat": 37.71506226508502,
+              "lng": -89.22083360232631
+            },
+            {
+              "lat": 37.71505935009016,
+              "lng": -89.22084890870849
+            },
+            {
+              "lat": 37.715053341258034,
+              "lng": -89.22084892658603
+            },
+            {
+              "lat": 37.715049702747294,
+              "lng": -89.2208489368568
+            },
+            {
+              "lat": 37.715048606342606,
+              "lng": -89.22084894005582
+            },
+            {
+              "lat": 37.71504758914134,
+              "lng": -89.22084894302373
+            },
+            {
+              "lat": 37.71504598720824,
+              "lng": -89.22084894769773
+            },
+            {
+              "lat": 37.71504530156643,
+              "lng": -89.22084894969825
+            },
+            {
+              "lat": 37.71504410957977,
+              "lng": -89.22084895317613
+            },
+            {
+              "lat": 37.71504298426115,
+              "lng": -89.2208489564595
+            }
+          ],
+          "renderCoordinates": [
+            {
+              "lat": 37.71504636712799,
+              "lng": -89.22025433429044
+            },
+            {
+              "lat": 37.715047423959156,
+              "lng": -89.22025432954625
+            },
+            {
+              "lat": 37.71504804742222,
+              "lng": -89.22025432674748
+            },
+            {
+              "lat": 37.71504939526368,
+              "lng": -89.22025432069691
+            },
+            {
+              "lat": 37.71505554613204,
+              "lng": -89.22025429308522
+            },
+            {
+              "lat": 37.71507516279593,
+              "lng": -89.22025420502459
+            },
+            {
+              "lat": 37.71507508861341,
+              "lng": -89.22028038522859
+            },
+            {
+              "lat": 37.71507471063834,
+              "lng": -89.2204136907814
+            },
+            {
+              "lat": 37.715074662659454,
+              "lng": -89.22043071123203
+            },
+            {
+              "lat": 37.71507452473388,
+              "lng": -89.22047938738584
+            },
+            {
+              "lat": 37.715073999996655,
+              "lng": -89.2206645755965
+            },
+            {
+              "lat": 37.71507389687296,
+              "lng": -89.2207009696072
+            },
+            {
+              "lat": 37.715073890702,
+              "lng": -89.22070314743752
+            },
+            {
+              "lat": 37.71506728881329,
+              "lng": -89.22078098534928
+            },
+            {
+              "lat": 37.71506603030053,
+              "lng": -89.22079622444176
+            },
+            {
+              "lat": 37.715063463030056,
+              "lng": -89.22082731103337
+            },
+            {
+              "lat": 37.71506333344529,
+              "lng": -89.22082888015063
+            },
+            {
+              "lat": 37.71506226508502,
+              "lng": -89.22083360232631
+            },
+            {
+              "lat": 37.71505935009016,
+              "lng": -89.22084890870849
+            },
+            {
+              "lat": 37.715053341258034,
+              "lng": -89.22084892658603
+            },
+            {
+              "lat": 37.715049702747294,
+              "lng": -89.2208489368568
+            },
+            {
+              "lat": 37.715048606342606,
+              "lng": -89.22084894005582
+            },
+            {
+              "lat": 37.71504758914134,
+              "lng": -89.22084894302373
+            },
+            {
+              "lat": 37.71504598720824,
+              "lng": -89.22084894769773
+            },
+            {
+              "lat": 37.71504530156643,
+              "lng": -89.22084894969825
+            },
+            {
+              "lat": 37.71504410957977,
+              "lng": -89.22084895317613
+            },
+            {
+              "lat": 37.71504298426115,
+              "lng": -89.2208489564595
+            }
+          ],
+          "distance": 57.51,
+          "waypointCount": 27,
+          "debug": {
+            "startSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71504636712799,
+                "lng": -89.22025433429044
+              },
+              "distanceMeters": 0,
+              "componentId": 0,
+              "nodeId": "n63"
+            },
+            "endSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71504298426115,
+                "lng": -89.2208489564595
+              },
+              "distanceMeters": 0,
+              "componentId": 0,
+              "nodeId": "n27"
+            },
+            "graphNodeIds": [
+              "n63",
+              "n62",
+              "n61",
+              "n60",
+              "n59",
+              "n58",
+              "n57",
+              "n76",
+              "n55",
+              "n54",
+              "n53",
+              "n52",
+              "n7",
+              "n158",
+              "n159",
+              "n160",
+              "n161",
+              "n23",
+              "n35",
+              "n128",
+              "n33",
+              "n32",
+              "n31",
+              "n30",
+              "n29",
+              "n28",
+              "n27"
+            ],
+            "graphCoordinates": [
+              {
+                "lat": 37.71504636712799,
+                "lng": -89.22025433429044
+              },
+              {
+                "lat": 37.715047423959156,
+                "lng": -89.22025432954625
+              },
+              {
+                "lat": 37.71504804742222,
+                "lng": -89.22025432674748
+              },
+              {
+                "lat": 37.71504939526368,
+                "lng": -89.22025432069691
+              },
+              {
+                "lat": 37.71505554613204,
+                "lng": -89.22025429308522
+              },
+              {
+                "lat": 37.71507516279593,
+                "lng": -89.22025420502459
+              },
+              {
+                "lat": 37.71507508861341,
+                "lng": -89.22028038522859
+              },
+              {
+                "lat": 37.71507471063834,
+                "lng": -89.2204136907814
+              },
+              {
+                "lat": 37.715074662659454,
+                "lng": -89.22043071123203
+              },
+              {
+                "lat": 37.71507452473388,
+                "lng": -89.22047938738584
+              },
+              {
+                "lat": 37.715073999996655,
+                "lng": -89.2206645755965
+              },
+              {
+                "lat": 37.71507389687296,
+                "lng": -89.2207009696072
+              },
+              {
+                "lat": 37.715073890702,
+                "lng": -89.22070314743752
+              },
+              {
+                "lat": 37.71506728881329,
+                "lng": -89.22078098534928
+              },
+              {
+                "lat": 37.71506603030053,
+                "lng": -89.22079622444176
+              },
+              {
+                "lat": 37.715063463030056,
+                "lng": -89.22082731103337
+              },
+              {
+                "lat": 37.71506333344529,
+                "lng": -89.22082888015063
+              },
+              {
+                "lat": 37.71506226508502,
+                "lng": -89.22083360232631
+              },
+              {
+                "lat": 37.71505935009016,
+                "lng": -89.22084890870849
+              },
+              {
+                "lat": 37.715053341258034,
+                "lng": -89.22084892658603
+              },
+              {
+                "lat": 37.715049702747294,
+                "lng": -89.2208489368568
+              },
+              {
+                "lat": 37.715048606342606,
+                "lng": -89.22084894005582
+              },
+              {
+                "lat": 37.71504758914134,
+                "lng": -89.22084894302373
+              },
+              {
+                "lat": 37.71504598720824,
+                "lng": -89.22084894769773
+              },
+              {
+                "lat": 37.71504530156643,
+                "lng": -89.22084894969825
+              },
+              {
+                "lat": 37.71504410957977,
+                "lng": -89.22084895317613
+              },
+              {
+                "lat": 37.71504298426115,
+                "lng": -89.2208489564595
+              }
+            ],
+            "renderedCoordinates": [
+              {
+                "lat": 37.71504636712799,
+                "lng": -89.22025433429044
+              },
+              {
+                "lat": 37.715047423959156,
+                "lng": -89.22025432954625
+              },
+              {
+                "lat": 37.71504804742222,
+                "lng": -89.22025432674748
+              },
+              {
+                "lat": 37.71504939526368,
+                "lng": -89.22025432069691
+              },
+              {
+                "lat": 37.71505554613204,
+                "lng": -89.22025429308522
+              },
+              {
+                "lat": 37.71507516279593,
+                "lng": -89.22025420502459
+              },
+              {
+                "lat": 37.71507508861341,
+                "lng": -89.22028038522859
+              },
+              {
+                "lat": 37.71507471063834,
+                "lng": -89.2204136907814
+              },
+              {
+                "lat": 37.715074662659454,
+                "lng": -89.22043071123203
+              },
+              {
+                "lat": 37.71507452473388,
+                "lng": -89.22047938738584
+              },
+              {
+                "lat": 37.715073999996655,
+                "lng": -89.2206645755965
+              },
+              {
+                "lat": 37.71507389687296,
+                "lng": -89.2207009696072
+              },
+              {
+                "lat": 37.715073890702,
+                "lng": -89.22070314743752
+              },
+              {
+                "lat": 37.71506728881329,
+                "lng": -89.22078098534928
+              },
+              {
+                "lat": 37.71506603030053,
+                "lng": -89.22079622444176
+              },
+              {
+                "lat": 37.715063463030056,
+                "lng": -89.22082731103337
+              },
+              {
+                "lat": 37.71506333344529,
+                "lng": -89.22082888015063
+              },
+              {
+                "lat": 37.71506226508502,
+                "lng": -89.22083360232631
+              },
+              {
+                "lat": 37.71505935009016,
+                "lng": -89.22084890870849
+              },
+              {
+                "lat": 37.715053341258034,
+                "lng": -89.22084892658603
+              },
+              {
+                "lat": 37.715049702747294,
+                "lng": -89.2208489368568
+              },
+              {
+                "lat": 37.715048606342606,
+                "lng": -89.22084894005582
+              },
+              {
+                "lat": 37.71504758914134,
+                "lng": -89.22084894302373
+              },
+              {
+                "lat": 37.71504598720824,
+                "lng": -89.22084894769773
+              },
+              {
+                "lat": 37.71504530156643,
+                "lng": -89.22084894969825
+              },
+              {
+                "lat": 37.71504410957977,
+                "lng": -89.22084895317613
+              },
+              {
+                "lat": 37.71504298426115,
+                "lng": -89.2208489564595
+              }
+            ],
+            "validationFallbackUsed": true,
+            "finalGraphStart": {
+              "lat": 37.71504636712799,
+              "lng": -89.22025433429044
+            },
+            "finalGraphEnd": {
+              "lat": 37.71504298426115,
+              "lng": -89.2208489564595
+            },
+            "renderedSegments": [
+              {
+                "segmentIndex": 0,
+                "start": {
+                  "lat": 37.71504636712799,
+                  "lng": -89.22025433429044
+                },
+                "end": {
+                  "lat": 37.715047423959156,
+                  "lng": -89.22025432954625
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 1,
+                "start": {
+                  "lat": 37.715047423959156,
+                  "lng": -89.22025432954625
+                },
+                "end": {
+                  "lat": 37.71504804742222,
+                  "lng": -89.22025432674748
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 2,
+                "start": {
+                  "lat": 37.71504804742222,
+                  "lng": -89.22025432674748
+                },
+                "end": {
+                  "lat": 37.71504939526368,
+                  "lng": -89.22025432069691
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 3,
+                "start": {
+                  "lat": 37.71504939526368,
+                  "lng": -89.22025432069691
+                },
+                "end": {
+                  "lat": 37.71505554613204,
+                  "lng": -89.22025429308522
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 4,
+                "start": {
+                  "lat": 37.71505554613204,
+                  "lng": -89.22025429308522
+                },
+                "end": {
+                  "lat": 37.71507516279593,
+                  "lng": -89.22025420502459
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 5,
+                "start": {
+                  "lat": 37.71507516279593,
+                  "lng": -89.22025420502459
+                },
+                "end": {
+                  "lat": 37.71507508861341,
+                  "lng": -89.22028038522859
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 6,
+                "start": {
+                  "lat": 37.71507508861341,
+                  "lng": -89.22028038522859
+                },
+                "end": {
+                  "lat": 37.71507471063834,
+                  "lng": -89.2204136907814
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 7,
+                "start": {
+                  "lat": 37.71507471063834,
+                  "lng": -89.2204136907814
+                },
+                "end": {
+                  "lat": 37.715074662659454,
+                  "lng": -89.22043071123203
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 8,
+                "start": {
+                  "lat": 37.715074662659454,
+                  "lng": -89.22043071123203
+                },
+                "end": {
+                  "lat": 37.71507452473388,
+                  "lng": -89.22047938738584
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 9,
+                "start": {
+                  "lat": 37.71507452473388,
+                  "lng": -89.22047938738584
+                },
+                "end": {
+                  "lat": 37.715073999996655,
+                  "lng": -89.2206645755965
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 10,
+                "start": {
+                  "lat": 37.715073999996655,
+                  "lng": -89.2206645755965
+                },
+                "end": {
+                  "lat": 37.71507389687296,
+                  "lng": -89.2207009696072
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 11,
+                "start": {
+                  "lat": 37.71507389687296,
+                  "lng": -89.2207009696072
+                },
+                "end": {
+                  "lat": 37.715073890702,
+                  "lng": -89.22070314743752
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 12,
+                "start": {
+                  "lat": 37.715073890702,
+                  "lng": -89.22070314743752
+                },
+                "end": {
+                  "lat": 37.71506728881329,
+                  "lng": -89.22078098534928
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 13,
+                "start": {
+                  "lat": 37.71506728881329,
+                  "lng": -89.22078098534928
+                },
+                "end": {
+                  "lat": 37.71506603030053,
+                  "lng": -89.22079622444176
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 14,
+                "start": {
+                  "lat": 37.71506603030053,
+                  "lng": -89.22079622444176
+                },
+                "end": {
+                  "lat": 37.715063463030056,
+                  "lng": -89.22082731103337
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 15,
+                "start": {
+                  "lat": 37.715063463030056,
+                  "lng": -89.22082731103337
+                },
+                "end": {
+                  "lat": 37.71506333344529,
+                  "lng": -89.22082888015063
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 16,
+                "start": {
+                  "lat": 37.71506333344529,
+                  "lng": -89.22082888015063
+                },
+                "end": {
+                  "lat": 37.71506226508502,
+                  "lng": -89.22083360232631
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 17,
+                "start": {
+                  "lat": 37.71506226508502,
+                  "lng": -89.22083360232631
+                },
+                "end": {
+                  "lat": 37.71505935009016,
+                  "lng": -89.22084890870849
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 18,
+                "start": {
+                  "lat": 37.71505935009016,
+                  "lng": -89.22084890870849
+                },
+                "end": {
+                  "lat": 37.715053341258034,
+                  "lng": -89.22084892658603
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 19,
+                "start": {
+                  "lat": 37.715053341258034,
+                  "lng": -89.22084892658603
+                },
+                "end": {
+                  "lat": 37.715049702747294,
+                  "lng": -89.2208489368568
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 20,
+                "start": {
+                  "lat": 37.715049702747294,
+                  "lng": -89.2208489368568
+                },
+                "end": {
+                  "lat": 37.715048606342606,
+                  "lng": -89.22084894005582
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 21,
+                "start": {
+                  "lat": 37.715048606342606,
+                  "lng": -89.22084894005582
+                },
+                "end": {
+                  "lat": 37.71504758914134,
+                  "lng": -89.22084894302373
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 22,
+                "start": {
+                  "lat": 37.71504758914134,
+                  "lng": -89.22084894302373
+                },
+                "end": {
+                  "lat": 37.71504598720824,
+                  "lng": -89.22084894769773
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 23,
+                "start": {
+                  "lat": 37.71504598720824,
+                  "lng": -89.22084894769773
+                },
+                "end": {
+                  "lat": 37.71504530156643,
+                  "lng": -89.22084894969825
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 24,
+                "start": {
+                  "lat": 37.71504530156643,
+                  "lng": -89.22084894969825
+                },
+                "end": {
+                  "lat": 37.71504410957977,
+                  "lng": -89.22084895317613
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 25,
+                "start": {
+                  "lat": 37.71504410957977,
+                  "lng": -89.22084895317613
+                },
+                "end": {
+                  "lat": 37.71504298426115,
+                  "lng": -89.2208489564595
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fallback-current-geometry",
+      "requirement": "Geometry fallback attempted for current desk and Honors without a name index; route obeys configured obstacles",
+      "status": "PASS",
+      "evidence": {
+        "a": {
+          "coordinates": {
+            "lng": -89.2207591673617,
+            "lat": 37.71543602617717
+          },
+          "debug": {
+            "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.2207591673617,
+              "lat": 37.71543602617717
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centroid_fallback",
+            "snappedTarget": {
+              "kind": "edge",
+              "point": {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              "distanceMeters": 2.4472356315122794,
+              "componentId": 0,
+              "edgeId": "e119",
+              "edgeFromNodeId": "n53",
+              "edgeToNodeId": "n55",
+              "t": 0.5494805183116959
+            }
+          }
+        },
+        "b": {
+          "coordinates": {
+            "lng": -89.22040636549714,
+            "lat": 37.71507796698858
+          },
+          "debug": {
+            "roomName": "University Honors (0181)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22040636549714,
+              "lat": 37.71507796698858
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centroid_fallback",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              },
+              "distanceMeters": 5.615611292742848,
+              "componentId": 0,
+              "nodeId": "n101"
+            }
+          }
+        },
+        "route": {
+          "success": true,
+          "coordinates": [
+            {
+              "lat": 37.71545800303898,
+              "lng": -89.22075987010716
+            },
+            {
+              "lat": 37.71545984556803,
+              "lng": -89.22066779148963
+            },
+            {
+              "lat": 37.71545995233628,
+              "lng": -89.22066245490001
+            },
+            {
+              "lat": 37.715411338589455,
+              "lng": -89.22066149602514
+            },
+            {
+              "lat": 37.71540586577789,
+              "lng": -89.22066138809727
+            },
+            {
+              "lat": 37.71540581105674,
+              "lng": -89.22066309700787
+            },
+            {
+              "lat": 37.71540577060921,
+              "lng": -89.2206643601616
+            },
+            {
+              "lat": 37.715405738759095,
+              "lng": -89.22066535482276
+            },
+            {
+              "lat": 37.7154054269055,
+              "lng": -89.22067509266799
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71532854637357,
+              "lng": -89.22066430847786
+            },
+            {
+              "lat": 37.71523700180514,
+              "lng": -89.22061067475558
+            },
+            {
+              "lat": 37.715226069662926,
+              "lng": -89.22060427009545
+            },
+            {
+              "lat": 37.71522596009893,
+              "lng": -89.22058787794654
+            },
+            {
+              "lat": 37.71522577712086,
+              "lng": -89.2205605021313
+            },
+            {
+              "lat": 37.71522549757881,
+              "lng": -89.22051867913164
+            },
+            {
+              "lat": 37.71522542276239,
+              "lng": -89.22050748565735
+            },
+            {
+              "lat": 37.7152253540556,
+              "lng": -89.22049720625952
+            },
+            {
+              "lat": 37.715198768462045,
+              "lng": -89.22049692540739
+            },
+            {
+              "lat": 37.71517189391271,
+              "lng": -89.22048627801045
+            },
+            {
+              "lat": 37.715156183039696,
+              "lng": -89.22048005399624
+            },
+            {
+              "lat": 37.71515151717395,
+              "lng": -89.22047998936104
+            },
+            {
+              "lat": 37.71504317758253,
+              "lng": -89.22047848855671
+            },
+            {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            }
+          ],
+          "renderCoordinates": [
+            {
+              "lat": 37.71545800303898,
+              "lng": -89.22075987010716
+            },
+            {
+              "lat": 37.71545984556803,
+              "lng": -89.22066779148963
+            },
+            {
+              "lat": 37.71545995233628,
+              "lng": -89.22066245490001
+            },
+            {
+              "lat": 37.715411338589455,
+              "lng": -89.22066149602514
+            },
+            {
+              "lat": 37.71540586577789,
+              "lng": -89.22066138809727
+            },
+            {
+              "lat": 37.71540581105674,
+              "lng": -89.22066309700787
+            },
+            {
+              "lat": 37.71540577060921,
+              "lng": -89.2206643601616
+            },
+            {
+              "lat": 37.715405738759095,
+              "lng": -89.22066535482276
+            },
+            {
+              "lat": 37.7154054269055,
+              "lng": -89.22067509266799
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71532854637357,
+              "lng": -89.22066430847786
+            },
+            {
+              "lat": 37.71523700180514,
+              "lng": -89.22061067475558
+            },
+            {
+              "lat": 37.715226069662926,
+              "lng": -89.22060427009545
+            },
+            {
+              "lat": 37.71522596009893,
+              "lng": -89.22058787794654
+            },
+            {
+              "lat": 37.71522577712086,
+              "lng": -89.2205605021313
+            },
+            {
+              "lat": 37.71522549757881,
+              "lng": -89.22051867913164
+            },
+            {
+              "lat": 37.71522542276239,
+              "lng": -89.22050748565735
+            },
+            {
+              "lat": 37.7152253540556,
+              "lng": -89.22049720625952
+            },
+            {
+              "lat": 37.715198768462045,
+              "lng": -89.22049692540739
+            },
+            {
+              "lat": 37.71517189391271,
+              "lng": -89.22048627801045
+            },
+            {
+              "lat": 37.715156183039696,
+              "lng": -89.22048005399624
+            },
+            {
+              "lat": 37.71515151717395,
+              "lng": -89.22047998936104
+            },
+            {
+              "lat": 37.71504317758253,
+              "lng": -89.22047848855671
+            },
+            {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            }
+          ],
+          "distance": 69.42,
+          "waypointCount": 26,
+          "debug": {
+            "startSnap": {
+              "kind": "edge",
+              "point": {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              "distanceMeters": 2.4472356315122794,
+              "componentId": 0,
+              "edgeId": "e119",
+              "edgeFromNodeId": "n53",
+              "edgeToNodeId": "n55",
+              "t": 0.5494805183116959
+            },
+            "endSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              },
+              "distanceMeters": 5.615611292742848,
+              "componentId": 0,
+              "nodeId": "n101"
+            },
+            "graphNodeIds": [
+              "__start_snap",
+              "n53",
+              "n52",
+              "n51",
+              "n12",
+              "n11",
+              "n10",
+              "n9",
+              "n50",
+              "n8",
+              "n114",
+              "n113",
+              "n150",
+              "n110",
+              "n37",
+              "n36",
+              "n35",
+              "n34",
+              "n33",
+              "n32",
+              "n31",
+              "n125",
+              "n104",
+              "n103",
+              "n102",
+              "n101"
+            ],
+            "graphCoordinates": [
+              {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              {
+                "lat": 37.71545984556803,
+                "lng": -89.22066779148963
+              },
+              {
+                "lat": 37.71545995233628,
+                "lng": -89.22066245490001
+              },
+              {
+                "lat": 37.715411338589455,
+                "lng": -89.22066149602514
+              },
+              {
+                "lat": 37.71540586577789,
+                "lng": -89.22066138809727
+              },
+              {
+                "lat": 37.71540581105674,
+                "lng": -89.22066309700787
+              },
+              {
+                "lat": 37.71540577060921,
+                "lng": -89.2206643601616
+              },
+              {
+                "lat": 37.715405738759095,
+                "lng": -89.22066535482276
+              },
+              {
+                "lat": 37.7154054269055,
+                "lng": -89.22067509266799
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71532854637357,
+                "lng": -89.22066430847786
+              },
+              {
+                "lat": 37.71523700180514,
+                "lng": -89.22061067475558
+              },
+              {
+                "lat": 37.715226069662926,
+                "lng": -89.22060427009545
+              },
+              {
+                "lat": 37.71522596009893,
+                "lng": -89.22058787794654
+              },
+              {
+                "lat": 37.71522577712086,
+                "lng": -89.2205605021313
+              },
+              {
+                "lat": 37.71522549757881,
+                "lng": -89.22051867913164
+              },
+              {
+                "lat": 37.71522542276239,
+                "lng": -89.22050748565735
+              },
+              {
+                "lat": 37.7152253540556,
+                "lng": -89.22049720625952
+              },
+              {
+                "lat": 37.715198768462045,
+                "lng": -89.22049692540739
+              },
+              {
+                "lat": 37.71517189391271,
+                "lng": -89.22048627801045
+              },
+              {
+                "lat": 37.715156183039696,
+                "lng": -89.22048005399624
+              },
+              {
+                "lat": 37.71515151717395,
+                "lng": -89.22047998936104
+              },
+              {
+                "lat": 37.71504317758253,
+                "lng": -89.22047848855671
+              },
+              {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              }
+            ],
+            "renderedCoordinates": [
+              {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              {
+                "lat": 37.71545984556803,
+                "lng": -89.22066779148963
+              },
+              {
+                "lat": 37.71545995233628,
+                "lng": -89.22066245490001
+              },
+              {
+                "lat": 37.715411338589455,
+                "lng": -89.22066149602514
+              },
+              {
+                "lat": 37.71540586577789,
+                "lng": -89.22066138809727
+              },
+              {
+                "lat": 37.71540581105674,
+                "lng": -89.22066309700787
+              },
+              {
+                "lat": 37.71540577060921,
+                "lng": -89.2206643601616
+              },
+              {
+                "lat": 37.715405738759095,
+                "lng": -89.22066535482276
+              },
+              {
+                "lat": 37.7154054269055,
+                "lng": -89.22067509266799
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71532854637357,
+                "lng": -89.22066430847786
+              },
+              {
+                "lat": 37.71523700180514,
+                "lng": -89.22061067475558
+              },
+              {
+                "lat": 37.715226069662926,
+                "lng": -89.22060427009545
+              },
+              {
+                "lat": 37.71522596009893,
+                "lng": -89.22058787794654
+              },
+              {
+                "lat": 37.71522577712086,
+                "lng": -89.2205605021313
+              },
+              {
+                "lat": 37.71522549757881,
+                "lng": -89.22051867913164
+              },
+              {
+                "lat": 37.71522542276239,
+                "lng": -89.22050748565735
+              },
+              {
+                "lat": 37.7152253540556,
+                "lng": -89.22049720625952
+              },
+              {
+                "lat": 37.715198768462045,
+                "lng": -89.22049692540739
+              },
+              {
+                "lat": 37.71517189391271,
+                "lng": -89.22048627801045
+              },
+              {
+                "lat": 37.715156183039696,
+                "lng": -89.22048005399624
+              },
+              {
+                "lat": 37.71515151717395,
+                "lng": -89.22047998936104
+              },
+              {
+                "lat": 37.71504317758253,
+                "lng": -89.22047848855671
+              },
+              {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              }
+            ],
+            "validationFallbackUsed": false,
+            "finalGraphStart": {
+              "lat": 37.71545800303898,
+              "lng": -89.22075987010716
+            },
+            "finalGraphEnd": {
+              "lat": 37.715043956683424,
+              "lng": -89.22045346311371
+            },
+            "renderedSegments": [
+              {
+                "segmentIndex": 0,
+                "start": {
+                  "lat": 37.71545800303898,
+                  "lng": -89.22075987010716
+                },
+                "end": {
+                  "lat": 37.71545984556803,
+                  "lng": -89.22066779148963
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 1,
+                "start": {
+                  "lat": 37.71545984556803,
+                  "lng": -89.22066779148963
+                },
+                "end": {
+                  "lat": 37.71545995233628,
+                  "lng": -89.22066245490001
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 2,
+                "start": {
+                  "lat": 37.71545995233628,
+                  "lng": -89.22066245490001
+                },
+                "end": {
+                  "lat": 37.715411338589455,
+                  "lng": -89.22066149602514
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 3,
+                "start": {
+                  "lat": 37.715411338589455,
+                  "lng": -89.22066149602514
+                },
+                "end": {
+                  "lat": 37.71540586577789,
+                  "lng": -89.22066138809727
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 4,
+                "start": {
+                  "lat": 37.71540586577789,
+                  "lng": -89.22066138809727
+                },
+                "end": {
+                  "lat": 37.71540581105674,
+                  "lng": -89.22066309700787
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 5,
+                "start": {
+                  "lat": 37.71540581105674,
+                  "lng": -89.22066309700787
+                },
+                "end": {
+                  "lat": 37.71540577060921,
+                  "lng": -89.2206643601616
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 6,
+                "start": {
+                  "lat": 37.71540577060921,
+                  "lng": -89.2206643601616
+                },
+                "end": {
+                  "lat": 37.715405738759095,
+                  "lng": -89.22066535482276
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 7,
+                "start": {
+                  "lat": 37.715405738759095,
+                  "lng": -89.22066535482276
+                },
+                "end": {
+                  "lat": 37.7154054269055,
+                  "lng": -89.22067509266799
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 8,
+                "start": {
+                  "lat": 37.7154054269055,
+                  "lng": -89.22067509266799
+                },
+                "end": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 9,
+                "start": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "end": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 10,
+                "start": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "end": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 11,
+                "start": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "end": {
+                  "lat": 37.71532854637357,
+                  "lng": -89.22066430847786
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 12,
+                "start": {
+                  "lat": 37.71532854637357,
+                  "lng": -89.22066430847786
+                },
+                "end": {
+                  "lat": 37.71523700180514,
+                  "lng": -89.22061067475558
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 13,
+                "start": {
+                  "lat": 37.71523700180514,
+                  "lng": -89.22061067475558
+                },
+                "end": {
+                  "lat": 37.715226069662926,
+                  "lng": -89.22060427009545
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 14,
+                "start": {
+                  "lat": 37.715226069662926,
+                  "lng": -89.22060427009545
+                },
+                "end": {
+                  "lat": 37.71522596009893,
+                  "lng": -89.22058787794654
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 15,
+                "start": {
+                  "lat": 37.71522596009893,
+                  "lng": -89.22058787794654
+                },
+                "end": {
+                  "lat": 37.71522577712086,
+                  "lng": -89.2205605021313
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 16,
+                "start": {
+                  "lat": 37.71522577712086,
+                  "lng": -89.2205605021313
+                },
+                "end": {
+                  "lat": 37.71522549757881,
+                  "lng": -89.22051867913164
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 17,
+                "start": {
+                  "lat": 37.71522549757881,
+                  "lng": -89.22051867913164
+                },
+                "end": {
+                  "lat": 37.71522542276239,
+                  "lng": -89.22050748565735
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 18,
+                "start": {
+                  "lat": 37.71522542276239,
+                  "lng": -89.22050748565735
+                },
+                "end": {
+                  "lat": 37.7152253540556,
+                  "lng": -89.22049720625952
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 19,
+                "start": {
+                  "lat": 37.7152253540556,
+                  "lng": -89.22049720625952
+                },
+                "end": {
+                  "lat": 37.715198768462045,
+                  "lng": -89.22049692540739
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 20,
+                "start": {
+                  "lat": 37.715198768462045,
+                  "lng": -89.22049692540739
+                },
+                "end": {
+                  "lat": 37.71517189391271,
+                  "lng": -89.22048627801045
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 21,
+                "start": {
+                  "lat": 37.71517189391271,
+                  "lng": -89.22048627801045
+                },
+                "end": {
+                  "lat": 37.715156183039696,
+                  "lng": -89.22048005399624
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 22,
+                "start": {
+                  "lat": 37.715156183039696,
+                  "lng": -89.22048005399624
+                },
+                "end": {
+                  "lat": 37.71515151717395,
+                  "lng": -89.22047998936104
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 23,
+                "start": {
+                  "lat": 37.71515151717395,
+                  "lng": -89.22047998936104
+                },
+                "end": {
+                  "lat": 37.71504317758253,
+                  "lng": -89.22047848855671
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 24,
+                "start": {
+                  "lat": 37.71504317758253,
+                  "lng": -89.22047848855671
+                },
+                "end": {
+                  "lat": 37.715043956683424,
+                  "lng": -89.22045346311371
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fallback-alternate-identity",
+      "requirement": "Geometry fallback also succeeds to current CTE, the legacy Honors footprint, without configured-obstacle crossings",
+      "status": "PASS",
+      "evidence": {
+        "a": {
+          "coordinates": {
+            "lng": -89.2207591673617,
+            "lat": 37.71543602617717
+          },
+          "debug": {
+            "roomName": "Danielle C. Baker Research & Information Desk (0161)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.2207591673617,
+              "lat": 37.71543602617717
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centroid_fallback",
+            "snappedTarget": {
+              "kind": "edge",
+              "point": {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              "distanceMeters": 2.4472356315122794,
+              "componentId": 0,
+              "edgeId": "e119",
+              "edgeFromNodeId": "n53",
+              "edgeToNodeId": "n55",
+              "t": 0.5494805183116959
+            }
+          }
+        },
+        "b": {
+          "coordinates": {
+            "lng": -89.22068396016753,
+            "lat": 37.71510659845965
+          },
+          "debug": {
+            "roomName": "Center for Teaching Excellence (0110)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22068396016753,
+              "lat": 37.71510659845965
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centroid_fallback",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71522102972672,
+                "lng": -89.22067319276746
+              },
+              "distanceMeters": 12.773670459051788,
+              "componentId": 0,
+              "nodeId": "n128"
+            }
+          }
+        },
+        "route": {
+          "success": true,
+          "coordinates": [
+            {
+              "lat": 37.71545800303898,
+              "lng": -89.22075987010716
+            },
+            {
+              "lat": 37.71545984556803,
+              "lng": -89.22066779148963
+            },
+            {
+              "lat": 37.71545995233628,
+              "lng": -89.22066245490001
+            },
+            {
+              "lat": 37.715411338589455,
+              "lng": -89.22066149602514
+            },
+            {
+              "lat": 37.71540586577789,
+              "lng": -89.22066138809727
+            },
+            {
+              "lat": 37.71540581105674,
+              "lng": -89.22066309700787
+            },
+            {
+              "lat": 37.71540577060921,
+              "lng": -89.2206643601616
+            },
+            {
+              "lat": 37.715405738759095,
+              "lng": -89.22066535482276
+            },
+            {
+              "lat": 37.7154054269055,
+              "lng": -89.22067509266799
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71523737091618,
+              "lng": -89.22067923680643
+            },
+            {
+              "lat": 37.71523734000798,
+              "lng": -89.22067349563589
+            },
+            {
+              "lat": 37.7152265314023,
+              "lng": -89.22067335210093
+            },
+            {
+              "lat": 37.71522324487584,
+              "lng": -89.2206732569174
+            },
+            {
+              "lat": 37.715221942584094,
+              "lng": -89.22067321920349
+            },
+            {
+              "lat": 37.71522102972672,
+              "lng": -89.22067319276746
+            }
+          ],
+          "renderCoordinates": [
+            {
+              "lat": 37.71545800303898,
+              "lng": -89.22075987010716
+            },
+            {
+              "lat": 37.71545984556803,
+              "lng": -89.22066779148963
+            },
+            {
+              "lat": 37.71545995233628,
+              "lng": -89.22066245490001
+            },
+            {
+              "lat": 37.715411338589455,
+              "lng": -89.22066149602514
+            },
+            {
+              "lat": 37.71540586577789,
+              "lng": -89.22066138809727
+            },
+            {
+              "lat": 37.71540581105674,
+              "lng": -89.22066309700787
+            },
+            {
+              "lat": 37.71540577060921,
+              "lng": -89.2206643601616
+            },
+            {
+              "lat": 37.715405738759095,
+              "lng": -89.22066535482276
+            },
+            {
+              "lat": 37.7154054269055,
+              "lng": -89.22067509266799
+            },
+            {
+              "lat": 37.71540539338053,
+              "lng": -89.22067614080106
+            },
+            {
+              "lat": 37.715391500145884,
+              "lng": -89.22067639679953
+            },
+            {
+              "lat": 37.7153504697232,
+              "lng": -89.22067715283188
+            },
+            {
+              "lat": 37.71523737091618,
+              "lng": -89.22067923680643
+            },
+            {
+              "lat": 37.71523734000798,
+              "lng": -89.22067349563589
+            },
+            {
+              "lat": 37.7152265314023,
+              "lng": -89.22067335210093
+            },
+            {
+              "lat": 37.71522324487584,
+              "lng": -89.2206732569174
+            },
+            {
+              "lat": 37.715221942584094,
+              "lng": -89.22067321920349
+            },
+            {
+              "lat": 37.71522102972672,
+              "lng": -89.22067319276746
+            }
+          ],
+          "distance": 36.93,
+          "waypointCount": 18,
+          "debug": {
+            "startSnap": {
+              "kind": "edge",
+              "point": {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              "distanceMeters": 2.4472356315122794,
+              "componentId": 0,
+              "edgeId": "e119",
+              "edgeFromNodeId": "n53",
+              "edgeToNodeId": "n55",
+              "t": 0.5494805183116959
+            },
+            "endSnap": {
+              "kind": "node",
+              "point": {
+                "lat": 37.71522102972672,
+                "lng": -89.22067319276746
+              },
+              "distanceMeters": 12.773670459051788,
+              "componentId": 0,
+              "nodeId": "n128"
+            },
+            "graphNodeIds": [
+              "__start_snap",
+              "n53",
+              "n52",
+              "n51",
+              "n12",
+              "n11",
+              "n10",
+              "n9",
+              "n50",
+              "n8",
+              "n114",
+              "n113",
+              "n112",
+              "n111",
+              "n38",
+              "n126",
+              "n127",
+              "n128"
+            ],
+            "graphCoordinates": [
+              {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              {
+                "lat": 37.71545984556803,
+                "lng": -89.22066779148963
+              },
+              {
+                "lat": 37.71545995233628,
+                "lng": -89.22066245490001
+              },
+              {
+                "lat": 37.715411338589455,
+                "lng": -89.22066149602514
+              },
+              {
+                "lat": 37.71540586577789,
+                "lng": -89.22066138809727
+              },
+              {
+                "lat": 37.71540581105674,
+                "lng": -89.22066309700787
+              },
+              {
+                "lat": 37.71540577060921,
+                "lng": -89.2206643601616
+              },
+              {
+                "lat": 37.715405738759095,
+                "lng": -89.22066535482276
+              },
+              {
+                "lat": 37.7154054269055,
+                "lng": -89.22067509266799
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71523737091618,
+                "lng": -89.22067923680643
+              },
+              {
+                "lat": 37.71523734000798,
+                "lng": -89.22067349563589
+              },
+              {
+                "lat": 37.7152265314023,
+                "lng": -89.22067335210093
+              },
+              {
+                "lat": 37.71522324487584,
+                "lng": -89.2206732569174
+              },
+              {
+                "lat": 37.715221942584094,
+                "lng": -89.22067321920349
+              },
+              {
+                "lat": 37.71522102972672,
+                "lng": -89.22067319276746
+              }
+            ],
+            "renderedCoordinates": [
+              {
+                "lat": 37.71545800303898,
+                "lng": -89.22075987010716
+              },
+              {
+                "lat": 37.71545984556803,
+                "lng": -89.22066779148963
+              },
+              {
+                "lat": 37.71545995233628,
+                "lng": -89.22066245490001
+              },
+              {
+                "lat": 37.715411338589455,
+                "lng": -89.22066149602514
+              },
+              {
+                "lat": 37.71540586577789,
+                "lng": -89.22066138809727
+              },
+              {
+                "lat": 37.71540581105674,
+                "lng": -89.22066309700787
+              },
+              {
+                "lat": 37.71540577060921,
+                "lng": -89.2206643601616
+              },
+              {
+                "lat": 37.715405738759095,
+                "lng": -89.22066535482276
+              },
+              {
+                "lat": 37.7154054269055,
+                "lng": -89.22067509266799
+              },
+              {
+                "lat": 37.71540539338053,
+                "lng": -89.22067614080106
+              },
+              {
+                "lat": 37.715391500145884,
+                "lng": -89.22067639679953
+              },
+              {
+                "lat": 37.7153504697232,
+                "lng": -89.22067715283188
+              },
+              {
+                "lat": 37.71523737091618,
+                "lng": -89.22067923680643
+              },
+              {
+                "lat": 37.71523734000798,
+                "lng": -89.22067349563589
+              },
+              {
+                "lat": 37.7152265314023,
+                "lng": -89.22067335210093
+              },
+              {
+                "lat": 37.71522324487584,
+                "lng": -89.2206732569174
+              },
+              {
+                "lat": 37.715221942584094,
+                "lng": -89.22067321920349
+              },
+              {
+                "lat": 37.71522102972672,
+                "lng": -89.22067319276746
+              }
+            ],
+            "validationFallbackUsed": false,
+            "finalGraphStart": {
+              "lat": 37.71545800303898,
+              "lng": -89.22075987010716
+            },
+            "finalGraphEnd": {
+              "lat": 37.71522102972672,
+              "lng": -89.22067319276746
+            },
+            "renderedSegments": [
+              {
+                "segmentIndex": 0,
+                "start": {
+                  "lat": 37.71545800303898,
+                  "lng": -89.22075987010716
+                },
+                "end": {
+                  "lat": 37.71545984556803,
+                  "lng": -89.22066779148963
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 1,
+                "start": {
+                  "lat": 37.71545984556803,
+                  "lng": -89.22066779148963
+                },
+                "end": {
+                  "lat": 37.71545995233628,
+                  "lng": -89.22066245490001
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 2,
+                "start": {
+                  "lat": 37.71545995233628,
+                  "lng": -89.22066245490001
+                },
+                "end": {
+                  "lat": 37.715411338589455,
+                  "lng": -89.22066149602514
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 3,
+                "start": {
+                  "lat": 37.715411338589455,
+                  "lng": -89.22066149602514
+                },
+                "end": {
+                  "lat": 37.71540586577789,
+                  "lng": -89.22066138809727
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 4,
+                "start": {
+                  "lat": 37.71540586577789,
+                  "lng": -89.22066138809727
+                },
+                "end": {
+                  "lat": 37.71540581105674,
+                  "lng": -89.22066309700787
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 5,
+                "start": {
+                  "lat": 37.71540581105674,
+                  "lng": -89.22066309700787
+                },
+                "end": {
+                  "lat": 37.71540577060921,
+                  "lng": -89.2206643601616
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 6,
+                "start": {
+                  "lat": 37.71540577060921,
+                  "lng": -89.2206643601616
+                },
+                "end": {
+                  "lat": 37.715405738759095,
+                  "lng": -89.22066535482276
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 7,
+                "start": {
+                  "lat": 37.715405738759095,
+                  "lng": -89.22066535482276
+                },
+                "end": {
+                  "lat": 37.7154054269055,
+                  "lng": -89.22067509266799
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 8,
+                "start": {
+                  "lat": 37.7154054269055,
+                  "lng": -89.22067509266799
+                },
+                "end": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 9,
+                "start": {
+                  "lat": 37.71540539338053,
+                  "lng": -89.22067614080106
+                },
+                "end": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 10,
+                "start": {
+                  "lat": 37.715391500145884,
+                  "lng": -89.22067639679953
+                },
+                "end": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 11,
+                "start": {
+                  "lat": 37.7153504697232,
+                  "lng": -89.22067715283188
+                },
+                "end": {
+                  "lat": 37.71523737091618,
+                  "lng": -89.22067923680643
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 12,
+                "start": {
+                  "lat": 37.71523737091618,
+                  "lng": -89.22067923680643
+                },
+                "end": {
+                  "lat": 37.71523734000798,
+                  "lng": -89.22067349563589
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 13,
+                "start": {
+                  "lat": 37.71523734000798,
+                  "lng": -89.22067349563589
+                },
+                "end": {
+                  "lat": 37.7152265314023,
+                  "lng": -89.22067335210093
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 14,
+                "start": {
+                  "lat": 37.7152265314023,
+                  "lng": -89.22067335210093
+                },
+                "end": {
+                  "lat": 37.71522324487584,
+                  "lng": -89.2206732569174
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 15,
+                "start": {
+                  "lat": 37.71522324487584,
+                  "lng": -89.2206732569174
+                },
+                "end": {
+                  "lat": 37.715221942584094,
+                  "lng": -89.22067321920349
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              },
+              {
+                "segmentIndex": 16,
+                "start": {
+                  "lat": 37.715221942584094,
+                  "lng": -89.22067321920349
+                },
+                "end": {
+                  "lat": 37.71522102972672,
+                  "lng": -89.22067319276746
+                },
+                "intersectsObstacle": false,
+                "valid": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "inline-precedence",
+      "requirement": "In-memory inline door anchor overrides an explicit current-name centerline target; no fixture changed",
+      "status": "PASS",
+      "evidence": {
+        "original": {
+          "coordinates": {
+            "lat": 37.715043956683424,
+            "lng": -89.22045346311371
+          },
+          "debug": {
+            "roomName": "University Honors (0181)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22040636549714,
+              "lat": 37.71507796698858
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              },
+              "distanceMeters": 1.162629294378038,
+              "componentId": 0,
+              "nodeId": "n101"
+            },
+            "anchorCount": 1,
+            "anchorFeatureId": 138,
+            "anchorRole": "startroom"
+          }
+        },
+        "inline": {
+          "coordinates": {
+            "lat": 37.715043956683424,
+            "lng": -89.22045346311371
+          },
+          "debug": {
+            "roomName": "University Honors (0181)",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22040636549714,
+              "lat": 37.71507796698858
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_inline_door_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715043956683424,
+                "lng": -89.22045346311371
+              },
+              "distanceMeters": 7.694024435175488e-11,
+              "componentId": 0,
+              "nodeId": "n101"
+            },
+            "sourceProp": "door_anchor"
+          }
+        },
+        "scope": "Source geometry retained; only a clone receives an explicit inline coordinate. If original used geometry fallback, this does not prove precedence against an existing explicit-name anchor."
+      }
+    },
+    {
+      "id": "F1-F4-connector",
+      "requirement": "Current Access Services to Geospatial Resources uses matching elevator and connector-bound endpoints",
+      "status": "PASS",
+      "evidence": {
+        "a": {
+          "coordinates": {
+            "lat": 37.715412604888655,
+            "lng": -89.22045092945515
+          },
+          "debug": {
+            "roomName": "Access Services (0130) & Offices",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22041266815225,
+              "lat": 37.71539136282784
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 1,
+            "postExtensionAdded": false,
+            "source": "level1_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715412604888655,
+                "lng": -89.22045092945515
+              },
+              "distanceMeters": 0.9301023551713304,
+              "componentId": 0,
+              "nodeId": "n27"
+            },
+            "anchorCount": 2,
+            "anchorFeatureId": 56,
+            "anchorRole": "endroom"
+          }
+        },
+        "b": {
+          "coordinates": {
+            "lat": 37.715387842448266,
+            "lng": -89.22057716887987
+          },
+          "debug": {
+            "roomName": "Geospatial Resources",
+            "geometryType": "Polygon",
+            "centroid": {
+              "lng": -89.22062361085808,
+              "lat": 37.71538735148031
+            },
+            "hasGeographicGeometry": true,
+            "floorId": 4,
+            "postExtensionAdded": false,
+            "source": "level4_centerline_anchor",
+            "snappedTarget": {
+              "kind": "node",
+              "point": {
+                "lat": 37.715387842448266,
+                "lng": -89.22057716887987
+              },
+              "distanceMeters": 0,
+              "componentId": 1,
+              "nodeId": "n20"
+            },
+            "anchorCount": 1,
+            "anchorFeatureId": 34,
+            "anchorRole": "endroom"
+          }
+        },
+        "route": {
+          "success": true,
+          "type": "multi-floor",
+          "connector": {
+            "id": "elevator-6-6",
+            "type": "elevator",
+            "floors": [
+              "1",
+              "4"
+            ],
+            "accessPoints": {
+              "1": {
+                "lat": 37.715156058997096,
+                "lng": -89.22043092104205
+              },
+              "4": {
+                "lat": 37.71520025676895,
+                "lng": -89.22044308901542
+              }
+            },
+            "accessPointOptions": {
+              "1": [
+                {
+                  "lat": 37.715156058997096,
+                  "lng": -89.22043092104205
+                }
+              ],
+              "4": [
+                {
+                  "lat": 37.71511770473438,
+                  "lng": -89.22044318170315
+                },
+                {
+                  "lat": 37.71520025676895,
+                  "lng": -89.22044308901542
+                }
+              ]
+            },
+            "featureKeysByFloor": {
+              "1": [
+                "375"
+              ],
+              "4": [
+                "210"
+              ]
+            },
+            "name": "Elevator",
+            "debug": {
+              "featureCount": 2,
+              "snapDistances": {
+                "1": 0,
+                "4": 0
+              }
+            }
+          },
+          "totalDistance": 59.38,
+          "totalCost": 149.38,
+          "instructions": [],
+          "segments": [
+            {
+              "floorId": "1",
+              "type": "horizontal",
+              "coordinates": [
+                {
+                  "lat": 37.715412604888655,
+                  "lng": -89.22045092945515
+                },
+                {
+                  "lat": 37.71541165257199,
+                  "lng": -89.22048066976939
+                },
+                {
+                  "lat": 37.71540918021831,
+                  "lng": -89.22048067049184
+                },
+                {
+                  "lat": 37.715236302186,
+                  "lng": -89.22048072111563
+                },
+                {
+                  "lat": 37.715225401585485,
+                  "lng": -89.22048101286539
+                },
+                {
+                  "lat": 37.715156183039696,
+                  "lng": -89.22048005399624
+                },
+                {
+                  "lat": 37.71515608013779,
+                  "lng": -89.22043929446792
+                },
+                {
+                  "lat": 37.715156076625554,
+                  "lng": -89.22043790334047
+                },
+                {
+                  "lat": 37.715156074823255,
+                  "lng": -89.22043718948501
+                },
+                {
+                  "lat": 37.71515606461513,
+                  "lng": -89.22043314623907
+                },
+                {
+                  "lat": 37.71515606198365,
+                  "lng": -89.22043210395839
+                },
+                {
+                  "lat": 37.715156058997096,
+                  "lng": -89.22043092104205
+                }
+              ],
+              "renderCoordinates": [
+                {
+                  "lat": 37.715412604888655,
+                  "lng": -89.22045092945515
+                },
+                {
+                  "lat": 37.71541165257199,
+                  "lng": -89.22048066976939
+                },
+                {
+                  "lat": 37.71540918021831,
+                  "lng": -89.22048067049184
+                },
+                {
+                  "lat": 37.715236302186,
+                  "lng": -89.22048072111563
+                },
+                {
+                  "lat": 37.715225401585485,
+                  "lng": -89.22048101286539
+                },
+                {
+                  "lat": 37.715156183039696,
+                  "lng": -89.22048005399624
+                },
+                {
+                  "lat": 37.71515608013779,
+                  "lng": -89.22043929446792
+                },
+                {
+                  "lat": 37.715156076625554,
+                  "lng": -89.22043790334047
+                },
+                {
+                  "lat": 37.715156074823255,
+                  "lng": -89.22043718948501
+                },
+                {
+                  "lat": 37.71515606461513,
+                  "lng": -89.22043314623907
+                },
+                {
+                  "lat": 37.71515606198365,
+                  "lng": -89.22043210395839
+                },
+                {
+                  "lat": 37.715156058997096,
+                  "lng": -89.22043092104205
+                }
+              ],
+              "distance": 35.39,
+              "waypointCount": 12,
+              "route": {
+                "success": true,
+                "coordinates": [
+                  {
+                    "lat": 37.715412604888655,
+                    "lng": -89.22045092945515
+                  },
+                  {
+                    "lat": 37.71541165257199,
+                    "lng": -89.22048066976939
+                  },
+                  {
+                    "lat": 37.71540918021831,
+                    "lng": -89.22048067049184
+                  },
+                  {
+                    "lat": 37.715236302186,
+                    "lng": -89.22048072111563
+                  },
+                  {
+                    "lat": 37.715225401585485,
+                    "lng": -89.22048101286539
+                  },
+                  {
+                    "lat": 37.715156183039696,
+                    "lng": -89.22048005399624
+                  },
+                  {
+                    "lat": 37.71515608013779,
+                    "lng": -89.22043929446792
+                  },
+                  {
+                    "lat": 37.715156076625554,
+                    "lng": -89.22043790334047
+                  },
+                  {
+                    "lat": 37.715156074823255,
+                    "lng": -89.22043718948501
+                  },
+                  {
+                    "lat": 37.71515606461513,
+                    "lng": -89.22043314623907
+                  },
+                  {
+                    "lat": 37.71515606198365,
+                    "lng": -89.22043210395839
+                  },
+                  {
+                    "lat": 37.715156058997096,
+                    "lng": -89.22043092104205
+                  }
+                ],
+                "renderCoordinates": [
+                  {
+                    "lat": 37.715412604888655,
+                    "lng": -89.22045092945515
+                  },
+                  {
+                    "lat": 37.71541165257199,
+                    "lng": -89.22048066976939
+                  },
+                  {
+                    "lat": 37.71540918021831,
+                    "lng": -89.22048067049184
+                  },
+                  {
+                    "lat": 37.715236302186,
+                    "lng": -89.22048072111563
+                  },
+                  {
+                    "lat": 37.715225401585485,
+                    "lng": -89.22048101286539
+                  },
+                  {
+                    "lat": 37.715156183039696,
+                    "lng": -89.22048005399624
+                  },
+                  {
+                    "lat": 37.71515608013779,
+                    "lng": -89.22043929446792
+                  },
+                  {
+                    "lat": 37.715156076625554,
+                    "lng": -89.22043790334047
+                  },
+                  {
+                    "lat": 37.715156074823255,
+                    "lng": -89.22043718948501
+                  },
+                  {
+                    "lat": 37.71515606461513,
+                    "lng": -89.22043314623907
+                  },
+                  {
+                    "lat": 37.71515606198365,
+                    "lng": -89.22043210395839
+                  },
+                  {
+                    "lat": 37.715156058997096,
+                    "lng": -89.22043092104205
+                  }
+                ],
+                "distance": 35.39,
+                "waypointCount": 12,
+                "debug": {
+                  "startSnap": {
+                    "kind": "node",
+                    "point": {
+                      "lat": 37.715412604888655,
+                      "lng": -89.22045092945515
+                    },
+                    "distanceMeters": 4.066140628590267e-10,
+                    "componentId": 0,
+                    "nodeId": "n27"
+                  },
+                  "endSnap": {
+                    "kind": "node",
+                    "point": {
+                      "lat": 37.715156058997096,
+                      "lng": -89.22043092104205
+                    },
+                    "distanceMeters": 0,
+                    "componentId": 0,
+                    "nodeId": "n116"
+                  },
+                  "graphNodeIds": [
+                    "n27",
+                    "n26",
+                    "n132",
+                    "n107",
+                    "n105",
+                    "n104",
+                    "n121",
+                    "n120",
+                    "n119",
+                    "n118",
+                    "n117",
+                    "n116"
+                  ],
+                  "graphCoordinates": [
+                    {
+                      "lat": 37.715412604888655,
+                      "lng": -89.22045092945515
+                    },
+                    {
+                      "lat": 37.71541165257199,
+                      "lng": -89.22048066976939
+                    },
+                    {
+                      "lat": 37.71540918021831,
+                      "lng": -89.22048067049184
+                    },
+                    {
+                      "lat": 37.715236302186,
+                      "lng": -89.22048072111563
+                    },
+                    {
+                      "lat": 37.715225401585485,
+                      "lng": -89.22048101286539
+                    },
+                    {
+                      "lat": 37.715156183039696,
+                      "lng": -89.22048005399624
+                    },
+                    {
+                      "lat": 37.71515608013779,
+                      "lng": -89.22043929446792
+                    },
+                    {
+                      "lat": 37.715156076625554,
+                      "lng": -89.22043790334047
+                    },
+                    {
+                      "lat": 37.715156074823255,
+                      "lng": -89.22043718948501
+                    },
+                    {
+                      "lat": 37.71515606461513,
+                      "lng": -89.22043314623907
+                    },
+                    {
+                      "lat": 37.71515606198365,
+                      "lng": -89.22043210395839
+                    },
+                    {
+                      "lat": 37.715156058997096,
+                      "lng": -89.22043092104205
+                    }
+                  ],
+                  "renderedCoordinates": [
+                    {
+                      "lat": 37.715412604888655,
+                      "lng": -89.22045092945515
+                    },
+                    {
+                      "lat": 37.71541165257199,
+                      "lng": -89.22048066976939
+                    },
+                    {
+                      "lat": 37.71540918021831,
+                      "lng": -89.22048067049184
+                    },
+                    {
+                      "lat": 37.715236302186,
+                      "lng": -89.22048072111563
+                    },
+                    {
+                      "lat": 37.715225401585485,
+                      "lng": -89.22048101286539
+                    },
+                    {
+                      "lat": 37.715156183039696,
+                      "lng": -89.22048005399624
+                    },
+                    {
+                      "lat": 37.71515608013779,
+                      "lng": -89.22043929446792
+                    },
+                    {
+                      "lat": 37.715156076625554,
+                      "lng": -89.22043790334047
+                    },
+                    {
+                      "lat": 37.715156074823255,
+                      "lng": -89.22043718948501
+                    },
+                    {
+                      "lat": 37.71515606461513,
+                      "lng": -89.22043314623907
+                    },
+                    {
+                      "lat": 37.71515606198365,
+                      "lng": -89.22043210395839
+                    },
+                    {
+                      "lat": 37.715156058997096,
+                      "lng": -89.22043092104205
+                    }
+                  ],
+                  "validationFallbackUsed": false,
+                  "finalGraphStart": {
+                    "lat": 37.715412604888655,
+                    "lng": -89.22045092945515
+                  },
+                  "finalGraphEnd": {
+                    "lat": 37.715156058997096,
+                    "lng": -89.22043092104205
+                  },
+                  "renderedSegments": [
+                    {
+                      "segmentIndex": 0,
+                      "start": {
+                        "lat": 37.715412604888655,
+                        "lng": -89.22045092945515
+                      },
+                      "end": {
+                        "lat": 37.71541165257199,
+                        "lng": -89.22048066976939
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 1,
+                      "start": {
+                        "lat": 37.71541165257199,
+                        "lng": -89.22048066976939
+                      },
+                      "end": {
+                        "lat": 37.71540918021831,
+                        "lng": -89.22048067049184
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 2,
+                      "start": {
+                        "lat": 37.71540918021831,
+                        "lng": -89.22048067049184
+                      },
+                      "end": {
+                        "lat": 37.715236302186,
+                        "lng": -89.22048072111563
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 3,
+                      "start": {
+                        "lat": 37.715236302186,
+                        "lng": -89.22048072111563
+                      },
+                      "end": {
+                        "lat": 37.715225401585485,
+                        "lng": -89.22048101286539
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 4,
+                      "start": {
+                        "lat": 37.715225401585485,
+                        "lng": -89.22048101286539
+                      },
+                      "end": {
+                        "lat": 37.715156183039696,
+                        "lng": -89.22048005399624
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 5,
+                      "start": {
+                        "lat": 37.715156183039696,
+                        "lng": -89.22048005399624
+                      },
+                      "end": {
+                        "lat": 37.71515608013779,
+                        "lng": -89.22043929446792
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 6,
+                      "start": {
+                        "lat": 37.71515608013779,
+                        "lng": -89.22043929446792
+                      },
+                      "end": {
+                        "lat": 37.715156076625554,
+                        "lng": -89.22043790334047
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 7,
+                      "start": {
+                        "lat": 37.715156076625554,
+                        "lng": -89.22043790334047
+                      },
+                      "end": {
+                        "lat": 37.715156074823255,
+                        "lng": -89.22043718948501
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 8,
+                      "start": {
+                        "lat": 37.715156074823255,
+                        "lng": -89.22043718948501
+                      },
+                      "end": {
+                        "lat": 37.71515606461513,
+                        "lng": -89.22043314623907
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 9,
+                      "start": {
+                        "lat": 37.71515606461513,
+                        "lng": -89.22043314623907
+                      },
+                      "end": {
+                        "lat": 37.71515606198365,
+                        "lng": -89.22043210395839
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    },
+                    {
+                      "segmentIndex": 10,
+                      "start": {
+                        "lat": 37.71515606198365,
+                        "lng": -89.22043210395839
+                      },
+                      "end": {
+                        "lat": 37.715156058997096,
+                        "lng": -89.22043092104205
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "vertical-transition",
+              "connectorType": "elevator",
+              "connectorId": "elevator-6-6",
+              "connectorName": "Elevator",
+              "fromFloor": "1",
+              "toFloor": "4",
+              "fromAccessPoint": {
+                "lat": 37.715156058997096,
+                "lng": -89.22043092104205
+              },
+              "toAccessPoint": {
+                "lat": 37.71520025676895,
+                "lng": -89.22044308901542
+              },
+              "instruction": "Take the elevator from Floor 1 to Floor 4",
+              "availableConnectorTypes": [
+                "elevator",
+                "stairs"
+              ]
+            },
+            {
+              "floorId": "4",
+              "type": "horizontal",
+              "coordinates": [
+                {
+                  "lat": 37.71520025676895,
+                  "lng": -89.22044308901542
+                },
+                {
+                  "lat": 37.715387842448266,
+                  "lng": -89.22057716887987
+                }
+              ],
+              "renderCoordinates": [
+                {
+                  "lat": 37.71520025676895,
+                  "lng": -89.22044308901542
+                },
+                {
+                  "lat": 37.715387842448266,
+                  "lng": -89.22057716887987
+                }
+              ],
+              "distance": 23.99,
+              "waypointCount": 2,
+              "route": {
+                "success": true,
+                "coordinates": [
+                  {
+                    "lat": 37.71520025676895,
+                    "lng": -89.22044308901542
+                  },
+                  {
+                    "lat": 37.715387842448266,
+                    "lng": -89.22057716887987
+                  }
+                ],
+                "renderCoordinates": [
+                  {
+                    "lat": 37.71520025676895,
+                    "lng": -89.22044308901542
+                  },
+                  {
+                    "lat": 37.715387842448266,
+                    "lng": -89.22057716887987
+                  }
+                ],
+                "distance": 23.99,
+                "waypointCount": 2,
+                "debug": {
+                  "startSnap": {
+                    "kind": "node",
+                    "point": {
+                      "lat": 37.71520025676895,
+                      "lng": -89.22044308901542
+                    },
+                    "distanceMeters": 0,
+                    "componentId": 1,
+                    "nodeId": "n19"
+                  },
+                  "endSnap": {
+                    "kind": "node",
+                    "point": {
+                      "lat": 37.715387842448266,
+                      "lng": -89.22057716887987
+                    },
+                    "distanceMeters": 0,
+                    "componentId": 1,
+                    "nodeId": "n20"
+                  },
+                  "graphNodeIds": [
+                    "n19",
+                    "n20"
+                  ],
+                  "graphCoordinates": [
+                    {
+                      "lat": 37.71520025676895,
+                      "lng": -89.22044308901542
+                    },
+                    {
+                      "lat": 37.715387842448266,
+                      "lng": -89.22057716887987
+                    }
+                  ],
+                  "renderedCoordinates": [
+                    {
+                      "lat": 37.71520025676895,
+                      "lng": -89.22044308901542
+                    },
+                    {
+                      "lat": 37.715387842448266,
+                      "lng": -89.22057716887987
+                    }
+                  ],
+                  "validationFallbackUsed": false,
+                  "finalGraphStart": {
+                    "lat": 37.71520025676895,
+                    "lng": -89.22044308901542
+                  },
+                  "finalGraphEnd": {
+                    "lat": 37.715387842448266,
+                    "lng": -89.22057716887987
+                  },
+                  "renderedSegments": [
+                    {
+                      "segmentIndex": 0,
+                      "start": {
+                        "lat": 37.71520025676895,
+                        "lng": -89.22044308901542
+                      },
+                      "end": {
+                        "lat": 37.715387842448266,
+                        "lng": -89.22057716887987
+                      },
+                      "intersectsObstacle": false,
+                      "valid": true
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "debug": {
+            "connectorId": "elevator-6-6",
+            "connectorType": "elevator",
+            "originFloorElevatorNode": "n116",
+            "destinationFloorElevatorNode": "n19",
+            "originFloorRouteEndNode": "n116",
+            "destinationFloorRouteStartNode": "n19",
+            "routeNodeCountBeforeElevator": 12,
+            "routeNodeCountAfterElevator": 2,
+            "centerlineContinuity": {
+              "originRouteEndsAtConnector": true,
+              "destinationRouteStartsAtConnector": true
+            },
+            "selectedConnectorAccessPoints": {
+              "1": {
+                "lat": 37.715156058997096,
+                "lng": -89.22043092104205
+              },
+              "4": {
+                "lat": 37.71520025676895,
+                "lng": -89.22044308901542
+              }
+            },
+            "connectorAccessOptionCounts": {
+              "1": 1,
+              "4": 2
+            },
+            "startFloorRouteDistance": 35.39,
+            "destinationFloorRouteDistance": 23.99,
+            "verticalTransitionFloors": [
+              "1",
+              "4"
+            ],
+            "totalCost": 149.38
+          }
+        },
+        "limitation": "F4 routing is centerline-only; obstacle safety for F4 cannot be asserted."
+      }
+    }
+  ],
+  "scope": "New current-source probes identified by exact floor/OBJECTID, with authenticated source hashes in scientific-integrity.json. These are not substituted historical test results. The historical destination/anchor contracts require separate decisions."
+}

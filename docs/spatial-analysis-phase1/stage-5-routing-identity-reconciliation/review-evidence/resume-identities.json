@@ -1,0 +1,60 @@
+{
+  "count": 1610,
+  "unique": 1610,
+  "floors": [
+    {
+      "floor": 0,
+      "count": 148,
+      "source_sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+      "identities_match": true
+    },
+    {
+      "floor": 1,
+      "count": 355,
+      "source_sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+      "identities_match": true
+    },
+    {
+      "floor": 2,
+      "count": 243,
+      "source_sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+      "identities_match": true
+    },
+    {
+      "floor": 3,
+      "count": 288,
+      "source_sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+      "identities_match": true
+    },
+    {
+      "floor": 4,
+      "count": 199,
+      "source_sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+      "identities_match": true
+    },
+    {
+      "floor": 5,
+      "count": 149,
+      "source_sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+      "identities_match": true
+    },
+    {
+      "floor": 6,
+      "count": 138,
+      "source_sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+      "identities_match": true
+    },
+    {
+      "floor": 7,
+      "count": 90,
+      "source_sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+      "identities_match": true
+    }
+  ],
+  "artifact_sha256": "4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb",
+  "method": "Independently match each source row, original name, floor/source namespace, OBJECTID or FID, canonical geometry SHA-256, version hash and full feature_id to the unchanged Stage 2 artifact.",
+  "initial_attempts": [
+    "Investigation verifier initially assumed OBJECTID on every floor and stopped on F0 FID 0 before writing results. Corrected only this verifier to honor the authenticated source identifier field.",
+    "A second attempt trimmed names and stopped on the preserved original leading-space elevator name. Corrected only this verifier to compare exact original names; no application or data changes."
+  ]
+}

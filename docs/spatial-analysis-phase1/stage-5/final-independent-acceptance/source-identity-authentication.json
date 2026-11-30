@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "scope": "Version-specific source identity and exact geometry correspondence only; no owner, occupancy, entrance, access or physical certification.",
+  "historical_source": {
+    "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/history/12dcc27c78e2/public/rooms-level-01-WGS.geojson.snapshot",
+    "sha256": "6c000b3ddb0827f29f058c583a46717a15d38ed1b719d57c488fd1c5021927dc"
+  },
+  "current_source": {
+    "path": "public/rooms-level-01-WGS.geojson",
+    "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+  },
+  "historical_pairs": [
+    {
+      "historical_fid": 147,
+      "historical_name": "university honors",
+      "current_objectid": 164,
+      "current_name": "Center for Teaching Excellence (0110)",
+      "historical_geometry_sha256": "c7b7f717c64da112e935682cdee149f6b8d67823a0a70b2b8c41291499e88a39",
+      "current_geometry_sha256": "c7b7f717c64da112e935682cdee149f6b8d67823a0a70b2b8c41291499e88a39",
+      "exact_geometry_match": true
+    },
+    {
+      "historical_fid": 87,
+      "historical_name": "center for teaching excellence",
+      "current_objectid": 98,
+      "current_name": "University Honors (0181)",
+      "historical_geometry_sha256": "2f1a26f77585a558874150352e88caee45b10c30c69ec2f057558fb6ed7e428a",
+      "current_geometry_sha256": "2f1a26f77585a558874150352e88caee45b10c30c69ec2f057558fb6ed7e428a",
+      "exact_geometry_match": true
+    },
+    {
+      "historical_fid": 15,
+      "historical_name": "information desk",
+      "current_objectid": 17,
+      "current_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "historical_geometry_sha256": "3cb60280f332c4ccc8f238cad7cdc18d75de237c5279b011f70d7eefb882190c",
+      "current_geometry_sha256": "3cb60280f332c4ccc8f238cad7cdc18d75de237c5279b011f70d7eefb882190c",
+      "exact_geometry_match": true
+    }
+  ],
+  "current_names": [
+    {
+      "objectid": 98,
+      "name": "University Honors (0181)",
+      "geometry_sha256": "2f1a26f77585a558874150352e88caee45b10c30c69ec2f057558fb6ed7e428a"
+    },
+    {
+      "objectid": 164,
+      "name": "Center for Teaching Excellence (0110)",
+      "geometry_sha256": "c7b7f717c64da112e935682cdee149f6b8d67823a0a70b2b8c41291499e88a39"
+    },
+    {
+      "objectid": 17,
+      "name": "Danielle C. Baker Research & Information Desk (0161)",
+      "geometry_sha256": "3cb60280f332c4ccc8f238cad7cdc18d75de237c5279b011f70d7eefb882190c"
+    }
+  ]
+}

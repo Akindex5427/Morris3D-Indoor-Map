@@ -1,0 +1,2877 @@
+{
+  "status": "PASS",
+  "timings": [
+    {
+      "name": "initial_dom_and_launcher",
+      "ms": 3466.0359
+    },
+    {
+      "name": "analysis_activation",
+      "ms": 6681.704299999999
+    },
+    {
+      "name": "building_visible_and_complete",
+      "ms": 674.6676000000007
+    },
+    {
+      "name": "floor_0",
+      "ms": 332.0052999999989
+    },
+    {
+      "name": "floor_2",
+      "ms": 748.1059000000005
+    },
+    {
+      "name": "floor_3",
+      "ms": 1799.8197999999993
+    },
+    {
+      "name": "floor_4",
+      "ms": 448.7435000000005
+    },
+    {
+      "name": "floor_5",
+      "ms": 446.6767
+    },
+    {
+      "name": "floor_6",
+      "ms": 378.5478000000003
+    },
+    {
+      "name": "floor_7",
+      "ms": 672.5218000000023
+    },
+    {
+      "name": "floor_1",
+      "ms": 372.72919999999795
+    },
+    {
+      "name": "mode_functional",
+      "ms": 770.2171000000017
+    },
+    {
+      "name": "mode_access",
+      "ms": 1096.2776999999987
+    },
+    {
+      "name": "mode_physical",
+      "ms": 220.6777000000002
+    },
+    {
+      "name": "mode_verification",
+      "ms": 834.3053
+    },
+    {
+      "name": "mode_standard",
+      "ms": 214.6713000000018
+    },
+    {
+      "name": "native_export_JSON",
+      "ms": 579.0364999999983
+    },
+    {
+      "name": "native_export_CSV",
+      "ms": 312.3027000000002
+    },
+    {
+      "name": "refresh_to_reverified_analysis",
+      "ms": 12491.674699999996
+    }
+  ],
+  "evidence": {
+    "cycles": [
+      909.7145999999993,
+      646.7484000000004,
+      691.0087999999996,
+      659.4912000000004,
+      670.0727000000006,
+      796.0572999999968,
+      706.2199,
+      687.1536000000015,
+      830.0365999999995,
+      653.8644999999997,
+      702.0959999999977,
+      722.5632000000005,
+      888.4336999999978,
+      704.9677999999949,
+      675.9980999999971,
+      705.2491999999984,
+      690.2822000000015,
+      707.1704000000027,
+      696.8799999999974,
+      827.4328000000023,
+      670.6747000000032,
+      696.4749999999985,
+      695.072699999997,
+      705.2524000000049,
+      690.6731999999975
+    ],
+    "before": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 434341.864363
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 2
+        },
+        {
+          "name": "Frames",
+          "value": 2
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 358
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 1156
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1605
+        },
+        {
+          "name": "Resources",
+          "value": 43
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 33
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 2
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 3
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 7
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 0
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 743
+        },
+        {
+          "name": "LayoutCount",
+          "value": 51
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 84
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.192013
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.098818
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 0.192937
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 5.353764
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0
+        },
+        {
+          "name": "TaskDuration",
+          "value": 15.140905
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 9.303373
+        },
+        {
+          "name": "ThreadTime",
+          "value": 10.276326
+        },
+        {
+          "name": "ProcessTime",
+          "value": 14.72618
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 52837464
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 56741888
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 0
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 434322.201348
+        },
+        {
+          "name": "NavigationStart",
+          "value": 434321.678173
+        }
+      ]
+    },
+    "after": {
+      "metrics": [
+        {
+          "name": "Timestamp",
+          "value": 434360.08964
+        },
+        {
+          "name": "AudioHandlers",
+          "value": 0
+        },
+        {
+          "name": "AudioWorkletProcessors",
+          "value": 0
+        },
+        {
+          "name": "Documents",
+          "value": 2
+        },
+        {
+          "name": "Frames",
+          "value": 2
+        },
+        {
+          "name": "JSEventListeners",
+          "value": 358
+        },
+        {
+          "name": "LayoutObjects",
+          "value": 1127
+        },
+        {
+          "name": "MediaKeySessions",
+          "value": 0
+        },
+        {
+          "name": "MediaKeys",
+          "value": 0
+        },
+        {
+          "name": "Nodes",
+          "value": 1650
+        },
+        {
+          "name": "Resources",
+          "value": 43
+        },
+        {
+          "name": "ContextLifecycleStateObservers",
+          "value": 32
+        },
+        {
+          "name": "V8PerContextDatas",
+          "value": 2
+        },
+        {
+          "name": "WorkerGlobalScopes",
+          "value": 3
+        },
+        {
+          "name": "UACSSResources",
+          "value": 0
+        },
+        {
+          "name": "RTCPeerConnections",
+          "value": 0
+        },
+        {
+          "name": "ResourceFetchers",
+          "value": 7
+        },
+        {
+          "name": "AdSubframes",
+          "value": 0
+        },
+        {
+          "name": "DetachedScriptStates",
+          "value": 0
+        },
+        {
+          "name": "ArrayBufferContents",
+          "value": 738
+        },
+        {
+          "name": "LayoutCount",
+          "value": 271
+        },
+        {
+          "name": "RecalcStyleCount",
+          "value": 554
+        },
+        {
+          "name": "LayoutDuration",
+          "value": 0.526135
+        },
+        {
+          "name": "RecalcStyleDuration",
+          "value": 0.344271
+        },
+        {
+          "name": "DevToolsCommandDuration",
+          "value": 1.225529
+        },
+        {
+          "name": "ScriptDuration",
+          "value": 8.497464
+        },
+        {
+          "name": "V8CompileDuration",
+          "value": 0
+        },
+        {
+          "name": "TaskDuration",
+          "value": 25.731481
+        },
+        {
+          "name": "TaskOtherDuration",
+          "value": 15.138082
+        },
+        {
+          "name": "ThreadTime",
+          "value": 16.273124
+        },
+        {
+          "name": "ProcessTime",
+          "value": 22.578397
+        },
+        {
+          "name": "JSHeapUsedSize",
+          "value": 48888112
+        },
+        {
+          "name": "JSHeapTotalSize",
+          "value": 50974720
+        },
+        {
+          "name": "FirstMeaningfulPaint",
+          "value": 0
+        },
+        {
+          "name": "DomContentLoaded",
+          "value": 434322.201348
+        },
+        {
+          "name": "NavigationStart",
+          "value": 434321.678173
+        }
+      ]
+    },
+    "frames": [
+      2.8000000000029104,
+      6,
+      6,
+      6.19999999999709,
+      6,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6,
+      6.100000000005821,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6,
+      6.100000000005821,
+      6.099999999998545,
+      6,
+      6,
+      6.099999999998545,
+      6.099999999998545,
+      6.099999999998545,
+      6,
+      6,
+      6.100000000005821,
+      6.099999999998545,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6.100000000005821,
+      6,
+      6.099999999998545,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6,
+      6.100000000005821,
+      6,
+      6.099999999998545,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6.099999999998545,
+      6,
+      6.100000000005821,
+      6,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6.099999999998545,
+      6,
+      6.099999999998545,
+      6.100000000005821,
+      6
+    ],
+    "requests": [
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694151043
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694151043
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694151045
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694151046
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694151046
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694151046
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694151262
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694151262
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694151262
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694151478
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694151479
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694151479
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-all-WGS-v6.geojson",
+        "time": 1794694151620
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694152729
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694152729
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694152729
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694153662
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694153662
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694153662
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694153881
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694153881
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694153881
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694153888
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694153888
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694153888
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement.geojson",
+        "time": 1794694153904
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_1.geojson",
+        "time": 1794694153904
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_2.geojson",
+        "time": 1794694153904
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_3.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_4.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_5.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_6.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_7.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement_stack.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_1_stack.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_2_stack.geojson",
+        "time": 1794694153906
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_3_stack.geojson",
+        "time": 1794694153907
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_4_stack.geojson",
+        "time": 1794694153907
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_5_stack.geojson",
+        "time": 1794694153907
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_6_stack.geojson",
+        "time": 1794694153907
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_7_stack.geojson",
+        "time": 1794694153907
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694156157
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694156158
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694156158
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694157832
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694157832
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694157832
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694158265
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694158265
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694158265
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694158271
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694158272
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694158272
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694159721
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694159859
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694159879
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694159879
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694159879
+      },
+      {
+        "url": "http://127.0.0.1:3004/data/space-analytics/phase1/area-analysis.json",
+        "time": 1794694159927
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694159948
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694159949
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694159950
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694160220
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694160220
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694160220
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694160221
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694160221
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694160221
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694160221
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694160221
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694161303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694161693
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694162427
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694164191
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694164667
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694165098
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694165456
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694166155
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694171085
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694171934
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694171934
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694171934
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694171936
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694171937
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694171937
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694171939
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694171939
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694172641
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694172641
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694172642
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694172642
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694172642
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694172642
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694172643
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694172643
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694173273
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694173273
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694173273
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694173273
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694173274
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694173274
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694173274
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694173274
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694173934
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694173935
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694173935
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694173935
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694173935
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694173935
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694173935
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694173935
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694174685
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694174686
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694174686
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694174686
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694174686
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694174686
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694174686
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694174686
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694175452
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694175452
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694175452
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694175453
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694175453
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694175453
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694175453
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694175453
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694176130
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694176131
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694176131
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694176131
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694176131
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694176131
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694176131
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694176131
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694176855
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694176855
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694176855
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694176855
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694176856
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694176856
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694176856
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694176856
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694177634
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694177635
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694177635
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694177635
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694177635
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694177635
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694177635
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694177635
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694178303
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694178985
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694179891
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694180542
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694180544
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694180544
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694180545
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694180545
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694180545
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694180547
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694180547
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694181336
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694181336
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694181336
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694181337
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694181337
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694181337
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694181337
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694181337
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694182014
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694182713
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694182713
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694182713
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694182713
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694182713
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694182713
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694182716
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694182716
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694183409
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694183409
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694183409
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694183409
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694183410
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694183410
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694183410
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694183410
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694184096
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694184096
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694184096
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694184097
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694184097
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694184097
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694184097
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694184097
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694184825
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694184825
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694184825
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694184825
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694184826
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694184826
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694184826
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694184826
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694185604
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694186304
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694186981
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694186981
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694186981
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694186981
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694186981
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694186982
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694186982
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694186982
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694187698
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694187699
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694187699
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694187699
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694187699
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694187699
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694187699
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694187699
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694188371
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694188372
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694188376
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694188376
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694188376
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694188376
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694188376
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694188376
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694190205
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694190205
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694190206
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694190437
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694190437
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694190437
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-all-WGS-v6.geojson",
+        "time": 1794694190464
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694190633
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694190633
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694190634
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694192254
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694192254
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694192254
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694193632
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694193632
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694193632
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement.geojson",
+        "time": 1794694193778
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_1.geojson",
+        "time": 1794694193779
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_2.geojson",
+        "time": 1794694193779
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_3.geojson",
+        "time": 1794694193782
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_4.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_5.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_6.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_7.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_1_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_2_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_3_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_4_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_5_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_6_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_7_stack.geojson",
+        "time": 1794694193783
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694193794
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694193794
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694193794
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694194688
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694194688
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694194691
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694197183
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694197183
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694197183
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694199453
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694199453
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694199453
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694200656
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694200656
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694200656
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694200672
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694200672
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694200672
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694200749
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694200939
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694200943
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694200943
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694200943
+      },
+      {
+        "url": "http://127.0.0.1:3004/data/space-analytics/phase1/area-analysis.json",
+        "time": 1794694201018
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694201141
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694201141
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694201141
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694201340
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694202286
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694202287
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694202530
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694202530
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694202530
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694202670
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694202670
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694202670
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-all-WGS-v6.geojson",
+        "time": 1794694202680
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694203552
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694203552
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694203552
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694204319
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694204319
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694204319
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement.geojson",
+        "time": 1794694204774
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_1.geojson",
+        "time": 1794694204774
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_2.geojson",
+        "time": 1794694204774
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_3.geojson",
+        "time": 1794694204774
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_4.geojson",
+        "time": 1794694204774
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_5.geojson",
+        "time": 1794694204774
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_6.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_7.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_1_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_2_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_3_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_4_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_5_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_6_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_7_stack.geojson",
+        "time": 1794694204777
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694204791
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694204791
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694204791
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694204799
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694204799
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694204799
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694206732
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694206732
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694206732
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694208581
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694208581
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694208582
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694208687
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694208687
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694208687
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694208697
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694208697
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694208697
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694208767
+      },
+      {
+        "url": "http://127.0.0.1:3004/data/space-analytics/phase1/area-analysis.json",
+        "time": 1794694208777
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694208890
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694208940
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694208941
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694208941
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694208957
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694208957
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694208957
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694209029
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694209030
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694209030
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694209030
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694209030
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694209030
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694209030
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694209030
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694210759
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694210759
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694210759
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694210761
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694210969
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694210969
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694210969
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694211097
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694211098
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694211098
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-all-WGS-v6.geojson",
+        "time": 1794694211112
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694211970
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694211970
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694211970
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694212784
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694212784
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694212784
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement.geojson",
+        "time": 1794694213130
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_1.geojson",
+        "time": 1794694213130
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_2.geojson",
+        "time": 1794694213131
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_3.geojson",
+        "time": 1794694213131
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_4.geojson",
+        "time": 1794694213131
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_5.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_6.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_7.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_1_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_2_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_3_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_4_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_5_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_6_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_7_stack.geojson",
+        "time": 1794694213132
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694213144
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694213144
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694213144
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694213151
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694213151
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694213151
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694215012
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694215012
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694215013
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694216793
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694216793
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694216794
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694216890
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694216891
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694216891
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694216902
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694216902
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694216902
+      },
+      {
+        "url": "http://127.0.0.1:3004/data/space-analytics/phase1/area-analysis.json",
+        "time": 1794694216913
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694217094
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694217147
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694217203
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694217203
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694217203
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694217211
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694217211
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694217211
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694217247
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694217247
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694217248
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694217248
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694217248
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694217248
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694217248
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694217248
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694218841
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/basemment_centerlines.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_walkable.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_basement_obstacle_buffered.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694218842
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694218843
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694218843
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694218843
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694218843
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694218843
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694219063
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694219063
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694219064
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_centerlines.geojson",
+        "time": 1794694219189
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_walkable.geojson",
+        "time": 1794694219189
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_1_obstacle_buffered.geojson",
+        "time": 1794694219189
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-all-WGS-v6.geojson",
+        "time": 1794694219202
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694220108
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694220108
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694220108
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_centerlines.geojson",
+        "time": 1794694221250
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_walkable.geojson",
+        "time": 1794694221250
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_2_obstacle_buffered.geojson",
+        "time": 1794694221250
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement.geojson",
+        "time": 1794694221674
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_1.geojson",
+        "time": 1794694221674
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_2.geojson",
+        "time": 1794694221674
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_3.geojson",
+        "time": 1794694221674
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_4.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_5.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_6.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_level_7.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_basement_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_1_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_2_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_3_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_4_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_5_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_6_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/wall_room_7_stack.geojson",
+        "time": 1794694221676
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694221690
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694221690
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694221690
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_centerlines.geojson",
+        "time": 1794694221695
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_walkable.geojson",
+        "time": 1794694221695
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_3_obstacle_buffered.geojson",
+        "time": 1794694221695
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694223709
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694223709
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694223709
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_centerlines.geojson",
+        "time": 1794694225420
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_walkable.geojson",
+        "time": 1794694225420
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_4_obstacle_buffered.geojson",
+        "time": 1794694225420
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694225526
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694225526
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694225526
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_centerlines.geojson",
+        "time": 1794694225542
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_walkable.geojson",
+        "time": 1794694225542
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_5_obstacle_buffered.geojson",
+        "time": 1794694225543
+      },
+      {
+        "url": "http://127.0.0.1:3004/data/space-analytics/phase1/area-analysis.json",
+        "time": 1794694225552
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694225713
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_6_centerlines.geojson",
+        "time": 1794694225767
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-basement-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-02-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-03-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-04-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-5-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-6-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-7-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/rooms-level-01-WGS.geojson",
+        "time": 1794694225844
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694225851
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694225852
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694225852
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_centerlines.geojson",
+        "time": 1794694225861
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_walkable.geojson",
+        "time": 1794694225861
+      },
+      {
+        "url": "http://127.0.0.1:3004/room_level_7_obstacle_buffered.geojson",
+        "time": 1794694225861
+      },
+      {
+        "url": "http://127.0.0.1:3004/interior_lights.geojson",
+        "time": 1794694226237
+      }
+    ],
+    "environment": {
+      "browser": "157.0.8103.78",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "renderer": "Chrome headless, software SwiftShader, Vite development server; UI wall times include automation",
+      "comparative_baseline": null
+    },
+    "limitation": "25 cycles are a bounded reliability sample, not a long-duration soak or proof of leak absence."
+  },
+  "relative_improvement_claimed": false
+}

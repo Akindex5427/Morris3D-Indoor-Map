@@ -1,0 +1,12 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright'),fs=require('node:fs');
+const out='docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence';
+(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+try{await page.goto('http://127.0.0.1:3004');await page.locator('#spatial-analysis-launch').click();await page.locator('.sa-building > summary').click();await page.waitForFunction(()=>document.querySelector('.sa-building-total')?.textContent.includes('8/8 floors'));
+await page.route('**/rooms-level-6-WGS.geojson',async route=>{const response=await route.fetch();await route.fulfill({response,body:(await response.text())+' '});});
+await page.locator('#sa-floor').selectOption('6');await page.getByRole('alert').filter({hasText:'checksum mismatch'}).waitFor({timeout:60000});
+const result={floor_error:await page.getByRole('alert').innerText(),building_summary:await page.locator('.sa-building-total').innerText(),building_value:await page.locator('.sa-building-total').getAttribute('data-value'),errors};
+const pending=page.waitForEvent('download');await page.getByRole('button',{name:'Download JSON',exact:true}).click();const file=await pending,chunks=[];for await(const b of await file.createReadStream())chunks.push(b);const bytes=Buffer.concat(chunks);fs.writeFileSync(out+'/stale-source-export.json',bytes);
+const report=JSON.parse(bytes);result.exported_coverage=report.records.find(r=>r.scope==='building'&&r.metric_id==='B');result.stale_complete_result=result.exported_coverage.completeness==='COMPLETE'&&result.exported_coverage.included_floors.includes(6);
+await page.locator('.sa-building-total').scrollIntoViewIfNeeded();await page.screenshot({path:out+'/stale-source.png'});fs.writeFileSync(out+'/stale-source-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({stale_complete_result:result.stale_complete_result,value:result.building_value}));
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

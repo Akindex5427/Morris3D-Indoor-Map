@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "numTotalTests": 474,
+    "numPassedTests": 456,
+    "numFailedTests": 18,
+    "numPendingTests": 0
+  },
+  "historical": {
+    "numTotalTests": 26,
+    "numPassedTests": 3,
+    "numFailedTests": 0,
+    "numPendingTests": 23
+  },
+  "f1_and_names": {
+    "numTotalTests": 26,
+    "numPassedTests": 6,
+    "numFailedTests": 0,
+    "numPendingTests": 20
+  },
+  "focused": {
+    "numTotalTests": 156,
+    "numPassedTests": 156,
+    "numFailedTests": 0,
+    "numPendingTests": 0
+  },
+  "full_after": {
+    "numTotalTests": 477,
+    "numPassedTests": 462,
+    "numFailedTests": 15,
+    "numPendingTests": 0
+  },
+  "routing_scope": {
+    "exit": 1,
+    "failures": 6,
+    "reason": "Other pre-existing routeAnchors exact-name lookup failures; baseline identities and assertions retained."
+  }
+}

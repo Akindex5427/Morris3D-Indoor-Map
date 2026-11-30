@@ -1,0 +1,171 @@
+
+> indoor-map-3d@0.1.0 test
+> vitest --run --cache=false src/spaceAnalytics/areaEngine.test.js src/spaceAnalytics/areaGeometry.test.js src/spaceAnalytics/ownerReconciliation.test.js src/spaceAnalytics/classificationSchema.test.js src/spaceAnalytics/buildingAnalysis.test.js src/spaceAnalytics/analysisExports.test.js src/spaceAnalytics/sourceVerificationState.test.js src/spaceAnalytics/dashboardData.test.js src/spaceAnalytics/dashboardRemediation.test.jsx src/components/SpatialAnalysisDashboard.test.jsx src/components/BuildingAnalysisPanel.test.jsx src/utils/analysisSpeech.test.js --reporter=verbose --reporter=json --outputFile=docs/spatial-analysis-phase1/stage-5-independent-acceptance/focused-tests.json
+
+
+ RUN  v2.1.9 C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap
+
+ ✓ src/spaceAnalytics/classificationSchema.test.js > independent analytical classification dimensions > requires every dimension and rejects unsupported values and conflated fields
+ ✓ src/spaceAnalytics/classificationSchema.test.js > independent analytical classification dimensions > does not infer obstruction from restriction, or walkability/accessibility from public access
+ ✓ src/spaceAnalytics/classificationSchema.test.js > independent analytical classification dimensions > preserves mixed collection space without claiming shelf/aisle areas
+ ✓ src/spaceAnalytics/classificationSchema.test.js > independent analytical classification dimensions > does not make stair components wheelchair-accessible or turn an owner footprint label into geometry validation
+ ✓ src/spaceAnalytics/classificationSchema.test.js > independent analytical classification dimensions > distinguishes emergency-only use and independently confirmed accessibility
+ ✓ src/spaceAnalytics/classificationSchema.test.js > independent analytical classification dimensions > keeps historical, partial, unknown, invalid and computational evidence distinct
+ ✓ src/utils/analysisSpeech.test.js > is user initiated and supports pause, resume, replay, and stop
+ ✓ src/utils/analysisSpeech.test.js > cancels old narration across instances and ignores late callbacks
+ ✓ src/utils/analysisSpeech.test.js > does not send text to remote voices and recovers when local voices arrive
+ ✓ src/utils/analysisSpeech.test.js > reports unsupported APIs, playback errors, and engines that never start
+ ✓ src/utils/analysisSpeech.test.js > cleans up rapid play/stop cycles and does not advertise absent pause APIs
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > sums independent 10 and 20 m² footprints on separate levels even with overlapping XY
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > returns a disclosed partial result when a required floor is missing
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > keeps every value null when all source checks fail, instead of summing to zero
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > excludes duplicate floor results without choosing an arbitrary copy or double counting
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > rejects duplicated required floor identities
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > excludes a duplicated proof or source manifest identity
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > rejects incompatible units on either the result or its metric
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > rejects incompatible methods instead of aggregating unlike areas
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > excludes a checksum, dataset or calculation-version mismatch at each provenance boundary
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > rejects duplicate or unknown source memberships rather than inflating coverage
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > withholds null, NaN, negative and unavailable coverage measurements
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > keeps gross, obstruction, net usable and F0 uncovered unavailable even if supplied numeric values
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > preserves non-additive category unions and independently established exclusive/shared arithmetic
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > keeps unknown and mixed distinct, and uses zero only for a proven absent category
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > rejects non-conserved shared allocations and unapproved category precedence
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > rejects duplicate category membership and incomplete allocation membership
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > never promotes functional or access classifications to owner authority
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > propagates quality counts, provenance, limitations and exclusion reasons
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > does not mutate per-floor metrics, manifest or source checks
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > binds a unique floor/source/ID/name and pinned version with auditable provenance
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > marks unpinned ID-plus-name bindings provisional and never counts them as version-verified
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > rejects reused IDs with a different name and retains candidate identity
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > withholds a stale source even when the same ID and name survive
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > detects a supplied geometry mismatch and accepts a corroborating fingerprint for an unnamed feature
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > never treats an unnamed same-number ID as sufficient corroboration
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > reports duplicate IDs as ambiguous rather than choosing the first feature
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > keeps identical OBJECTIDs on different floors separate
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > preserves FID zero and does not substitute OBJECTID for FID
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > separates decision counts from group coverage and recognizes qualified group names
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > retains multipart and per-ID classification mappings without flattening their semantics
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > retains name-only groups as candidates, including wrong declared group counts
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > withholds historical, partial and unknown statuses without discarding original evidence
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > does not apply an undigitized customer-area accessibility claim to the cafe workspace
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > reports conflicting assertions without arbitrary last-decision precedence
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > applies only documented dimension-specific revisions and retains superseded evidence
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > quarantines malformed schemas, duplicated decisions, wrong floors and incomplete per-ID mappings
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > reports missing files and malformed JSON instead of manufacturing zero decisions
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > owner-register reconciliation > is deterministic, does not mutate inputs and changes identities when source geometry changes
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > actual F0–F7 register contracts > parses all eight distinct schemas and preserves every raw owner decision
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > actual F0–F7 register contracts > keeps the F0 rule owner-reconfirmed but conditional and historical rows unapproved
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > actual F0–F7 register contracts > splits F6 multipart decisions and F7 per-ID values into separately traceable assertions
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > actual F0–F7 register contracts > never transfers F1 cafe customer accessibility to the staff workspace
+ ✓ src/spaceAnalytics/ownerReconciliation.test.js > actual F0–F7 register contracts > preserves production deactivation and all current geometry-verification limitations
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > rejects corrupt bytes and a changed calculation version even when its new hash is supplied
+ ✓ src/spaceAnalytics/analysisExports.test.js > serializes deterministically without timestamps or precision loss
+ ✓ src/spaceAnalytics/analysisExports.test.js > CSV and JSON agree for every numeric value, null, status and provenance field
+ ✓ src/spaceAnalytics/analysisExports.test.js > preserves unavailable nulls, explanations, provisional categories and non-additivity
+ ✓ src/spaceAnalytics/analysisExports.test.js > exports included/excluded floors and per-contributor source versions for partial results
+ ✓ src/spaceAnalytics/analysisExports.test.js > round-trips CSV commas, quotes and embedded newlines and protects spreadsheet formula text
+ ✓ src/spaceAnalytics/analysisExports.test.js > rejects malformed numeric values and classification promotion at the export boundary
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F0 current geometry and preserves every Stage 2 metric
+ ✓ src/components/BuildingAnalysisPanel.test.jsx > renders the same aggregate and per-floor numeric records that exports consume
+ ✓ src/components/BuildingAnalysisPanel.test.jsx > displays partial totals with excluded floors and reasons
+ ✓ src/components/BuildingAnalysisPanel.test.jsx > maps comparison records to existing coverage, category and shared selection contracts
+ ✓ src/components/BuildingAnalysisPanel.test.jsx > keeps loading and corrupt-artifact states explicit without invented values
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > authenticates all actual F0–F7 sources and yields the saved coverage sum and conserved category partitions
+ ✓ src/spaceAnalytics/buildingAnalysis.test.js > rejects changed source bytes and geometry fingerprints before comparing floors
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F1 current geometry and preserves every Stage 2 metric
+ ✓ src/components/SpatialAnalysisDashboard.test.jsx > renders explicit loading, version failure and combined-floor states
+ ✓ src/components/SpatialAnalysisDashboard.test.jsx > renders original numerical data and separate technical, provisional and unavailable states
+ ✓ src/components/SpatialAnalysisDashboard.test.jsx > never draws a chart using an unavailable or zero denominator
+ ✓ src/components/SpatialAnalysisDashboard.test.jsx > exposes feature dimension statuses and scoped source assertion references from the artifact
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F2 current geometry and preserves every Stage 2 metric
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > initial authenticated F0-F7 proofs yield complete coverage
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > pending F6 verification immediately excludes its earlier successful contribution
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > late actual F6 checksum failure invalidates totals and both serializers
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F3 current geometry and preserves every Stage 2 metric
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F4 current geometry and preserves every Stage 2 metric
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F5 current geometry and preserves every Stage 2 metric
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F6 current geometry and preserves every Stage 2 metric
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > failed source remains excluded after leaving it and recovers only after a fresh successful proof
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > all pending or unavailable proofs yield explicit null, never fabricated zero
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > a delayed initial building verification cannot overwrite a newer selected-floor failure
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > superseded success and failure responses cannot replace a newer proof
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > rapid floor changes cancel a pending proof without restoring its old success or accepting late completion
+ ✓ src/spaceAnalytics/sourceVerificationState.test.js > retry invalidates all old request generations; completed unrelated proofs survive ordinary cleanup
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > binds F7 current geometry and preserves every Stage 2 metric
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > rejects stale source bytes, changed map geometry and changed catalog membership
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > resolves a rendered Z-adjusted feature by verified catalog key and exact XY, never by historical FID alone
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > returns exact artifact category membership and only verified-floor feature IDs
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > rejects identical footprints on another floor and ambiguous unkeyed display objects
+ ✓ src/spaceAnalytics/dashboardData.test.js > Stage 3 reviewed artifact and map identity boundary > withholds zero/invalid partitions and formats unavailable versus small positive areas distinctly
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > dissolves within categories and retains ambiguous cross-category allocation
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > retains unknown/mixed access and never converts restriction to an obstruction
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > accounts for triple-category overlap exactly once in the shared bucket
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > rejects precedence on provisional features and incomplete/duplicated rules
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > applies explicitly verified precedence with area conservation
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > requires complete source-bound footprint evidence and flags outside geometry
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > returns unavailable net area for mixed shelves and a measured net only for complete physical evidence
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > withholds net area for ambiguous components, provisional walkability and unbound inventories
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 category allocation and evidence gates > keeps F0-P01 conditional, source-bound and separate from physical walkability
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > rejects changed source bytes before matching IDs or names
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > rejects a geometry-fingerprint mismatch even when IDs are unchanged
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > measures valid geometry without promoting provisional owner categories
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > keeps candidate footprint out of category totals and makes gross unavailable without evidence
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > supports a verified complete footprint when independently bound evidence is supplied
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > retains F0 checksum conflict and returns no historical area as a current metric
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > excludes invalid features explicitly and reports partial coverage without repairing them
+ ✓ src/spaceAnalytics/areaEngine.test.js > Stage 2 provenance and integrated metrics > binds all real F0-F7 sources and refuses stale source substitution 356ms
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > matches the independent PROJ UTM example after shifting central meridian to zone 16
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > has exact central-meridian false easting and equatorial northing
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > matches independent numerical integration of WGS84 meridian distance
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > round-trips local source point -89.2211
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > round-trips local source point -89.2205
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > round-trips local source point -89.2198
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > measures a known 100 by 60 metre rectangle after geographic conversion
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > converges when edge sampling is doubled and preserves the original geometry
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > accepts absent CRS only with valid local lon/lat coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 projection and numerical references > rejects swapped axes, distant coordinates and non-finite positions
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects unclosed without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects self crossing without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects degenerate without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects hole outside shell without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects overlapping holes without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects overlapping MultiPolygon parts without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects empty polygon without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects empty MultiPolygon without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > rejects non-finite without repairing coordinates
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > accepts reversed winding with a warning, and measures a hole analytically
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > retains tiny valid holes and disjoint multipolygon parts
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > distinguishes raw sum, union, intersection and difference
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > does not double-count nested, duplicate or boundary-touching polygons
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > subtracts holes and keeps large coordinate arithmetic stable
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > refuses invalid clipping inputs instead of using polyclip implicit repair
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > measures a concave L and an island inside a polygon hole without filling the hole
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 topology and boolean operations > preserves elevation-distinct identities while reporting horizontal containment
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F+0 and converges with twice as many edge samples
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F1 and converges with twice as many edge samples 301ms
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F2 and converges with twice as many edge samples
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F3 and converges with twice as many edge samples
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F4 and converges with twice as many edge samples
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F5 and converges with twice as many edge samples
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F6 and converges with twice as many edge samples
+ ✓ src/spaceAnalytics/areaGeometry.test.js > Stage 2 current-source projection convergence > validates F7 and converges with twice as many edge samples
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > compares all eight actual B values with VERIFIED status and source hashes
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > withholds comparison measurements for changed sources, invalid status or null values
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > uses category identities for bars, donuts, map fills, outlines and legends on every floor 735ms
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > keeps unknown, mixed and shared explicit without substituting shared contributor footprints for exclusive regions
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > physical obstruction creates no analytical geometry even with a previous coverage selection
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > does not promote any current feature from technical geometry verification to owner confirmation
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > requires assertion references, pinned current source and every dimension before full owner confirmation
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > does not accept historical evidence with a different geometry or missing source evidence
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > copies temporary thematic geometry, preserves picking and separates selected features
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > gives every chart tab a persistent labeled panel and only one active panel
+ ✓ src/spaceAnalytics/dashboardRemediation.test.jsx > retains floor, actual coverage, mode, evidence and warnings in the compact summary
+
+ Test Files  12 passed (12)
+      Tests  156 passed (156)
+   Start at  11:41:26
+   Duration  7.98s (transform 3.26s, setup 0ms, collect 18.66s, tests 5.68s, environment 8ms, prepare 7.50s)
+
+JSON report written to C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/docs/spatial-analysis-phase1/stage-5-independent-acceptance/focused-tests.json
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m

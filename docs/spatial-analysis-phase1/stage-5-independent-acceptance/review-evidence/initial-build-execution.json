@@ -1,0 +1,14 @@
+{
+  "command": [
+    "npm",
+    "run",
+    "build",
+    "--",
+    "--outDir",
+    "docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build"
+  ],
+  "started": "2026-11-15T17:22:50.106Z",
+  "ended": "2026-11-15T17:23:39.710Z",
+  "exit": 1,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "node_modules/vite/bin/vite.js",
+    "build",
+    "--outDir",
+    "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build"
+  ],
+  "started": "2026-11-21T22:08:48.850Z",
+  "ended": "2026-11-21T22:09:06.695Z",
+  "exit": 0,
+  "error": null
+}

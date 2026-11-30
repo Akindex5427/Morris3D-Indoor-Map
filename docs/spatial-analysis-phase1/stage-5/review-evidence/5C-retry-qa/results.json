@@ -1,0 +1,2575 @@
+{
+  "phase": "5C-retry",
+  "results": [
+    {
+      "id": "C-stairs_first",
+      "name": "Live cross-floor route, selected connector, recalculate and clear",
+      "status": "FAIL",
+      "duration_ms": 53736,
+      "error": "locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Find Route', exact: true })\u001b[22m\n\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\qa-browser.cjs:29:66\n    at async record (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\qa-browser.cjs:12:77)\n    at async C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\qa-browser.cjs:20:96"
+    },
+    {
+      "id": "C-elevator_first",
+      "name": "Live cross-floor route, selected connector, recalculate and clear",
+      "status": "FAIL",
+      "duration_ms": 46997,
+      "error": "locator.click: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Find Route', exact: true })\u001b[22m\n\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\qa-browser.cjs:29:66\n    at async record (C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\qa-browser.cjs:12:77)\n    at async C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5\\review-evidence\\qa-browser.cjs:20:96"
+    },
+    {
+      "id": "C-overlap",
+      "name": "Reference/candidate, rendered intersection, clear and switch analytical modes",
+      "status": "PASS",
+      "duration_ms": 12244,
+      "evidence": {
+        "overlapText": "Corresponding: Floor · F2\n\nClear Highlight\nFocus on Overlap\nInspect pair in F-ALL\n\nThe F2 footprint is projected onto F1 for comparison; it is not physically on this floor.\n\nGold: reference\nTeal: adjacent feature\nFilled area + white edge: exact intersection\n\nAnalytical overlays remain visible through the building. Authoritative outlines may differ from the combined model.",
+        "before": [
+          {
+            "id": "indoor-building-layer",
+            "visible": true,
+            "features": 355
+          },
+          {
+            "id": "procedural-interior-room-walls",
+            "visible": true,
+            "features": 345
+          },
+          {
+            "id": "building-perimeter-wall-floor-1-2-0",
+            "visible": true
+          },
+          {
+            "id": "spatial-analysis-selection",
+            "visible": true,
+            "features": 1
+          },
+          {
+            "id": "room-overlap-intersection-fill",
+            "visible": true,
+            "features": 1
+          },
+          {
+            "id": "room-correspondence-casing",
+            "visible": true
+          },
+          {
+            "id": "room-correspondence-outline",
+            "visible": true
+          },
+          {
+            "id": "room-overlap-intersection-outline",
+            "visible": true
+          }
+        ],
+        "after": [
+          {
+            "id": "indoor-building-layer",
+            "visible": true,
+            "features": 355
+          },
+          {
+            "id": "procedural-interior-room-walls",
+            "visible": true,
+            "features": 345
+          },
+          {
+            "id": "building-perimeter-wall-floor-1-2-0",
+            "visible": true
+          },
+          {
+            "id": "spatial-analysis-theme",
+            "visible": true,
+            "features": 355
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-camera",
+      "name": "Zoom controls, reset and analytical layer clearing",
+      "status": "PASS",
+      "duration_ms": 12994,
+      "evidence": {
+        "before": [
+          {
+            "zoom": 18.74234962463379,
+            "bearing": 0,
+            "pitch": 45
+          }
+        ],
+        "zoomed": [
+          {
+            "zoom": 19.24234962463379,
+            "bearing": 0,
+            "pitch": 45
+          }
+        ],
+        "after": [
+          {
+            "zoom": 18.74234962463379,
+            "bearing": 0,
+            "pitch": 45
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "consoleMessages": [
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-route-path-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-route-path-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: RouteLabelCollisionExtension.componentName not specified"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-path-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-path-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-remaining-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-remaining-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-remaining-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-remaining-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "deck: v8.9 breaking change: TextLayer maxWidth is now relative to text size"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: -0.09999999999999964}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area Base, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area, wallHeight: -0.40000000000000036}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Structure, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: -0.09999999999999964}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area Base, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area, wallHeight: -0.40000000000000036}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Structure, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-traveled-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-traveled-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-traveled-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-traveled-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-route-path-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-route-path-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: RouteLabelCollisionExtension.componentName not specified"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-path-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-path-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-remaining-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-remaining-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-remaining-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-remaining-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "deck: v8.9 breaking change: TextLayer maxWidth is now relative to text size"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: -0.09999999999999964}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area Base, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area, wallHeight: -0.40000000000000036}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Structure, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: -0.09999999999999964}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area Base, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stairs Area, wallHeight: -0.40000000000000036}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Structure, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room with a negative or zero wall height. {name: Stair Case, wallHeight: 0}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-traveled-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `multi-floor-preview-traveled-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-traveled-border: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "deck: `route-preview-traveled-main: rounded` is deprecated and will be removed in a later version. Use `jointRounded/capRounded` instead"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Basement (floor 0). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Basement has disconnected centerline components. {floor: 0, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stair Case, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Delytes Cafe, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Stairs Area, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[RoomWallGeometry] Skipping room that is too small for the selected wall thickness. {name: Structure, thickness: 0.05}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 2 (floor 2). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F0. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F4. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F3. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F1. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F2. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F5. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F6. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[StackedWallLayer] Stacked wall unavailable for F7. SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 3 has disconnected centerline components. {floor: 3, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[CenterlineDiagnostics] Level 4 has disconnected centerline components. {floor: 4, componentSizes: Array(2), nearestPossibleBridgeEndpoints: Array(0)}"
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    },
+    {
+      "type": "warning",
+      "text": "[Routing] Validation data rejected the graph for Level 5 (floor 5). Using centerline-only routing."
+    }
+  ],
+  "timings": [],
+  "engines": {
+    "chromium": {
+      "executable": "C:\\Users\\ChristDNA\\AppData\\Local\\ms-playwright\\chromium-1181\\chrome-win\\chrome.exe",
+      "installed": true
+    },
+    "firefox": {
+      "executable": "C:\\Users\\ChristDNA\\AppData\\Local\\ms-playwright\\firefox-1489\\firefox\\firefox.exe",
+      "installed": true
+    },
+    "webkit": {
+      "executable": "C:\\Users\\ChristDNA\\AppData\\Local\\ms-playwright\\webkit-2191\\Playwright.exe",
+      "installed": true
+    }
+  },
+  "browser": "157.0.8103.78"
+}

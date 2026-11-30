@@ -1,0 +1,20 @@
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const out='docs/spatial-analysis-phase1/stage-5-independent-acceptance';
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
+function canonical(x){if(x===null||typeof x!=='object')return JSON.stringify(x);if(Array.isArray(x))return '['+x.map(canonical).join(',')+']';return '{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+canonical(x[k])).join(',')+'}';}
+const artifactPath='data/space-analytics/phase1/area-analysis.json',a=read(artifactPath),m=read('docs/spatial-analysis-phase1/stage-2/source-provenance.json');
+assert.equal(hash(fs.readFileSync(artifactPath)),'4ed91a9b6d6241d84bbb24a6b1c1138638ea8cbf425c70809da16efdfbe61afb');assert.deepEqual(a.manifest,m);
+const {calculation_version,...body}=m;assert.equal(calculation_version,'morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f');assert.equal(calculation_version,`${m.engine_version}:sha256:${hash(canonical(body))}`);
+const authenticated=[];for(const key of ['implementation_sha256','supporting_evidence_sha256'])for(const [p,h]of Object.entries(m[key])){assert.equal(hash(fs.readFileSync(p)),h);authenticated.push({path:p,sha256:h});}
+assert.equal(hash(fs.readFileSync('package.json')),m.package_sha256);assert.equal(hash(fs.readFileSync('data/space-analytics/phase1/owner-reconciliation.json')),m.reconciliation_sha256);
+assert.equal(m.methodology.measurement_crs,'EPSG:32616');assert.equal(m.methodology.quantity,'2D horizontal projected grid area');
+const expected=[5630.92474451664,5569.212031039911,4335.906537076231,2883.862927776302,2384.5888022828735,5697.771013230615,4292.269770203395,4312.387576991141],sources=[],identities=new Set();
+for(const f of a.floors){const source=m.sources.find(s=>s.floor===f.floor),bytes=fs.readFileSync('public'+source.source_dataset),geo=JSON.parse(bytes.toString().replace(/^\uFEFF/,''));assert.equal(hash(bytes),source.source_sha256);assert.equal(hash(fs.readFileSync(source.register_path)),source.register_sha256);assert.equal(f.features.length,geo.features.length);assert.equal(f.metrics.B.value,expected[f.floor]);
+ for(const [i,r]of f.features.entries()){const feature=geo.features[i],fingerprint=hash(canonical(feature.geometry));assert.equal(r.source_row,i);assert.equal(r.geometry_fingerprint,fingerprint);assert.equal(r.source_sha256,source.source_sha256);assert.equal(r.feature_id,`${r.catalog_key}@${source.source_sha256}:${fingerprint}`);assert(!identities.has(r.feature_id));identities.add(r.feature_id);assert.equal(r.original_name,feature.properties?.name??null);}
+ for(const key of ['A','E','F']){assert.equal(f.metrics[key].value,null);assert.equal(f.metrics[key].status,'UNAVAILABLE');}for(const key of ['C','D'])assert.equal(f.metrics[key].status,'PROVISIONAL');
+ sources.push({...source,count:geo.features.length,expected:expected[f.floor],actual:f.metrics.B.value,difference:f.metrics.B.value-expected[f.floor]});
+}
+assert.equal(identities.size,1610);assert.equal(m.sources[0].owner_source_status,'mismatch');
+const total=expected.reduce((s,v)=>s+v,0),partial=expected.reduce((s,v,i)=>s+(i===6?0:v),0);assert(Math.abs(total-35106.92340311711)<1e-9);assert(Math.abs(partial-30814.653632913716)<1e-9);
+fs.writeFileSync(out+'/scientific-integrity.json',JSON.stringify({status:'PASS',artifact_path:artifactPath,artifact_sha256:hash(fs.readFileSync(artifactPath)),calculation_version,methodology:m.methodology,authenticated,sources,identity_count:identities.size,complete:{actual:total,expected:35106.92340311711,difference:total-35106.92340311711},without_f6:{actual:partial,expected:30814.653632913716,difference:partial-30814.653632913716},tolerance_m2:1e-9,scope:'Independent bytes/manifest/identity authentication and reference arithmetic; artifact not regenerated. Runtime aggregation and exports tested separately.'},null,2)+'\n');console.log('Authenticated 8 floor sources, 8 registers and 1610 identities; numerical differences within 1e-9 m2.');

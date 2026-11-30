@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../../node_modules/jsts/java/lang/Exception.js", "../../../../../../../node_modules/jsts/java/lang/IllegalArgumentException.js"],
+  "sourcesContent": ["export default class Exception extends Error {\n  constructor(message) {\n    super(message)\n    this.name = Object.keys({ Exception })[0]\n  }\n  toString() {\n    return this.message\n  }\n}\n", "import Exception from './Exception'\n\nexport default class IllegalArgumentException extends Exception {\n  constructor(message) {\n    super(message)\n    this.name = Object.keys({ IllegalArgumentException })[0]\n  }\n}\n"],
+  "mappings": ";AAAA,IAAqB,YAArB,MAAqB,mBAAkB,MAAM;AAAA,EAC3C,YAAY,SAAS;AACnB,UAAM,OAAO;AACb,SAAK,OAAO,OAAO,KAAK,EAAE,sBAAU,CAAC,EAAE,CAAC;AAAA,EAC1C;AAAA,EACA,WAAW;AACT,WAAO,KAAK;AAAA,EACd;AACF;;;ACNA,IAAqB,2BAArB,MAAqB,kCAAiC,UAAU;AAAA,EAC9D,YAAY,SAAS;AACnB,UAAM,OAAO;AACb,SAAK,OAAO,OAAO,KAAK,EAAE,oDAAyB,CAAC,EAAE,CAAC;AAAA,EACzD;AACF;",
+  "names": []
+}

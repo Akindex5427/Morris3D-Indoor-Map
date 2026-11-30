@@ -1,0 +1,1142 @@
+[
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/ACCEPTANCE-READINESS.md",
+    "sha256": "df440706805828f610357bf12556f6d73ed1ccdc10ed007843466f141934e4f2",
+    "bytes": 687
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/anchors-tests.json",
+    "sha256": "7476e18a8c7f978191fd5901ed27b2b6f5535207b73c9ca152c6596d1870af60",
+    "bytes": 17290
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/ASSERTION-PRESERVATION-MATRIX.md",
+    "sha256": "e3f7f9e40d7324c61b42afb3a9f49937869824c3c52312601badc862ed35c885",
+    "bytes": 1841
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/assertion-preservation.json",
+    "sha256": "901e091676f21c3cd7681c3041a3d33b9e3ba2fbdb62b255102ffc3357dc7f35",
+    "bytes": 2713
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/AUTHORIZATION.md",
+    "sha256": "0af4b6d23ec505d85abda1b7b988f60b877af7f0c6e5a82c3237896fb4b94be2",
+    "bytes": 18268
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/baseline-full-tests.json",
+    "sha256": "e0cc281ec47d77913e7388eb665a01bde8d3d082ddcb4a783a7b64ceb4a1d105",
+    "bytes": 181830
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/baseline.json",
+    "sha256": "ddfbc3d3edde111958d8af9203cb18ea2695d4ebf1e7149a15d82ab3353f3df9",
+    "bytes": 668363
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/browser-results.json",
+    "sha256": "caa610bac5d8f07491c23a3bff21b4f58b265499784673b200337f4065cdd43d",
+    "bytes": 137724
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/f1-tests.json",
+    "sha256": "1ec85f790bbbb1ce3b1b88e161080fbd391c86a90c5a656002c1c4972ad75ccc",
+    "bytes": 9428
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/findings.json",
+    "sha256": "427d824d274e8ba6addea37efe2f8332bf8d53077f45a1c8c733013b8a9ab8e1",
+    "bytes": 421
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/focused-tests.json",
+    "sha256": "7efe4ded5f473af31dee9c3889a12c2a72c95f3105ebcb1e839196421a9e19c5",
+    "bytes": 53757
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/full-tests.json",
+    "sha256": "fcc4eb74f460ed89c8c3d9318b027dcef7a988aa58acabfe0e5910cd68ed281f",
+    "bytes": 179807
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/historical-test-crosswalk.json",
+    "sha256": "08b3b68c01dc0f3d307145d0b9bd68848ba29cc8fb9394bb2edebbf3003d7ee2",
+    "bytes": 1843
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/historical-tests.json",
+    "sha256": "5074a3c3662b062d1489e50eb1f045ab7f7d4fb14551807cc2515fa977935759",
+    "bytes": 9333
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/OWNER-TECHNICAL-DECISION.md",
+    "sha256": "9050150be357fd6ceb7a2e29b64e312ae0e30d1c158fee9ced9019c36298ab3f",
+    "bytes": 1440
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/PENDING-FACILITIES-CONFIRMATION.md",
+    "sha256": "f678f694a7330fe4a5242431f58ccd032d49e71a2dd6cb4d3a0d5e0fb59b3d2e",
+    "bytes": 701
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/REMEDIATION-REPORT.md",
+    "sha256": "4b800e4e4561ec1fe579a5504092cf64d6ed92567a400ae0d860da17e60ce843",
+    "bytes": 1864
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/anchors-execution.json",
+    "sha256": "ad6839910f2378b6a9aa6027090465a997ea3a733d3a3082846f5339d93c68ae",
+    "bytes": 398
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/anchors.log",
+    "sha256": "311f37188df86ad5bda9fffb60c16816c0f93c5033797632daf705cfcbc9f09f",
+    "bytes": 8488
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/authenticate.cjs",
+    "sha256": "c6d02e21118cf474ab2d0c5bc4b16300ae5133eaefc4dcf0fa8969e2c7f904ff",
+    "bytes": 4310
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/baseline-full-execution.json",
+    "sha256": "911ac7664e97290f199ad3234139bdf64758f021f707d5f4091b619227e62e94",
+    "bytes": 366
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/baseline-full-sandbox-error.json",
+    "sha256": "d25e55589cc796be6703582ea3ba975cba003de446991dbbf2843d7ca8277f85",
+    "bytes": 366
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/baseline-full-sandbox-error.log",
+    "sha256": "46f7e10fea68b43358e374806827b2bad78ae676212f6f55a1a47a676d8e8fe4",
+    "bytes": 1558
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/baseline-full.log",
+    "sha256": "63fc19ae4684f812cd1267775c91d5cf25bcab05693251b29cf505d197460651",
+    "bytes": 263847
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-executions.json",
+    "sha256": "aed5c2250f3f24a8b500bfb3ee08b60c6551e425f93fa797ffb7fe603c8c7b02",
+    "bytes": 534
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-failure.png",
+    "sha256": "11f5e6fae99ee71c6f538f1d6e1ecde9668529dcd04b6bd2015bed9a0f36e134",
+    "bytes": 360095
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-route-164.png",
+    "sha256": "14b033e309634324d0e4928f5eecea1c05484abf401f2d1f705fb7408907657b",
+    "bytes": 411119
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-route-98.png",
+    "sha256": "c485bc223b1d7a02215d47037516377cd8f69b7b777aa68b5e1b8a2400fe09c2",
+    "bytes": 360999
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-routing.cjs",
+    "sha256": "c7f1940ce13ad707df5ba63c6db652d4ad82376af7feffb646d4d138bb412b85",
+    "bytes": 5198
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-routing.cjs.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/browser-run.cjs",
+    "sha256": "d5fc759f9ba8353756ac2307a4468581b8196e6f541718e8e19f5d2d402cbd19",
+    "bytes": 2111
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/build-execution.json",
+    "sha256": "1a43af5b95f6f7cb129db5f2b7fca306ee2b2bd3bc558edc98659408ab448942",
+    "bytes": 308
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/build.log",
+    "sha256": "51543e16001830878a577bb48e7a1dcc55754d240c2f2b5a407c6b12c3e37984",
+    "bytes": 1501
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/capture-baseline.cjs",
+    "sha256": "ffe909cce4a406716e64a5c288276b1a9e8b36bfcb943a402febfd4f435cd1ed",
+    "bytes": 1658
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/execute.cjs",
+    "sha256": "5cedefdb35dc09e872b280a46a1e0ad2b6cbb4c8e5f7d321ed20a5abd5522a45",
+    "bytes": 2591
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/f1-execution.json",
+    "sha256": "4b75af9c3875ea875be498887fad768c2282a507a49e42947409df7b26e49ab5",
+    "bytes": 423
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/f1.log",
+    "sha256": "2c45859ac4b3f01c63270213f91d9cabaefa4b2a77c87a6017b545449f073916",
+    "bytes": 1711
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/focused-execution.json",
+    "sha256": "d075ae48aad523e952648fac04fc9df9e5c3a16284fc87dd77f28af1acc37a04",
+    "bytes": 973
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/focused.log",
+    "sha256": "7fa2fe05f99147cd26c28a5fb6ebc8e4608b8568c54a5a02ee4bdb96dfe45d05",
+    "bytes": 24319
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/full-execution.json",
+    "sha256": "27966ba32db7a33afb570cfdf23d71c8fd9ed8e8acd97f410b467cbaa57f6165",
+    "bytes": 357
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/full.log",
+    "sha256": "a1c577c4643721cc96993c76550cc77672e430309e6b695d0f99993cc20ac28c",
+    "bytes": 262748
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/geometry-authentication.json",
+    "sha256": "afe768cec13d148cca153c7ca425d2e4935a38762452b336b9296eaf130a5513",
+    "bytes": 2376
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/historical-execution.json",
+    "sha256": "8d5059e8ac32a195322a5caa671e2bfe01e95eea3e6bddec1ce2065d4d27de32",
+    "bytes": 429
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/historical.log",
+    "sha256": "b50f59c0ad2e982bb791e355da950f82bd74151d0ca7dda6325ba4c6c3b55188",
+    "bytes": 1119
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/assets/index-B68pkV7K.css",
+    "sha256": "13cccd8b93aa24418e32b88f13838f2e0b3e3db0db2d3326a5b50b2aa4ff907c",
+    "bytes": 110847
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/assets/index-CNLWiOh2.js",
+    "sha256": "58d9b2c9d00310ba9af3839903f5ac427682dbc54225e13f9da31b9db72635d6",
+    "bytes": 1538696
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/assets/index-CNLWiOh2.js.map",
+    "sha256": "d7efc9d6153ee65f7cc4592c9ea68439e2fe65f39f9abd594a347050f7750f94",
+    "bytes": 5372183
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/assets/mapbox-gl-DVnxaNUA.js",
+    "sha256": "03dd69984c504c7eedc4233e0ac78d4d0d46f0e8a83b1e1c6250b3d7b7f3f2dd",
+    "bytes": 1677627
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/assets/mapbox-gl-DVnxaNUA.js.map",
+    "sha256": "f5e9ea288678eab850440c66406250cfa954af201b8b4f3fd593767e9d35a9c7",
+    "bytes": 3482276
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/assets/roomCorrespondence.worker-ErcRmtyW.js",
+    "sha256": "2dbe5dd697a21cdf2b16d5632acb1782b49f5b3dec5dae561ebff9346d25d6a6",
+    "bytes": 273741
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/assets/roomCorrespondence.worker-ErcRmtyW.js.map",
+    "sha256": "25ec7a61cf138aa580eb5b8a86b548ae183039a8c2b66dc40eb7ed56450628b9",
+    "bytes": 1071686
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/basement_centerlines.geojson",
+    "sha256": "7e24366c79d89bc78c3a77c735efa6bccb755973c96b450c2c9b6949fff9d0c6",
+    "bytes": 57694
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/basemment_centerlines.geojson",
+    "sha256": "7ed8751ae8ba5664e6a8716eab34003c31d9c5b42940564d4f061c386d114cbd",
+    "bytes": 73214
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/favicon.ico",
+    "sha256": "3d10f7da6c603178340081668c4ac5b3ae9743ca9a262ab0fcd312fbb9f48bdd",
+    "bytes": 3870
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/index.html",
+    "sha256": "4545533f919f26a37c2c781d19607ad974fc6748fb49fb7f878ebcc78ed63635",
+    "bytes": 726
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights.geojson",
+    "sha256": "97baa3a6d44b078211941effe8572f85b02a1d4df7b460123d67c280d3261568",
+    "bytes": 76756
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights_basement.geojson",
+    "sha256": "a348c67961ab6090b506a61558d34cd9706d173d794821d57a864e16ad867342",
+    "bytes": 7164
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights_level_1.geojson",
+    "sha256": "6615460a32d8ce71eb7d528e6212b854d280f56477eca691e55215fddc9b559a",
+    "bytes": 7539
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights_level_2.geojson",
+    "sha256": "6bfa0a0df355b998806d7bf3a1ce303f1a82aaccb71a6b1b48e648007c4ff4a6",
+    "bytes": 8668
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights_level_3.geojson",
+    "sha256": "2bbc6bebf4e20c5f16d26c4e5f421adb07f13ea2c29e776ecd9f8ea25a8bbe46",
+    "bytes": 6038
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights_level_4.geojson",
+    "sha256": "182af493b9066023a309b53c194a55801761ff49281ad3c4fea893c9735bd86e",
+    "bytes": 8666
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights_level_5.geojson",
+    "sha256": "e8d71ccbddca9fe833899fccbe7ed590e5d3dcdb5a0e365d57963e8aed36b701",
+    "bytes": 7163
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/interior_lights_level_6.geojson",
+    "sha256": "6263cf170fc09f7db0fa2fc10f8d30bd8a26447661784e8197b7be3685f875f3",
+    "bytes": 6788
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/manifest.json",
+    "sha256": "50b3d8c3903af3f78d871b94557ab14f4e39ca192eaca3d2cfa863c867279a14",
+    "bytes": 492
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/robots.txt",
+    "sha256": "90d24bc3bf698ac1e173739502298ccca72adf1f564fab05f484b8c48d1cadd2",
+    "bytes": 67
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_basement_obstacle_buffered.geojson",
+    "sha256": "00b3a25a70c08c89f02b627216b80ecd3c57a1cbb71e4320e857377bf40ad3de",
+    "bytes": 27960
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_basement_walkable.geojson",
+    "sha256": "a75e39bf334e3cdca5201ec869e901d1c9704a85a90b89b73220009a5f2c134a",
+    "bytes": 23729
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_1_centerlines.geojson",
+    "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+    "bytes": 44944
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_1_obstacle_buffered.geojson",
+    "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99",
+    "bytes": 169603
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_1_walkable.geojson",
+    "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff",
+    "bytes": 131498
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_2_centerlines.geojson",
+    "sha256": "9b56514bd6d5e30084eff53a9d8408e083bfd69314cf19cb7271771053fb4f12",
+    "bytes": 2999
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_2_obstacle_buffered.geojson",
+    "sha256": "875e1c88b94ee06bb82b0ef96c022b514bd67a06dccbf29c2ba2c715fc02997a",
+    "bytes": 59043
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_2_walkable.geojson",
+    "sha256": "d4dd56a6ff2c01a4b9bd3b70e5e6989e86cf3c24475cc1fa2e2fb52ebc6dd9dc",
+    "bytes": 92343
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_3_centerlines.geojson",
+    "sha256": "f100df1042ea22773e3baea0095ef9057d5d0d514ed5cecf6ccad45ab033d41c",
+    "bytes": 118132
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_3_obstacle_buffered.geojson",
+    "sha256": "90a5b3a03212224b0e81807aad5978308f17d9fd3103df0a389033b7a6860708",
+    "bytes": 144927
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_3_walkable.geojson",
+    "sha256": "a7ac2852ebaabc58fc4d72a1bdaee3569c0580f27e4927019d591d2d4fdc90be",
+    "bytes": 252369
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_4_centerlines.geojson",
+    "sha256": "4de6d60ed8b7fa3fa812b72b282b8660b55b8b1231fc7c003e30277299fc0114",
+    "bytes": 8051
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_4_obstacle_buffered.geojson",
+    "sha256": "09ad46542be00d0ec2fc5ae55e126f58e7af23adacce1587a4e7676e7c8006ff",
+    "bytes": 100046
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_4_walkable.geojson",
+    "sha256": "d95f686fce8a4f67c4fa6d0d15920334c98d2fea25c9763bdedbb27e85083777",
+    "bytes": 169811
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_5_centerlines.geojson",
+    "sha256": "21d0b6fbaf4e6b6b9a5ca007d7a61d7752a0d941901f9a86debd8230827fd471",
+    "bytes": 54520
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_5_obstacle_buffered.geojson",
+    "sha256": "db2de944aca61d0ce7e6db9b4b6bb88b214d4e86e3111cd544a058fa96b4db78",
+    "bytes": 22064
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_5_walkable.geojson",
+    "sha256": "9c7f15660c3c7001c8bbfa1fabb8b40593ab77fe9e6a86145dd0153039e07b77",
+    "bytes": 8477
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_6_centerlines.geojson",
+    "sha256": "33a5eb382eddd510b328d2585e8506b982d18849159c2502d1c5459e4e22a6ed",
+    "bytes": 23294
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_6_obstacle_buffered.geojson",
+    "sha256": "2c1086268b6fef6b7f5e13c9c5738342c50b7032574a0d7fd6885d1f23494e54",
+    "bytes": 60410
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_6_walkable.geojson",
+    "sha256": "f77e1354a3bb3ed75684ac1beb50303b35738785942a0980cc27b4a4d159113c",
+    "bytes": 57859
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_7_centerlines.geojson",
+    "sha256": "cafc02a031a0f3ae31cfe93b1fb719dd31a50bd0856266b56c6f05095b54ef57",
+    "bytes": 14371
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_7_obstacle_buffered.geojson",
+    "sha256": "c5624c91efb275c05a8cf42f62d832345c0d3a72aa28bfa6ce30811ef05752f9",
+    "bytes": 62590
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/room_level_7_walkable.geojson",
+    "sha256": "e2598e7ec5ed5501d511c9cb6b1a4adc4db1e526f3efe4e4f0b9a942e622b7d8",
+    "bytes": 60939
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-all-WGS-v6.geojson",
+    "sha256": "31309b325db7b8e378d909ae8facfbbe0005a290021f10cc262f08fc5d2945be",
+    "bytes": 1304337
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-basement-WGS.geojson",
+    "sha256": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+    "bytes": 103046
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-level-01-WGS.geojson",
+    "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+    "bytes": 269532
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-level-02-WGS.geojson",
+    "sha256": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+    "bytes": 152661
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-level-03-WGS.geojson",
+    "sha256": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+    "bytes": 183531
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-level-04-WGS.geojson",
+    "sha256": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+    "bytes": 115991
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-level-5-WGS.geojson",
+    "sha256": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+    "bytes": 93110
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-level-6-WGS.geojson",
+    "sha256": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+    "bytes": 95983
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/rooms-level-7-WGS.geojson",
+    "sha256": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+    "bytes": 78877
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall.geojson",
+    "sha256": "ea84527c4d056ff198ace646bd964d63c8ecb60903c6e9aa45a6231121088f1c",
+    "bytes": 42216
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_basement.geojson",
+    "sha256": "0817e5255bcd53d900b5d5e04109b7ee596c0490385ce66a92ce04abc9564e34",
+    "bytes": 2607
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_level_1.geojson",
+    "sha256": "6dd011b9c2309fbf1cae4bc781ffb69bd7b65706abfa7905c3bb49a1d0d5edb1",
+    "bytes": 10934
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_level_2.geojson",
+    "sha256": "42e0f8aaade621341259a83a0a7f253c9b30d04e2c10c0f3ca2387a086e32647",
+    "bytes": 4320
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_level_3.geojson",
+    "sha256": "4f769be9eac799df9cfe629c86438c29e9ede8a6a97a87b06ce784945af97176",
+    "bytes": 4210
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_level_4.geojson",
+    "sha256": "ce75ecfe1c049b2234fb721a7e19e491e256a37a7880f3ddfc70e3d2289f62a1",
+    "bytes": 1221
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_level_5.geojson",
+    "sha256": "bfa7ea766c4dbfcabbfdb3cdcc499259bfaae5ce72486c88831d6e59eb433e55",
+    "bytes": 1554
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_level_6.geojson",
+    "sha256": "b44a071a57187c4fd069cc16eba01a352529c374021d91379f7674968ddd5aac",
+    "bytes": 1471
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/production-build/wall_room_level_7.geojson",
+    "sha256": "4db74ee662924bc22df449c0498ae375b48860c86e8b64efb26334f3c358d88f",
+    "bytes": 1470
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/regression-executions.json",
+    "sha256": "984efc4ccdc619e55559db44ecedb754bc316fe11526073df862df5378f93825",
+    "bytes": 182
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/routeAnchors.test.js.before",
+    "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70",
+    "bytes": 26947
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/routing-execution.json",
+    "sha256": "a00b81b5a5e3ec25427372f216f2faf1d7a79074d7179d6bde7ab0c22d3cbd82",
+    "bytes": 618
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/routing.log",
+    "sha256": "45c06ea2ef085748d2170f73df503da353c1b6d73f25cfa54a6811dbc5642f11",
+    "bytes": 86230
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/runtime-replay.cjs",
+    "sha256": "ccd9249570dff921c7a2cd585c380b8c5adb1ac542364ec4dd5762b81d208405",
+    "bytes": 9494
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/runtime-replay.cjs.log",
+    "sha256": "97d2194d9f70246562234393a00b2443bbee86a2af2610c41bb9b6ebaaa2d88e",
+    "bytes": 63
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/all-unavailable.png",
+    "sha256": "73cba1c436c6a8292f472f0ec3295e6f96cbf07c209025e900f5db47603aa7e2",
+    "bytes": 245325
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/away-F0.csv",
+    "sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+    "bytes": 2259362
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/away-F0.json",
+    "sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+    "bytes": 2972371
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/checksum-error.csv",
+    "sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+    "bytes": 2259362
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/checksum-error.json",
+    "sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+    "bytes": 2972371
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/checksum-error.png",
+    "sha256": "04956bfa258595cce050c956d38e3340dc5c41101bce8afaf3f281838e6798ac",
+    "bytes": 323838
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/initial.csv",
+    "sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+    "bytes": 2282949
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/initial.json",
+    "sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+    "bytes": 2999660
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/network-404.csv",
+    "sha256": "7fc07f13c8cd04f723c9dda9982036de2b56159f342aad8d77e0aebfa8b8a546",
+    "bytes": 2255890
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/network-404.json",
+    "sha256": "b23e4202cb103c2d8273e1292d3b9800978cfa99b18c925af4076ce0fece3518",
+    "bytes": 2968899
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/network-503.csv",
+    "sha256": "7fc07f13c8cd04f723c9dda9982036de2b56159f342aad8d77e0aebfa8b8a546",
+    "bytes": 2255890
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/network-503.json",
+    "sha256": "b23e4202cb103c2d8273e1292d3b9800978cfa99b18c925af4076ce0fece3518",
+    "bytes": 2968899
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/network-abort.csv",
+    "sha256": "f5c450ccab6d610bbccd98f813a4f0d889898b266c678992d3675e7470f25560",
+    "bytes": 2249442
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/network-abort.json",
+    "sha256": "0f5a2a3b08c926883da7e64ec4fff46e52849f01be2a2ed4fd614d3b19e8c159",
+    "bytes": 2962451
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/none.csv",
+    "sha256": "199a706a896197ee7910c6afdfcb0c0f07485b775bd590067575d4dba79d9ff4",
+    "bytes": 1952669
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/none.json",
+    "sha256": "afe8886fe6376d2b7f44903ba57b983d3d2e6ed15c5100eb9d881a15c55e2d3e",
+    "bytes": 2622493
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/old-failure.csv",
+    "sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+    "bytes": 2282949
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/old-failure.json",
+    "sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+    "bytes": 2999660
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/old-success.csv",
+    "sha256": "0c121f68a3577264e942ab735d1afc72eddcd02707a5ec80d0bc37d086bbe435",
+    "bytes": 2259362
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/old-success.json",
+    "sha256": "7d7ee6b1ebbbea8f2b949fcd4099e46677bd7c493eca1655af07f590b8aa4127",
+    "bytes": 2972371
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/pending.png",
+    "sha256": "ed7dd943e809a1f42bcfc29d884131f972023f317e6b99b03d5a0fed01f64c04",
+    "bytes": 325466
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/recovered.csv",
+    "sha256": "595ff0a2d9175fc013b0eaf6e221a80d8572f1a54fee8876875150e05962d41b",
+    "bytes": 2282949
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/recovered.json",
+    "sha256": "34fb3b3c491176cded8e281d323d14493907adee5dd953af85482f354b8aa924",
+    "bytes": 2999660
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/results.json",
+    "sha256": "f47104d302463d82afc6478e71ba90d5b960afc1bd6ade72c76eb0d43bd67ded",
+    "bytes": 311692
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/transition-trace.json",
+    "sha256": "0878ab12cbe8f37e13b5bc14e00587fe1be9adc8e76f9e65c825cda83efaddf7",
+    "bytes": 1050
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/source-integrity.json",
+    "sha256": "9fcd81ed2150e8a70d4436ae53f481164a6a9af42b91f579f916aed852d82175",
+    "bytes": 205477
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/test-summary.json",
+    "sha256": "02b05f07d85f7f938bf19a74009c8634e11240bea27653bf5b94e14f8bbad820",
+    "bytes": 846
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_core.js",
+    "sha256": "e51e4f4e8d6c7278c7786c2dc08d8d79dca149d69d48d181981e1f7b38970237",
+    "bytes": 2414
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_core.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_extensions.js",
+    "sha256": "3bd81a2129c689984117ee8b6ec9a10840653fd9951d3911b08ca0f890ea6a04",
+    "bytes": 84816
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_extensions.js.map",
+    "sha256": "bddc5fcf42e125bebfaf3c0a7a9d90ac2a1109944bfbc3e9d3135f9740770de2",
+    "bytes": 192154
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_layers.js",
+    "sha256": "cb5087ef9f3547f5052d0d1933e6cbad3d115ef2b65c786ff02c33fb2e064ae2",
+    "bytes": 204383
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_layers.js.map",
+    "sha256": "dac3a5f6065c304d2d58d3772bb167030f71c85e85ed792fb8d5a33ba68dd95e",
+    "bytes": 503259
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_mesh-layers.js",
+    "sha256": "32f5d513e22ef29cb07e5e76e2d68f7e1acb79d930d17ce1e50e76e429d4b305",
+    "bytes": 230311
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_mesh-layers.js.map",
+    "sha256": "762cc437e2fe9282951e4b7ca6aa4b4b462496c6e6abc52e6ae24c3c6357e14b",
+    "bytes": 558184
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_react.js",
+    "sha256": "7f2a1821b3db2975fc4cbe70396b41d675e6726af119520d660d7b8f5ce6d961",
+    "bytes": 11862
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@deck__gl_react.js.map",
+    "sha256": "17d4d718f75c3d1f9dc5611df84678ce0e967f09f720a6788ced9e04c27c2a03",
+    "bytes": 32065
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@luma__gl_core.js",
+    "sha256": "ef7505302daed33fa6970b3b32352d60beb31799e46ec2ee451b755992d84083",
+    "bytes": 1796
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@luma__gl_core.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@turf_buffer.js",
+    "sha256": "8c7d1c6fd1827baa883ced0caf4ecbf756411608ecd66e0695b10624e7280275",
+    "bytes": 466403
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@turf_buffer.js.map",
+    "sha256": "3bb22c23d865a5f64d1b54dac654b6228513cb907ddd2327d953cbb9138c41c9",
+    "bytes": 1262342
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@turf_difference.js",
+    "sha256": "d2b31fefab5d165204aa5a3af2b8e48b87ac82aa3068519219197ec7eef0e57e",
+    "bytes": 99720
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@turf_difference.js.map",
+    "sha256": "5675a041282e0b11b6cd3680ba2a35e1f67ce4a6a4ceef480a324ef2c95a7836",
+    "bytes": 339350
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@turf_helpers.js",
+    "sha256": "f94c72d5cb631203b7b4afc1e88d4017d2a04d5e1006e26f25d300ddccbbf48d",
+    "bytes": 8113
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/@turf_helpers.js.map",
+    "sha256": "c695118ad4177b7980df2fe4567e96821800d2a43663831b62ab607aa1f3dd54",
+    "bytes": 32975
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/_metadata.json",
+    "sha256": "92729af37015dbbd16c2512b9e7adadbe6f91de4420936cbaad5eb8653f9615f",
+    "bytes": 6563
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-2HPIB5QS.js",
+    "sha256": "97da76bd6aeaeda5e095948ef83274f2edb242186c989758408ae19b8c3bab3a",
+    "bytes": 77784
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-2HPIB5QS.js.map",
+    "sha256": "cfd2ca82139597a5d100e5c9d1a54fcd38dccd9f7a039b030b845279bf9c55b8",
+    "bytes": 125653
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-3OD4OP54.js",
+    "sha256": "0fc7219e9755d2dc6e864261d9d0eb2b419688198bfa57d471f6c915011fba3e",
+    "bytes": 54706
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-3OD4OP54.js.map",
+    "sha256": "f7912c22bf1ef8b1a5dc629ce4183195cfd2c729be6529276113a988de378e32",
+    "bytes": 98477
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-4JO4XIGG.js",
+    "sha256": "1c58013333e4405ad81b07f8be2278bf70e3946d8ed9293349ba8c7ab1bf10d1",
+    "bytes": 73093
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-4JO4XIGG.js.map",
+    "sha256": "0e58261193d53776c1323347b47655ade23819a51f285f6b307485a7ccd98fb0",
+    "bytes": 135663
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-5GH5T5VT.js",
+    "sha256": "a4a48a4ff0e9043db4a0eaae333101870ae6723fac7091488c03cb083a2ee6d1",
+    "bytes": 684
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-5GH5T5VT.js.map",
+    "sha256": "f34858c04609713b7391062f0756dc5255cd04805f6aef504d1ace84c7ae12d3",
+    "bytes": 1057
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-5XMHYALX.js",
+    "sha256": "7f71a15db6bfd00ba93e5ae10bc2f00b38ce931b7e07d09347075394142c4b01",
+    "bytes": 532032
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-5XMHYALX.js.map",
+    "sha256": "0770763ac9b9d35c8a10b5f5d0591168a3d1af102d095fc8cf30b958bdc8267a",
+    "bytes": 1350216
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-7GA5KTQE.js",
+    "sha256": "81d3fe38b63d1bb41e094fc7d2638a8aaebee509f8230c2dbf92a95d030dfa84",
+    "bytes": 628
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-7GA5KTQE.js.map",
+    "sha256": "b37019c79ff051690d654be60c0a869dfa73603cb19fbf35a05d0264b848cc37",
+    "bytes": 976
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-DB2JZAAC.js",
+    "sha256": "71115a35e2e47e2989c27eff5045e45d59d24b3cbc4c151d2c2024d7ff15e145",
+    "bytes": 19107
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-DB2JZAAC.js.map",
+    "sha256": "a69fc3387632431bdc4bf5da8557c72d787f23ab1a91477e4c3be7a99c71086b",
+    "bytes": 34156
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-DC5AMYBS.js",
+    "sha256": "d8840fb5b382f9734cb1c1b4b12ca0bbd3022a456d8405fac0e71cfa4f2c6029",
+    "bytes": 1830
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-DC5AMYBS.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-I2YKQJBN.js",
+    "sha256": "4537ead37b5e22931f945a942f8343b94c6e2489b934061e56372b9e3982c1b9",
+    "bytes": 928027
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-I2YKQJBN.js.map",
+    "sha256": "4eee5bfb4169fbcb5f2d05bf15d91cce68087c141017d512402cbbe2c2abd9d3",
+    "bytes": 1492648
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-IWW7W2AO.js",
+    "sha256": "d8703f790d1fb3a4c49863085a6a54a87216c0931d64e4a1441dbb6b9f094a8f",
+    "bytes": 10412
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-IWW7W2AO.js.map",
+    "sha256": "fb6c26c3517a792f4f23ce3f6bbc91ac8e5e339c9ed901b0e3c8d34845df4f0a",
+    "bytes": 19259
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-LUSCCGUQ.js",
+    "sha256": "8f8efb2361db907102ac44b8671cfaca627195874e391632bd68fad5d53a505f",
+    "bytes": 456428
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-LUSCCGUQ.js.map",
+    "sha256": "bce0b73451ec3f42ff789eaaa3d8e0e0d2a264a2600ec5761a49cb61f5384f38",
+    "bytes": 1164259
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-MVW6NOLY.js",
+    "sha256": "49a4abb911b1986ca8aa1be0e7fe60597f5ef1528bbe372fec7f52335e435fac",
+    "bytes": 2746
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-MVW6NOLY.js.map",
+    "sha256": "103aca2b3445a4883e39f918383a83374815e27142a5bad3003a5f0a7c069d07",
+    "bytes": 4524
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-NZRDVBUJ.js",
+    "sha256": "16ed9555b4d5dcf10d75b13a80d2f853f233d69c05b74d0c04e72e6f7006e13e",
+    "bytes": 39530
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-NZRDVBUJ.js.map",
+    "sha256": "a91f4c99bbebc84c27fc9c6ed064281678d4a2a235617df988ba860341b27582",
+    "bytes": 72137
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-TCE3T7VR.js",
+    "sha256": "114b456490326b9810068b3e8638efa0f62e11c3c7e01ea19ae9166be2712d6b",
+    "bytes": 16087
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-TCE3T7VR.js.map",
+    "sha256": "888c0282e68a52b45ee328cbfb6d99fc2a7dbcdf1e3dad75de181ba7726e0245",
+    "bytes": 35179
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-WJ4AVHJF.js",
+    "sha256": "01befca30bb0cf2de69d0d7f50cb877179221adef9c7e1dacaaa28af2fdf3c06",
+    "bytes": 13480
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/chunk-WJ4AVHJF.js.map",
+    "sha256": "3b3499b988d2645281c84a046a52543563a75eafda788a17c97e5d218c920138",
+    "bytes": 29644
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_Centroid.js",
+    "sha256": "1fd3e395e6105b9348638fe369cc38fe772a07036431638d1c89536e617447cd",
+    "bytes": 4195
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_Centroid.js.map",
+    "sha256": "9fd5b7bd0979a90ce76b39ba7210cd56fba6653c0203d5d0964bb2cf59c829b5",
+    "bytes": 7412
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js",
+    "sha256": "b8c6403ff8d32cddf5f72e863d7114659a5adbfdb72c88f51b86b36a95f96cbf",
+    "bytes": 6485
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js.map",
+    "sha256": "7683b8fd332e8ebf89c22727bbb5c438d71b3213aee752a71137a8bc43b745ee",
+    "bytes": 11180
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js",
+    "sha256": "75834e06e79318ede8c9952e8f5d709069cb44c07766e905299e7e86297a91a2",
+    "bytes": 452
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Coordinate.js",
+    "sha256": "f67e40ab477000081ea954ce599793456e8996e884de040e467d6b8e764eccf9",
+    "bytes": 218
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Coordinate.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Location.js",
+    "sha256": "342480f42d2046a9519a6f03627e972c522f9a3881c0c8564f2e4629eb0b0b1e",
+    "bytes": 212
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Location.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js",
+    "sha256": "3cbc66b0ef6ab967ae7739b17e98c5f39f4571991fc61a71eff050f6683e1c9b",
+    "bytes": 12121
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js.map",
+    "sha256": "7c7f930da1c59efe76cb3728a355e8f42bf5f32e135dfd8745ee859a028b33da",
+    "bytes": 19373
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js",
+    "sha256": "9cddcb8551a7f5b4eb9f5987dfa7fd22895b44139d6352f3cd52d5c91e7e77d6",
+    "bytes": 14069
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js.map",
+    "sha256": "5f32275fcacbcc1e40a0627e4821e75ad84f2db670ea7c759c146c7016dfa823",
+    "bytes": 24844
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js",
+    "sha256": "e01033a41571ce63f3bdb56f8ca1f62c60dada58e94929d77232a528da4080d1",
+    "bytes": 163500
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js.map",
+    "sha256": "e0217b145a86b9cd7d48a77903607ac68d51e721e9f66ef7b696950b73bf9c5c",
+    "bytes": 298163
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/mapbox-gl-XHWCQJDM.js",
+    "sha256": "c1ac9db208579656244e711ae1fe376bd046f0d0f678566f4eb2e6f015571513",
+    "bytes": 2398962
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/mapbox-gl-XHWCQJDM.js.map",
+    "sha256": "24d40e68a742fe27edf3aef6ca6de35343e447f2fe82a6f57444d6255fb15588",
+    "bytes": 7741484
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/package.json",
+    "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+    "bytes": 23
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react-dom.js",
+    "sha256": "418eb7b9eef75f6a8ff4341fc73b04aa48b942446f9b2c34f93954fd54e33cd0",
+    "bytes": 193
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react-dom.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react-dom_client.js",
+    "sha256": "3c8d1c7e8f3faff5098757f13cd688aa9e3fa721c659ccb03fddb0337a317e0d",
+    "bytes": 1016
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react-dom_client.js.map",
+    "sha256": "272c1acce1eb40f119ef280dd380184ff3c8091fedd33d4de34bf6e2fda21cd3",
+    "bytes": 1238
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react-map-gl.js",
+    "sha256": "d9fdb9ef1f67f2c02d8b678db92cf9474dbdf14134879bd4e9eb671077274752",
+    "bytes": 45890
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react-map-gl.js.map",
+    "sha256": "455f191cf02fe09b3ff77243af9600ec4df458efef7d629639024c74f4ee92fb",
+    "bytes": 102608
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react.js",
+    "sha256": "a7fbfa4cd1f523d8c0e5518894013ac45d610b5ebb6b63be97a3cce0d9100819",
+    "bytes": 151
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react.js.map",
+    "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+    "bytes": 93
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react_jsx-dev-runtime.js",
+    "sha256": "b3edb30012bcf834636a30d00509d275470c95ba3c62bd76d1d9c16e6d70e1f9",
+    "bytes": 36967
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react_jsx-dev-runtime.js.map",
+    "sha256": "507b7a49b3657fda94d5af729b47e8e0d68f9c75219a519d630fbf8ea70bc01f",
+    "bytes": 61134
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react_jsx-runtime.js",
+    "sha256": "e30e89dfce9f00f1788a3f72c952beb4aa4c0ef6fb7600db28bd3b073c1a7d9b",
+    "bytes": 37306
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/vite-cache/deps/react_jsx-runtime.js.map",
+    "sha256": "58057aaa0536ea64ff79df016867d9fc39767b60bb49886671b7458e00f9c442",
+    "bytes": 61961
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/routing-tests.json",
+    "sha256": "51d23c6027d7ed5d2821685a55c8f7d3aba294f4381d81eed8166d2339bc2a4c",
+    "bytes": 39292
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/scientific-integrity.json",
+    "sha256": "30afa72356ff2d6148f4d7d9ca670d9dba9d7efb559e3197009f7a71d19dcfb6",
+    "bytes": 7878
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/SCIENTIFIC-INTEGRITY.md",
+    "sha256": "e0a01e9cde89f69379a6590b15c66f4a3f1086adb50575162a4b6edd3522bd7c",
+    "bytes": 838
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/source-integrity.json",
+    "sha256": "9fcd81ed2150e8a70d4436ae53f481164a6a9af42b91f579f916aed852d82175",
+    "bytes": 205477
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/TEST-CONTRACT-CROSSWALK.md",
+    "sha256": "86880f7a83cd1b12b6a77645105e9a5923e8481f1521b31a7c60d8eea1deb893",
+    "bytes": 1479
+  },
+  {
+    "path": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/test-results.json",
+    "sha256": "a6bc859ef09ef3ae3e9c1c5e1e9ae9480fc665a15d0ae22aae10739ba0f00f61",
+    "bytes": 914
+  },
+  {
+    "path": "src/utils/routeAnchors.test.js",
+    "sha256": "020e6d1f3a2b64ab7fb7e21eaf1701b2ab669cd10bd5aa86e13d9f6b6680b948",
+    "bytes": 30467
+  },
+  {
+    "path": "src/utils/__fixtures__/f1-routing-contracts.json",
+    "sha256": "08b49a992ea993201d284fc3306062a82bdd637f71bd95ecd9084c6208cd06e2",
+    "bytes": 2283
+  },
+  {
+    "path": "src/utils/__fixtures__/f1RoutingAssertions.js",
+    "sha256": "77fc4886ff6760a7eeab0f0f4b6ca3616e8c10cd8fe0c550f0b80c5f714037e3",
+    "bytes": 5702
+  }
+]

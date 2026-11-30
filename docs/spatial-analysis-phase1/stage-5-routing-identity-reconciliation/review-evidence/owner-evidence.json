@@ -1,0 +1,219 @@
+{
+  "register": "data/owner-verification/F1_owner_verification_register.json",
+  "sha256": "0e832a12212940cd62c503aac589609c5eefc7b101a71efc68294cd74ba044e8",
+  "decisions": [
+    {
+      "verification_id": "F1-003",
+      "objectids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "source_name": "Danielle C. Baker Research & Information Desk (0161)",
+      "owner_choice": "B",
+      "classification": "service_zone",
+      "interpretation": "Overall Research & Information Desk service area, potentially including standing and circulation space; not exclusively physical desk or counter footprints",
+      "area_rule": "Do not subtract entire polygon as physical obstruction; physical counters/equipment require separate verified footprints",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-016",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181)",
+      "owner_choice": "A",
+      "classification": "public_facing_office_service_area",
+      "interpretation": "Multiple offices where library visitors may access services; not necessarily unrestricted internal circulation",
+      "area_rule": "Classify public-facing service spaces as usable, subject to separately restricted areas",
+      "status": "owner_confirmed",
+      "objectid_note": ""
+    },
+    {
+      "verification_id": "F1-017",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) — internal access",
+      "owner_choice": "B",
+      "classification": "mixed_access",
+      "interpretation": "Visitor-accessible service areas and designated offices coexist with staff-only internal offices and workspaces",
+      "area_rule": "Separate public and restricted portions only where mapped internal polygons are identified",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-018",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) — internal polygon boundaries",
+      "owner_choice": "A",
+      "classification": "internal_spaces_separately_digitized_owner_report",
+      "interpretation": "Owner reports that offices, reception/service areas, and internal circulation have separately digitized polygons",
+      "area_rule": "Match actual internal OBJECTIDs before area allocation; do not infer IDs",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-019",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) — internal circulation",
+      "owner_choice": "B",
+      "classification": "mixed_circulation",
+      "interpretation": "Some internal corridors serve visitors and others are restricted to staff",
+      "area_rule": "Separate public and staff circulation once corresponding polygons are verified",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-020",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) — individual offices",
+      "owner_choice": "A",
+      "classification": "public_facing_offices",
+      "interpretation": "Individual public-facing offices receive visitors; earlier separately identified staff-only spaces remain restricted",
+      "area_rule": "Do not classify offices as general public corridors; do not override restricted-space rule",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-021",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) — office entry",
+      "owner_choice": "B",
+      "classification": "service_related_entry",
+      "interpretation": "Visitors may enter individual offices for services, but offices are not general-purpose public circulation",
+      "area_rule": "Count as service-related usable space, separately from public corridors",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-022",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) — reception and waiting",
+      "owner_choice": "A",
+      "classification": "public_reception_waiting",
+      "interpretation": "Visitor-accessible reception and waiting areas with walkable interior and possible furniture",
+      "area_rule": "Count as public service/waiting usable space, not whole-polygon obstruction",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-023",
+      "objectids": [
+        98
+      ],
+      "source_name": "University Honors (0181) — restricted staff workspaces",
+      "owner_choice": "A",
+      "classification": "staff_only_usable",
+      "interpretation": "Staff-only workspaces are physically walkable for authorized personnel, with furniture and fixtures potentially present",
+      "area_rule": "Include in restricted usable area; exclude from public-accessible area; do not subtract entire polygon as obstruction",
+      "status": "owner_confirmed",
+      "objectid_note": "Parent OBJECTID only; internal component OBJECTIDs not yet matched"
+    },
+    {
+      "verification_id": "F1-024",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "A",
+      "classification": "public_facing_service_and_office_area",
+      "interpretation": "Visitors may enter for consultations, assistance, or other services; the interior is walkable subject to fixtures and furniture.",
+      "area_rule": "Treat as publicly accessible service/office usable area; do not subtract entire polygon as physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-072",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "A",
+      "classification": "wheelchair_accessible_public_facing_service_office_area",
+      "interpretation": "Owner confirms a step-free entrance and sufficient interior wheelchair maneuvering space. Public-facing service/office use previously established in F1-024; individual staff-only areas are not thereby made publicly accessible. ADA dimensional compliance not independently verified.",
+      "area_rule": "Classify as accessible destination for permitted users; retain walkable interior and distinguish furniture/equipment footprints from circulation; do not count whole office as obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-073",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "B",
+      "classification": "mixed_public_restricted_internal_access",
+      "interpretation": "Reception and designated service areas are accessible to visitors; internal offices and workspaces are restricted to authorized personnel. The source polygon does not independently delineate internal boundaries.",
+      "area_rule": "Separate public-facing walkable service/reception space from restricted but potentially walkable office/workspace areas when internal boundaries become available; do not classify the whole polygon as either public circulation or physical obstruction.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-074",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "A",
+      "classification": "walk_in_public_reception_service_access",
+      "interpretation": "Visitors may enter reception and designated service areas during normal operating hours without an appointment. Internal offices and workspaces remain restricted as established in F1-073.",
+      "area_rule": "Classify designated reception and service zones as walk-in public destinations, not unrestricted through-circulation; preserve restricted internal workspace classification and avoid assigning precise boundaries absent digitized geometry.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-075",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "B",
+      "classification": "single_combined_polygon_internal_access_boundaries_not_digitized",
+      "interpretation": "OBJECTID 164 represents the entire Center for Teaching Excellence; internal public reception/service areas and restricted office boundaries are not separately digitized.",
+      "area_rule": "Do not calculate separate public versus restricted areas from OBJECTID 164 alone; additional internal digitization is required. Preserve mixed-access and walk-in reception classifications from F1-073 and F1-074.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-076",
+      "objectids": [
+        164
+      ],
+      "source_name": "Center for Teaching Excellence (0110)",
+      "owner_choice": "C",
+      "classification": "no_reliable_internal_boundary_reference_available",
+      "interpretation": "No suitable floor plan or other reliable spatial reference is currently available to establish boundaries between public reception/service areas and restricted internal offices.",
+      "area_rule": "Retain OBJECTID 164 as a single mixed-access polygon. Do not estimate or assign separate public and restricted floor areas without new reliable spatial evidence.",
+      "status": "owner_confirmed"
+    },
+    {
+      "verification_id": "F1-083",
+      "objectids": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "source_name": "Danielle C. Baker Research & Information Desk",
+      "owner_choice": "owner_clarification",
+      "classification": "restricted_staff_service_workspace",
+      "interpretation": "Digitized polygons cover staff-only desk, shelves, and tables for service personnel; the public-accessible area is surrounding general/common floor space, not these polygons. Do not ask about public access or wheelchair accessibility of this desk polygon again.",
+      "area_rule": "Classify these polygons as restricted staff functional space containing fixtures and possible staff movement, not automatically 100% solid obstruction; public approach/circulation belongs to general floor space.",
+      "status": "owner_confirmed"
+    }
+  ],
+  "interpretation": "These owner records govern source classification/service-area interpretation. A classification confirmation does not supply an explicit historical-name migration or entrance/anchor approval."
+}

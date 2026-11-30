@@ -1,0 +1,16 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),{spawnSync}=require('node:child_process');
+const directory='docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction';
+fs.mkdirSync(directory,{recursive:true});
+const original='docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source.cjs';
+let source=fs.readFileSync(original,'utf8').replace("const out='docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence';",`const out='${directory}';`);
+source=source.replace('try{await page.goto', "const consoleMessages=[];page.on('console',m=>{if(['error','warning'].includes(m.type()))consoleMessages.push({type:m.type(),text:m.text()});});try{await page.goto").replace('}finally{await browser.close();}',"}finally{fs.writeFileSync(out+'/console.json',JSON.stringify(consoleMessages,null,2));await browser.close();}");
+const run=spawnSync(process.execPath,['-e',source],{encoding:'utf8',env:process.env,maxBuffer:5*1024*1024});
+fs.writeFileSync(directory+'/execution.log',run.stdout+run.stderr);
+assert.equal(run.status,0,run.stderr);
+const result=JSON.parse(fs.readFileSync(directory+'/stale-source-result.json','utf8'));
+assert.equal(result.stale_complete_result,false);
+assert.equal(result.exported_coverage.completeness,'PARTIAL');
+assert.deepEqual(result.exported_coverage.included_floors,[0,1,2,3,4,5,7]);
+assert(Math.abs(result.exported_coverage.value-30814.653632913716)<1e-7);
+fs.writeFileSync(directory+'/validation.json',JSON.stringify({original_script:original,change:'Output directory and console capture only; scenario unchanged. Added strict assertions against stale complete result and expected partial coverage.',passed:true},null,2)+'\n');
+console.log('Original independent-audit late-source scenario passes the corrected partial-result assertions.');

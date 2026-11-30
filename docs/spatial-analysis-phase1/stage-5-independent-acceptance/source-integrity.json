@@ -1,0 +1,1212 @@
+{
+  "status": "PASS",
+  "branch": "feature/spatial-analysis-phase1",
+  "head": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+  "preexisting_files": 1994,
+  "changed_existing": [],
+  "new_outside_audit": [],
+  "git_metadata_unchanged": false,
+  "git_metadata_differences": [
+    {
+      "path": ".git/gk/config",
+      "before": "c4aa728b40c013d65bbbff3fe4fd749a7e24091ed2d27d56851ce20fece5eb0d",
+      "after": "e9bc62c5f37b436e080a6df21e1b4f49c29f444e444b6e06fd6498b990cf4be3"
+    },
+    {
+      "path": ".git/objects/00/10e31f8f1ad8a935337e1af61686e9a18b0384",
+      "before": null,
+      "after": "29a5c64737e31a2b5db75bed8231bb44dac3f57c60756a3f84b86296339ec4d2"
+    },
+    {
+      "path": ".git/objects/00/7c6dbf8c236f659aaa82dbecd5ad6ed89bdcc8",
+      "before": null,
+      "after": "5cdf565a67004f3ba165df2a8390b2f7d6893ad59b13e616dce92bf5a6e57051"
+    },
+    {
+      "path": ".git/objects/01/07472cf34b117a51d53aa0887187f002c506d8",
+      "before": null,
+      "after": "661988988813617878b5f241181be2828c4b6e5b91f5619e48dff2c9cee67368"
+    },
+    {
+      "path": ".git/objects/02/48f4841dec54112f245ec4c307b712701003d4",
+      "before": null,
+      "after": "388fb7558696f4497f50a578f19fd942d2e5bc1432174c1b8d3fc33b1b8e25bb"
+    },
+    {
+      "path": ".git/objects/02/ba5a7f9401d80ad8d7495795864cc4c54b941e",
+      "before": null,
+      "after": "b0fb7e88d3090082f29475488f96e4a68b54b8e5f4c99a26260ea3bfbcd3934c"
+    },
+    {
+      "path": ".git/objects/03/ce1b52fcabac2e39467223c7a037bec5a53c32",
+      "before": null,
+      "after": "9e5015bf4d2833ad5ee4901018d567cf69be3b94af90a39430910e0ee6159010"
+    },
+    {
+      "path": ".git/objects/06/2c6194d67a68dfe9afbb2e82da86f16b0592bb",
+      "before": null,
+      "after": "471dcf2d9a2420c72558c5376b62695e37d23034cca5d6c5bbed24085b2d5474"
+    },
+    {
+      "path": ".git/objects/07/b03f5fd4bf38f4ec66e253cca68b0da7c0a33c",
+      "before": null,
+      "after": "591f80093ec31bbaed6199e3e25a4fbd0fbfab8372f2044b3545c1b6548e2302"
+    },
+    {
+      "path": ".git/objects/08/3c569bdbc09e9fb320f18b7bccd6ca579b6b6b",
+      "before": null,
+      "after": "89287f6083af36592ef8695afc28dce8f39d00e53d5f7e692fca87d7a12eaba6"
+    },
+    {
+      "path": ".git/objects/0a/49e8e6d4799ae8cdafbfd27556cb61e03bb5b8",
+      "before": null,
+      "after": "dfb31c9d31700f2b63d12132bbe072d6905813f3c641cae6750854e110a76d22"
+    },
+    {
+      "path": ".git/objects/0c/96c555be45c2a1bdfe9e5d8574b0655001441c",
+      "before": null,
+      "after": "7455d428977d36b58986d6ada2f654b9fd57a4b5ca44115ca9873da73956f610"
+    },
+    {
+      "path": ".git/objects/0d/7d8ad13af1b83e63b0fef9e33ffd8947daffc7",
+      "before": null,
+      "after": "040ff67796fd0d102210ccc7c18f25611ff56293961ceff54f76a44c1592faad"
+    },
+    {
+      "path": ".git/objects/0f/178f70f14f247c7bc5af71af957724740e9496",
+      "before": null,
+      "after": "a8df42464a2bd4a54a24d174b77893a9186c06a531696503efd73a83f86eabac"
+    },
+    {
+      "path": ".git/objects/11/e69c89e1391896579c647e77372bf215f278db",
+      "before": null,
+      "after": "151c9b5d3bd8c49e7d79f483e90fc734c4d6aac4d1586dd95cffa6f1e6e9c6d9"
+    },
+    {
+      "path": ".git/objects/12/df14ce8d30e2b2237f1f917363ed43f2d1d508",
+      "before": null,
+      "after": "ba61b5e3457ac074eb2c90231f16396f98cc2c25aa0013c4d8e6b94acf35f228"
+    },
+    {
+      "path": ".git/objects/13/5cf83f00922a63f143ffaeb27c497c47f228b4",
+      "before": null,
+      "after": "710912f46bd79dbdb7b5588658a77bd24ae2410e67e92b110b23427ae44b4bd5"
+    },
+    {
+      "path": ".git/objects/13/6e8a68513ea1365c235fc7f3333b84158d19d1",
+      "before": null,
+      "after": "01e8ba10daf7b9c31aa0f960da1b2da9e5e52a221cb3b24e2aa668b64d14f193"
+    },
+    {
+      "path": ".git/objects/13/d1e40dba39b7688d1d92b5a31308e2135b99ed",
+      "before": null,
+      "after": "2fde17f30f2e10c4450cc0534644ef23cfaf2b97f2e9ef53ea7e540dd0205df6"
+    },
+    {
+      "path": ".git/objects/14/0748edce0c7612b1063275e7183e59a0f8b3d1",
+      "before": null,
+      "after": "cbcc9bbf9c36fe51d713a0e3747ae9e531b7d859ec8a796d91f508c5580a6dc0"
+    },
+    {
+      "path": ".git/objects/14/294c4315700c2578180338f50cc9d86da23c57",
+      "before": null,
+      "after": "2ff6244f2fc551f855126a9c0cd0a8dadd26d0c9c4ccada386f8bf321b73b17b"
+    },
+    {
+      "path": ".git/objects/15/5f2b36eda4872948dd24d08a422de229e7b28a",
+      "before": null,
+      "after": "2219592df62a1f028ee5b434eb06591910861c79de0cdf1a66c0687761a37198"
+    },
+    {
+      "path": ".git/objects/17/a7c97bc2c41c63961927a83b746f8fcb8e76e0",
+      "before": null,
+      "after": "66439565f01302a6e2432c863aec23415fe056f3ca5101602a750551f5837391"
+    },
+    {
+      "path": ".git/objects/18/3e03bdae2b02238933f8d911af1ae68f97cd4c",
+      "before": null,
+      "after": "556bb52011a986eb25d5f6d87ebc67e76b189cbcf97976d9d0872bd0360dd8e6"
+    },
+    {
+      "path": ".git/objects/18/cbdfe733976932981723cdc00d584cec480fa0",
+      "before": null,
+      "after": "661c1131075e483b577ff8b3b6600ec6fc275f0d4e875635526a901ebe5a12ad"
+    },
+    {
+      "path": ".git/objects/19/a55cc0582a900eb3d9dd1c755d8a9b48ee17ed",
+      "before": null,
+      "after": "1036440c6101723c7c8052af1188934726c1ff5abe02076a5d797544e3cadc5b"
+    },
+    {
+      "path": ".git/objects/19/db71bcc16cb205828eba00a37e4b4cf1594d7c",
+      "before": null,
+      "after": "7cbd22a07dada20ea03c48bc739d5c249a5ba04410a6185f35259fb237709d9c"
+    },
+    {
+      "path": ".git/objects/1a/b4103b7129ab3a78b96c11d599dd11b4ca69a0",
+      "before": null,
+      "after": "24ad53e0a61211e14902aa4c6313b9a4e38509e85073362d9868d193b12569b7"
+    },
+    {
+      "path": ".git/objects/1d/d4acfa642c7f1132bf9aa8fafba85937a1315f",
+      "before": null,
+      "after": "f7bdc63728c90ba6305ab4f5f2fb3d9a7d337377518a9fc60dbbb2ccf8cd8e88"
+    },
+    {
+      "path": ".git/objects/1f/f6bdcb7151502dd58d86b79eb09c514d6ceaac",
+      "before": null,
+      "after": "037dc05aef6d97bdbaa426f03da0d441a51f829a990753656b53ebaf54a66940"
+    },
+    {
+      "path": ".git/objects/20/97108b53afb8a874dd33184a737aecce41f3a4",
+      "before": null,
+      "after": "d77006cc6cb839d1a31a8fd240b6ef91acb4417f5aed6490507a838ef8702f36"
+    },
+    {
+      "path": ".git/objects/21/7a6142dcbd92c1bd1b647cc3e3ea626e84833d",
+      "before": null,
+      "after": "4de4e3fc8eae62f9392c456ab6ec7494c183a89456ba8c1649a772527f1f9ee7"
+    },
+    {
+      "path": ".git/objects/22/4b64b1ef2333bc10a97872bd24e1100e44b00c",
+      "before": null,
+      "after": "70c037b9d1f69f3d4bd3435f94ef55f11d5358a2db1a1e27b4af9c2beafe3ccc"
+    },
+    {
+      "path": ".git/objects/22/4e12365b8673ae8c6c5ca7ae21333c30ae55ab",
+      "before": null,
+      "after": "e644af5e38146b63ff1e7c95b71d53271f36994357382a390c86e9641cf0eeb2"
+    },
+    {
+      "path": ".git/objects/25/3d41dcf99c41c302860204a285729cfa199dc1",
+      "before": null,
+      "after": "e8dd6acbcbdce1cf4114bf137ce94da06039e061f5e573191c9149928a360478"
+    },
+    {
+      "path": ".git/objects/26/e74f16cda8691214b21d024f5c16dc62fb15e5",
+      "before": null,
+      "after": "5df38d11a502774b746afcf174214c16646ade7452e3bde49c8dda22296aa3bf"
+    },
+    {
+      "path": ".git/objects/28/5ccb641c07f59b0cb98a3b8c6cdec9aaa4af27",
+      "before": null,
+      "after": "a3de6b8174c2915f8ac376b79f9ddc8d54a40dd898ba7fb1dc8fa315b9cf9935"
+    },
+    {
+      "path": ".git/objects/28/8b94fbefaddca8b7fc0eef582939d1042bc4ed",
+      "before": null,
+      "after": "96110d0ba935967e3142d7cb0ab6d9f333b478a5d17a6b388ed563859c6ade00"
+    },
+    {
+      "path": ".git/objects/2a/c9848095de6cd693015f60faf0e59fc12ebcb6",
+      "before": null,
+      "after": "3bf64629702909794c22dd660f1850f8b6aa674b90afd880fc485ab56615b9ce"
+    },
+    {
+      "path": ".git/objects/2b/2b9eaa8c939cce1b5b92d9cd0b46fb5d06ef6a",
+      "before": null,
+      "after": "9ff7a8892fe5eb5fdf144f123a39375d55ccea7866e39bbc717d02d247fe44c3"
+    },
+    {
+      "path": ".git/objects/2b/488532cd5078644d483c050c2d7822aee5379e",
+      "before": null,
+      "after": "f82f817036d8641ca48275a2dbf607f9f681ba9c139abb520d08ee0d73434a61"
+    },
+    {
+      "path": ".git/objects/2c/b95711486a096cae4aaf6173d85c0b9662ee55",
+      "before": null,
+      "after": "4879a29c139d85cd72e726678ad56856ef0cbf77ecc24837c7eb3f3232bc7345"
+    },
+    {
+      "path": ".git/objects/2e/5f3e4ae6ff578c527095b7c53583719aa928cd",
+      "before": null,
+      "after": "9a89512331358e49f35d2a791a42d4ba4e31ebba015bf559a492c02c6ddaef13"
+    },
+    {
+      "path": ".git/objects/30/2ffe27fee6e937ceca89ce9ccd2a5c4b30c397",
+      "before": null,
+      "after": "0cf0666aba243e316c8da7f8a773f8d36336e6d09e9b75dc255f53fe48472d10"
+    },
+    {
+      "path": ".git/objects/31/eb495c3c6370b57b968c42fde46115b399f55d",
+      "before": null,
+      "after": "16a9b93b6f655d3ae694197ccc03ac9864bee66dc63b0b8b7d61ed2cfff4a056"
+    },
+    {
+      "path": ".git/objects/32/b087a0c6481f1fc5bfcb3f5c308bb70e882b24",
+      "before": null,
+      "after": "2302709bc6c99513838ef438faf71faee1f4a27be6f6656f09490ff75be37397"
+    },
+    {
+      "path": ".git/objects/32/bd530441bbcde09b454de7b63c3266cee55f46",
+      "before": null,
+      "after": "5b336c8fe619cb46428ee4dd8f1d04d7c35851f5d1c1744fe6512b9aec5e01a4"
+    },
+    {
+      "path": ".git/objects/35/1969e6c9270bc1e0fd113b887654af8d205cfd",
+      "before": null,
+      "after": "77b4f0e869d2fab6b71c82169b3f2f5fb157a6879167fbc66bbb2eaec005f6b3"
+    },
+    {
+      "path": ".git/objects/35/4751cccbaf71e7f0c9e74ba81a5eed42e09cd7",
+      "before": null,
+      "after": "5b173d4e48c7b4becec176e82891837db06f44e39d5da7373a94168f2b5a6a45"
+    },
+    {
+      "path": ".git/objects/35/f02d5f2f881ac0c1eecbdd25325aad37cdbd6e",
+      "before": null,
+      "after": "ad56434e89c65475782539da367d7a844959ad7042a9a1e5c8604d4897756dbe"
+    },
+    {
+      "path": ".git/objects/36/3e7e05ef580a8326dc5ff0d42c26d4cf02bb1f",
+      "before": null,
+      "after": "7710d114fa56a1f2359a8280b1bcdd8dc12a73b721f5dcdad34c5a3cba29ab5c"
+    },
+    {
+      "path": ".git/objects/36/f97bf0decfb3e9d651cf4013b819b52a0c1942",
+      "before": null,
+      "after": "d2628ad3faef34fdda164b09aa7b46b97e31057c8466648da4e97a15b11b0fcc"
+    },
+    {
+      "path": ".git/objects/38/a62132be3d22a65c18ed4a516d3073be7c1950",
+      "before": null,
+      "after": "ab8440cd1ee519a7323d7935976bf3063c83b75970d55a0ceabebcbdf0030f11"
+    },
+    {
+      "path": ".git/objects/39/f962cec8563259f7f844f0ffcde86606e2434a",
+      "before": null,
+      "after": "081091ff0b27832fa4009ca36e887c2851f0cdab3ec40814ad62761497100a57"
+    },
+    {
+      "path": ".git/objects/3c/1f6ad200f88b28da65d241ddb0378da73f535e",
+      "before": null,
+      "after": "c1c167fbffa1efe6f4e7e4d8766cc20d9c4d34c62531c2102583c161d9f0c204"
+    },
+    {
+      "path": ".git/objects/3c/98bfd1508ae8e07afff0d40c9dd9ee0f56a3ca",
+      "before": null,
+      "after": "13973496ef8370162a94d6dccca6b6e71725c53fd18eb3c8601a26a27f254466"
+    },
+    {
+      "path": ".git/objects/3d/bc1ca591c0557e35b6004aeba250e6a70b56e3",
+      "before": null,
+      "after": "70a04d94b2d65ea617f1826c663e744e21dd7cbc2467bc41391a9e0ebdf1af94"
+    },
+    {
+      "path": ".git/objects/3e/ba535543d1cfcb2eb16cf6816ad516debd0df6",
+      "before": null,
+      "after": "aa558d3461aa6eaacd3c7d5f24a89f7ecf2db2bc5960b439492631f32a438a46"
+    },
+    {
+      "path": ".git/objects/40/1fc3a0d8b1a941edce5b411587208783e016ac",
+      "before": null,
+      "after": "cb533c283ceba27d5983e6e714850a46178bea6f1ff6b8e34c5afc972e26d3fb"
+    },
+    {
+      "path": ".git/objects/40/52b58918700aed020e733b5b7217d149da3d71",
+      "before": null,
+      "after": "1d34792a24cc801937f2c1d3d12d4a605d3688fb3043e3b6799eaf259e44f7b1"
+    },
+    {
+      "path": ".git/objects/42/94c08256ecc4cc102b93974b97f70ed0c383ee",
+      "before": null,
+      "after": "be1f89f4e5cbc3d786dada6309c717aa7735d111ab335224f8f5f80125545ab5"
+    },
+    {
+      "path": ".git/objects/44/8cfa5917e47c7f17f847555cd1d9f46474fe3e",
+      "before": null,
+      "after": "6374e458124279e79852f2c3a67772859877ea13e57e0b29decba48925c5b3ea"
+    },
+    {
+      "path": ".git/objects/45/5ba2cb9a5f3a6ff9734b7b6d7bf272905657e6",
+      "before": null,
+      "after": "a6cfcfdba1ad609699af0c7a0d642254e8c264f0b9e810cca25b061f308d9a76"
+    },
+    {
+      "path": ".git/objects/46/04d508fddebc5dd934ec10c60669470d5c9b31",
+      "before": null,
+      "after": "04d653a6b569292ee3301d8889039630ca9b35fb4113ab5dde3ef3e3c4073bd3"
+    },
+    {
+      "path": ".git/objects/48/8893793439f9e8f9cca5b08aa3bf39e8484184",
+      "before": null,
+      "after": "1138acce84ddfa3003943193ad81e842c986a15a7d85cc05beb76a5ca26e2082"
+    },
+    {
+      "path": ".git/objects/49/0219513ab9398942b2e7c6fec9bc94203e19cd",
+      "before": null,
+      "after": "4df3ec4428c3721c6fe9d7726739c47fbb205fa646511f53c9a7398ffa128d15"
+    },
+    {
+      "path": ".git/objects/4a/878766be07596e1b1cabdbe3e27eaaa3338464",
+      "before": null,
+      "after": "71b0854aaa7f947debdd05c0745fa79ea76a42efdbaaf5aef222c5a044093e54"
+    },
+    {
+      "path": ".git/objects/4a/fe24bee1aec261ba1ea0f0af9d67ef377bf336",
+      "before": null,
+      "after": "5ca3d85905d0151f8346616a159a7e28af5e2f00922ca95c2c97082562ea31a8"
+    },
+    {
+      "path": ".git/objects/4b/1230f3adadc7876b1ccdc791040a0468a22388",
+      "before": null,
+      "after": "87954ea14962c0a5b5a9d09061160e211ff6ada15a09abbe5906ad562f1cad2b"
+    },
+    {
+      "path": ".git/objects/4b/c38a5d0f774bb520def536523c9daa63edd0a1",
+      "before": null,
+      "after": "0f056fb847ff7ba5e9a4cf231dcdaf0cdcb4f7f6b9b445945868e54535545e6b"
+    },
+    {
+      "path": ".git/objects/4c/6f39b32720d0b0f4714b3fe439921a3311f410",
+      "before": null,
+      "after": "f5f0fa127b2135d6133bdc3f8bd9d0dd15aff48a85c04a51f1107e372f0f82c7"
+    },
+    {
+      "path": ".git/objects/4d/abda1d2d777813b7e0246691a359b38890ee82",
+      "before": null,
+      "after": "85c1537894448529363ba2a6a33404d2c648757e8af226f17c5e941e4b53d419"
+    },
+    {
+      "path": ".git/objects/50/9a53092951b025f25526db670e37fc0f320120",
+      "before": null,
+      "after": "6ff600744d72c33deb0a2843105bd2e551826fc05a20ed113bc45a1e00dd62fa"
+    },
+    {
+      "path": ".git/objects/52/98da07e76d8ea07e4b4955da9cb8219c2dd206",
+      "before": null,
+      "after": "203a03f86884779022a81d9cf7e4fdafe1be4329fd30219651eca2370228af4f"
+    },
+    {
+      "path": ".git/objects/52/9f270a5f7644bcda130ba8a4d7e5a27f558364",
+      "before": null,
+      "after": "a5e72fd3f05447b2b53b5dcbb8ed8cdd7e58d28653b932df6d5da30d9a6caac9"
+    },
+    {
+      "path": ".git/objects/53/d375e1cb7a40a5a1715af79b7a0c6180fb6842",
+      "before": null,
+      "after": "baf1f53add4076127d2d649f77341f0c499d7a623d8c78235041ba88b212fd76"
+    },
+    {
+      "path": ".git/objects/54/4d68d8d312a516aaa1a2199cca5f9c2f980396",
+      "before": null,
+      "after": "d8c4a177e3ae7955db8107bd8c425199d80c611a1a41b91f62daf595e0e7fd79"
+    },
+    {
+      "path": ".git/objects/55/c6073cf63ddafd07854778ed0270dd245edbfb",
+      "before": null,
+      "after": "2e19d9d63e96e8bb249f70f8eb5e68f95e2c51c75657b284dfd6c68f63ab065c"
+    },
+    {
+      "path": ".git/objects/56/4b637663795a952be5282633a6e576c4ffb687",
+      "before": null,
+      "after": "9dfe5f69362b67a370788a4cc1957a938f466c9b5c1646bd1e6b1b32c0b55a9c"
+    },
+    {
+      "path": ".git/objects/56/b1196cfbf3baad232d21731bf77cff6ae5bd87",
+      "before": null,
+      "after": "f4233f94f5b51c517233d9335f41ac7921b60fc86790d66157d03e552e3985e4"
+    },
+    {
+      "path": ".git/objects/56/d88680de61fb51f0be652d887a3c8565c1864c",
+      "before": null,
+      "after": "a3582213bd36b01745ba269bafdb43daffb975c194680cd811e2657c6655b068"
+    },
+    {
+      "path": ".git/objects/57/e3dcf95bf903e427a44991908a30f855a42f2b",
+      "before": null,
+      "after": "83ff642326c05c94791ec9edcae210100184390c9a30692699e67d3902894df4"
+    },
+    {
+      "path": ".git/objects/57/fa38c6e207b34a9f9a0f40529b14a6c2bafca2",
+      "before": null,
+      "after": "c7722eeb4c8c00c6927197db10e33b98a90b02d795d4f71e8ad4b8c55932c3b9"
+    },
+    {
+      "path": ".git/objects/58/b13b265e828de67ed597aea7b03b670955cbde",
+      "before": null,
+      "after": "a69f5344093e82e7cf2cfd5a7c930989bc9804e8538b558c07253badd6ea833c"
+    },
+    {
+      "path": ".git/objects/58/ef03efb51ee1865a483d6437c2fde7bb374586",
+      "before": null,
+      "after": "25d9afdf408d0203cc2177d0de07849f154961b228f8f99df1cd91ce62324105"
+    },
+    {
+      "path": ".git/objects/5a/936c9ba1bb6d0a993b92ed76701d54557d76d7",
+      "before": null,
+      "after": "9857835436cf1bd573f6d1bdb7ba2b46d1fa55e12879ab2925c909daa706374c"
+    },
+    {
+      "path": ".git/objects/5a/9982cf1867317bce08e712454828b4ab378b3e",
+      "before": null,
+      "after": "437c662753bead5268e4dbf5ebc66bfa4e982fd1e33b6a1a30bd1bf13bd0ecd3"
+    },
+    {
+      "path": ".git/objects/5f/8779960d020ade2c5be4f87ca85def14002e8b",
+      "before": null,
+      "after": "c421614b0f4823c7b68af1fa05eefc89e8d096c89ccddf75131bc3cd90f9cde5"
+    },
+    {
+      "path": ".git/objects/60/48ffe8fee6842785d8836cac5fe7651704ffee",
+      "before": null,
+      "after": "2260ac57b66bd72051a45ad20bf3dbe905208faf53946aa8f13b7dba445a2d0d"
+    },
+    {
+      "path": ".git/objects/61/3b6b3368648a9b94e9ac5261615d8a020abb7f",
+      "before": null,
+      "after": "3f139d4624bb5b56ca904d0705f4b9b99333a16adc25dda1fe30d0688091063e"
+    },
+    {
+      "path": ".git/objects/65/82f38526383fb67bde4b71260229b629a77164",
+      "before": null,
+      "after": "11e13efa192479141afeae929817646cb1697a492cada407323e7cc4cfec16ca"
+    },
+    {
+      "path": ".git/objects/68/4b2608a97426b9193f2c8922bc35bf9f89149d",
+      "before": null,
+      "after": "6897722d7502a005c9ad6c59bd9c98c9992b2a333940288d8598645b2ddfb24e"
+    },
+    {
+      "path": ".git/objects/68/7f2c6d10d6927d5f9fa5684fd9c9a7a1e45599",
+      "before": null,
+      "after": "beeef396bada7c5862e7bcdbe4dc8fa66c970455ad5cf092d64f3cde2d0817d2"
+    },
+    {
+      "path": ".git/objects/69/9e1e762bf9736b98a90dab701f68f587cb0f3d",
+      "before": null,
+      "after": "108edb2a08275dc983c1a52d93dfdbd0dc531d4d59947282cd49f03c40e914b7"
+    },
+    {
+      "path": ".git/objects/6c/443812788e4f6b7a6811502f4d89eb57aeb124",
+      "before": null,
+      "after": "4188d6a162e4800612be1a3c9e603ac4af81fb4f36d6ef0b19fb2a14add0d6d1"
+    },
+    {
+      "path": ".git/objects/6e/9c7b5422a7b99a28c543eef410125fdb7fb6b4",
+      "before": null,
+      "after": "5f725e3b03f4d10483cb6b2aca1849d50afc08dcd381bc3d6c91c7bf69f2b917"
+    },
+    {
+      "path": ".git/objects/6e/a477affb1d7b5684bfce48e423719ab1ee867a",
+      "before": null,
+      "after": "99fd7939d3734a14d408343d8298ab25c0eaa758ce8d2b7a8576cbc6d3854bd0"
+    },
+    {
+      "path": ".git/objects/6f/7e403bb99165a6a721949d750e522f06ce5cb9",
+      "before": null,
+      "after": "ec3b1c7bedde808e53ead576739dc0a7ccf39968c4837f9941f4bbd91889a794"
+    },
+    {
+      "path": ".git/objects/70/b62a07acdb614df22158aaf61755756dad12c6",
+      "before": null,
+      "after": "45a2c02ed731f06166d54de6c71c405f8b3ac8ed3570832e36d98377e67c0918"
+    },
+    {
+      "path": ".git/objects/73/7490993ef6e6136e27834ed5461047d471400c",
+      "before": null,
+      "after": "8b17469ac7a4fd163a674d035828e49ff672219b97b45a1c624d72b79a3cb9ff"
+    },
+    {
+      "path": ".git/objects/74/0bf1484b7d7c129136fd1bc5d4a6e0b43857bf",
+      "before": null,
+      "after": "1318369400a2fe0061246cef53f16dd7586c346745a298d1bb9a311c6d8d0b2c"
+    },
+    {
+      "path": ".git/objects/74/158e2e58328020f16fde7ada7c04d6672880bb",
+      "before": null,
+      "after": "68ae14a3af4745289001b899892746affe7655f94d546b8b86e0077b1dd604ac"
+    },
+    {
+      "path": ".git/objects/74/34a809eedb3000d2cf23220fd99eeb42068e21",
+      "before": null,
+      "after": "b2fdea9033e685a61172cd56acc5d22e173a723521ef19964464bd92150d1807"
+    },
+    {
+      "path": ".git/objects/74/532eede9aa954c90f1f16316cc82a5d5cfa18e",
+      "before": null,
+      "after": "bc63d0e83cac96b9fc3aaa1bcbb8d119628ec2ccd1c0edded3ed28b1542b0df1"
+    },
+    {
+      "path": ".git/objects/74/d0d1f94d33c39bcf71e4fe27deef3b28cdceae",
+      "before": null,
+      "after": "38fc7f99a3324d42262a7afc83e414adb00f3610644dc75e19e3b0421e5c7088"
+    },
+    {
+      "path": ".git/objects/75/2917f59061d499305acacb2b5d5bec27387094",
+      "before": null,
+      "after": "5d366d501615e71a1e0b428e3cf10d39b9a6e666cece967fe1641eb356d47286"
+    },
+    {
+      "path": ".git/objects/75/a9dd17edb9a6f0cacdc5001f6b036c02232269",
+      "before": null,
+      "after": "3737e3f91866f9802cf5ae5e1bc80a3095943d5daa262edf8d6e475d0587f0c2"
+    },
+    {
+      "path": ".git/objects/77/993c83808988aa30f390b1855f20be377620f4",
+      "before": null,
+      "after": "359847fbb41f7def82c793995ce54a4dfaa1899401b1ae44b8824a1c0f4d132a"
+    },
+    {
+      "path": ".git/objects/77/b75aaa21909c014439a60c7d0208e998456633",
+      "before": null,
+      "after": "932c7997e5b37901924706f2b3adb8d84b9e52b8d7c5342288689af57d0496b5"
+    },
+    {
+      "path": ".git/objects/77/dfe1acb4ba70b9a6a4052a19a01d48b970a868",
+      "before": null,
+      "after": "dceb44e3a8fbb33db48fb5f3b0c52c3c9a3155ee495f48ca1dc3156500a33e57"
+    },
+    {
+      "path": ".git/objects/78/234d4a1f9364fa932ed31ab5f2529ef6bdf3b1",
+      "before": null,
+      "after": "65a8da753ed83925ca1fc003f97047fa7c8c435a722e35d81e48f78c93e9b087"
+    },
+    {
+      "path": ".git/objects/78/660ede98395fa94a072a5ce6335a635a5934f1",
+      "before": null,
+      "after": "cadb2bdd1a94adab9be45df15ecf70583de3cb7608bb910d2b344895c3575df8"
+    },
+    {
+      "path": ".git/objects/7a/0f1e5a7ff4be66827923a940fe4fdb275f0950",
+      "before": null,
+      "after": "6484fef23a9924afd67d83c92ccab498279404e999d0138ceeef0f50da45b89e"
+    },
+    {
+      "path": ".git/objects/7b/64d28aeb8a9cd48c78f16ba78d773ac9dd5cdb",
+      "before": null,
+      "after": "3cd5bdca00056e573830dc399665a290e6804f878d4f4a55bd1d1e71506dad36"
+    },
+    {
+      "path": ".git/objects/7b/838028292930db6d1104bbfd6111308ef49891",
+      "before": null,
+      "after": "04673abffcb4aedd135d64ec253de72d1327f45664160d914f1913d36f9763cf"
+    },
+    {
+      "path": ".git/objects/7b/fcd72c0e415a87cca5fa2bf8288072255ae6db",
+      "before": null,
+      "after": "a4e8e8e1c4acd01018a5ee3000a17a52818a826c84f9b3f361db1fe3ea37f53c"
+    },
+    {
+      "path": ".git/objects/7e/e96b4b79e953466382acc8e1db07e4e1bc690b",
+      "before": null,
+      "after": "bfdca9ba03d144dda48f70b43a61355239795fbeb6efe2bb74858d920f3ee5be"
+    },
+    {
+      "path": ".git/objects/7f/ad4470330960e129a2c18c1073fe827f6482ea",
+      "before": null,
+      "after": "e5f385a43868c35131492b33549174757bb2163c3354c25d30939bda18a2fe7e"
+    },
+    {
+      "path": ".git/objects/81/e87ccdc95fcbf3370cb7efc7b946fb67a7d5d9",
+      "before": null,
+      "after": "58017936fc623e9d0cfa92835e25e6f374a1db426aa2385cfab27d58126bc131"
+    },
+    {
+      "path": ".git/objects/82/e4f2ac5a24330826cd788139ea91e24b7cf2d3",
+      "before": null,
+      "after": "a4565988220a5bcf656187e9919eff8659696e987d72931c91a6a6d17b252be4"
+    },
+    {
+      "path": ".git/objects/83/b30b94fcf62a2de1f4aaf5bb142ed5781e5747",
+      "before": null,
+      "after": "51c741e40f56c2b5c5f482a02856afcbffe681614be761d87376554718001667"
+    },
+    {
+      "path": ".git/objects/84/1b6c1fc03a17bbb4d0484f8a7092347300237c",
+      "before": null,
+      "after": "33dd434fbb3e1671c7204682511c3e91ac6aa74f7f71972e6072f239390eeb97"
+    },
+    {
+      "path": ".git/objects/84/95c68f330e53e0f5d0f9a74537c75a6d6bbad4",
+      "before": null,
+      "after": "dcf865e22cc0f972a2d3b25335672f916d8c1b875cca18b974b7ce68c81b4718"
+    },
+    {
+      "path": ".git/objects/84/cb1de8f83a171fd98b17101b19aab4f7b93d00",
+      "before": null,
+      "after": "16f8b8ccdd2e201d6e491d9eceb4d056481d10045da0c3f968e7c4b5aac6eb21"
+    },
+    {
+      "path": ".git/objects/85/53be41c5605c69ca6d103225d15cb218cf8d57",
+      "before": null,
+      "after": "b09cf643e3dc0de201550dd6e2c40874f70b2b7ab4b632848d788b4a05b001dd"
+    },
+    {
+      "path": ".git/objects/85/d80c6148e2b92beb5e0aed26a481de01d1ecdb",
+      "before": null,
+      "after": "e18737ab24d0b8496e20c73b4b185b3797843cb6207bd4de7ccab8842832a6be"
+    },
+    {
+      "path": ".git/objects/87/4a8b82c98c3ac2beee8ba4172bd45dbcb3d4bc",
+      "before": null,
+      "after": "8aa351de43ab9e37c1db3451a5f3e295aa3be5d5ae8b97a5a9c2b841897fbc6e"
+    },
+    {
+      "path": ".git/objects/88/448401910e630a6579b01679121ee2fa8aff9a",
+      "before": null,
+      "after": "46fc10d54691a31069a588e2766877d6081d51a3a8785f770a978562922ff50f"
+    },
+    {
+      "path": ".git/objects/88/74fb5a39487383b846fadfc4dd94ba0175cea3",
+      "before": null,
+      "after": "54f844dcb643cc6440a6d7c04742b46880fc5203e0ae2b778fccacdc906a06db"
+    },
+    {
+      "path": ".git/objects/89/59ba4e1b289da4eef85dd1a264b404589dd23d",
+      "before": null,
+      "after": "50505b7f0e469dab4a43173495fd0823e25fe127794294e2578a18529be67782"
+    },
+    {
+      "path": ".git/objects/89/853dbc0acd8de0ff7cc415217b8337c8bc36e8",
+      "before": null,
+      "after": "b8184379b38adf7f117c83e82c3435e9133131665b873f0aa45015de6d4407db"
+    },
+    {
+      "path": ".git/objects/8a/25a192c448b7a82d2595c9c978dc76ac9bffbb",
+      "before": null,
+      "after": "fbaec9a134c727a44541e4b92f8b675ee50b25453a0fa3c9d3e284103d367f9f"
+    },
+    {
+      "path": ".git/objects/8b/71f41b309431a458d1a98a1ec2958d9bf916a5",
+      "before": null,
+      "after": "5b8d8a7ec8e237e1be6cd3c5a694210672dc30ff03b607baafe7a8c597b3f16b"
+    },
+    {
+      "path": ".git/objects/8c/3149bc3099f7fd265338b8c979c5b0db5bd22e",
+      "before": null,
+      "after": "ade36170a69f6cafe3e7057f264e1bbedfc41ea4ceb02f6d03e8067713ebb9f4"
+    },
+    {
+      "path": ".git/objects/8c/bcdb1c933a47b6785107b87125f3447c24c8f0",
+      "before": null,
+      "after": "37f7dd4b3aeca361470cdb54ffce17b044f9c9e71aeae11cfd9d083d52c0c3c9"
+    },
+    {
+      "path": ".git/objects/8f/7cd8ae16438e9524594e630b95ab879f25fc65",
+      "before": null,
+      "after": "942a7ee9532088d4965ac3828862cca508e94f83766fc85209f2a6bfc17c9ca0"
+    },
+    {
+      "path": ".git/objects/90/9dc91814c50dd3abfe134ccd9cc2a97582986f",
+      "before": null,
+      "after": "20c02f2089ca4e046cbadad9f7fce67e2dac9d55892a69db32187def0a021ab2"
+    },
+    {
+      "path": ".git/objects/91/0303b2f1cbfcbddc2a000ce7c1d0948188d2bb",
+      "before": null,
+      "after": "0008d651fc33678282f6537cb7c2748a7f54546a9a9926c416bccdff1be82a4c"
+    },
+    {
+      "path": ".git/objects/92/29059b4eea8b537be0b2e1bcac6b437dcb631b",
+      "before": null,
+      "after": "1785bd6e663c880744d24f7a9bfed4d472f6ab727ef4baa45a7f12c3c67a9f20"
+    },
+    {
+      "path": ".git/objects/92/91ac925fd23ad8bbe0e2c27b7396728da29910",
+      "before": null,
+      "after": "e06e7bc1c6c40eaf791233c5332704953b2dc43adda31cd3afe72539556567bf"
+    },
+    {
+      "path": ".git/objects/92/b6f6108564649b207380054476d0b059875682",
+      "before": null,
+      "after": "1deaa434a6ee07221d5de9713e37850333eb2b22848849e0a6b2d915b5a5eac9"
+    },
+    {
+      "path": ".git/objects/92/c7f0b6feb4a2a0a18265a50043d45a026077e0",
+      "before": null,
+      "after": "c2f4f4839f507b08fab1f3e2b2716ec21373b670ab19910dcd033067a718029b"
+    },
+    {
+      "path": ".git/objects/93/369eb36e873b575017729e439bdcba71fdb937",
+      "before": null,
+      "after": "62de928f701303dbcb6b27a623dc8a5686b507c11b03453d54e94fee27098ce2"
+    },
+    {
+      "path": ".git/objects/94/6dc3aefd9a7db03f261327911c8b506c4d7814",
+      "before": null,
+      "after": "9913839ea1f543afc8f7d429a3f33485324f8cc7bd4c09582dbdff75981e0568"
+    },
+    {
+      "path": ".git/objects/95/5dd15c3421d97845d8e346563c951efaa5c4c4",
+      "before": null,
+      "after": "75dfae18a4af09a1a723a05ae40e1ad0aec6fa3414eeeeeebd95e25fc5164c9a"
+    },
+    {
+      "path": ".git/objects/96/73106be2b8d98e065f1082bf396108d4438ba7",
+      "before": null,
+      "after": "b250e9d357390789d1b066c6c708ad5b4ce40b591e5fc1f520a4b59c08873058"
+    },
+    {
+      "path": ".git/objects/98/652118b6862120fb1a693020ad8654fe85851d",
+      "before": null,
+      "after": "c6f48cddbb58c32e491e97d0328ea9da5ce0c9ecf96ee89dbf53dffea4c3f776"
+    },
+    {
+      "path": ".git/objects/99/9ae421bf7a3753f78f3fb88f7f280821e14fca",
+      "before": null,
+      "after": "99ab0ae31fbe5f2024e6f778452429b3482e2dc80c3fafbbd397aa97fef6e345"
+    },
+    {
+      "path": ".git/objects/9a/324b5093b214ffa92cf6dbcf79a0675ff86faa",
+      "before": null,
+      "after": "5c8c073228a3ccd1baf66221cfab8be7f9f8b543bc4de72e50bdb8d9612598d6"
+    },
+    {
+      "path": ".git/objects/9a/63a2824c417eff4fa2fa3056973d657c331f45",
+      "before": null,
+      "after": "41a5f89ce88ea05d79044cbfb600fea066d4003b824108ba80e601991b1043c8"
+    },
+    {
+      "path": ".git/objects/9e/2a243b0ad0c0a9e827adba70b27d8cfd6b211c",
+      "before": null,
+      "after": "e6dd7152680d97712b3f1bde4ffad6dbd23939f249119bd3e892146f8dcd2b3b"
+    },
+    {
+      "path": ".git/objects/9e/525869268e2f8c4367461d6b1c58f2e21ed107",
+      "before": null,
+      "after": "cf5438369cf1e591129de0720c0661d120848705313dac40dc9649a53acb548e"
+    },
+    {
+      "path": ".git/objects/9f/22f1ab0fafd348ccec911ab8de7501a0bf1bc8",
+      "before": null,
+      "after": "39743da230c47c6ce36fa1cfa3fcd9b76f0a77eca6f37bd7b5d1a0aea40c96b6"
+    },
+    {
+      "path": ".git/objects/a7/b6286c69a339a7219357b17c698b229c077495",
+      "before": null,
+      "after": "9dc862cb4ca311161bf4804e4915fd0b6d19d56a783e4b49dd196c8a8ad3ce8f"
+    },
+    {
+      "path": ".git/objects/a7/e3e9ef0f5ff81371e69d337b2fe1159f1413c4",
+      "before": null,
+      "after": "de181fafe5baa44d4217cbdfe2e5dced21c4da045528dda1d37d373a1a750686"
+    },
+    {
+      "path": ".git/objects/a9/a2c6b2f37bd9e478a825379f417f855c6d2634",
+      "before": null,
+      "after": "88ba418663b28076b295d7161e0ff61387b66f873177701fd1f0810658633ba6"
+    },
+    {
+      "path": ".git/objects/aa/04becd0fe66bc7555d036f25caa8353bb32a94",
+      "before": null,
+      "after": "b366414be1aa2adefd30d741930003175d6c19456327ac0d0ddf4636e39783d8"
+    },
+    {
+      "path": ".git/objects/aa/c513b088bdc6fa52f50f58da364b3639a20fbf",
+      "before": null,
+      "after": "6809c5081502da840d7e7f80b8ea5c7eb85506af45aad312ffb693a06da98cc7"
+    },
+    {
+      "path": ".git/objects/ad/dfc9ac87d6bab9ffb90aba41449d36e3a0727d",
+      "before": null,
+      "after": "a06a62ef5a3705444adc506d5a7b16750c8f093a13fd6fbe279d45b19520ada0"
+    },
+    {
+      "path": ".git/objects/ae/e518303ab8ca9d64b24f51df2ec784913fc8a3",
+      "before": null,
+      "after": "95cadb0e472224dc3da4effd5b4765f5521f6b0f532880035b55b17a258eae05"
+    },
+    {
+      "path": ".git/objects/af/1afb81685ab1fd614f777e77a0fda81b5b6518",
+      "before": null,
+      "after": "3442c06a8c809c760e4dd4b85d36c57b36cd1a2138f355972d98396a47454b80"
+    },
+    {
+      "path": ".git/objects/af/29f62da7c6eece9e43cf212393922deb2fe719",
+      "before": null,
+      "after": "74ae97e02cec2be68741c13ca987e266d63cc52f986e8ff4ec5a915c3f322164"
+    },
+    {
+      "path": ".git/objects/b2/043a5274753969204af72264f386c09703257c",
+      "before": null,
+      "after": "4993a3b72fa4ce9f68a587021b5ac7db0d1c72a8ba8d75658dfe46dbadde8e49"
+    },
+    {
+      "path": ".git/objects/b3/11de87493f85cfd5425f83b39f5ac84e54312e",
+      "before": null,
+      "after": "09c36b111801e83fd6e51238452e7d824f89e881b140fc374cec4dea32f19218"
+    },
+    {
+      "path": ".git/objects/b4/67c33644446d7eda45c7647873006eb66627b8",
+      "before": null,
+      "after": "8df0d621dad5036268abbadcb89004214b21b7ea7c15d90e4d47a6804ee83d5d"
+    },
+    {
+      "path": ".git/objects/b4/a40566bbd2490e0ff0c5b2d613c1da3d9bc53a",
+      "before": null,
+      "after": "83a49d5e7ca17f03303d2e92f1804e546eb0d67339f1789a5a275a9db0771f72"
+    },
+    {
+      "path": ".git/objects/b4/c7772f34a9ecde0f4f09a3ab23901e187d73ef",
+      "before": null,
+      "after": "f0ba634e520cbd23eda55c5467c19699dc91db6525bff12f2ebbd8f942ad7221"
+    },
+    {
+      "path": ".git/objects/b4/e4d7ecb3243ebc9a3bfb801f6f6b4ea39c6d6c",
+      "before": null,
+      "after": "47959b65f73b63d0f9a5425147920a1d47db37fcd58acb15a02ca3877b2974ab"
+    },
+    {
+      "path": ".git/objects/b5/65fd11e828a135160d6572e4594b60d5fdea64",
+      "before": null,
+      "after": "3f7c2cd4e185b15ead32f932164675ae6caa2026096ee877d29107ff471ce7d2"
+    },
+    {
+      "path": ".git/objects/b6/68a9b0c9217166b1a5764bbd8c0e89df193ce9",
+      "before": null,
+      "after": "d9cb8e66a07a877848c3f491da7353f17187e90408a5225de7adf2fe6484cedb"
+    },
+    {
+      "path": ".git/objects/b8/acbb6f48fb1be7359006722789750e074920a8",
+      "before": null,
+      "after": "e0e420deea8885378d443d6fcbe9bb9e6c68fae5f9951b58a3b04766ac34225e"
+    },
+    {
+      "path": ".git/objects/b9/4a2c40bac6bb0335c1c453a1ef54889fcc512c",
+      "before": null,
+      "after": "4ec82a79e819990354af98c834d14d9dfe8143d8d84218b65ba6a5eec7023a3e"
+    },
+    {
+      "path": ".git/objects/b9/61efa11418c157629d2602c8036f5ca3b9ea1b",
+      "before": null,
+      "after": "75279dae4a6919734ed827e03107f83aab17b5170292ae90edd74a96bf4cdee4"
+    },
+    {
+      "path": ".git/objects/bc/31b771d8cdbaa53d74b5d960bf5446b8dbfd70",
+      "before": null,
+      "after": "035e6b259a719e12ea38222a00f973ea17266d95637562c15965318439b7bd7d"
+    },
+    {
+      "path": ".git/objects/bc/651a4c7528fc3f1563f3ffa0960bed06788716",
+      "before": null,
+      "after": "3e749799e1476ce709562be0d84ae9376cd2fa7a7a74db0186fc0197924c61c5"
+    },
+    {
+      "path": ".git/objects/bd/4a858c80484df234e2ceba608a36fb619cd593",
+      "before": null,
+      "after": "1591e3d83426958a9efec0561961691d0ddc5c354742e05d31d94b1bfbbedc0c"
+    },
+    {
+      "path": ".git/objects/bd/8177ebba5675c78d5c1d38486c109265d3e48e",
+      "before": null,
+      "after": "adb4d387ba921ccbe401156a5b1f636301fde3ec6db751c009d178a82c4cd6e5"
+    },
+    {
+      "path": ".git/objects/bf/e5c87f7e7aa0a373eacaede38a3e9afb09cace",
+      "before": null,
+      "after": "306edcd1880052cbc172f9dca05c1ac92766dca5c8a15b56bc61f7a29a2af8a5"
+    },
+    {
+      "path": ".git/objects/c0/6e5f0a1f1d7b9a4c629440f7f309727038743c",
+      "before": null,
+      "after": "950408c508d19a438083381916660efbd3cee73a2defeeea8363902e1f826cdb"
+    },
+    {
+      "path": ".git/objects/c1/c2ecfcba9a485969b0337d00ba31db6e2d34c3",
+      "before": null,
+      "after": "4a7e122a141d96f13e8344fef6381e7928f1e87534ecc8f0e0686d7ac60a74e8"
+    },
+    {
+      "path": ".git/objects/c3/4adfed9aa83d09d6658a77d7808ac468b51044",
+      "before": null,
+      "after": "deba390e6d92c7fc299095ee90b0c0fa5eac9219d7254a654bd0a9fc39e52c32"
+    },
+    {
+      "path": ".git/objects/c4/643ff4e25e25473c4aa6c4443efa0d16ebeb0a",
+      "before": null,
+      "after": "558cc2bf2920c4166e8b92dd9149435c10c59f8a180ce9155f8dd3e94ceafb4f"
+    },
+    {
+      "path": ".git/objects/c4/e7c1aaf68e5115a1269e2ba06d579f94476b02",
+      "before": null,
+      "after": "01d26a5d9979a671f95ced37ecd8fab297db6604d04e7125c248ed63efeaec26"
+    },
+    {
+      "path": ".git/objects/c5/c31d05d259e570f2daf09cb7db464439753a69",
+      "before": null,
+      "after": "3d6aab9f45d0079ab33476231b586ab793d2cfb9dbde1d7861a8744f9c31426a"
+    },
+    {
+      "path": ".git/objects/c6/97a22d14bc95a03ce02c427c3a7ea42b872eb2",
+      "before": null,
+      "after": "c9a07f86e1de018a94a468d94e83a92c456e40000ab92bc700776afc04e43b8b"
+    },
+    {
+      "path": ".git/objects/c6/bc4c800b3a84b0a5dbff49363c5a95e285d003",
+      "before": null,
+      "after": "59a78ec4b302c6758c63304a9c367ce5a4ee81eaa969ff126c1fa376a07f439b"
+    },
+    {
+      "path": ".git/objects/c7/c0a651e3e09047c1516669bea9367ae246ea98",
+      "before": null,
+      "after": "32b10423ca8b07608b5be662829b205e57e404cf060632257237eb13ee1b1efd"
+    },
+    {
+      "path": ".git/objects/ca/6a7877e235a951ffaae6775da521a9af1187bc",
+      "before": null,
+      "after": "b46535c1ec52237f1db04812edb7712c5d8b95edaec4b81fee5b8b8f5ca14b45"
+    },
+    {
+      "path": ".git/objects/cc/2c710f5f00fed0bd6ea6b6e85468a9c532fa33",
+      "before": null,
+      "after": "e7e4853258246c1f2ec0cc58d8c2e43f05008469972f409ec282609a452ca55f"
+    },
+    {
+      "path": ".git/objects/cc/a2cac14b841572e0f27ccdc81c73ca47d7e500",
+      "before": null,
+      "after": "4d2437276f2ff226c052d6858d917eba00be3c8845417f3b0922b97408b0c47b"
+    },
+    {
+      "path": ".git/objects/cd/60fae4bc3243f68820e1bada4dd868eaa88eb7",
+      "before": null,
+      "after": "b35477f47cdd8c3252789212828814d2a242bed497defdb972aaebab86f53259"
+    },
+    {
+      "path": ".git/objects/ce/11e01680abaf66933b46437f222fe54bfc4341",
+      "before": null,
+      "after": "1a4999f9e703725a97f1c28e05b0f28da778e35a56e78aebf35f817c754789a2"
+    },
+    {
+      "path": ".git/objects/ce/22cd054613c6fffeddeaeded264b65ab234e40",
+      "before": null,
+      "after": "473e9d1499b136d71072040aff02f8cd2907b91216397b0f76ade81840eb6482"
+    },
+    {
+      "path": ".git/objects/d0/915bf4c5bb534866f09d6cdd9fe51da73a3c42",
+      "before": null,
+      "after": "1319b46611b1ddc93b329964f7587a8fe1dbd5ee03dacd0e2709e256869cd2a1"
+    },
+    {
+      "path": ".git/objects/d1/24ac72a9de652171f432ee2010a686335edac2",
+      "before": null,
+      "after": "0552b335648a48600cfd05e2338154049ddb60ee33807ec87cadf3b579f4a5fb"
+    },
+    {
+      "path": ".git/objects/d1/76b4efd1843028638b0d0058bc34e9bcbe9b30",
+      "before": null,
+      "after": "158b8c8236326fc934aa6c76777cd56d8138f593ebc676ce5f7167208e4de10f"
+    },
+    {
+      "path": ".git/objects/d2/2cba13dda7624aef4b1fc00c33edb17b2668ef",
+      "before": null,
+      "after": "cd2c800723b3b682f5f31d9ee0afb76eac7197f0d828b6e4f715890592126f30"
+    },
+    {
+      "path": ".git/objects/d2/63f097b2536172927fde3cd446f3eec7eb5c66",
+      "before": null,
+      "after": "4ab2855a636b700fe87d12d2457d48be776aef2d25c4a0d5e16f19886e63ac4b"
+    },
+    {
+      "path": ".git/objects/d2/9d49ac4940d9a2b0a41251ae8cb199efbc50c5",
+      "before": null,
+      "after": "df1a39cd0a1436ca0d657aafb4897acf8b50457abde59655eb34caa8eff18ee5"
+    },
+    {
+      "path": ".git/objects/d3/c83a3fd7cf53108b18bb245f27843317c63202",
+      "before": null,
+      "after": "05bdd3ddbcb5dee18cd165d5ab415a6d162343cfc63d894f586f494f2e484bc1"
+    },
+    {
+      "path": ".git/objects/d4/eec01cdad92307a4c92ecac38b9815eddb0a5a",
+      "before": null,
+      "after": "51dbd4dd5f847d25526cc5ffc102afd4fa63dd437eba44d4d2b4b934858d8ede"
+    },
+    {
+      "path": ".git/objects/d9/13fa7342e6eb291c081b0159939cba3d87c9e8",
+      "before": null,
+      "after": "b7d23e60f63925ce31cc8ac95f7481172250633731051b06212b8e2376c20448"
+    },
+    {
+      "path": ".git/objects/da/9f086a8202b92e6b9d9875e603c0839075bf41",
+      "before": null,
+      "after": "49dad67f688ff9e63c60cddf53921a68cf158158d0a90ff9dbd7aec26cd9b3cd"
+    },
+    {
+      "path": ".git/objects/da/b8bb6a088ee440efc0deb20904baa47562863f",
+      "before": null,
+      "after": "f5ecb325a7ad6c2b95608e18cd053c0342935fffd989a4cfc2a7e41a611bd62f"
+    },
+    {
+      "path": ".git/objects/db/bfef85ac5fd601d0727531cfc6317d036b6d44",
+      "before": null,
+      "after": "310a550610140f69f8235ab2613cec4ae347c4b59abab855ec5cf3d0a5e20941"
+    },
+    {
+      "path": ".git/objects/dc/3a7ff816ec58bc121ee58a0db9c8d9b9c85b8c",
+      "before": null,
+      "after": "44ab5c28e30d5fadda1e3622e2dee78729fac427bbd94885990f4976079a1048"
+    },
+    {
+      "path": ".git/objects/dc/585d024da04aaa3eeb002db1649907fbbb7e94",
+      "before": null,
+      "after": "4832aed94e575545fdb78d502db33e07c3d147e47bd3d5a44743cf7092b1f66b"
+    },
+    {
+      "path": ".git/objects/e2/41e81a810a3eca674c1d083c677899ecf913c5",
+      "before": null,
+      "after": "e7a0f544a5cc4c003511f68eea813797329f5a8794136090049d377f0466ac0d"
+    },
+    {
+      "path": ".git/objects/e2/d62f9a202741905bdfd54decba4111c71d32c4",
+      "before": null,
+      "after": "c84f103d11aa86220a6461e17d8bd715ff2e69c58f5eab09dcb82ab1de4ed428"
+    },
+    {
+      "path": ".git/objects/e3/4cb59c8e643e380b6166f6e07420fa8b860b08",
+      "before": null,
+      "after": "c35521fa274eb93b90c908118e9cffb4ea50489fa1cb1883790491d2288cae5a"
+    },
+    {
+      "path": ".git/objects/e6/8f3a5f5a94f5d8b228b5a7616a58ed6a17bd9b",
+      "before": null,
+      "after": "2cd3b2c50d1c7811c425e95830fce3325ad5c2cb352818a04d7a65c69311b9f5"
+    },
+    {
+      "path": ".git/objects/e8/32475ad0777279a3d015916675834bdeb306cb",
+      "before": null,
+      "after": "98b45e45e12b6e2638c5debbd58f7983c3b3339ccba55fbf52f86cc93ffd8fc7"
+    },
+    {
+      "path": ".git/objects/e8/cf2174477c24220d25d21ff9071e305e2a54ae",
+      "before": null,
+      "after": "5f30391a95bb0f50a3cdec0b564c5e8c1083307f546010fbfe429e121dfe28ca"
+    },
+    {
+      "path": ".git/objects/e8/d36d36f65a4fb9bf002389d8c7eeffaf06d7bb",
+      "before": null,
+      "after": "be0999526e0740d0344bb0331abcc9d06723b1f18d3b0157193226e10f8d4505"
+    },
+    {
+      "path": ".git/objects/eb/09ed147e24511323a5a86e27e1897f9636b5e8",
+      "before": null,
+      "after": "ca587d592e7c51fb4e5f34de6473e2a52aa4aface7728f00fb5fcf6a5afab9da"
+    },
+    {
+      "path": ".git/objects/eb/4fdf5271388835f1f10b10ad91a75fe66cad8e",
+      "before": null,
+      "after": "4fa3b8e43c2460cd5a6b636dd53b06d6ce7116ada228bee6dcfa5d67b7efda17"
+    },
+    {
+      "path": ".git/objects/ed/fb6778099fe12e61efa88fbd9b7ce52113906f",
+      "before": null,
+      "after": "862ee21adc317c95ff89e4f2a58cd91ba2187b3b7160825b87e7d9cad6304ca0"
+    },
+    {
+      "path": ".git/objects/ef/0b0ade6b48f8b50a93df13599d237837eafd51",
+      "before": null,
+      "after": "cf282f06e10d95ac1f2bdc5f8b5fda90b1dd44d83c6f1d2cfec8a5ad7062582d"
+    },
+    {
+      "path": ".git/objects/ef/42b00a40a6c8c05b8da4d3547197648a199b30",
+      "before": null,
+      "after": "6fc0aef1c8027b18b5f156ebd817312a4f5904d782f3272cb9c2df8ccdcf6ba9"
+    },
+    {
+      "path": ".git/objects/ef/8d54026352acdc807dab4059a49043b8a6bb65",
+      "before": null,
+      "after": "3c79cb8be11c42677c855f2d575cff5bc22e31ae57b06af746a59f5d2fffeeec"
+    },
+    {
+      "path": ".git/objects/ef/ca9884dd53c326d8f1f1c635a29603b544cec7",
+      "before": null,
+      "after": "84e04e01971c2d2c9b7bcea7ccd26ae518a7c74392f2412b2eda7c795bbefd21"
+    },
+    {
+      "path": ".git/objects/f0/3ab9a64a54601bf0675ad9bc9bfe084681aa59",
+      "before": null,
+      "after": "60e356d17772c4afc06c2577e48f868d2a220f734c70cb72ae6b47ac214f35eb"
+    },
+    {
+      "path": ".git/objects/f0/8bfed2988989bad88c07ecaf38d18f2f774567",
+      "before": null,
+      "after": "9b8918f319743de8690a23638a4ad1b1ed68e37c30895c47ebc369d78f76d55f"
+    },
+    {
+      "path": ".git/objects/f1/3431beb684e63c27cdaec935db930322c1cd12",
+      "before": null,
+      "after": "54de850203fd5202ec4e1d7d78d452430d0f35a51a11341ef5e41fe7a9169443"
+    },
+    {
+      "path": ".git/objects/f3/37499e01a1bf1410f817cde364f3c8ad070716",
+      "before": null,
+      "after": "3b8f553eaa2aba1dc28625384dee01ebe7c1f957cb7adf954a7054b3bc545e26"
+    },
+    {
+      "path": ".git/objects/f3/3d1c2ad554bfb3640c0b074739b67fb73c9386",
+      "before": null,
+      "after": "7a4b5757a802b96bb67831587dde46e1fde677e949315d1291d3b854e3e40f8e"
+    },
+    {
+      "path": ".git/objects/f3/5226c528b386e9248b6aef3e2ecbdf88503e71",
+      "before": null,
+      "after": "5a7c209ffe19f7ff1d48dee2d8de505cd0754e24a02656fecd88e06b1534be4a"
+    },
+    {
+      "path": ".git/objects/f7/c025bc729145d3b3a44bafa4ae29fd1ff6c2f6",
+      "before": null,
+      "after": "1b360a8167b5928424b198e1f1908dea3991c4c63a821461a27003404b8fc5af"
+    },
+    {
+      "path": ".git/objects/f8/4e0eff849e4d27cc9d612a43239dccc2153ab8",
+      "before": null,
+      "after": "d5618274943621fe995a3ed060daba59c49a66fc02d38743ba9604df47daf2dc"
+    },
+    {
+      "path": ".git/objects/f9/3e4c876dafc1cd9940ddb4c2d0ea4b1c80c1ec",
+      "before": null,
+      "after": "588b3b4efe6e1e1491a0fdaec1a530219b185158421c47b184f577d126909a7a"
+    },
+    {
+      "path": ".git/objects/fb/2ad201545c6a6b2d02c43f82903ab2ffcd11d6",
+      "before": null,
+      "after": "c017424085fb7654c6ca45292a1487d6823357477911625916181e39c33a12d0"
+    },
+    {
+      "path": ".git/objects/fb/c1380ce21b8bb8f9a837d2580e581fe96876fc",
+      "before": null,
+      "after": "421583e64f3b58ec63329b6c6021bae31d58f76276cf901a8222326cffad7851"
+    },
+    {
+      "path": ".git/objects/fb/e5a1baf847838a533013ee89649f2408e45e1a",
+      "before": null,
+      "after": "4f072bae8817045aaf0b6d8e9eb2819ba5e1a5f6ebe072675fa55fb4c7b0f1f6"
+    },
+    {
+      "path": ".git/objects/fd/7667166c93d67da432d2a359520eede6bf9a98",
+      "before": null,
+      "after": "5cd2fb755d5f524c523e1cb957202398ebc3a85923e7bad7dc6f5101faa8f99e"
+    },
+    {
+      "path": ".git/objects/fd/f43dda9037f60a0b1d58ab810b2b02e3a9bf93",
+      "before": null,
+      "after": "b5a7fea262bcfe41ae13d0c1f1939e46e0dddf31838c8669d1c17b088eeaad69"
+    },
+    {
+      "path": ".git/objects/ff/c6caad81b5496445f446f53b91cdb92e8c9f91",
+      "before": null,
+      "after": "8c48869484fa882ab0b35a47eb0b7108ead01f0f1ae7ff27c189d9ec6cc3e874"
+    },
+    {
+      "path": ".git/refs/codex/turn-diffs/captures/1794724538818/70d83fa2-8ccf-41a7-a873-1f552426fdbb/base",
+      "before": "25d38471df85a98161bcabbae6accbfec38f900c2f756b5790d1eb50a9acfd06",
+      "after": null
+    },
+    {
+      "path": ".git/refs/codex/turn-diffs/captures/1794782084925/ace08fba-090f-4337-85d2-725f3a310c4d/base",
+      "before": null,
+      "after": "0725e2a60a066fd1913ac05458b567fee0365dff4b071f34a75351216754c335"
+    }
+  ],
+  "stage5_boundary_verified": [
+    "review/spatial-analysis-integration.cjs",
+    "review/spatial-analysis-stage4-browser.cjs"
+  ],
+  "stage5_manifest_verified": 494,
+  "status_after": " M package.json\n M src/App.jsx\n M src/components/Map3D.jsx\n M src/components/MultiFloorRouteTimeline.jsx\n?? data/space-analytics/phase1/area-analysis.json\n?? data/space-analytics/phase1/owner-reconciliation.json\n?? docs/spatial-analysis-phase1/stage-1-review/READINESS.md\n?? docs/spatial-analysis-phase1/stage-1-review/TEST-FAILURES.md\n?? docs/spatial-analysis-phase1/stage-1-review/baseline-manifest.json\n?? docs/spatial-analysis-phase1/stage-1-review/reproduce.py\n?? docs/spatial-analysis-phase1/stage-1-review/source-review.json\n?? docs/spatial-analysis-phase1/stage-1-review/test-comparison.json\n?? docs/spatial-analysis-phase1/stage-1/ARCHITECTURE.md\n?? docs/spatial-analysis-phase1/stage-1/DATA-CONTRACT.md\n?? docs/spatial-analysis-phase1/stage-1/RECONCILIATION.md\n?? docs/spatial-analysis-phase1/stage-1/STAGE-1-REPORT.md\n?? docs/spatial-analysis-phase1/stage-1/protected-inputs.json\n?? docs/spatial-analysis-phase1/stage-1/reconciliation-report.json\n?? docs/spatial-analysis-phase1/stage-1/unresolved-issues.json\n?? docs/spatial-analysis-phase1/stage-1/validation.json\n?? docs/spatial-analysis-phase1/stage-2/MEASUREMENT-CONTRACT.md\n?? docs/spatial-analysis-phase1/stage-2/METRIC-AVAILABILITY.md\n?? docs/spatial-analysis-phase1/stage-2/STAGE-2-REPORT.md\n?? docs/spatial-analysis-phase1/stage-2/geometry-validation.json\n?? docs/spatial-analysis-phase1/stage-2/metric-availability.json\n?? docs/spatial-analysis-phase1/stage-2/pre-stage2-inputs.json\n?? docs/spatial-analysis-phase1/stage-2/source-provenance.json\n?? docs/spatial-analysis-phase1/stage-2/unresolved-issues.json\n?? docs/spatial-analysis-phase1/stage-2/validation.json\n?? docs/spatial-analysis-phase1/stage-2/verify.py\n?? docs/spatial-analysis-phase1/stage-3-audit/AUDIT-FILES.json\n?? docs/spatial-analysis-phase1/stage-3-audit/AUDIT.md\n?? docs/spatial-analysis-phase1/stage-3-audit/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-3-audit/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-3-audit/build.log\n?? docs/spatial-analysis-phase1/stage-3-audit/check.py\n?? docs/spatial-analysis-phase1/stage-3-audit/clear-search.png\n?? docs/spatial-analysis-phase1/stage-3-audit/collapsed-summary.png\n?? docs/spatial-analysis-phase1/stage-3-audit/contrast.cjs\n?? docs/spatial-analysis-phase1/stage-3-audit/contrast.json\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-3-audit/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-3-audit/full-tests.json\n?? docs/spatial-analysis-phase1/stage-3-audit/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-3-audit/integrity-and-regression.json\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-3-audit/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-3-audit/observations.json\n?? docs/spatial-analysis-phase1/stage-3-audit/pre-audit.json\n?? docs/spatial-analysis-phase1/stage-3-audit/probe.cjs\n?? docs/spatial-analysis-phase1/stage-3-audit/run-saved.cjs\n?? docs/spatial-analysis-phase1/stage-3-remediation/FILES.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/FILES.md\n?? docs/spatial-analysis-phase1/stage-3-remediation/REPORT.md\n?? docs/spatial-analysis-phase1/stage-3-remediation/STAGE-3-INDEPENDENT-REVIEW.zip\n?? docs/spatial-analysis-phase1/stage-3-remediation/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-3-remediation/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/build-validation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/build.log\n?? docs/spatial-analysis-phase1/stage-3-remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/full-tests.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/integrity-and-regression.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-3-remediation/pre-remediation.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-3-remediation/run-saved.cjs\n?? docs/spatial-analysis-phase1/stage-3-remediation/verify.py\n?? docs/spatial-analysis-phase1/stage-3/FILES.json\n?? docs/spatial-analysis-phase1/stage-3/STAGE-3-REPORT.md\n?? docs/spatial-analysis-phase1/stage-3/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-3/build-validation.json\n?? docs/spatial-analysis-phase1/stage-3/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-3/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-3/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-3/pre-stage3-inputs.json\n?? docs/spatial-analysis-phase1/stage-3/validation.json\n?? docs/spatial-analysis-phase1/stage-3/verify.py\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/ACCEPTANCE-REPORT.md\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/FILES.md\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/REGRESSION-COMPARISON.md\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/REQUIREMENTS-MATRIX.md\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/STAGE-5-READINESS.md\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/browser-results.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/build.log\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/full-tests.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/full-tests.log\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/integrity-verification.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/all-floor-result.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/all-floor.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/all-floor.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/build-execution.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/build-verification.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/collect.py\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/export-comparison.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/final-preservation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/findings.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/generated-outputs.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/git-metadata-observation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/independent-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/independent-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration-settled/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration/integration-failure.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/integration/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/pre-audit.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/probes.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/regression-details.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation-integration/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/report.py\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/repository-comparison.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/requirements.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/run.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/source-and-export-probes.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-failure.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-initial/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-dark.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4-settled/partial-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-failure.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stage4/console.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source-export.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source-result.json\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source.cjs\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/stale-source.png\n?? docs/spatial-analysis-phase1/stage-4-acceptance-review/review-evidence/tests-execution.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/ACCEPTANCE-REPORT.md\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/FILES.md\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/REGRESSION-COMPARISON.md\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/REQUIREMENTS-MATRIX.md\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/STAGE-5-READINESS.md\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/browser-results.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/build-verification.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/export-comparison.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/findings.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/full-tests.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/integrity-verification.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/requirements.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/browser/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/build-execution.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/build.log\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/full-tests.log\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-arithmetic.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-initial.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/late-initial.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/late-initial.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/network-404.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/network-404.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/network-503.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/network-503.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/network-abort.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/network-abort.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/results.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/retry-recovered.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/retry-recovered.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/unavailable.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/unavailable.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser-resume/unavailable.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/all-floor-partial.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/all-floor-partial.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/away.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/away.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/complete.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/complete.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/execution-failure.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/failed.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/failed.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/failed.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/pending.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/recovered.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/recovered.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/recovered.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/results.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/superseded-failure.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/superseded-failure.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/superseded-success.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/superseded-success.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-browser/transition-trace.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-state.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/independent-state.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/integration-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/integration-settled/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/integration-settled/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/integration-settled/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction/execution.log\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction/stale-source-export.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction/stale-source-result.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction/stale-source.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/original-reproduction/validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/pre-audit.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/preexisting-archives.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/regression-details.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation-integration/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/report.py\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/run.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-dark.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/stage4-settled/partial-export.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/supplemental-browser.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/supplemental-browser/geometry-identity.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/supplemental-browser/geometry-identity.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/supplemental-browser/geometry-identity.png\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/supplemental-browser/immediate-away.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/supplemental-browser/immediate-away.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/supplemental-browser/results.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/tests-execution.json\n?? docs/spatial-analysis-phase1/stage-4-remediation-acceptance/review-evidence/verify.py\n?? docs/spatial-analysis-phase1/stage-4-remediation/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-4-remediation/FILES.md\n?? docs/spatial-analysis-phase1/stage-4-remediation/REPORT.md\n?? docs/spatial-analysis-phase1/stage-4-remediation/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-4-remediation/UNRESOLVED-ISSUES.md\n?? docs/spatial-analysis-phase1/stage-4-remediation/audit-reproduction.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation/baseline-verification.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/build-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/build.log\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence.zip\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/audit-reproduction/execution.log\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/audit-reproduction/stale-source-export.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/audit-reproduction/stale-source-result.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/audit-reproduction/stale-source.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/audit-reproduction/validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/before.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/before.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/browser-results.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/focused-tests-initial.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/focused-tests-initial.log\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/interrupted.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/interrupted.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/invalidated.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/invalidated.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/invalidated.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/other-floor.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/other-floor.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/recovered.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/recovered.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/recovered.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/evidence/useSpatialAnalysis.before.js\n?? docs/spatial-analysis-phase1/stage-4-remediation/export-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/focused-tests.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/focused-tests.log\n?? docs/spatial-analysis-phase1/stage-4-remediation/full-tests.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/full-tests.log\n?? docs/spatial-analysis-phase1/stage-4-remediation/pre-remediation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/regression-comparison.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/report.py\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence.zip\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/browser/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/build-execution.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/focused-execution.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/integration-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/integration-settled/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/integration-settled/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/integration-settled/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation-integration/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-dark.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/console.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/stage4-settled/partial-export.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/review-evidence/tests-execution.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/run.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation/source-integrity.cjs\n?? docs/spatial-analysis-phase1/stage-4-remediation/source-integrity.json\n?? docs/spatial-analysis-phase1/stage-4-remediation/source.diff\n?? docs/spatial-analysis-phase1/stage-4-remediation/verify.py\n?? docs/spatial-analysis-phase1/stage-4/ANALYTICAL-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-4/ARCHITECTURE.md\n?? docs/spatial-analysis-phase1/stage-4/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-4/BASELINE-DEPENDENCIES.md\n?? docs/spatial-analysis-phase1/stage-4/EXPORT-SCHEMA.md\n?? docs/spatial-analysis-phase1/stage-4/FILES.json\n?? docs/spatial-analysis-phase1/stage-4/FILES.md\n?? docs/spatial-analysis-phase1/stage-4/MASTER-SPECIFICATION.md\n?? docs/spatial-analysis-phase1/stage-4/REPORT.md\n?? docs/spatial-analysis-phase1/stage-4/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-4/authorization-provenance.json\n?? docs/spatial-analysis-phase1/stage-4/baseline-verification.json\n?? docs/spatial-analysis-phase1/stage-4/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-4/browser-export.json\n?? docs/spatial-analysis-phase1/stage-4/browser-failure.png\n?? docs/spatial-analysis-phase1/stage-4/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4/build-validation.json\n?? docs/spatial-analysis-phase1/stage-4/build.log\n?? docs/spatial-analysis-phase1/stage-4/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-4/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-4/building-dark.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-4/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-4/focused-tests.json\n?? docs/spatial-analysis-phase1/stage-4/full-tests-initial.json\n?? docs/spatial-analysis-phase1/stage-4/full-tests.json\n?? docs/spatial-analysis-phase1/stage-4/integrity-and-regression.json\n?? docs/spatial-analysis-phase1/stage-4/partial-export.json\n?? docs/spatial-analysis-phase1/stage-4/pre-stage4.json\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-4/regression/browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-4/regression/integration/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-4/regression/integration/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/initial-attempt.json\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/integration-remediation-failure.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-4/regression/remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-4/verify.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/18-FAILURE-ACCEPTANCE-MATRIX.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/ACCEPTANCE-REPORT.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/ACCESSIBILITY-PERFORMANCE-AUDIT.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/EXPORT-AND-SECURITY-AUDIT.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/FINAL-ACCEPTANCE-READINESS.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/INTEGRATION-ACCEPTANCE-MATRIX.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/REGRESSION-COMPARISON.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/REQUIREMENTS-MATRIX.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/S4-AR-01-REGRESSION-AUDIT.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/SCIENTIFIC-INTEGRITY-AUDIT.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/UNRESOLVED-ISSUES.md\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/accessibility.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/audit-baseline.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/build-results.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/export-security.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/findings.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/focused-tests.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/historical-failures.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/independent-browser.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/independent-tests.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/integration-acceptance.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/performance.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/regression-comparison.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/requirements-matrix.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/assemble-resumed.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/assemble.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/authenticate.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/baseline.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/build-execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/build.log\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/execute.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/f6-investigation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/finalize.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/focused-execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/focused.log\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/full-execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/full.log\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/geometry-execution.log\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/geometry-review.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/historical-crosswalk.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/historical-f0-crosswalk.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/identity-and-color-investigation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/initial-build-execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/initial-build.log\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/initial-focused-execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/initial-focused.log\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/overlap-reference-probes.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/performance-audit.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/index-B68pkV7K.css\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/index-CNLWiOh2.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/index-CNLWiOh2.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/mapbox-gl-DVnxaNUA.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/mapbox-gl-DVnxaNUA.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/roomCorrespondence.worker-ErcRmtyW.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/assets/roomCorrespondence.worker-ErcRmtyW.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/basement_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/basemment_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/index.html\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights_basement.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights_level_1.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights_level_2.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights_level_3.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights_level_4.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights_level_5.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/interior_lights_level_6.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/manifest.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/robots.txt\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_basement_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_basement_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_1_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_1_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_1_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_2_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_2_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_2_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_3_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_3_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_3_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_4_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_4_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_4_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_5_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_5_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_5_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_6_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_6_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_6_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_7_centerlines.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_7_obstacle_buffered.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/room_level_7_walkable.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-all-WGS-v6.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-basement-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-level-01-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-level-02-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-level-03-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-level-04-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-level-5-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-level-6-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/rooms-level-7-WGS.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_basement.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_level_1.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_level_2.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_level_3.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_level_4.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_level_5.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_level_6.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/production-build/wall_room_level_7.geojson\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/relationship-investigation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-dashboard-1/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-dashboard-1/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-dashboard-1/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-dashboard-1/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-dashboard-1/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-dashboard-1/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-1/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-1/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-1/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-1/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-2/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-2/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-2/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-integration-2/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/mode-access.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-1/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-integration-1/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-integration-1/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-remediation-integration-1/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-1/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-1/browser-export.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-1/browser-failure.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-1/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-1/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-1/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/browser-export.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-dark.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-2/partial-export.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/browser-export.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-dark.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/execution.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay-stage4-3/partial-export.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/replay.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-baseline.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-baseline.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-browser.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-engines.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-executions.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-git-metadata.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-object-types.txt\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-webkit-1440.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/resume-webkit-390.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/route-investigation.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/routes-execution.log\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/routes-review.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-audit-initial.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-audit.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/all-unavailable.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/away-F0.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/away-F0.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/checksum-error.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/checksum-error.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/checksum-error.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/initial.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/initial.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/network-404.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/network-404.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/network-503.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/network-503.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/network-abort.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/network-abort.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/none.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/none.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/old-failure.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/old-failure.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/old-success.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/old-success.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/pending.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/recovered.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/recovered.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/results.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime-final/transition-trace.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime/failure.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime/initial.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime/initial.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/runtime/results.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/server.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet.ps1\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/excel-results.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/positive-control.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-00.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-00.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-01.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-01.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-02.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-02.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-03.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-03.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-04.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-04.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-05.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-05.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-06.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-06.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-07.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-07.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-08.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-08.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-09.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-09.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-10.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-10.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-11.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-11.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-12.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-12.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-13.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-13.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-14.csv\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/sample-14.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/spreadsheet/samples.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/stage5-source-diff-verified.diff\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/state-and-export.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/state-model.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui-audit.cjs\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/chromium-mobile-dark.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/chromium-mobile-light.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/engines.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/firefox-1440.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/firefox-390.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/overlap.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/results.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/route-elevator_first.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/route-shortest.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/route-stairs_first.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/ui/webkit-390.png\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_core.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_core.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_extensions.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_extensions.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_layers.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_layers.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_mesh-layers.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_mesh-layers.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_react.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@deck__gl_react.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@luma__gl_core.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@luma__gl_core.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@turf_buffer.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@turf_buffer.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@turf_difference.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@turf_difference.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@turf_helpers.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/@turf_helpers.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/_metadata.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-2HPIB5QS.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-2HPIB5QS.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5GH5T5VT.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5GH5T5VT.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5IOQONMD.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5IOQONMD.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5R3GU6SL.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5R3GU6SL.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5XMHYALX.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-5XMHYALX.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-6WI37MUT.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-6WI37MUT.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-7GA5KTQE.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-7GA5KTQE.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-CHXNLKPN.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-CHXNLKPN.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-DC5AMYBS.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-DC5AMYBS.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-HG5EIJSE.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-HG5EIJSE.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-I2YKQJBN.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-I2YKQJBN.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-IAZLOTOW.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-IAZLOTOW.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-LUSCCGUQ.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-LUSCCGUQ.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-QK6UNHOG.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-QK6UNHOG.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-TCE3T7VR.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-TCE3T7VR.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-WJ4AVHJF.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-WJ4AVHJF.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-XZ7EKIRP.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/chunk-XZ7EKIRP.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/d3-geo.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/d3-geo.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_Centroid.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_Centroid.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Coordinate.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Coordinate.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Location.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_geom_Location.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_io_GeoJSONReader.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_distance_DistanceOp.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/jsts_org_locationtech_jts_operation_valid_IsValidOp.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/mapbox-gl-XHWCQJDM.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/mapbox-gl-XHWCQJDM.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/package.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/polyclip-ts.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/polyclip-ts.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react-dom.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react-dom.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react-dom_client.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react-dom_client.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react-map-gl.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react-map-gl.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-dev-runtime.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-dev-runtime.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-runtime.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps/react_jsx-runtime.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_core.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_core.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_extensions.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_extensions.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_layers.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_layers.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_mesh-layers.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_mesh-layers.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_react.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@deck__gl_react.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@luma__gl_core.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@luma__gl_core.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@turf_buffer.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@turf_buffer.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@turf_difference.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@turf_difference.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@turf_helpers.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/@turf_helpers.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-2HPIB5QS.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-2HPIB5QS.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-5GH5T5VT.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-5GH5T5VT.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-5XMHYALX.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-5XMHYALX.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-7GA5KTQE.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-7GA5KTQE.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-AEDQHWX3.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-AEDQHWX3.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-B6GYAJM2.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-B6GYAJM2.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-DC5AMYBS.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-DC5AMYBS.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-FYFVD7IR.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-FYFVD7IR.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-I2YKQJBN.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-I2YKQJBN.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-KTEL3H73.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-KTEL3H73.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-LUSCCGUQ.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-LUSCCGUQ.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-PTXD7GK4.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-PTXD7GK4.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-TCE3T7VR.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-TCE3T7VR.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-WJ4AVHJF.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-WJ4AVHJF.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-WUOWWKSQ.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/chunk-WUOWWKSQ.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_algorithm_Centroid.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_algorithm_Centroid.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_algorithm_InteriorPointArea.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_algorithm_locate_SimplePointInAreaLocator.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_geom_Coordinate.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_geom_Coordinate.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_geom_Location.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_geom_Location.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_io_GeoJSONReader.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_io_GeoJSONReader.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_operation_distance_DistanceOp.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_operation_distance_DistanceOp.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_operation_valid_IsValidOp.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/jsts_org_locationtech_jts_operation_valid_IsValidOp.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/mapbox-gl-XHWCQJDM.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/mapbox-gl-XHWCQJDM.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/package.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react-dom.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react-dom.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react-dom_client.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react-dom_client.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react-map-gl.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react-map-gl.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react_jsx-dev-runtime.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react_jsx-dev-runtime.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react_jsx-runtime.js\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache/deps_temp_67876aca/react_jsx-runtime.js.map\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/write-reports.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/write-requirements.py\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/s4-ar-01-regression.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/scientific-integrity.json\n?? docs/spatial-analysis-phase1/stage-5-independent-acceptance/source-integrity.json\n?? docs/spatial-analysis-phase1/stage-5/ACCESSIBILITY-AND-PERFORMANCE.md\n?? docs/spatial-analysis-phase1/stage-5/AUTHORIZATION.md\n?? docs/spatial-analysis-phase1/stage-5/FILES.md\n?? docs/spatial-analysis-phase1/stage-5/INDEPENDENT-ACCEPTANCE-READINESS.md\n?? docs/spatial-analysis-phase1/stage-5/INTEGRATION-MATRIX.md\n?? docs/spatial-analysis-phase1/stage-5/REGRESSION-TRIAGE.md\n?? docs/spatial-analysis-phase1/stage-5/REPORT.md\n?? docs/spatial-analysis-phase1/stage-5/REQUIREMENTS-MATRIX.md\n?? docs/spatial-analysis-phase1/stage-5/SCIENTIFIC-INTEGRITY.md\n?? docs/spatial-analysis-phase1/stage-5/TEST-RESULTS.md\n?? docs/spatial-analysis-phase1/stage-5/UNRESOLVED-ISSUES.md\n?? docs/spatial-analysis-phase1/stage-5/accessibility-results.json\n?? docs/spatial-analysis-phase1/stage-5/baseline-tests.json\n?? docs/spatial-analysis-phase1/stage-5/browser-results.json\n?? docs/spatial-analysis-phase1/stage-5/build-results.json\n?? docs/spatial-analysis-phase1/stage-5/export-validation.json\n?? docs/spatial-analysis-phase1/stage-5/files-manifest.json\n?? docs/spatial-analysis-phase1/stage-5/final-tests.json\n?? docs/spatial-analysis-phase1/stage-5/findings.json\n?? docs/spatial-analysis-phase1/stage-5/focused-tests.json\n?? docs/spatial-analysis-phase1/stage-5/integration-results.json\n?? docs/spatial-analysis-phase1/stage-5/performance-results.json\n?? docs/spatial-analysis-phase1/stage-5/pre-stage5.json\n?? docs/spatial-analysis-phase1/stage-5/requirements-matrix.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5A-proposed-scope.md\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-integration/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-integration/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-integration/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-integration/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/browser-export.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-dark.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5B-stage4/partial-export.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-browser/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-final-qa/elevator_first.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-final-qa/overlap-with-spatial.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-final-qa/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-final-qa/stairs_first.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-qa/C-elevator_first-failure.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-qa/C-stairs_first-failure.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-qa/overlap-with-spatial.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-qa/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation-integration/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-retry-qa/C-elevator_first-failure.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-retry-qa/C-stairs_first-failure.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-retry-qa/overlap-with-spatial.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5C-retry-qa/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5D-qa/mobile-dark.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5D-qa/mobile-light.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5D-qa/native.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5D-qa/native.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5D-qa/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/5D-results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-build-execution.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-build.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-integration-settled/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-integration-settled/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-integration-settled/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-integration-settled/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/browser-export.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-dark.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-stage4-settled/partial-export.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-tests-execution.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-tests-sandbox-error.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/baseline-tests.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/adjacent-analysis-checks.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/adjacent-native-speech.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/adjacent-room-analysis.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/allocation-attribution.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/cinematic-performance.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/color-audit.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/color-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/compare-day-restoration.py.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/compare-performance-images.py.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/connector-routing-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/correspondence-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/day-restoration-app.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/day-restoration-transition.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/day-restoration.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/day-restoration.html.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/day-restoration.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/environment-local-style.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/environment-stage4-app.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/environment-stage4-map.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/environment-stage4.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/environment-stage4.html.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/environment-stage4.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/f6-synchronization-checks.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/final-performance.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/final-verification.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/interactive-overlap-checks.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/interactive-overlap.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/interior-stage5-app.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/interior-stage5-resources.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/interior-stage5.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/interior-stage5.html.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/interior-stage5.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/lighting-review.html.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/lighting-review.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/matched-performance.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/navigation-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/overlap-perspective.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/overlap-regressions.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/performance-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/performance-visual-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-app-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-measurements.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-perspective-baseline.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-refinement.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-review.html.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-review.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-stage3-fixture.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-stage3-fixture.html.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-stage3-fixture.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-stage3.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-label-wheel.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/route-model-snapshot.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/search-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/selection-name-check.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/space-analytics-stage2a-checks.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-browser.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-integration.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-remediation-integration.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-remediation.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-server.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-stage4-baseline.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-stage4-browser.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-stage4-regression.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/spatial-analysis-stage4-remediation.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stage7-regression.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-ablation.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-additional.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-baseline-depth.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-fixed.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-integration.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-performance.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-review.html.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-review.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/stipple-verify.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/summarize-final-verification.py.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/summarize-performance.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/verify-night-lighting.mjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/workspace-interaction.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/review/workspace-layout.cjs.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/routing/astarGraph.ts.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/routing/geometry.ts.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/routing/graph.ts.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/routing/index.ts.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/routing/multiFloorRouter.test.ts.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/routing/multiFloorRouter.ts.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/routing/router.ts.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/App.css.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/App.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/BuildingAnalysisPanel.css.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/BuildingAnalysisPanel.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/BuildingAnalysisPanel.test.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/DirectionsPanel.css.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/DirectionsPanel.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/FilterPanel.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/FloorSwitcher.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/HelpOverlay.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/IndoorBuilding.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/Legend.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/LoadingSpinner.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/Map3D.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/MapCameraControls.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/MultiFloorRouteTimeline.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/RoomAnalysisNarration.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/RoomColorLegend.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/RoomCorrespondencePanel.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/RoomCorrespondencePanel.test.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/RoomInfoPopup.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/RoutePlanner.css.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/RoutePlanner.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/SearchBar.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/SpatialAnalysisDashboard.css.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/SpatialAnalysisDashboard.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/SpatialAnalysisDashboard.test.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/components/VisualControls.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useEnvironmentController.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useInteriorLightActivation.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useInteriorLighting.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useMapCameraNavigation.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useMapEnvironment.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useNightPreset.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useRoomCatalog.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useRoomCorrespondence.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useRouteLabelLayout.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useRoutePreview.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/hooks/useSpatialAnalysis.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/index.css.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/index.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/buildingWallLayer.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/buildingWallLayer.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/environmentDepthEffect.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/environmentDepthEffect.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/environmentDepthExtension.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/environmentDepthExtension.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/interiorLightLayer.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/nightSurfaceLayer.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/perimeterWallLayer.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/perimeterWallLayer.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/roomCorrespondenceLayers.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/roomOverlapLayers.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/routeLabelCollisionExtension.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/routeLabelCollisionExtension.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/spatialAnalysisLayers.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/spatialAnalysisLayers.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/stackedWallLayer.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/layers/stackedWallLayer.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/__fixtures__/buildingAnalysisFixture.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/analysisExports.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/analysisExports.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/analyticalStyles.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/areaAllocation.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/areaEngine.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/areaEngine.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/areaGeometry.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/areaGeometry.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/buildingAnalysis.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/buildingAnalysis.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/buildingSource.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/classificationSchema.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/classificationSchema.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/dashboardData.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/dashboardData.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/dashboardModes.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/dashboardRemediation.test.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/floorSynchronization.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/floorSynchronization.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/metadata.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/metadata.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/ownerClassificationRules.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/ownerReconciliation.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/ownerReconciliation.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/proposalRules.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/proposals.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/relationships.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/relationships.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/schema.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/sourceVerificationState.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/sourceVerificationState.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/spaceAnalytics/spatialRelationships.worker.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/analysisSpeech.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/analysisSpeech.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/buildingCamera.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/buildingCamera.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/directionsGenerator.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/directionsGenerator.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/environment.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/environment.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/featureColors.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/featureColors.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/interiorLightActivation.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/interiorLightActivation.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/interiorLightPlacement.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/interiorLightResources.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/interiorLightResources.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/interiorLighting.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/interiorLighting.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/mapEnvironment.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/mapEnvironment.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/nightLightingConfig.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/nightPresets.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomAnalysisSummary.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomAnalysisSummary.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomCatalog.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomCatalog.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomColorConfig.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomColors.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomColors.test.jsx.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomCorrespondence.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomCorrespondence.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomCorrespondenceIdentity.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomLabelAnchor.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomLabelAnchor.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomWallGeometry.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/roomWallGeometry.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeAnchors.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeAnchors.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeInstructions.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeInstructions.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeLabelIdentity.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeLabelIdentity.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeLabelLayout.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeLabelLayout.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeLandmarks.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeLandmarks.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeProximity.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/routeProximity.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/surfaceLighting.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/surfaceLighting.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/wallDataCache.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/wallDataCache.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/wallGeometry.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/utils/wallGeometry.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/workers/roomCorrespondence.worker.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/before/src/workers/roomCorrespondence.worker.test.js.snapshot\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/checkpoint-5A-after-5B-before.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/checkpoint-5A-complete-5B-start.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/checkpoint-5B-after-5C-before.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/checkpoint-5C-after-5D-before.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/checkpoint-5D-after-5E-before.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/checkpoint-5E-after.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/checkpoint.py\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/cross-browser.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/cross-browser/firefox-1440.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/cross-browser/firefox-390.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/cross-browser/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/cross-browser/webkit-1440.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/cross-browser/webkit-390.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/environment.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel-control.ps1\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel-control/positive-control.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel-control/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel-probe.ps1\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-0.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-1.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-2.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-3.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-4.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-5.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-6.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-7.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/case-8.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/excel/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/export-probe.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/export-safety.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-browser/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-browser/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-browser/dashboard-dark.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-browser/dashboard-desktop.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-browser/dashboard-map-selection.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-browser/dashboard-mobile.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-build-execution.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-build.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-focused-execution.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-integration/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-integration/dashboard-access.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-integration/dashboard-mobile-touch.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-integration/integration-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation-integration/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation-integration/multi-floor-thematic-route.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation-integration/remediation-integration.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/compact-summary.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/comparison-eight-floors.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/dark-tab-contrast.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/mode-access.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/mode-functional.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/mode-physical-unavailable.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/mode-verification-F0.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/mode-verification-F1.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-remediation/remediation-browser.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/browser-export.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/browser-export.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/browser-validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-access-shared.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-coverage-desktop.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-dark.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-layout-1024x768.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-layout-1440x1000.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-layout-320x568.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-layout-390x844.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-layout-768x1024.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-layout-844x390.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-multifloor-route.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/building-partial-source-mismatch.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-stage4/partial-export.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-tests-execution.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/final-tests.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/focused-tests.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/all-floor-partial.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/all-floor-partial.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/away.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/away.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/complete.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/complete.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/failed.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/failed.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/failed.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/late-initial.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/late-initial.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/network-404.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/network-404.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/network-503.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/network-503.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/network-abort.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/network-abort.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/pending.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/recovered.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/recovered.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/recovered.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/retry-recovered.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/retry-recovered.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/superseded-failure.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/superseded-failure.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/superseded-success.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/superseded-success.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/transition-trace.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/unavailable.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/unavailable.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-browser/unavailable.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-state.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/independent-state.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/invalid-baseline-with-discoverable-backups.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/invalid-baseline-with-discoverable-backups.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/original-reproduction.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/original-reproduction/console.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/original-reproduction/execution.log\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/original-reproduction/stale-source-export.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/original-reproduction/stale-source-result.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/original-reproduction/stale-source.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/original-reproduction/validation.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/qa-browser-floor-filter-fixed.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/qa-browser-initial.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/qa-browser.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/report.py\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/run.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/supplemental-browser.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/supplemental-browser/geometry-identity.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/supplemental-browser/geometry-identity.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/supplemental-browser/geometry-identity.png\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/supplemental-browser/immediate-away.csv\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/supplemental-browser/immediate-away.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/supplemental-browser/results.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/triage-before.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/triage-probe.cjs\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/triage-probe.json\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/triage.py\n?? docs/spatial-analysis-phase1/stage-5/review-evidence/verify-final.py\n?? docs/spatial-analysis-phase1/stage-5/s4-ar-01-regression.json\n?? docs/spatial-analysis-phase1/stage-5/source-integrity.json\n?? docs/spatial-analysis-phase1/stage-5/source.diff\n?? review/spatial-analysis-browser.cjs\n?? review/spatial-analysis-integration.cjs\n?? review/spatial-analysis-remediation-integration.cjs\n?? review/spatial-analysis-remediation.cjs\n?? review/spatial-analysis-server.cjs\n?? review/spatial-analysis-stage4-baseline.cjs\n?? review/spatial-analysis-stage4-browser.cjs\n?? review/spatial-analysis-stage4-regression.cjs\n?? review/spatial-analysis-stage4-remediation.cjs\n?? scripts/analyze-area-engine.cjs\n?? scripts/analyzeAreaEngine.mjs\n?? scripts/reconcile-owner-registers.cjs\n?? scripts/reconcileOwnerRegisters.mjs\n?? src/components/BuildingAnalysisPanel.css\n?? src/components/BuildingAnalysisPanel.jsx\n?? src/components/BuildingAnalysisPanel.test.jsx\n?? src/components/SpatialAnalysisDashboard.css\n?? src/components/SpatialAnalysisDashboard.jsx\n?? src/components/SpatialAnalysisDashboard.test.jsx\n?? src/hooks/useSpatialAnalysis.js\n?? src/layers/spatialAnalysisLayers.js\n?? src/layers/spatialAnalysisLayers.test.js\n?? src/spaceAnalytics/__fixtures__/buildingAnalysisFixture.js\n?? src/spaceAnalytics/analysisExports.js\n?? src/spaceAnalytics/analysisExports.test.js\n?? src/spaceAnalytics/analyticalStyles.js\n?? src/spaceAnalytics/areaAllocation.js\n?? src/spaceAnalytics/areaEngine.js\n?? src/spaceAnalytics/areaEngine.test.js\n?? src/spaceAnalytics/areaGeometry.js\n?? src/spaceAnalytics/areaGeometry.test.js\n?? src/spaceAnalytics/buildingAnalysis.js\n?? src/spaceAnalytics/buildingAnalysis.test.js\n?? src/spaceAnalytics/buildingSource.js\n?? src/spaceAnalytics/classificationSchema.js\n?? src/spaceAnalytics/classificationSchema.test.js\n?? src/spaceAnalytics/dashboardData.js\n?? src/spaceAnalytics/dashboardData.test.js\n?? src/spaceAnalytics/dashboardModes.js\n?? src/spaceAnalytics/dashboardRemediation.test.jsx\n?? src/spaceAnalytics/ownerClassificationRules.js\n?? src/spaceAnalytics/ownerReconciliation.js\n?? src/spaceAnalytics/ownerReconciliation.test.js\n?? src/spaceAnalytics/sourceVerificationState.js\n?? src/spaceAnalytics/sourceVerificationState.test.js\n",
+  "scope": "All 1994 pre-audit nonignored repository files unchanged. Tool-specific Git metadata differences are disclosed separately; no blanket metadata preservation claim. Build/cache evidence redirected under this audit; original deployment configuration and production flag unchanged.",
+  "final_checked_utc": "2026-11-15T22:49:56.735114+00:00",
+  "ordinary_git_metadata_changes": [],
+  "ignored_configuration_resumption_hashes_unchanged": true,
+  "ignored_scope": "Original baseline listed ignored paths but did not hash all ignored bytes. .env/package-lock hashes compare resumption to completion only; no claim of full node_modules/ignored-file byte preservation across the interruption. Recorded dependency versions and production flags remain available."
+}

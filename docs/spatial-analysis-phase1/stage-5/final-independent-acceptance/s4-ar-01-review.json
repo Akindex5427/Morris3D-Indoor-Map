@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "source_evidence": "docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/results.json",
+  "browser": "157.0.8103.79",
+  "controlled_scenario_groups": 10,
+  "execution_rows": 12,
+  "executions": [
+    {
+      "id": "R01",
+      "result": "PASS"
+    },
+    {
+      "id": "R02",
+      "result": "PASS"
+    },
+    {
+      "id": "R03",
+      "result": "PASS"
+    },
+    {
+      "id": "R04",
+      "result": "PASS"
+    },
+    {
+      "id": "R05",
+      "result": "PASS"
+    },
+    {
+      "id": "R06",
+      "result": "PASS"
+    },
+    {
+      "id": "R07",
+      "result": "PASS"
+    },
+    {
+      "id": "R08",
+      "result": "PASS"
+    },
+    {
+      "id": "R09-404",
+      "result": "PASS"
+    },
+    {
+      "id": "R09-503",
+      "result": "PASS"
+    },
+    {
+      "id": "R09-abort",
+      "result": "PASS"
+    },
+    {
+      "id": "R10",
+      "result": "PASS"
+    }
+  ],
+  "stage5_state_probes": [
+    {
+      "id": "H01",
+      "status": "PASS",
+      "expected": "Old proof excluded immediately"
+    },
+    {
+      "id": "H02",
+      "status": "PASS",
+      "expected": "Old completion rejected"
+    },
+    {
+      "id": "H03",
+      "status": "PASS",
+      "expected": "New success remains authoritative"
+    },
+    {
+      "id": "H04",
+      "status": "PASS",
+      "expected": "Interrupted proof stays excluded"
+    },
+    {
+      "id": "H05",
+      "status": "PASS",
+      "expected": "Null and UNAVAILABLE"
+    },
+    {
+      "id": "H06",
+      "status": "PASS",
+      "expected": "Initial proof cannot overwrite selected failure"
+    },
+    {
+      "id": "H07",
+      "status": "PASS",
+      "expected": "Fingerprint validation rejects; affected contribution excluded"
+    },
+    {
+      "id": "H08",
+      "status": "PASS",
+      "expected": "Checksum rejection"
+    }
+  ],
+  "state_probe_count": 8,
+  "all_state_probes_pass": true,
+  "complete_m2": 35106.92340311711,
+  "partial_excluding_f6_m2": 30814.653632913716,
+  "unavailable_value": null,
+  "errors": [],
+  "scope": "Validates data freshness, superseded requests, partial/unavailable state and native export results. Does not certify physical access or authorize production routing."
+}

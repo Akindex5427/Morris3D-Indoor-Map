@@ -1,0 +1,11 @@
+const fs=require('node:fs');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
+const source=read('docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/results.json');
+const stage=read('docs/spatial-analysis-phase1/stage-5/s4-ar-01-regression.json');
+const results=source.results.map(x=>({id:x.id,result:x.result,assertions:x.assertions,scope:x.scope}));
+const groups=[...new Set(results.map(x=>x.id.replace(/-404|-503|-abort$/,'')))];
+const stateProbes=(stage.state_probes||[]).map(x=>({id:x.id,status:x.status,expected:x.expected}));
+const report={status:stage.status==='PASS'&&results.every(x=>x.result==='PASS')&&source.errors.length===0?'PASS':'FAIL',source_evidence:'docs/spatial-analysis-phase1/stage-5-option-c-remediation/review-evidence/s4-ar-01/results.json',browser:source.browser,controlled_scenario_groups:groups.length,execution_rows:results.length,executions:results,stage5_state_probes:stateProbes,state_probe_count:stage.state_probes_count,all_state_probes_pass:stateProbes.every(x=>x.status==='PASS'),complete_m2:stage.complete,partial_excluding_f6_m2:stage.partial_excluding_F6,unavailable_value:stage.unavailable_value,errors:source.errors,scope:'Validates data freshness, superseded requests, partial/unavailable state and native export results. Does not certify physical access or authorize production routing.'};
+fs.writeFileSync('docs/spatial-analysis-phase1/stage-5/final-independent-acceptance/s4-ar-01-review.json',JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({status:report.status,groups:report.controlled_scenario_groups,executionRows:report.execution_rows,passes:results.filter(x=>x.result==='PASS').length,errors:source.errors.length,stateProbes:report.state_probe_count,stateProbesPass:report.all_state_probes_pass,complete:report.complete_m2,partial:report.partial_excluding_f6_m2,unavailable:report.unavailable_value},null,2));
+if(report.status!=='PASS'||!report.all_state_probes_pass||groups.length!==10||results.length!==12)process.exitCode=1;

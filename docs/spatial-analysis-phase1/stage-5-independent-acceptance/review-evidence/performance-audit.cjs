@@ -1,0 +1,18 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),{chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const out='docs/spatial-analysis-phase1/stage-5-independent-acceptance';
+(async()=>{const browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']}),page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'}),timings=[],requests=[];const started=new Date().toISOString();
+ page.on('request',r=>{if(/geojson|area-analysis/.test(r.url()))requests.push(r.url());});
+ const time=async(name,fn)=>{const t=performance.now();await fn();timings.push({name,milliseconds:performance.now()-t});};
+ const ready=()=>page.locator('.sa-coverage').waitFor({timeout:60000});
+ try{await time('document_and_launcher',async()=>{await page.goto('http://127.0.0.1:3004',{waitUntil:'domcontentloaded'});await page.locator('#spatial-analysis-launch').waitFor();});
+ await time('activation_to_verified_floor',async()=>{await page.locator('#spatial-analysis-launch').click();await ready();});await time('building_disclosure_to_complete',async()=>{await page.locator('.sa-building > summary').click();await page.waitForFunction(()=>document.querySelector('.sa-building-total')?.dataset.value==='35106.92340311711',null,{timeout:60000});});
+ for(const floor of [6,0,7,1])await time('floor_'+floor,async()=>{await page.locator('#sa-floor').selectOption(String(floor));await ready();assert.equal(await page.locator('#sa-floor').inputValue(),String(floor));});
+ for(const mode of ['functional','access','verification','physical','standard'])await time('mode_'+mode,async()=>{await page.locator(`input[name="sa-map-mode"][value="${mode}"]`).check();await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));});
+ for(const format of ['JSON','CSV'])await time('native_export_'+format,async()=>{const pending=page.waitForEvent('download');await page.getByRole('button',{name:'Download '+format,exact:true}).click();const d=await pending;assert.equal(await d.failure(),null);for await(const b of await d.createReadStream())void b;});
+ const cdp=await page.context().newCDPSession(page);await cdp.send('Performance.enable');await cdp.send('HeapProfiler.collectGarbage');const before=await cdp.send('Performance.getMetrics');
+ for(let i=0;i<30;i++)await time('reopen_'+i,async()=>{await page.getByRole('button',{name:'Close Spatial Analysis',exact:true}).click();await page.locator('#spatial-analysis-launch').click();await ready();});
+ await cdp.send('HeapProfiler.collectGarbage');const after=await cdp.send('Performance.getMetrics');await time('refresh_and_reverify',async()=>{await page.reload({waitUntil:'domcontentloaded'});await page.locator('#spatial-analysis-launch').click();await ready();});
+ const frameIntervals=await page.evaluate(()=>new Promise(resolve=>{let last=performance.now();const a=[];function next(t){a.push(t-last);last=t;if(a.length===60)resolve(a);else requestAnimationFrame(next);}requestAnimationFrame(next);}));
+ fs.writeFileSync(out+'/performance.json',JSON.stringify({status:'PASS',started,ended:new Date().toISOString(),browser:browser.version(),viewport:page.viewportSize(),renderer:'SwiftShader / headless Chrome / Vite development server',timings,before,after,frameIntervals,requests,scope:'Independent absolute wall-clock observations. Thirty cycles and two collected heap samples do not establish leak absence. No matched performance baseline or improvement claim.'},null,2)+'\n');console.log('Independent timing and 30-cycle memory sample complete.');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

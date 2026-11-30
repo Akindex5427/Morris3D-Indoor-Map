@@ -1,0 +1,1112 @@
+{
+  "root": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation",
+  "self_hash_rule": "The manifest own hash/size is null; every other listed artifact has an exact byte hash and size.",
+  "files": [
+    {
+      "path": "AUTHORIZATION.md",
+      "role": "Investigation report/authorization",
+      "origin": "retained",
+      "bytes": 24915,
+      "sha256": "5d3efea168190c19204fa4597d6c89429af7a80dc07940db6c5f817c1ec6a831"
+    },
+    {
+      "path": "FILES.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 29724,
+      "sha256": "6e03b1e6553205fa3e1bcdaa193ab5471c4c424e25e5b72f69693010955ec9d9"
+    },
+    {
+      "path": "HISTORICAL-CURRENT-IDENTITY-MATRIX.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 17861,
+      "sha256": "b98db4f567596567618a9a8f6b51103d0d1092cb704ebc4dfdd33e64f4c114a7"
+    },
+    {
+      "path": "INVESTIGATION-REPORT.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 9385,
+      "sha256": "b3362e77d316fce022651e72cae618266f2f43315be5e8003c26da25f3bdf45c"
+    },
+    {
+      "path": "OPTIONS-AND-RISKS.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 6083,
+      "sha256": "c1954efb41624ff10fc367a11beeac70b727bac72cc021c545f4e4e83c16ce09"
+    },
+    {
+      "path": "OWNER-DECISION-WORKSHEET.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 11485,
+      "sha256": "4322529d54ed6f24e6cc7585511340f0c9c0b17c60511ef094895e98a5b36a1d"
+    },
+    {
+      "path": "REMEDIATION-SPECIFICATION.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 8053,
+      "sha256": "d75931034f1af6a625220bfbc2bd78f04bc2b9a61591d251e0bb0339eef6d0d0"
+    },
+    {
+      "path": "ROUTING-ANCHOR-RECONCILIATION.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 14175,
+      "sha256": "bead8ec23bae7ad12260ceeeaa4eaa3081e6c713f037b9d25c5537dde59ebcf5"
+    },
+    {
+      "path": "SOURCE-INTEGRITY.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 7009,
+      "sha256": "9ea250659011527a52f14b360a7ac6e8af5b604b549ff3e967e49ce7b5656728"
+    },
+    {
+      "path": "THREE-TEST-ROOT-CAUSE.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 7794,
+      "sha256": "3c1ada39816b388b5a10c156ec5b6fbaa85bf9a9082bb8b62ef893a1f321ec4f"
+    },
+    {
+      "path": "VISUAL-COMPARISON.md",
+      "role": "Investigation report/authorization",
+      "origin": "continuation",
+      "bytes": 4836,
+      "sha256": "621f31b030c45c545e6b3282537f3e577c1d571e813a77d6db78fd6c0f520c4f"
+    },
+    {
+      "path": "anchor-comparison.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 30595,
+      "sha256": "39e84d80b6896deafd20f1faa92fb293f8bfded9af5f6d378799bb2653ecb33d"
+    },
+    {
+      "path": "files-manifest.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "geometry-comparison.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 17027,
+      "sha256": "4c95cef5ce49b6641d564179184b05dfbba8a6ea0ca63cc43f4e404806d62439"
+    },
+    {
+      "path": "historical-current-crosswalk.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 341235,
+      "sha256": "b00e452f8db9f2102351f45e73b65f10a9a8ab7bb1d4b33adc441c14438c14ab"
+    },
+    {
+      "path": "investigation-baseline.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 1001415,
+      "sha256": "0a392ced5c8d6c28b6188cd0219535c4ea6d6aa83c5249507a17928a7e1c222c"
+    },
+    {
+      "path": "owner-decision-options.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": 3883,
+      "sha256": "ce85588da0be34253e94b3fb959b2406ff88188a8266cc189606c912a4e789d7"
+    },
+    {
+      "path": "review-evidence/baseline-history.py",
+      "role": "Investigation-only script",
+      "origin": "retained",
+      "bytes": 4544,
+      "sha256": "0402ca2a7f2ad4feda5255a7cecd890752f661d9dd038cf70c00f29746f702b1"
+    },
+    {
+      "path": "review-evidence/capture-contracts.py",
+      "role": "Investigation-only script",
+      "origin": "retained",
+      "bytes": 3475,
+      "sha256": "3b2ecbf6a855ac83f39aed5bc65b6d7de37772d9323c44a54a5eddb4d9dd5dc1"
+    },
+    {
+      "path": "review-evidence/complete-reports.py",
+      "role": "Investigation-only script",
+      "origin": "continuation",
+      "bytes": 57165,
+      "sha256": "f681c0f2dd6ecd654d5f8266017ea2a7c3d94b15f5bd20f35ae13c06bdc6a4e0"
+    },
+    {
+      "path": "review-evidence/contexts.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 25746,
+      "sha256": "20c5a7182b2290e00e86153946d67e953ab9edb4b05d0cdf75c8fb1be2ed7324"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 44429,
+      "sha256": "907ce12d26e6d8fc7fa89589eb99b4373afda6194eff0b9e0f9aef9d72a7a191"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/public/room_level_1_obstacle_buffered.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 169603,
+      "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/public/room_level_1_walkable.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 131498,
+      "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1281958,
+      "sha256": "52a6c9767615f44ec937a28e45d3fc74f1a69d2d8151af0ef5a0400676aaac79"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 264833,
+      "sha256": "5b3e2fe2d2d5ff1435168ff2ba51e230c0e365be823096a56beba219de1c2046"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/routing/astarGraph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 4530,
+      "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/routing/geometry.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 9693,
+      "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/routing/graph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 28218,
+      "sha256": "d28c634b8c78af1d72d09eef5f3fb9b013eeedb2d44d7ac00734b22d403104fd"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/routing/index.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1769,
+      "sha256": "376ced15aa941eca7f66bc5d4346251487ef3aa51706bb6d792c1fbc26b2695b"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/routing/multiFloorRouter.test.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 10079,
+      "sha256": "14b3433aa70d4196977703c55760c24696f9bdebaec49be27d6f22c1313e3f69"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/routing/multiFloorRouter.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 30702,
+      "sha256": "3057747f14a169be87ab8d7781499a08ea9a15a8c5686c985485ac2721064d24"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/routing/router.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 11148,
+      "sha256": "ca23ff3cb46feb49fd05cc9639bbd3b5c99ee690dd0a1035da3ff68a025aaa05"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/src/App.jsx.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 90306,
+      "sha256": "c80ad285ba4ed2b81fd1f76ffbfc766eb29d7c8c6d0e3d2bbbd78e87a6c910d1"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 16265,
+      "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245"
+    },
+    {
+      "path": "review-evidence/contexts/before_rename/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 26947,
+      "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70"
+    },
+    {
+      "path": "review-evidence/contexts/current/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 44944,
+      "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf"
+    },
+    {
+      "path": "review-evidence/contexts/current/public/room_level_1_obstacle_buffered.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 169603,
+      "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99"
+    },
+    {
+      "path": "review-evidence/contexts/current/public/room_level_1_walkable.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 131498,
+      "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff"
+    },
+    {
+      "path": "review-evidence/contexts/current/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1304337,
+      "sha256": "31309b325db7b8e378d909ae8facfbbe0005a290021f10cc262f08fc5d2945be"
+    },
+    {
+      "path": "review-evidence/contexts/current/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 269532,
+      "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+    },
+    {
+      "path": "review-evidence/contexts/current/routing/astarGraph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 4530,
+      "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83"
+    },
+    {
+      "path": "review-evidence/contexts/current/routing/geometry.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 9693,
+      "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b"
+    },
+    {
+      "path": "review-evidence/contexts/current/routing/graph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 28218,
+      "sha256": "d28c634b8c78af1d72d09eef5f3fb9b013eeedb2d44d7ac00734b22d403104fd"
+    },
+    {
+      "path": "review-evidence/contexts/current/routing/index.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1769,
+      "sha256": "376ced15aa941eca7f66bc5d4346251487ef3aa51706bb6d792c1fbc26b2695b"
+    },
+    {
+      "path": "review-evidence/contexts/current/routing/multiFloorRouter.test.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 10079,
+      "sha256": "14b3433aa70d4196977703c55760c24696f9bdebaec49be27d6f22c1313e3f69"
+    },
+    {
+      "path": "review-evidence/contexts/current/routing/multiFloorRouter.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 30702,
+      "sha256": "3057747f14a169be87ab8d7781499a08ea9a15a8c5686c985485ac2721064d24"
+    },
+    {
+      "path": "review-evidence/contexts/current/routing/router.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 11148,
+      "sha256": "ca23ff3cb46feb49fd05cc9639bbd3b5c99ee690dd0a1035da3ff68a025aaa05"
+    },
+    {
+      "path": "review-evidence/contexts/current/src/App.jsx.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 98691,
+      "sha256": "77846a00e84ebfdc2a2c65153606de85a2659991d84dc463dfc45498d55744a0"
+    },
+    {
+      "path": "review-evidence/contexts/current/src/utils/roomCatalog.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 8802,
+      "sha256": "410edfaabbc94d1b880baddb7b19c24c3918cf5175520091c32da24338c19187"
+    },
+    {
+      "path": "review-evidence/contexts/current/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 16265,
+      "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245"
+    },
+    {
+      "path": "review-evidence/contexts/current/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 26947,
+      "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 37107,
+      "sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/public/room_level_1_obstacle_buffered.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 169603,
+      "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/public/room_level_1_walkable.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 131498,
+      "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1254121,
+      "sha256": "f2fe6b7641bbae7db1bf413f560e6067cf5b13b82b50b404a517d9694a1e64b9"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 239654,
+      "sha256": "6c000b3ddb0827f29f058c583a46717a15d38ed1b719d57c488fd1c5021927dc"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/routing/astarGraph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 4530,
+      "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/routing/geometry.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 9693,
+      "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/routing/graph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 21422,
+      "sha256": "a7fb1bbdac32082434453534fd899e8143a1c78666eb1d8ae506d239274d35c7"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/routing/index.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1421,
+      "sha256": "fa4ed1797d273d50d2cad4553fe79e72ea80e5a37c59814eef9b0c43a3824209"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/routing/router.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 9390,
+      "sha256": "0f98436be9deebf3ff1902b3f39631eafe9f59263640e856075a536a971be6f8"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/src/App.jsx.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 34742,
+      "sha256": "be2e65342f9e8aa100e4be68b4194392618b5ced334c47dd41ec68db1daa722d"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 11520,
+      "sha256": "6dc0060e33bed96a323fb758b4e5beb899affacbcfa5eb616c8085a33bad67d9"
+    },
+    {
+      "path": "review-evidence/contexts/introduction/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 11198,
+      "sha256": "4384ff280b491d050c83f12debcf564df3dc2cd80d50b228dfcc26eeae607c99"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 44944,
+      "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/public/room_level_1_obstacle_buffered.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 169603,
+      "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/public/room_level_1_walkable.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 131498,
+      "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1281958,
+      "sha256": "52a6c9767615f44ec937a28e45d3fc74f1a69d2d8151af0ef5a0400676aaac79"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 269532,
+      "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/routing/astarGraph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 4530,
+      "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/routing/geometry.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 9693,
+      "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/routing/graph.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 28218,
+      "sha256": "d28c634b8c78af1d72d09eef5f3fb9b013eeedb2d44d7ac00734b22d403104fd"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/routing/index.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1769,
+      "sha256": "376ced15aa941eca7f66bc5d4346251487ef3aa51706bb6d792c1fbc26b2695b"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/routing/multiFloorRouter.test.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 10079,
+      "sha256": "14b3433aa70d4196977703c55760c24696f9bdebaec49be27d6f22c1313e3f69"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/routing/multiFloorRouter.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 30702,
+      "sha256": "3057747f14a169be87ab8d7781499a08ea9a15a8c5686c985485ac2721064d24"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/routing/router.ts.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 11148,
+      "sha256": "ca23ff3cb46feb49fd05cc9639bbd3b5c99ee690dd0a1035da3ff68a025aaa05"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/src/App.jsx.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 96764,
+      "sha256": "ead5a0c4bb86c8d473822462eafbc5e164161a9bee83b66bebe0516e82d38c22"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/src/utils/roomCatalog.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 8409,
+      "sha256": "605704bec3c7bfefaffbc0a3c760c7f649a8a53eadb4ac5ba25a3d252190361d"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 16265,
+      "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245"
+    },
+    {
+      "path": "review-evidence/contexts/renamed/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 26947,
+      "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70"
+    },
+    {
+      "path": "review-evidence/detailed-three-test-findings.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": 5757,
+      "sha256": "0ac0ef2d40ca038c12999bb4298cecdc5e8dd3ae9b87842b3f9c12964ecbbb02"
+    },
+    {
+      "path": "review-evidence/existing-route-tests-execution.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 413,
+      "sha256": "641c63383d6534f2ffb1788d69d32f5f5e47e7a240e3b18f4a9fc59233b31266"
+    },
+    {
+      "path": "review-evidence/existing-route-tests.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 19341,
+      "sha256": "0998c367aeb9207f20a07097c90592990e2a44a278fd6c3ef7c2fb49424f0843"
+    },
+    {
+      "path": "review-evidence/existing-route-tests.log",
+      "role": "Retained execution log (including failed attempts)",
+      "origin": "retained",
+      "bytes": 9910,
+      "sha256": "060dc34905751fbae47f871643e5075d47675058d33a86c40e0738a218d450e2"
+    },
+    {
+      "path": "review-evidence/figure-data.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 5041768,
+      "sha256": "1e502a323411db71936e735dcae18a7e408eda79c93fb055a376f57466cdaa33"
+    },
+    {
+      "path": "review-evidence/figure-manifest.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 2854,
+      "sha256": "10b7a168725b32b4dac7a77b23f7b4d1e7ce65095f3d4b378642fca568038570"
+    },
+    {
+      "path": "review-evidence/figures-dependency-error.log",
+      "role": "Retained execution log (including failed attempts)",
+      "origin": "retained",
+      "bytes": 1616,
+      "sha256": "8a8e2d5827decbda89c442eb5a2b48c2a42060a19e3476174b16b160c15da9df"
+    },
+    {
+      "path": "review-evidence/figures.log",
+      "role": "Retained execution log (including failed attempts)",
+      "origin": "retained",
+      "bytes": 2930,
+      "sha256": "dd4d2cae20fbdb34e376bd3fd257274315f18b040b0cf10035149311cf754b17"
+    },
+    {
+      "path": "review-evidence/figures.py",
+      "role": "Investigation-only script",
+      "origin": "retained",
+      "bytes": 13531,
+      "sha256": "f22657a3c3459753e3918adfd3cc2ca43dab2d9654c940320a25198c23363e12"
+    },
+    {
+      "path": "review-evidence/figures/figure-1-historical-f1.png",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 660472,
+      "sha256": "2a1ee9fd9b04b97f0c37f5b5c8b7819630a7f9217090f11e2d92c61ae8155fb9"
+    },
+    {
+      "path": "review-evidence/figures/figure-1-historical-f1.svg",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 199519,
+      "sha256": "c88d9238ee9bc62083feb21a3b43b597844ca926594a60417c7951a971faf7aa"
+    },
+    {
+      "path": "review-evidence/figures/figure-2-current-f1.png",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 738342,
+      "sha256": "b3c238db9b15b764dc9a8c354c2df39dce0a1bc41eb277c7ddb1fd562a754dab"
+    },
+    {
+      "path": "review-evidence/figures/figure-2-current-f1.svg",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 225722,
+      "sha256": "89988ba7c57a906389bc2c8a5380149906487ebee5ea71358d1990fa7fe18bbd"
+    },
+    {
+      "path": "review-evidence/figures/figure-3-footprint-overlay.png",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 828158,
+      "sha256": "2ff8accb0369eaac320cc294fd783a602d60425373d6b7e5c8bac85d19e22e7d"
+    },
+    {
+      "path": "review-evidence/figures/figure-3-footprint-overlay.svg",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 227156,
+      "sha256": "a34dcc48d34f739c8464c7f7af0d745c7ddfa6cff199532a8bbc39d4ac51f376"
+    },
+    {
+      "path": "review-evidence/figures/figure-4-anchor-comparison.png",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 935161,
+      "sha256": "b8f66d040da4b7efb00cc6dc63946f864c24c10cf49ac5b613bbab72c722dcf6"
+    },
+    {
+      "path": "review-evidence/figures/figure-4-anchor-comparison.svg",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 429051,
+      "sha256": "e71e03a3575bf9acf21db156dfe249790c4de9e66a31a60783bf2e103e8f0776"
+    },
+    {
+      "path": "review-evidence/figures/figure-5-candidate-routes.png",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 1435828,
+      "sha256": "aed70f6769238ce1b85751a11930d1f1d99aebb05054be2de417676b6fe6cac9"
+    },
+    {
+      "path": "review-evidence/figures/figure-5-candidate-routes.svg",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 673816,
+      "sha256": "d6a534e684f55cf5b60032efe5f80318034c72195181e54a9890e6cf5db5818c"
+    },
+    {
+      "path": "review-evidence/figures/owner-side-by-side.png",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 1069512,
+      "sha256": "af9f126de884716a2179a153ce8783b0d72cabed0ab4e55ca107bc0c2fcc97f6"
+    },
+    {
+      "path": "review-evidence/figures/owner-side-by-side.svg",
+      "role": "GeoJSON-derived figure",
+      "origin": "retained",
+      "bytes": 425261,
+      "sha256": "c1461107741d9e0b709b821fd29f5550a19e99cb853846c99611ecfe6a7ea924"
+    },
+    {
+      "path": "review-evidence/finalize-package.py",
+      "role": "Investigation-only script",
+      "origin": "continuation",
+      "bytes": 15125,
+      "sha256": "762f208bf92c87585f4ebb8f289b529d34523eac5a3fd97c2a5b55c6f603bca0"
+    },
+    {
+      "path": "review-evidence/graph-summary.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 6512,
+      "sha256": "c37573c5908869d14a25c82fe2a208e87de9bac4ba36de14a00a9cb3357fe631"
+    },
+    {
+      "path": "review-evidence/history-index.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 72801,
+      "sha256": "9c0e05d681033323fd80e54e725ae7d2fe4cffe1234ce37a58c9faf39293f0a7"
+    },
+    {
+      "path": "review-evidence/history/12dcc27c78e2/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 37107,
+      "sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a"
+    },
+    {
+      "path": "review-evidence/history/12dcc27c78e2/public/room_level_1_obstacle_buffered.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 169603,
+      "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99"
+    },
+    {
+      "path": "review-evidence/history/12dcc27c78e2/public/room_level_1_walkable.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 131498,
+      "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff"
+    },
+    {
+      "path": "review-evidence/history/12dcc27c78e2/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1254121,
+      "sha256": "f2fe6b7641bbae7db1bf413f560e6067cf5b13b82b50b404a517d9694a1e64b9"
+    },
+    {
+      "path": "review-evidence/history/12dcc27c78e2/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 239654,
+      "sha256": "6c000b3ddb0827f29f058c583a46717a15d38ed1b719d57c488fd1c5021927dc"
+    },
+    {
+      "path": "review-evidence/history/12dcc27c78e2/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 11520,
+      "sha256": "6dc0060e33bed96a323fb758b4e5beb899affacbcfa5eb616c8085a33bad67d9"
+    },
+    {
+      "path": "review-evidence/history/12dcc27c78e2/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 11198,
+      "sha256": "4384ff280b491d050c83f12debcf564df3dc2cd80d50b228dfcc26eeae607c99"
+    },
+    {
+      "path": "review-evidence/history/25357b35b05f/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 44944,
+      "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf"
+    },
+    {
+      "path": "review-evidence/history/25357b35b05f/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 269532,
+      "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf"
+    },
+    {
+      "path": "review-evidence/history/325641d68921/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 48812,
+      "sha256": "e281953f60f4a52b2bc674d93dd446c0dceef1736d1101bb4cb7a7b81ec7bdf2"
+    },
+    {
+      "path": "review-evidence/history/325641d68921/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 260933,
+      "sha256": "fd24846d775f2a437912e3fc479a104a35b72900af15f0e201c2dd9ca06903c9"
+    },
+    {
+      "path": "review-evidence/history/325641d68921/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 18803,
+      "sha256": "54080b65ab59e986071ab13f9b36688286a979983681a74906bb239d0aa77ca6"
+    },
+    {
+      "path": "review-evidence/history/3de3ea60fac2/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1223174,
+      "sha256": "84f55bc3bd6cb7340775157a6fe8d8f40e83d0f4cadbaee7251cdf166a550012"
+    },
+    {
+      "path": "review-evidence/history/3de3ea60fac2/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 271931,
+      "sha256": "6c39a63253e1169fd08d19e943774bf94452a92bccd9a12726a5e8239b597a11"
+    },
+    {
+      "path": "review-evidence/history/4c2edf96c0c9/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 44429,
+      "sha256": "907ce12d26e6d8fc7fa89589eb99b4373afda6194eff0b9e0f9aef9d72a7a191"
+    },
+    {
+      "path": "review-evidence/history/4c2edf96c0c9/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 260977,
+      "sha256": "c64c34b2cbf34c1d6b2245e22c776c32550308829d2459614210ff5ca2d7d3bb"
+    },
+    {
+      "path": "review-evidence/history/4c2edf96c0c9/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 26947,
+      "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70"
+    },
+    {
+      "path": "review-evidence/history/52899d4bad3c/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 260935,
+      "sha256": "5ef0efeb65446cf07322691a48119d2c5d6e8b6e2bde9df120ee2501daba5799"
+    },
+    {
+      "path": "review-evidence/history/760bce95fa61/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 12799,
+      "sha256": "f611f2f1296d96061d46b987d05d580259a091287986c265b900d6d791742003"
+    },
+    {
+      "path": "review-evidence/history/760bce95fa61/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 16599,
+      "sha256": "33c7fe5b889963c99ffd695de97eb24a7a983a3a7e6e1884a79a9e7495fed476"
+    },
+    {
+      "path": "review-evidence/history/9cb6732e99ab/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 264815,
+      "sha256": "3d6fd5146ae617ecaef91648dd0c12c2fdcdadbea4e4b0c1f4e3f81252784b32"
+    },
+    {
+      "path": "review-evidence/history/b07b0ff5c7bb/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 16265,
+      "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245"
+    },
+    {
+      "path": "review-evidence/history/b07b0ff5c7bb/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 25622,
+      "sha256": "c5d5ed2b3e43c221745bc418ef2dff25b9aaf5e10fc7c9c9e8d443b4e8235019"
+    },
+    {
+      "path": "review-evidence/history/b2b12bde8983/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1281958,
+      "sha256": "52a6c9767615f44ec937a28e45d3fc74f1a69d2d8151af0ef5a0400676aaac79"
+    },
+    {
+      "path": "review-evidence/history/b2b12bde8983/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 264833,
+      "sha256": "5b3e2fe2d2d5ff1435168ff2ba51e230c0e365be823096a56beba219de1c2046"
+    },
+    {
+      "path": "review-evidence/history/c7d3b5ca1726/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1304337,
+      "sha256": "31309b325db7b8e378d909ae8facfbbe0005a290021f10cc262f08fc5d2945be"
+    },
+    {
+      "path": "review-evidence/history/d0cbfd7fdb94/public/rooms-all-WGS-v6.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 1254121,
+      "sha256": "fe8572cc8d34a6802ef9e038512f921d517e8f9c1775defd7f9d4595f4956c4f"
+    },
+    {
+      "path": "review-evidence/history/d0cbfd7fdb94/src/utils/routeAnchors.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 12256,
+      "sha256": "62a1a96464414a4e01d2bb00963b1a2ea8a890cb123c9d2c68e93a48158afb5d"
+    },
+    {
+      "path": "review-evidence/history/d0cbfd7fdb94/src/utils/routeAnchors.test.js.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 14833,
+      "sha256": "d8841230de0c1c8da6981168f9605095351fd08d0545f5ebdaa9e40d9d36e841"
+    },
+    {
+      "path": "review-evidence/history/f941ef91b22a/public/room_level_1_centerlines.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 47742,
+      "sha256": "15f0663ef7a73f39957c8c63c8bf2c30885464b7d62abfda9d3a1aee34e30ed2"
+    },
+    {
+      "path": "review-evidence/history/f941ef91b22a/public/rooms-level-01-WGS.geojson.snapshot",
+      "role": "Authenticated historical/source snapshot COPY",
+      "origin": "retained",
+      "bytes": 260938,
+      "sha256": "00613141c13e14971fa068d661b4ab0d1a8fe57aa45094c804a123758ee372c3"
+    },
+    {
+      "path": "review-evidence/introduction-proof.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 766,
+      "sha256": "12398d561db267563ee551860693ce8682140324a24aa0ce6e347247fadeaa3d"
+    },
+    {
+      "path": "review-evidence/introduction-relevant.diff",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 63030,
+      "sha256": "09e1717c8d2980d324a3c394b0749a4a006ef1e5ee49888ec65b66da96b94ebd"
+    },
+    {
+      "path": "review-evidence/investigate-initial.log",
+      "role": "Retained execution log (including failed attempts)",
+      "origin": "retained",
+      "bytes": 11094,
+      "sha256": "dd816cf41597685bc15dcc6c499e5b1eb08657a9bb75dabb6e841d086b30800b"
+    },
+    {
+      "path": "review-evidence/investigate-loader-error.log",
+      "role": "Retained execution log (including failed attempts)",
+      "origin": "retained",
+      "bytes": 2734,
+      "sha256": "48d7fb3bd24b39c93086b26ac06177ba3e206dd9963d72daacb97059fd364f02"
+    },
+    {
+      "path": "review-evidence/investigate.cjs",
+      "role": "Investigation-only script",
+      "origin": "retained",
+      "bytes": 20714,
+      "sha256": "3222beb3278927d6452be0cc49a11434865537bddd15a9f1e9134e8bfd670447"
+    },
+    {
+      "path": "review-evidence/investigate.log",
+      "role": "Retained execution log (including failed attempts)",
+      "origin": "retained",
+      "bytes": 2860,
+      "sha256": "858688a8a379dc6b74aef69f07623b1a44fa1b79ff26477baf12dcfbb1f81d01"
+    },
+    {
+      "path": "review-evidence/matplotlib-cache/fontlist-v390.json",
+      "role": "Retained generated cache",
+      "origin": "retained",
+      "bytes": 130624,
+      "sha256": "0a73d0123e1579b64127c8476324db016442ce6b899ab0e2783d21f40ed7c401"
+    },
+    {
+      "path": "review-evidence/owner-evidence.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 11310,
+      "sha256": "b073eefd86fd069ecafaf326d16f5fe62d501ab9f66ce85e818628c65e7c9f1d"
+    },
+    {
+      "path": "review-evidence/package-validation.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": 2813,
+      "sha256": "ff9c8f8f2943810139bcb56b074e736328e3c262b0887b4d1ace0ce57c2821f6"
+    },
+    {
+      "path": "review-evidence/probe-interpretation.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 49588,
+      "sha256": "12b22e28c80ed26246dd4cd7e3fb110bdeb43f8bc141fb41bef159d320077d12"
+    },
+    {
+      "path": "review-evidence/protected-baseline.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 2803,
+      "sha256": "94d2cc78af58914a4a717a31aa171b593b0cbe1abd27373cd54500e05c3c63c3"
+    },
+    {
+      "path": "review-evidence/rename-relevant.diff",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 93166,
+      "sha256": "5cbc9861a9fb4c33751abe83173ef06388003bb9bb8852d6fee1d73a514ec9a4"
+    },
+    {
+      "path": "review-evidence/resume-authentication.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": 26990,
+      "sha256": "9c8653044e7a9b3834ef79e793569f7a2239f10b9eba125a481b7916b8e02fb4"
+    },
+    {
+      "path": "review-evidence/resume-baseline.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": 677648,
+      "sha256": "1d990333dd61687c8ed36ea526d2728e858ccc64e05c50b7b42f22c12e0c847e"
+    },
+    {
+      "path": "review-evidence/resume-identities.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": 2160,
+      "sha256": "6662bae483f025de4be55c0e0ac6f78b36e8a40e1e42a1a631b4fd4cf956b692"
+    },
+    {
+      "path": "review-evidence/resume-verify.py",
+      "role": "Investigation-only script",
+      "origin": "continuation",
+      "bytes": 3573,
+      "sha256": "58d2b7e27a54794be58b02accbb32dffbc503eb8f4b844c847e038a584d81537"
+    },
+    {
+      "path": "review-evidence/run-existing.cjs",
+      "role": "Investigation-only script",
+      "origin": "retained",
+      "bytes": 813,
+      "sha256": "f4c2ab1cea165089aef2ff8e999655fd82b684e5f135e9ede445d6fe2cab4210"
+    },
+    {
+      "path": "review-evidence/supplement.cjs",
+      "role": "Investigation-only script",
+      "origin": "retained",
+      "bytes": 4665,
+      "sha256": "28edcea0f5ab5d8ac403435fcda5e273ab4a5aa31fcae56a5f694c7be894cdcc"
+    },
+    {
+      "path": "review-evidence/verify-identities.cjs",
+      "role": "Investigation-only script",
+      "origin": "continuation",
+      "bytes": 2728,
+      "sha256": "2029425eaf9986365dd493ac6df859fc2091b257af55b4cdaccb619b4640fa9c"
+    },
+    {
+      "path": "routing-probes.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 400967,
+      "sha256": "ee66e657f4b10f253f3b4acedaf2aa65dc509025931b956f90941f0bd0f11ab2"
+    },
+    {
+      "path": "source-integrity.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "continuation",
+      "bytes": 726391,
+      "sha256": "24dbdd42482d076051434d7c8fc99cdb8a5aaef36140ba9a6f951208dd193200"
+    },
+    {
+      "path": "three-test-findings.json",
+      "role": "Machine-readable evidence/provenance",
+      "origin": "retained",
+      "bytes": 5573,
+      "sha256": "39984e85878b786b6fa221306a718dc090e3474c6b8c0e7f41b8669b256a0dfb"
+    }
+  ]
+}

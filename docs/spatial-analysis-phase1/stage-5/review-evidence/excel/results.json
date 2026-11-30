@@ -1,0 +1,83 @@
+﻿[
+    {
+        "file":  "case-0.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "\u0027=1+1",
+        "value":  "\u0027=1+1",
+        "text":  "\u0027=1+1"
+    },
+    {
+        "file":  "case-1.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "\u0027+1+1",
+        "value":  "\u0027+1+1",
+        "text":  "\u0027+1+1"
+    },
+    {
+        "file":  "case-2.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "\u0027-1+1",
+        "value":  "\u0027-1+1",
+        "text":  "\u0027-1+1"
+    },
+    {
+        "file":  "case-3.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "\u0027@SUM(1,1)",
+        "value":  "\u0027@SUM(1,1)",
+        "text":  "\u0027@SUM(1,1)"
+    },
+    {
+        "file":  "case-4.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "\u0027\t=1+1",
+        "value":  "\u0027\t=1+1",
+        "text":  "\u0027\t=1+1"
+    },
+    {
+        "file":  "case-5.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "\u0027\r=1+1",
+        "value":  "\u0027\r=1+1",
+        "text":  "\u0027\r=1+1"
+    },
+    {
+        "file":  "case-6.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "\n=1+1",
+        "value":  "\n=1+1",
+        "text":  "\n=1+1"
+    },
+    {
+        "file":  "case-7.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  " =1+1",
+        "value":  " =1+1",
+        "text":  " =1+1"
+    },
+    {
+        "file":  "case-8.csv",
+        "excel_version":  "16.0",
+        "columns":  27,
+        "has_formula":  false,
+        "formula":  "A, \"quoted\"\nmeasurement",
+        "value":  "A, \"quoted\"\nmeasurement",
+        "text":  "A, \"quoted\"\nmeasurement"
+    }
+]

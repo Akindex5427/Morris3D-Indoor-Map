@@ -1,0 +1,1 @@
+require('vite').createServer({cacheDir:'docs/spatial-analysis-phase1/stage-5-independent-acceptance/review-evidence/vite-cache',server:{host:'127.0.0.1',port:3004,strictPort:true,open:false}}).then(s=>s.listen()).then(s=>s.printUrls()).catch(e=>{console.error(e);process.exitCode=1;});

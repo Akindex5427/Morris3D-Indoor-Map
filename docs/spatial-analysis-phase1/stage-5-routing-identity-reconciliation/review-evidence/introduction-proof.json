@@ -1,0 +1,16 @@
+{
+  "first_reachable_commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+  "parent": "c53036f311b41be2dfbe7d85656957cb0ab4d6a6",
+  "test_exists_in_parent": false,
+  "parent_probe_stderr": "fatal: path 'src/utils/routeAnchors.test.js' exists on disk, but not in 'c53036f311b41be2dfbe7d85656957cb0ab4d6a6'\n",
+  "pickaxe_command": [
+    "git",
+    "log",
+    "-S",
+    "uses the encoded centerline anchor for University honors",
+    "--",
+    "src/utils/routeAnchors.test.js"
+  ],
+  "pickaxe_output": "12dcc27c78e28215a287d60346dcf737d17c3382 2026-05-05T14:26:52-05:00 Snapshot Morris 3D indoor map application progress\n",
+  "scope": "Earliest reachable repository evidence; pre-repository authorship date cannot be inferred from snapshot import."
+}

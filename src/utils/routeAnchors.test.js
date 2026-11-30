@@ -4,6 +4,12 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { computeMultiFloorRoute, IndoorRouter } from "../../routing";
 import {
+  authenticatedF1Room,
+  contracts,
+  expectEncodedF1Target,
+  expectF1RouteIntegrity,
+} from "./__fixtures__/f1RoutingAssertions";
+import {
   buildRoomAnchorIndex,
   getRoomCentroid,
   resolveRoomRoutingTarget,
@@ -165,8 +171,10 @@ const expectCoordinateClose = (
 };
 
 describe("room_level_1 routing anchors", () => {
-  it("uses the encoded centerline anchor for University honors", () => {
-    const room = getRoom(rooms, "University honors");
+  // These historical physical contracts do not certify current occupancy,
+  // public desk access, surveyed entrances, or wheelchair accessibility.
+  it("S5-H10 uses the encoded anchor for the western historical Honors footprint (F1 OBJECTID 164)", () => {
+    const room = authenticatedF1Room(repoRoot, rooms, contracts.physical.west);
     const target = resolveRoomRoutingTarget({
       room,
       floorId: 1,
@@ -183,18 +191,21 @@ describe("room_level_1 routing anchors", () => {
     });
     expect(target?.coordinates?.lng).not.toBe(centroid?.lng);
     expect(target?.coordinates?.lat).not.toBe(centroid?.lat);
+    expectEncodedF1Target(target, room, contracts.physical.west, router, roomAnchorIndex);
   });
 
-  it("routes University honors to its centerline anchor without crossing obstacles", () => {
+  it("S5-H11 routes the first historical desk component to the western historical Honors footprint (17 to 164) without crossing obstacles", () => {
+    const startRoom = authenticatedF1Room(repoRoot, rooms, contracts.physical.deskFirst);
+    const endRoom = authenticatedF1Room(repoRoot, rooms, contracts.physical.west);
     const startTarget = resolveRoomRoutingTarget({
-      room: getRoom(rooms, "information desk"),
+      room: startRoom,
       floorId: 1,
       router,
       roomAnchorIndex,
       role: "start",
     });
     const endTarget = resolveRoomRoutingTarget({
-      room: getRoom(rooms, "University honors"),
+      room: endRoom,
       floorId: 1,
       router,
       roomAnchorIndex,
@@ -213,18 +224,23 @@ describe("room_level_1 routing anchors", () => {
       ),
     ).toBe(true);
     expectCoordinateClose(result.debug?.finalGraphEnd, endTarget.coordinates);
+    expectEncodedF1Target(startTarget, startRoom, contracts.physical.deskFirst, router, roomAnchorIndex);
+    expectEncodedF1Target(endTarget, endRoom, contracts.physical.west, router, roomAnchorIndex);
+    expectF1RouteIntegrity(result, startTarget, endTarget, router, obstacles);
   });
 
-  it("keeps Center for Teaching Excellence routes on the graph and stops at its anchor", () => {
+  it("S5-H12 keeps the first-desk route to the eastern historical CTE footprint (17 to 98) on the graph and stops at its anchor", () => {
+    const startRoom = authenticatedF1Room(repoRoot, rooms, contracts.physical.deskFirst);
+    const endRoom = authenticatedF1Room(repoRoot, rooms, contracts.physical.east);
     const startTarget = resolveRoomRoutingTarget({
-      room: getRoom(rooms, "information desk"),
+      room: startRoom,
       floorId: 1,
       router,
       roomAnchorIndex,
       role: "start",
     });
     const endTarget = resolveRoomRoutingTarget({
-      room: getRoom(rooms, "center for teaching excellence"),
+      room: endRoom,
       floorId: 1,
       router,
       roomAnchorIndex,
@@ -246,6 +262,41 @@ describe("room_level_1 routing anchors", () => {
       ),
     ).toBe(true);
     expectCoordinateClose(result.debug?.finalGraphEnd, endTarget.coordinates);
+    expectEncodedF1Target(startTarget, startRoom, contracts.physical.deskFirst, router, roomAnchorIndex);
+    expectEncodedF1Target(endTarget, endRoom, contracts.physical.east, router, roomAnchorIndex);
+    expectF1RouteIntegrity(result, startTarget, endTarget, router, obstacles);
+  });
+});
+
+describe("room_level_1 current source names (version-specific, not occupancy certification)", () => {
+  it.each(contracts.currentNames)("selects and routes to OBJECTID $objectId: $name", ({objectId, name, physicalKey}) => {
+    const fixture = contracts.physical[physicalKey];
+    expect(fixture.objectId).toBe(objectId);
+    const room = authenticatedF1Room(repoRoot, rooms, fixture);
+    expect(room.properties.name).toBe(name);
+    const startRoom = authenticatedF1Room(repoRoot, rooms, contracts.physical.deskFirst);
+    const startTarget = resolveRoomRoutingTarget({room: startRoom, floorId: 1, router, roomAnchorIndex, role: "start"});
+    const endTarget = resolveRoomRoutingTarget({room, floorId: 1, router, roomAnchorIndex, role: "destination"});
+    expectEncodedF1Target(startTarget, startRoom, contracts.physical.deskFirst, router, roomAnchorIndex);
+    expectEncodedF1Target(endTarget, room, fixture, router, roomAnchorIndex);
+    const result = router.computeRoute(startTarget.coordinates, endTarget.coordinates);
+    expectF1RouteIntegrity(result, startTarget, endTarget, router, obstacles);
+  });
+
+  it("keeps current Honors98 and CTE164 identities, geometries and selected graph approaches distinct", () => {
+    const selected = contracts.currentNames.map(({name, physicalKey}) => {
+      const fixture = contracts.physical[physicalKey];
+      const room = authenticatedF1Room(repoRoot, rooms, fixture);
+      expect(room.properties.name).toBe(name);
+      const target = resolveRoomRoutingTarget({room, floorId: 1, router, roomAnchorIndex, role: "destination"});
+      expectEncodedF1Target(target, room, fixture, router, roomAnchorIndex);
+      return {room, target};
+    });
+    expect(selected[0].room.properties.OBJECTID).not.toBe(selected[1].room.properties.OBJECTID);
+    expect(selected[0].room.geometry).not.toEqual(selected[1].room.geometry);
+    expect(selected[0].target.coordinates).not.toEqual(selected[1].target.coordinates);
+    expect(selected[0].target.debug.anchorFeatureId).not.toBe(selected[1].target.debug.anchorFeatureId);
+    expect(selected[0].target.debug.snappedTarget.nodeId).not.toBe(selected[1].target.debug.snappedTarget.nodeId);
   });
 });
 

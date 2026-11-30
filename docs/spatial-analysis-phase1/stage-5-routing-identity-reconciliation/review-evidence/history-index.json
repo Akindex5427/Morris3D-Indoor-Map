@@ -1,0 +1,2260 @@
+{
+  "src/utils/routeAnchors.test.js": [
+    {
+      "commit": "4c2edf96c0c9b4d6cf5e39fbd0b0236fd336a09e",
+      "parents": [
+        "79fb275041a5edde27eac1e9e15cc001998c9ca3"
+      ],
+      "author_date": "2026-07-09T15:34:48-05:00",
+      "commit_date": "2026-07-09T15:34:48-05:00",
+      "subject": "Improve F4 centerline routing diagnostics",
+      "file": "src/utils/routeAnchors.test.js",
+      "available": true,
+      "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70",
+      "bytes": 26947,
+      "snapshot": "review-evidence/history/4c2edf96c0c9/src/utils/routeAnchors.test.js.snapshot",
+      "git_blob": "8ea1a6654d5c983c1879b9c28c157bc9824ea1d8",
+      "three_test_titles_present": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "commit": "b07b0ff5c7bbc906d750fa3d386b8472eb5bc9b5",
+      "parents": [
+        "f941ef91b22a9423575648406f182e96fad7c132"
+      ],
+      "author_date": "2026-06-22T13:09:51-05:00",
+      "commit_date": "2026-06-22T13:09:51-05:00",
+      "subject": "1. Door / access anchors",
+      "file": "src/utils/routeAnchors.test.js",
+      "available": true,
+      "sha256": "c5d5ed2b3e43c221745bc418ef2dff25b9aaf5e10fc7c9c9e8d443b4e8235019",
+      "bytes": 25622,
+      "snapshot": "review-evidence/history/b07b0ff5c7bb/src/utils/routeAnchors.test.js.snapshot",
+      "git_blob": "d3908d3c0ef4d647129cdc675b4bc432b2990bbe",
+      "three_test_titles_present": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "commit": "325641d689218e7aa77b3947b11dda132b7bbe30",
+      "parents": [
+        "e117effeaa90e6467825c4570574fc3d6b11e7be"
+      ],
+      "author_date": "2026-06-16T15:35:34-05:00",
+      "commit_date": "2026-06-16T15:35:34-05:00",
+      "subject": "Improve centerline router and floor elevators",
+      "file": "src/utils/routeAnchors.test.js",
+      "available": true,
+      "sha256": "54080b65ab59e986071ab13f9b36688286a979983681a74906bb239d0aa77ca6",
+      "bytes": 18803,
+      "snapshot": "review-evidence/history/325641d68921/src/utils/routeAnchors.test.js.snapshot",
+      "git_blob": "e034ffd3606f53ecfb554e9d3333355f1c8480fe",
+      "three_test_titles_present": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "commit": "760bce95fa6129c29a9b1a870407c50c25f43347",
+      "parents": [
+        "d0cbfd7fdb9453c9098248e2f021e1692b7cda82"
+      ],
+      "author_date": "2026-05-18T14:44:04-05:00",
+      "commit_date": "2026-05-18T14:44:04-05:00",
+      "subject": "Update route planning UI and camera behavior",
+      "file": "src/utils/routeAnchors.test.js",
+      "available": true,
+      "sha256": "33c7fe5b889963c99ffd695de97eb24a7a983a3a7e6e1884a79a9e7495fed476",
+      "bytes": 16599,
+      "snapshot": "review-evidence/history/760bce95fa61/src/utils/routeAnchors.test.js.snapshot",
+      "git_blob": "8c76c76937ecf1214a7b470f29e133addd196c47",
+      "three_test_titles_present": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "commit": "d0cbfd7fdb9453c9098248e2f021e1692b7cda82",
+      "parents": [
+        "f6795694a1254a062f26545900bc7560ed77560f"
+      ],
+      "author_date": "2026-05-14T13:23:26-05:00",
+      "commit_date": "2026-05-14T13:23:26-05:00",
+      "subject": "Improve indoor routing updates",
+      "file": "src/utils/routeAnchors.test.js",
+      "available": true,
+      "sha256": "d8841230de0c1c8da6981168f9605095351fd08d0545f5ebdaa9e40d9d36e841",
+      "bytes": 14833,
+      "snapshot": "review-evidence/history/d0cbfd7fdb94/src/utils/routeAnchors.test.js.snapshot",
+      "git_blob": "6351d90f296e507a520510cfcacbe5045057da55",
+      "three_test_titles_present": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+      "parents": [
+        "c53036f311b41be2dfbe7d85656957cb0ab4d6a6"
+      ],
+      "author_date": "2026-05-05T14:26:52-05:00",
+      "commit_date": "2026-05-05T14:35:02-05:00",
+      "subject": "Snapshot Morris 3D indoor map application progress",
+      "file": "src/utils/routeAnchors.test.js",
+      "available": true,
+      "sha256": "4384ff280b491d050c83f12debcf564df3dc2cd80d50b228dfcc26eeae607c99",
+      "bytes": 11198,
+      "snapshot": "review-evidence/history/12dcc27c78e2/src/utils/routeAnchors.test.js.snapshot",
+      "git_blob": "9513318ce8e7829ec7561d870737c0d22f9507f8",
+      "three_test_titles_present": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "src/utils/routeAnchors.js": [
+    {
+      "commit": "b07b0ff5c7bbc906d750fa3d386b8472eb5bc9b5",
+      "parents": [
+        "f941ef91b22a9423575648406f182e96fad7c132"
+      ],
+      "author_date": "2026-06-22T13:09:51-05:00",
+      "commit_date": "2026-06-22T13:09:51-05:00",
+      "subject": "1. Door / access anchors",
+      "file": "src/utils/routeAnchors.js",
+      "available": true,
+      "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245",
+      "bytes": 16265,
+      "snapshot": "review-evidence/history/b07b0ff5c7bb/src/utils/routeAnchors.js.snapshot",
+      "git_blob": "2740d267bd923cc83a1b4ab227e63527cd6dc8da"
+    },
+    {
+      "commit": "760bce95fa6129c29a9b1a870407c50c25f43347",
+      "parents": [
+        "d0cbfd7fdb9453c9098248e2f021e1692b7cda82"
+      ],
+      "author_date": "2026-05-18T14:44:04-05:00",
+      "commit_date": "2026-05-18T14:44:04-05:00",
+      "subject": "Update route planning UI and camera behavior",
+      "file": "src/utils/routeAnchors.js",
+      "available": true,
+      "sha256": "f611f2f1296d96061d46b987d05d580259a091287986c265b900d6d791742003",
+      "bytes": 12799,
+      "snapshot": "review-evidence/history/760bce95fa61/src/utils/routeAnchors.js.snapshot",
+      "git_blob": "2b55cf3a9e8619cf0620e8c07208323ee364cf04"
+    },
+    {
+      "commit": "d0cbfd7fdb9453c9098248e2f021e1692b7cda82",
+      "parents": [
+        "f6795694a1254a062f26545900bc7560ed77560f"
+      ],
+      "author_date": "2026-05-14T13:23:26-05:00",
+      "commit_date": "2026-05-14T13:23:26-05:00",
+      "subject": "Improve indoor routing updates",
+      "file": "src/utils/routeAnchors.js",
+      "available": true,
+      "sha256": "62a1a96464414a4e01d2bb00963b1a2ea8a890cb123c9d2c68e93a48158afb5d",
+      "bytes": 12256,
+      "snapshot": "review-evidence/history/d0cbfd7fdb94/src/utils/routeAnchors.js.snapshot",
+      "git_blob": "a30b15871c3b43c269daacf39f74c142d0a84c09"
+    },
+    {
+      "commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+      "parents": [
+        "c53036f311b41be2dfbe7d85656957cb0ab4d6a6"
+      ],
+      "author_date": "2026-05-05T14:26:52-05:00",
+      "commit_date": "2026-05-05T14:35:02-05:00",
+      "subject": "Snapshot Morris 3D indoor map application progress",
+      "file": "src/utils/routeAnchors.js",
+      "available": true,
+      "sha256": "6dc0060e33bed96a323fb758b4e5beb899affacbcfa5eb616c8085a33bad67d9",
+      "bytes": 11520,
+      "snapshot": "review-evidence/history/12dcc27c78e2/src/utils/routeAnchors.js.snapshot",
+      "git_blob": "cf8069f0fbd770800456f03d1c31c5de8a2b76dd"
+    }
+  ],
+  "public/rooms-level-01-WGS.geojson": [
+    {
+      "commit": "25357b35b05ffb65603b43cfe7085901d9c70817",
+      "parents": [
+        "b2b12bde8983e85df07facc7de4b14d2250cf7a5"
+      ],
+      "author_date": "2026-10-26T11:58:05-05:00",
+      "commit_date": "2026-10-26T11:58:05-05:00",
+      "subject": "Release v10-26-2026: improve navigation, route labels, and cinematic lighting",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+      "bytes": 269532,
+      "snapshot": "review-evidence/history/25357b35b05f/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "a345a7839a2a3b2eff1f47935bbed40f523a6003",
+      "features": 355,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "OBJECTID": 17,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 3.158128752193763,
+            "Shape_Area": 0.5957898378311952,
+            "name": "Danielle C. Baker Research & Information Desk (0161)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "OBJECTID": 18,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 2.9215854930049723,
+            "Shape_Area": 0.48620144139524957,
+            "name": "Danielle C. Baker Research & Information Desk (0161)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "OBJECTID": 19,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 30.347466455620573,
+            "Shape_Area": 37.315212451852375,
+            "name": "Danielle C. Baker Research & Information Desk (0161)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "OBJECTID": 20,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 27.105593163112697,
+            "Shape_Area": 13.06897640212882,
+            "name": "Danielle C. Baker Research & Information Desk (0161)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "OBJECTID": 21,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.706284860767224,
+            "Shape_Area": 2.3952429249840748,
+            "name": "Danielle C. Baker Research & Information Desk (0161)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "OBJECTID": 22,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 12.70689361901374,
+            "Shape_Area": 4.216551686288255,
+            "name": "Danielle C. Baker Research & Information Desk (0161)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "OBJECTID": 23,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.372661810337525,
+            "Shape_Area": 2.18721991227277,
+            "name": "Danielle C. Baker Research & Information Desk (0161)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 86,
+          "properties": {
+            "OBJECTID": 98,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 110.51798798939842,
+            "Shape_Area": 339.41261144811244,
+            "name": "University Honors (0181)",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 146,
+          "properties": {
+            "OBJECTID": 164,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 193.37466820015612,
+            "Shape_Area": 1103.021884064008,
+            "name": "Center for Teaching Excellence (0110)",
+            "stack": "Stack B"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "b2b12bde8983e85df07facc7de4b14d2250cf7a5",
+      "parents": [
+        "9cb6732e99ab4cd57d3a0196bab8a6acc012b4d1"
+      ],
+      "author_date": "2026-07-21T14:37:13-05:00",
+      "commit_date": "2026-07-21T14:37:13-05:00",
+      "subject": "Improve floor navigation and preserve route context",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "5b3e2fe2d2d5ff1435168ff2ba51e230c0e365be823096a56beba219de1c2046",
+      "bytes": 264833,
+      "snapshot": "review-evidence/history/b2b12bde8983/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "1153336e63cbb5a10229b36618e209444c806947",
+      "features": 352,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "OBJECTID": 17,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 3.158128752193763,
+            "Shape_Area": 0.5957898378311952,
+            "name": "Information Desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "OBJECTID": 18,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 2.9215854930049723,
+            "Shape_Area": 0.48620144139524957,
+            "name": "Information Desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "OBJECTID": 19,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 30.347466455620573,
+            "Shape_Area": 37.315212451852375,
+            "name": "Information Desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "OBJECTID": 20,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 27.105593163112697,
+            "Shape_Area": 13.06897640212882,
+            "name": "Information Desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "OBJECTID": 21,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.706284860767224,
+            "Shape_Area": 2.3952429249840748,
+            "name": "Information Desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "OBJECTID": 22,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 12.70689361901374,
+            "Shape_Area": 4.216551686288255,
+            "name": "Information Desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "OBJECTID": 23,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.372661810337525,
+            "Shape_Area": 2.18721991227277,
+            "name": "Information Desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 87,
+          "properties": {
+            "OBJECTID": 98,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 110.51798798939842,
+            "Shape_Area": 339.41261144811244,
+            "name": "Center For Teaching Excellence",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 147,
+          "properties": {
+            "OBJECTID": 164,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 193.37466820015612,
+            "Shape_Area": 1103.021884064008,
+            "name": "University Honors",
+            "stack": "Stack B"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "9cb6732e99ab4cd57d3a0196bab8a6acc012b4d1",
+      "parents": [
+        "4c2edf96c0c9b4d6cf5e39fbd0b0236fd336a09e"
+      ],
+      "author_date": "2026-07-16T15:34:02-05:00",
+      "commit_date": "2026-07-16T15:34:02-05:00",
+      "subject": "implemented a procedural interior wall rendering",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "3d6fd5146ae617ecaef91648dd0c12c2fdcdadbea4e4b0c1f4e3f81252784b32",
+      "bytes": 264815,
+      "snapshot": "review-evidence/history/9cb6732e99ab/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "d22e0eb7d8c845f3c99fd511f4e3e03e6892c77d",
+      "features": 352,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "OBJECTID": 17,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 3.158128752193763,
+            "Shape_Area": 0.5957898378311952,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "OBJECTID": 18,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 2.9215854930049723,
+            "Shape_Area": 0.48620144139524957,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "OBJECTID": 19,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 30.347466455620573,
+            "Shape_Area": 37.315212451852375,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "OBJECTID": 20,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 27.105593163112697,
+            "Shape_Area": 13.06897640212882,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "OBJECTID": 21,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.706284860767224,
+            "Shape_Area": 2.3952429249840748,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "OBJECTID": 22,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 12.70689361901374,
+            "Shape_Area": 4.216551686288255,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "OBJECTID": 23,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.372661810337525,
+            "Shape_Area": 2.18721991227277,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 87,
+          "properties": {
+            "OBJECTID": 98,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 110.51798798939842,
+            "Shape_Area": 339.41261144811244,
+            "name": "center for teaching excellence",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 147,
+          "properties": {
+            "OBJECTID": 164,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 193.37466820015612,
+            "Shape_Area": 1103.021884064008,
+            "name": "university honors",
+            "stack": "Stack B"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "4c2edf96c0c9b4d6cf5e39fbd0b0236fd336a09e",
+      "parents": [
+        "79fb275041a5edde27eac1e9e15cc001998c9ca3"
+      ],
+      "author_date": "2026-07-09T15:34:48-05:00",
+      "commit_date": "2026-07-09T15:34:48-05:00",
+      "subject": "Improve F4 centerline routing diagnostics",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "c64c34b2cbf34c1d6b2245e22c776c32550308829d2459614210ff5ca2d7d3bb",
+      "bytes": 260977,
+      "snapshot": "review-evidence/history/4c2edf96c0c9/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "2cb8e7ad2cafc12b5a97ce9aa9fc8b592df9320c",
+      "features": 347,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "OBJECTID": 17,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 3.158128752193763,
+            "Shape_Area": 0.5957898378311952,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "OBJECTID": 18,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 2.9215854930049723,
+            "Shape_Area": 0.48620144139524957,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "OBJECTID": 19,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 30.347466455620573,
+            "Shape_Area": 37.315212451852375,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "OBJECTID": 20,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 27.105593163112697,
+            "Shape_Area": 13.06897640212882,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "OBJECTID": 21,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.706284860767224,
+            "Shape_Area": 2.3952429249840748,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "OBJECTID": 22,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 12.70689361901374,
+            "Shape_Area": 4.216551686288255,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "OBJECTID": 23,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.372661810337525,
+            "Shape_Area": 2.18721991227277,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 87,
+          "properties": {
+            "OBJECTID": 98,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 110.51798798939842,
+            "Shape_Area": 339.41261144811244,
+            "name": "center for teaching excellence",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 147,
+          "properties": {
+            "OBJECTID": 164,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 193.37466820015612,
+            "Shape_Area": 1103.021884064008,
+            "name": "university honors",
+            "stack": "Stack B"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "52899d4bad3c740b7dbb6f95e10b81dac7efe854",
+      "parents": [
+        "0d29b33c4c1b4be98c77700124a6a90eac00343f"
+      ],
+      "author_date": "2026-06-25T15:51:57-05:00",
+      "commit_date": "2026-06-25T15:51:57-05:00",
+      "subject": "Add delayed route previews and route-aligned camera",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "5ef0efeb65446cf07322691a48119d2c5d6e8b6e2bde9df120ee2501daba5799",
+      "bytes": 260935,
+      "snapshot": "review-evidence/history/52899d4bad3c/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "6e1605c3e98f7296558e141879cea49d7022faae",
+      "features": 347,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "OBJECTID": 17,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 3.158128752193763,
+            "Shape_Area": 0.5957898378311952,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "OBJECTID": 18,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 2.9215854930049723,
+            "Shape_Area": 0.48620144139524957,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "OBJECTID": 19,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 30.347466455620573,
+            "Shape_Area": 37.315212451852375,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "OBJECTID": 20,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 27.105593163112697,
+            "Shape_Area": 13.06897640212882,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "OBJECTID": 21,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.706284860767224,
+            "Shape_Area": 2.3952429249840748,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "OBJECTID": 22,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 12.70689361901374,
+            "Shape_Area": 4.216551686288255,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "OBJECTID": 23,
+            "level": 1,
+            "base_height": 0,
+            "height": 2,
+            "Shape_Length": 7.372661810337525,
+            "Shape_Area": 2.18721991227277,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 87,
+          "properties": {
+            "OBJECTID": 98,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 110.51798798939842,
+            "Shape_Area": 339.41261144811244,
+            "name": "center for teaching excellence",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 147,
+          "properties": {
+            "OBJECTID": 164,
+            "level": 1,
+            "base_height": 0,
+            "height": 4,
+            "Shape_Length": 193.37466820015612,
+            "Shape_Area": 1103.021884064008,
+            "name": "university honors",
+            "stack": "Stack B"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "f941ef91b22a9423575648406f182e96fad7c132",
+      "parents": [
+        "325641d689218e7aa77b3947b11dda132b7bbe30"
+      ],
+      "author_date": "2026-06-18T13:30:36-05:00",
+      "commit_date": "2026-06-18T13:30:36-05:00",
+      "subject": "Apply minor code structure updates",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "00613141c13e14971fa068d661b4ab0d1a8fe57aa45094c804a123758ee372c3",
+      "bytes": 260938,
+      "snapshot": "review-evidence/history/f941ef91b22a/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "db36274dcef5e1dfc932602f8d03d21359f60d13",
+      "features": 347,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "OBJECTID": 17,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 3.158128752193763,
+            "Shape_Area": 0.5957898378311952,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "OBJECTID": 18,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 2.9215854930049723,
+            "Shape_Area": 0.48620144139524957,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "OBJECTID": 19,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 30.347466455620573,
+            "Shape_Area": 37.315212451852375,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "OBJECTID": 20,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 27.105593163112697,
+            "Shape_Area": 13.06897640212882,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "OBJECTID": 21,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 7.706284860767224,
+            "Shape_Area": 2.3952429249840748,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "OBJECTID": 22,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 12.70689361901374,
+            "Shape_Area": 4.216551686288255,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "OBJECTID": 23,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 7.372661810337525,
+            "Shape_Area": 2.18721991227277,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 87,
+          "properties": {
+            "OBJECTID": 98,
+            "level": 1,
+            "base_height": 0,
+            "height": 2.5,
+            "Shape_Length": 110.51798798939842,
+            "Shape_Area": 339.41261144811244,
+            "name": "center for teaching excellence",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 147,
+          "properties": {
+            "OBJECTID": 164,
+            "level": 1,
+            "base_height": 0,
+            "height": 2.5,
+            "Shape_Length": 193.37466820015612,
+            "Shape_Area": 1103.021884064008,
+            "name": "university honors",
+            "stack": "Stack B"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "325641d689218e7aa77b3947b11dda132b7bbe30",
+      "parents": [
+        "e117effeaa90e6467825c4570574fc3d6b11e7be"
+      ],
+      "author_date": "2026-06-16T15:35:34-05:00",
+      "commit_date": "2026-06-16T15:35:34-05:00",
+      "subject": "Improve centerline router and floor elevators",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "fd24846d775f2a437912e3fc479a104a35b72900af15f0e201c2dd9ca06903c9",
+      "bytes": 260933,
+      "snapshot": "review-evidence/history/325641d68921/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "5c6e736c88e58100d071d916092ccb1e53dfcee0",
+      "features": 347,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "OBJECTID": 17,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 3.158128752193763,
+            "Shape_Area": 0.5957898378311952,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "OBJECTID": 18,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 2.9215854930049723,
+            "Shape_Area": 0.48620144139524957,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "OBJECTID": 19,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 30.347466455620573,
+            "Shape_Area": 37.315212451852375,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "OBJECTID": 20,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 27.105593163112697,
+            "Shape_Area": 13.06897640212882,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "OBJECTID": 21,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 7.706284860767224,
+            "Shape_Area": 2.3952429249840748,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "OBJECTID": 22,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 12.70689361901374,
+            "Shape_Area": 4.216551686288255,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "OBJECTID": 23,
+            "level": 1,
+            "base_height": 0,
+            "height": 1.5,
+            "Shape_Length": 7.372661810337525,
+            "Shape_Area": 2.18721991227277,
+            "name": "information desk",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 87,
+          "properties": {
+            "OBJECTID": 98,
+            "level": 1,
+            "base_height": 0,
+            "height": 2.5,
+            "Shape_Length": 110.51798798939842,
+            "Shape_Area": 339.41261144811244,
+            "name": "center for teaching excellence",
+            "stack": "Stack B"
+          }
+        },
+        {
+          "source_row": 147,
+          "properties": {
+            "OBJECTID": 164,
+            "level": 1,
+            "base_height": 0,
+            "height": 2.5,
+            "Shape_Length": 193.37466820015612,
+            "Shape_Area": 1103.021884064008,
+            "name": "university honors",
+            "stack": "Stack B"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+      "parents": [
+        "c53036f311b41be2dfbe7d85656957cb0ab4d6a6"
+      ],
+      "author_date": "2026-05-05T14:26:52-05:00",
+      "commit_date": "2026-05-05T14:35:02-05:00",
+      "subject": "Snapshot Morris 3D indoor map application progress",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "6c000b3ddb0827f29f058c583a46717a15d38ed1b719d57c488fd1c5021927dc",
+      "bytes": 239654,
+      "snapshot": "review-evidence/history/12dcc27c78e2/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "e67448192eb136a2568e1ab1eb4b315f148de5c2",
+      "features": 345,
+      "relevant_names": [
+        {
+          "source_row": 15,
+          "properties": {
+            "FID": 15,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3,
+            "name": "information desk",
+            "Shape_Leng": 3.15812875219,
+            "Shape_Area": 0.595789837831,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 16,
+          "properties": {
+            "FID": 16,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3,
+            "name": "information desk",
+            "Shape_Leng": 2.921585493,
+            "Shape_Area": 0.486201441395,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 17,
+          "properties": {
+            "FID": 17,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3,
+            "name": "information desk",
+            "Shape_Leng": 30.3474664556,
+            "Shape_Area": 37.3152124519,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 18,
+          "properties": {
+            "FID": 18,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3,
+            "name": "information desk",
+            "Shape_Leng": 27.1055931631,
+            "Shape_Area": 13.0689764021,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 19,
+          "properties": {
+            "FID": 19,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3,
+            "name": "information desk",
+            "Shape_Leng": 7.70628486077,
+            "Shape_Area": 2.39524292498,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 20,
+          "properties": {
+            "FID": 20,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3,
+            "name": "information desk",
+            "Shape_Leng": 12.706893619,
+            "Shape_Area": 4.21655168629,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 21,
+          "properties": {
+            "FID": 21,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3,
+            "name": "information desk",
+            "Shape_Leng": 7.37266181034,
+            "Shape_Area": 2.18721991227,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 87,
+          "properties": {
+            "FID": 87,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 3.5,
+            "name": "center for teaching excellence",
+            "Shape_Leng": 110.517987989,
+            "Shape_Area": 339.412611448,
+            "Field": 0,
+            "color": "lime"
+          }
+        },
+        {
+          "source_row": 147,
+          "properties": {
+            "FID": 147,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 2.5,
+            "name": "university honors",
+            "Shape_Leng": 193.3746682,
+            "Shape_Area": 1103.02188406,
+            "Field": 0,
+            "color": "teal"
+          }
+        }
+      ]
+    },
+    {
+      "commit": "3de3ea60fac2991db0706e5467844b05a59dedfa",
+      "parents": [],
+      "author_date": "2026-03-03T12:24:47-06:00",
+      "commit_date": "2026-03-03T12:24:47-06:00",
+      "subject": "v2.0: Implement graph-based indoor routing with visualization",
+      "file": "public/rooms-level-01-WGS.geojson",
+      "available": true,
+      "sha256": "6c39a63253e1169fd08d19e943774bf94452a92bccd9a12726a5e8239b597a11",
+      "bytes": 271931,
+      "snapshot": "review-evidence/history/3de3ea60fac2/public/rooms-level-01-WGS.geojson.snapshot",
+      "git_blob": "0eb56d5401091873f0d33fa569ff1b32bc4a28c1",
+      "features": 349,
+      "relevant_names": [
+        {
+          "source_row": 152,
+          "properties": {
+            "FID": 15,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 1.5,
+            "name": "information desk",
+            "Shape_Leng": 3.15812875219,
+            "Shape_Area": 0.595789837831,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 153,
+          "properties": {
+            "FID": 16,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 1.5,
+            "name": "information desk",
+            "Shape_Leng": 2.921585493,
+            "Shape_Area": 0.486201441395,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 154,
+          "properties": {
+            "FID": 17,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 1.5,
+            "name": "information desk",
+            "Shape_Leng": 30.3474664556,
+            "Shape_Area": 37.3152124519,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 155,
+          "properties": {
+            "FID": 18,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 1.5,
+            "name": "information desk",
+            "Shape_Leng": 27.1055931631,
+            "Shape_Area": 13.0689764021,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 156,
+          "properties": {
+            "FID": 19,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 1.5,
+            "name": "information desk",
+            "Shape_Leng": 7.70628486077,
+            "Shape_Area": 2.39524292498,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 157,
+          "properties": {
+            "FID": 20,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 1.5,
+            "name": "information desk",
+            "Shape_Leng": 12.706893619,
+            "Shape_Area": 4.21655168629,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 158,
+          "properties": {
+            "FID": 21,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 1.5,
+            "name": "information desk",
+            "Shape_Leng": 7.37266181034,
+            "Shape_Area": 2.18721991227,
+            "Field": 0,
+            "color": "purple"
+          }
+        },
+        {
+          "source_row": 243,
+          "properties": {
+            "FID": 148,
+            "stack": "Stack B",
+            "level": 1,
+            "base_heigh": 0,
+            "height": 2.5,
+            "name": "university honors",
+            "Shape_Leng": 193.3746682,
+            "Shape_Area": 1103.02188406,
+            "Field": 0,
+            "color": "teal"
+          }
+        }
+      ]
+    }
+  ],
+  "public/rooms-all-WGS-v6.geojson": [
+    {
+      "commit": "c7d3b5ca17266527eec266a3b4bb122568b2cc9e",
+      "parents": [
+        "25357b35b05ffb65603b43cfe7085901d9c70817"
+      ],
+      "author_date": "2026-11-05T15:42:35-06:00",
+      "commit_date": "2026-11-05T15:42:35-06:00",
+      "subject": "Release v11-05-2026: improve room analysis and refresh floor data",
+      "file": "public/rooms-all-WGS-v6.geojson",
+      "available": true,
+      "sha256": "31309b325db7b8e378d909ae8facfbbe0005a290021f10cc262f08fc5d2945be",
+      "bytes": 1304337,
+      "snapshot": "review-evidence/history/c7d3b5ca1726/public/rooms-all-WGS-v6.geojson.snapshot",
+      "git_blob": "1b989ac089688b0ea42b42fc75e140d059d2e53b",
+      "features": 1609,
+      "relevant_names": [
+        {
+          "source_row": 154,
+          "properties": {
+            "OBJECTID": 155,
+            "OBJECTID_1": 155,
+            "FID": 154,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.47842970242e-05,
+            "Shape_Length": 2.478429702419296e-05,
+            "Shape_Area": 3.8036431053678134e-11
+          }
+        },
+        {
+          "source_row": 155,
+          "properties": {
+            "OBJECTID": 156,
+            "OBJECTID_1": 156,
+            "FID": 155,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.43174933688e-05,
+            "Shape_Length": 2.4317493368808638e-05,
+            "Shape_Area": 3.1032067702575695e-11
+          }
+        },
+        {
+          "source_row": 156,
+          "properties": {
+            "OBJECTID": 157,
+            "OBJECTID_1": 157,
+            "FID": 156,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000236231094361,
+            "Shape_Length": 0.00023623109436073553,
+            "Shape_Area": 2.382069982044199e-09
+          }
+        },
+        {
+          "source_row": 157,
+          "properties": {
+            "OBJECTID": 158,
+            "OBJECTID_1": 158,
+            "FID": 157,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000213340568529,
+            "Shape_Length": 0.00021334056852875658,
+            "Shape_Area": 8.34264379062262e-10
+          }
+        },
+        {
+          "source_row": 158,
+          "properties": {
+            "OBJECTID": 159,
+            "OBJECTID_1": 159,
+            "FID": 158,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.38210897115e-05,
+            "Shape_Length": 6.382108971154815e-05,
+            "Shape_Area": 1.529028602876796e-10
+          }
+        },
+        {
+          "source_row": 159,
+          "properties": {
+            "OBJECTID": 160,
+            "OBJECTID_1": 160,
+            "FID": 159,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 9.49593472329e-05,
+            "Shape_Length": 9.495934723294827e-05,
+            "Shape_Area": 2.691689063789218e-10
+          }
+        },
+        {
+          "source_row": 160,
+          "properties": {
+            "OBJECTID": 161,
+            "OBJECTID_1": 161,
+            "FID": 160,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.10180521013e-05,
+            "Shape_Length": 6.1018052101300126e-05,
+            "Shape_Area": 1.3962176789765433e-10
+          }
+        },
+        {
+          "source_row": 226,
+          "properties": {
+            "OBJECTID": 227,
+            "OBJECTID_1": 227,
+            "FID": 226,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "Center For Teaching Excellence",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.000908242790808,
+            "Shape_Length": 0.0009082427908080484,
+            "Shape_Area": 2.1666872187045895e-08
+          }
+        },
+        {
+          "source_row": 286,
+          "properties": {
+            "OBJECTID": 287,
+            "OBJECTID_1": 287,
+            "FID": 286,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "University Honors",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.00159311430976,
+            "Shape_Length": 0.0015931143097570202,
+            "Shape_Area": 7.041296051144952e-08
+          }
+        }
+      ]
+    },
+    {
+      "commit": "b2b12bde8983e85df07facc7de4b14d2250cf7a5",
+      "parents": [
+        "9cb6732e99ab4cd57d3a0196bab8a6acc012b4d1"
+      ],
+      "author_date": "2026-07-21T14:37:13-05:00",
+      "commit_date": "2026-07-21T14:37:13-05:00",
+      "subject": "Improve floor navigation and preserve route context",
+      "file": "public/rooms-all-WGS-v6.geojson",
+      "available": true,
+      "sha256": "52a6c9767615f44ec937a28e45d3fc74f1a69d2d8151af0ef5a0400676aaac79",
+      "bytes": 1281958,
+      "snapshot": "review-evidence/history/b2b12bde8983/public/rooms-all-WGS-v6.geojson.snapshot",
+      "git_blob": "257ff8c5ae257d86820c13670a7e97201210557c",
+      "features": 1608,
+      "relevant_names": [
+        {
+          "source_row": 154,
+          "properties": {
+            "OBJECTID": 155,
+            "OBJECTID_1": 155,
+            "FID": 154,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.47842970242e-05,
+            "Shape_Length": 2.478429702419296e-05,
+            "Shape_Area": 3.8036431053678134e-11
+          }
+        },
+        {
+          "source_row": 155,
+          "properties": {
+            "OBJECTID": 156,
+            "OBJECTID_1": 156,
+            "FID": 155,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.43174933688e-05,
+            "Shape_Length": 2.4317493368808638e-05,
+            "Shape_Area": 3.1032067702575695e-11
+          }
+        },
+        {
+          "source_row": 156,
+          "properties": {
+            "OBJECTID": 157,
+            "OBJECTID_1": 157,
+            "FID": 156,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000236231094361,
+            "Shape_Length": 0.00023623109436073553,
+            "Shape_Area": 2.382069982044199e-09
+          }
+        },
+        {
+          "source_row": 157,
+          "properties": {
+            "OBJECTID": 158,
+            "OBJECTID_1": 158,
+            "FID": 157,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000213340568529,
+            "Shape_Length": 0.00021334056852875658,
+            "Shape_Area": 8.34264379062262e-10
+          }
+        },
+        {
+          "source_row": 158,
+          "properties": {
+            "OBJECTID": 159,
+            "OBJECTID_1": 159,
+            "FID": 158,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.38210897115e-05,
+            "Shape_Length": 6.382108971154815e-05,
+            "Shape_Area": 1.529028602876796e-10
+          }
+        },
+        {
+          "source_row": 159,
+          "properties": {
+            "OBJECTID": 160,
+            "OBJECTID_1": 160,
+            "FID": 159,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 9.49593472329e-05,
+            "Shape_Length": 9.495934723294827e-05,
+            "Shape_Area": 2.691689063789218e-10
+          }
+        },
+        {
+          "source_row": 160,
+          "properties": {
+            "OBJECTID": 161,
+            "OBJECTID_1": 161,
+            "FID": 160,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "Information Desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.10180521013e-05,
+            "Shape_Length": 6.1018052101300126e-05,
+            "Shape_Area": 1.3962176789765433e-10
+          }
+        },
+        {
+          "source_row": 226,
+          "properties": {
+            "OBJECTID": 227,
+            "OBJECTID_1": 227,
+            "FID": 226,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "Center For Teaching Excellence",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.000908242790808,
+            "Shape_Length": 0.0009082427908080484,
+            "Shape_Area": 2.1666872187045895e-08
+          }
+        },
+        {
+          "source_row": 286,
+          "properties": {
+            "OBJECTID": 287,
+            "OBJECTID_1": 287,
+            "FID": 286,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "University Honors",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.00159311430976,
+            "Shape_Length": 0.0015931143097570202,
+            "Shape_Area": 7.041296051144952e-08
+          }
+        }
+      ]
+    },
+    {
+      "commit": "d0cbfd7fdb9453c9098248e2f021e1692b7cda82",
+      "parents": [
+        "f6795694a1254a062f26545900bc7560ed77560f"
+      ],
+      "author_date": "2026-05-14T13:23:26-05:00",
+      "commit_date": "2026-05-14T13:23:26-05:00",
+      "subject": "Improve indoor routing updates",
+      "file": "public/rooms-all-WGS-v6.geojson",
+      "available": true,
+      "sha256": "fe8572cc8d34a6802ef9e038512f921d517e8f9c1775defd7f9d4595f4956c4f",
+      "bytes": 1254121,
+      "snapshot": "review-evidence/history/d0cbfd7fdb94/public/rooms-all-WGS-v6.geojson.snapshot",
+      "git_blob": "ca0a41cb8131dd79dc6c2f08786b7bf167d51a56",
+      "features": 1608,
+      "relevant_names": [
+        {
+          "source_row": 154,
+          "properties": {
+            "OBJECTID": 155,
+            "FID": 154,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.47842970242e-05,
+            "Shape_Length": 2.478429702419296e-05,
+            "Shape_Area": 3.8036431053678134e-11
+          }
+        },
+        {
+          "source_row": 155,
+          "properties": {
+            "OBJECTID": 156,
+            "FID": 155,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.43174933688e-05,
+            "Shape_Length": 2.4317493368808638e-05,
+            "Shape_Area": 3.1032067702575695e-11
+          }
+        },
+        {
+          "source_row": 156,
+          "properties": {
+            "OBJECTID": 157,
+            "FID": 156,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000236231094361,
+            "Shape_Length": 0.00023623109436073553,
+            "Shape_Area": 2.382069982044199e-09
+          }
+        },
+        {
+          "source_row": 157,
+          "properties": {
+            "OBJECTID": 158,
+            "FID": 157,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000213340568529,
+            "Shape_Length": 0.00021334056852875658,
+            "Shape_Area": 8.34264379062262e-10
+          }
+        },
+        {
+          "source_row": 158,
+          "properties": {
+            "OBJECTID": 159,
+            "FID": 158,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.38210897115e-05,
+            "Shape_Length": 6.382108971154815e-05,
+            "Shape_Area": 1.529028602876796e-10
+          }
+        },
+        {
+          "source_row": 159,
+          "properties": {
+            "OBJECTID": 160,
+            "FID": 159,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 9.49593472329e-05,
+            "Shape_Length": 9.495934723294827e-05,
+            "Shape_Area": 2.691689063789218e-10
+          }
+        },
+        {
+          "source_row": 160,
+          "properties": {
+            "OBJECTID": 161,
+            "FID": 160,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.10180521013e-05,
+            "Shape_Length": 6.1018052101300126e-05,
+            "Shape_Area": 1.3962176789765433e-10
+          }
+        },
+        {
+          "source_row": 226,
+          "properties": {
+            "OBJECTID": 227,
+            "FID": 226,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "center for teaching excellence",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.000908242790808,
+            "Shape_Length": 0.0009082427908080484,
+            "Shape_Area": 2.1666872187045895e-08
+          }
+        },
+        {
+          "source_row": 286,
+          "properties": {
+            "OBJECTID": 287,
+            "FID": 286,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "university honors",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.00159311430976,
+            "Shape_Length": 0.0015931143097570202,
+            "Shape_Area": 7.041296051144952e-08
+          }
+        }
+      ]
+    },
+    {
+      "commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+      "parents": [
+        "c53036f311b41be2dfbe7d85656957cb0ab4d6a6"
+      ],
+      "author_date": "2026-05-05T14:26:52-05:00",
+      "commit_date": "2026-05-05T14:35:02-05:00",
+      "subject": "Snapshot Morris 3D indoor map application progress",
+      "file": "public/rooms-all-WGS-v6.geojson",
+      "available": true,
+      "sha256": "f2fe6b7641bbae7db1bf413f560e6067cf5b13b82b50b404a517d9694a1e64b9",
+      "bytes": 1254121,
+      "snapshot": "review-evidence/history/12dcc27c78e2/public/rooms-all-WGS-v6.geojson.snapshot",
+      "git_blob": "85eb583b8ccdeb8256d02838558c27d6b3d859f2",
+      "features": 1608,
+      "relevant_names": [
+        {
+          "source_row": 154,
+          "properties": {
+            "OBJECTID": 155,
+            "FID": 154,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.47842970242e-05,
+            "Shape_Length": 2.478429702419296e-05,
+            "Shape_Area": 3.8036431053678134e-11
+          }
+        },
+        {
+          "source_row": 155,
+          "properties": {
+            "OBJECTID": 156,
+            "FID": 155,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 2.43174933688e-05,
+            "Shape_Length": 2.4317493368808638e-05,
+            "Shape_Area": 3.1032067702575695e-11
+          }
+        },
+        {
+          "source_row": 156,
+          "properties": {
+            "OBJECTID": 157,
+            "FID": 156,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000236231094361,
+            "Shape_Length": 0.00023623109436073553,
+            "Shape_Area": 2.382069982044199e-09
+          }
+        },
+        {
+          "source_row": 157,
+          "properties": {
+            "OBJECTID": 158,
+            "FID": 157,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 0.000213340568529,
+            "Shape_Length": 0.00021334056852875658,
+            "Shape_Area": 8.34264379062262e-10
+          }
+        },
+        {
+          "source_row": 158,
+          "properties": {
+            "OBJECTID": 159,
+            "FID": 158,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.38210897115e-05,
+            "Shape_Length": 6.382108971154815e-05,
+            "Shape_Area": 1.529028602876796e-10
+          }
+        },
+        {
+          "source_row": 159,
+          "properties": {
+            "OBJECTID": 160,
+            "FID": 159,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 9.49593472329e-05,
+            "Shape_Length": 9.495934723294827e-05,
+            "Shape_Area": 2.691689063789218e-10
+          }
+        },
+        {
+          "source_row": 160,
+          "properties": {
+            "OBJECTID": 161,
+            "FID": 160,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 5.5,
+            "name": "information desk",
+            "stack": "Stack B",
+            "color": "purple",
+            "Shape_Leng": 6.10180521013e-05,
+            "Shape_Length": 6.1018052101300126e-05,
+            "Shape_Area": 1.3962176789765433e-10
+          }
+        },
+        {
+          "source_row": 226,
+          "properties": {
+            "OBJECTID": 227,
+            "FID": 226,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "center for teaching excellence",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.000908242790808,
+            "Shape_Length": 0.0009082427908080484,
+            "Shape_Area": 2.1666872187045895e-08
+          }
+        },
+        {
+          "source_row": 286,
+          "properties": {
+            "OBJECTID": 287,
+            "FID": 286,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "university honors",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.00159311430976,
+            "Shape_Length": 0.0015931143097570202,
+            "Shape_Area": 7.041296051144952e-08
+          }
+        }
+      ]
+    },
+    {
+      "commit": "3de3ea60fac2991db0706e5467844b05a59dedfa",
+      "parents": [],
+      "author_date": "2026-03-03T12:24:47-06:00",
+      "commit_date": "2026-03-03T12:24:47-06:00",
+      "subject": "v2.0: Implement graph-based indoor routing with visualization",
+      "file": "public/rooms-all-WGS-v6.geojson",
+      "available": true,
+      "sha256": "84f55bc3bd6cb7340775157a6fe8d8f40e83d0f4cadbaee7251cdf166a550012",
+      "bytes": 1223174,
+      "snapshot": "review-evidence/history/3de3ea60fac2/public/rooms-all-WGS-v6.geojson.snapshot",
+      "git_blob": "85c16da3499f1dd4154368d4e1a533cc2719c12e",
+      "features": 1624,
+      "relevant_names": [
+        {
+          "source_row": 672,
+          "properties": {
+            "FID": 226,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "center for teaching excellence",
+            "stack": "Stack B",
+            "color": "lime",
+            "Shape_Leng": 0.000908242790808,
+            "Shape_Area": 2.1666872187e-08
+          }
+        },
+        {
+          "source_row": 735,
+          "properties": {
+            "FID": 287,
+            "level": 1,
+            "base_heigh": 4.5,
+            "height": 6.5,
+            "name": "university honors",
+            "stack": "Stack B",
+            "color": "teal",
+            "Shape_Leng": 0.00159311430976,
+            "Shape_Area": 7.04129605114e-08
+          }
+        }
+      ]
+    }
+  ],
+  "public/room_level_1_centerlines.geojson": [
+    {
+      "commit": "25357b35b05ffb65603b43cfe7085901d9c70817",
+      "parents": [
+        "b2b12bde8983e85df07facc7de4b14d2250cf7a5"
+      ],
+      "author_date": "2026-10-26T11:58:05-05:00",
+      "commit_date": "2026-10-26T11:58:05-05:00",
+      "subject": "Release v10-26-2026: improve navigation, route labels, and cinematic lighting",
+      "file": "public/room_level_1_centerlines.geojson",
+      "available": true,
+      "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+      "bytes": 44944,
+      "snapshot": "review-evidence/history/25357b35b05f/public/room_level_1_centerlines.geojson.snapshot",
+      "git_blob": "6354f628777c61f6ee7dc5dabfcde194e47eefd6",
+      "features": 52,
+      "relevant_names": []
+    },
+    {
+      "commit": "4c2edf96c0c9b4d6cf5e39fbd0b0236fd336a09e",
+      "parents": [
+        "79fb275041a5edde27eac1e9e15cc001998c9ca3"
+      ],
+      "author_date": "2026-07-09T15:34:48-05:00",
+      "commit_date": "2026-07-09T15:34:48-05:00",
+      "subject": "Improve F4 centerline routing diagnostics",
+      "file": "public/room_level_1_centerlines.geojson",
+      "available": true,
+      "sha256": "907ce12d26e6d8fc7fa89589eb99b4373afda6194eff0b9e0f9aef9d72a7a191",
+      "bytes": 44429,
+      "snapshot": "review-evidence/history/4c2edf96c0c9/public/room_level_1_centerlines.geojson.snapshot",
+      "git_blob": "94820f983891a35e522cc643bb3aceeb0efc918d",
+      "features": 52,
+      "relevant_names": []
+    },
+    {
+      "commit": "f941ef91b22a9423575648406f182e96fad7c132",
+      "parents": [
+        "325641d689218e7aa77b3947b11dda132b7bbe30"
+      ],
+      "author_date": "2026-06-18T13:30:36-05:00",
+      "commit_date": "2026-06-18T13:30:36-05:00",
+      "subject": "Apply minor code structure updates",
+      "file": "public/room_level_1_centerlines.geojson",
+      "available": true,
+      "sha256": "15f0663ef7a73f39957c8c63c8bf2c30885464b7d62abfda9d3a1aee34e30ed2",
+      "bytes": 47742,
+      "snapshot": "review-evidence/history/f941ef91b22a/public/room_level_1_centerlines.geojson.snapshot",
+      "git_blob": "9839d29801a72b64c6d2701e7b9f3045109bb37d",
+      "features": 56,
+      "relevant_names": []
+    },
+    {
+      "commit": "325641d689218e7aa77b3947b11dda132b7bbe30",
+      "parents": [
+        "e117effeaa90e6467825c4570574fc3d6b11e7be"
+      ],
+      "author_date": "2026-06-16T15:35:34-05:00",
+      "commit_date": "2026-06-16T15:35:34-05:00",
+      "subject": "Improve centerline router and floor elevators",
+      "file": "public/room_level_1_centerlines.geojson",
+      "available": true,
+      "sha256": "e281953f60f4a52b2bc674d93dd446c0dceef1736d1101bb4cb7a7b81ec7bdf2",
+      "bytes": 48812,
+      "snapshot": "review-evidence/history/325641d68921/public/room_level_1_centerlines.geojson.snapshot",
+      "git_blob": "b742b6cf7926840c83615193dbd8f370d4231251",
+      "features": 57,
+      "relevant_names": []
+    },
+    {
+      "commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+      "parents": [
+        "c53036f311b41be2dfbe7d85656957cb0ab4d6a6"
+      ],
+      "author_date": "2026-05-05T14:26:52-05:00",
+      "commit_date": "2026-05-05T14:35:02-05:00",
+      "subject": "Snapshot Morris 3D indoor map application progress",
+      "file": "public/room_level_1_centerlines.geojson",
+      "available": true,
+      "sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+      "bytes": 37107,
+      "snapshot": "review-evidence/history/12dcc27c78e2/public/room_level_1_centerlines.geojson.snapshot",
+      "git_blob": "afb9e235c20a5cda9b9995d89c5ba47b348c9fe1",
+      "features": 44,
+      "relevant_names": []
+    }
+  ],
+  "public/room_level_1_walkable.geojson": [
+    {
+      "commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+      "parents": [
+        "c53036f311b41be2dfbe7d85656957cb0ab4d6a6"
+      ],
+      "author_date": "2026-05-05T14:26:52-05:00",
+      "commit_date": "2026-05-05T14:35:02-05:00",
+      "subject": "Snapshot Morris 3D indoor map application progress",
+      "file": "public/room_level_1_walkable.geojson",
+      "available": true,
+      "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff",
+      "bytes": 131498,
+      "snapshot": "review-evidence/history/12dcc27c78e2/public/room_level_1_walkable.geojson.snapshot",
+      "git_blob": "82d071e477d8f1b13f353be0760be9352b65c617",
+      "features": 1,
+      "relevant_names": []
+    }
+  ],
+  "public/room_level_1_obstacle_buffered.geojson": [
+    {
+      "commit": "12dcc27c78e28215a287d60346dcf737d17c3382",
+      "parents": [
+        "c53036f311b41be2dfbe7d85656957cb0ab4d6a6"
+      ],
+      "author_date": "2026-05-05T14:26:52-05:00",
+      "commit_date": "2026-05-05T14:35:02-05:00",
+      "subject": "Snapshot Morris 3D indoor map application progress",
+      "file": "public/room_level_1_obstacle_buffered.geojson",
+      "available": true,
+      "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99",
+      "bytes": 169603,
+      "snapshot": "review-evidence/history/12dcc27c78e2/public/room_level_1_obstacle_buffered.geojson.snapshot",
+      "git_blob": "9389fa040072b7b149d1982980b2620b6e7e09c3",
+      "features": 1,
+      "relevant_names": []
+    }
+  ],
+  "routing.js": []
+}

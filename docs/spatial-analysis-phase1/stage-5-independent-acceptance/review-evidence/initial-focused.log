@@ -1,0 +1,4 @@
+
+> indoor-map-3d@0.1.0 test
+> vitest --run --cache=false src/spaceAnalytics/areaEngine.test.js src/spaceAnalytics/areaGeometry.test.js src/spaceAnalytics/ownerReconciliation.test.js src/spaceAnalytics/classificationSchema.test.js src/spaceAnalytics/buildingAnalysis.test.js src/spaceAnalytics/analysisExports.test.js src/spaceAnalytics/sourceVerificationState.test.js src/spaceAnalytics/dashboardData.test.js src/spaceAnalytics/dashboardRemediation.test.jsx src/components/SpatialAnalysisDashboard.test.jsx src/components/BuildingAnalysisPanel.test.jsx src/utils/analysisSpeech.test.js --reporter=verbose --reporter=json --outputFile=docs/spatial-analysis-phase1/stage-5-independent-acceptance/focused-tests.json
+

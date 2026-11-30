@@ -1,0 +1,734 @@
+{
+  "calculation_version": "morris-area-engine/v1:sha256:caa1479ccc49a3e3a2483c1841997afb1637729920059ca4623942be77400c3f",
+  "floors": [
+    {
+      "floor": 0,
+      "source_version": "a3de5bee376bf8cb644bcbef86464f432cdf194ed7b52f6702a55564c193fdc4",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Complete boundary evidence is not independently adopted for this exact current source and candidate set"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 5630.92474451664,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 1,
+          "category_union_m2": 3240.978405409615
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 1,
+          "category_union_m2": 3240.978405409615
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        },
+        "F0_model": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "F0-P01 requires a validated complete footprint and explicit adoption for the current source"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 148,
+        "geometry_valid_count": 148,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 148,
+          "access": 148,
+          "physical": 148,
+          "area_role": 148
+        },
+        "historical_owner_meaning_matches": 42,
+        "unresolved_stage1_records": 100,
+        "footprint_status": "PROVISIONAL",
+        "positive_overlap_pairs": 177,
+        "overlap_review_pairs": 30,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 105,
+        "reviewed_inherited_issue_count": 5
+      }
+    },
+    {
+      "floor": 1,
+      "source_version": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently established complete footprint candidate"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 5569.212031039911,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 14,
+          "category_union_m2": 5569.212031039911
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 5,
+          "category_union_m2": 5569.212031039911
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 355,
+        "geometry_valid_count": 355,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 12,
+          "access": 308,
+          "physical": 74,
+          "area_role": 187
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 99,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 141,
+        "overlap_review_pairs": 141,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 100,
+        "reviewed_inherited_issue_count": 1
+      }
+    },
+    {
+      "floor": 2,
+      "source_version": "d2fca1220a08324456495c3a33d644676cac6a3d49ed7b1f3cb808c99f08d981",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Complete boundary evidence is not independently adopted for this exact current source and candidate set"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 4335.906537076231,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 5,
+          "category_union_m2": 2794.260338678137
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 4,
+          "category_union_m2": 2794.260338678137
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 243,
+        "geometry_valid_count": 243,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 235,
+          "access": 233,
+          "physical": 243,
+          "area_role": 231
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "PROVISIONAL",
+        "positive_overlap_pairs": 249,
+        "overlap_review_pairs": 7,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      }
+    },
+    {
+      "floor": 3,
+      "source_version": "febcb312fad3502d3d1372f8309144fbb95c4676803a96de2fbbdab11d2e5ce6",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently established complete footprint candidate"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 2883.862927776302,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 6,
+          "category_union_m2": 2883.862927776302
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 4,
+          "category_union_m2": 2883.862927776302
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 288,
+        "geometry_valid_count": 288,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 1,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 275,
+          "access": 270,
+          "physical": 287,
+          "area_role": 275
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 18,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 48,
+        "overlap_review_pairs": 48,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 19,
+        "reviewed_inherited_issue_count": 1
+      }
+    },
+    {
+      "floor": 4,
+      "source_version": "1d45f85e6c2d5b96ad02f10e220c1e26ef774e54e4f73d5fee87833fd39c3514",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently established complete footprint candidate"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 2384.5888022828735,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 8,
+          "category_union_m2": 2384.5888022828735
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 5,
+          "category_union_m2": 2384.5888022828735
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 199,
+        "geometry_valid_count": 199,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 172,
+          "access": 169,
+          "physical": 194,
+          "area_role": 173
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 27,
+        "overlap_review_pairs": 27,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      }
+    },
+    {
+      "floor": 5,
+      "source_version": "d3809f371ef4c37d102ee873678ef5b50586234e32931da033d098006857e22e",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Complete boundary evidence is not independently adopted for this exact current source and candidate set"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 5697.771013230615,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 8,
+          "category_union_m2": 2964.6907587489623
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 3,
+          "category_union_m2": 2964.6907587489623
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 149,
+        "geometry_valid_count": 149,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 30,
+          "access": 30,
+          "physical": 43,
+          "area_role": 132
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "PROVISIONAL",
+        "positive_overlap_pairs": 163,
+        "overlap_review_pairs": 15,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      }
+    },
+    {
+      "floor": 6,
+      "source_version": "bd72456b646ad87690dbae7bd1841a9425dd95dc2a262ad661a17bf3e4859b33",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently established complete footprint candidate"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 4292.269770203395,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 5,
+          "category_union_m2": 4292.269770203395
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 4,
+          "category_union_m2": 4292.269770203395
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 138,
+        "geometry_valid_count": 138,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 130,
+          "access": 119,
+          "physical": 134,
+          "area_role": 129
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 3,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 15,
+        "overlap_review_pairs": 15,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 4,
+        "reviewed_inherited_issue_count": 1
+      }
+    },
+    {
+      "floor": 7,
+      "source_version": "1756772cc6363504d9005222a6f7909b94310ca2296f80a46ca9eeb85597553d",
+      "metrics": {
+        "A": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently established complete footprint candidate"
+          ]
+        },
+        "B": {
+          "status": "VERIFIED",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": 4312.387576991141,
+          "reasons": []
+        },
+        "C": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 6,
+          "category_union_m2": 4312.387576991141
+        },
+        "D": {
+          "status": "PROVISIONAL",
+          "calculation_status": "VERIFIED",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Category collection has no additive scalar total; inspect category and exclusive-allocation records"
+          ],
+          "categories": 3,
+          "category_union_m2": 4312.387576991141
+        },
+        "E": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "No independently supported, source-verified physical obstruction polygons; restricted access does not imply obstruction"
+          ]
+        },
+        "F": {
+          "status": "UNAVAILABLE",
+          "calculation_status": "UNAVAILABLE",
+          "owner_authoritative": false,
+          "value": null,
+          "reasons": [
+            "Verified complete footprint required"
+          ]
+        }
+      },
+      "G": {
+        "source_feature_count": 90,
+        "geometry_valid_count": 90,
+        "geometry_invalid_count": 0,
+        "holes": 0,
+        "multipolygons": 0,
+        "verified_classification_features": 0,
+        "verified_by_dimension": {
+          "functional": 0,
+          "access": 0,
+          "physical": 0,
+          "area_role": 0
+        },
+        "unknown_by_dimension": {
+          "functional": 35,
+          "access": 30,
+          "physical": 41,
+          "area_role": 81
+        },
+        "historical_owner_meaning_matches": 0,
+        "unresolved_stage1_records": 2,
+        "footprint_status": "UNAVAILABLE",
+        "positive_overlap_pairs": 8,
+        "overlap_review_pairs": 8,
+        "operation_errors": 0,
+        "inherited_stage1_issue_count": 3,
+        "reviewed_inherited_issue_count": 1
+      }
+    }
+  ]
+}

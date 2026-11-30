@@ -1,0 +1,67 @@
+{
+  "kind": "GeoJSON-derived spatial overlays, not architectural floor plans",
+  "crs": "EPSG:32616",
+  "figures": [
+    {
+      "figure": "figure-1-historical-f1",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-1-historical-f1.png",
+      "bytes": 660472
+    },
+    {
+      "figure": "figure-1-historical-f1",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-1-historical-f1.svg",
+      "bytes": 199519
+    },
+    {
+      "figure": "figure-2-current-f1",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-2-current-f1.png",
+      "bytes": 738342
+    },
+    {
+      "figure": "figure-2-current-f1",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-2-current-f1.svg",
+      "bytes": 225722
+    },
+    {
+      "figure": "figure-3-footprint-overlay",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-3-footprint-overlay.png",
+      "bytes": 828158
+    },
+    {
+      "figure": "figure-3-footprint-overlay",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-3-footprint-overlay.svg",
+      "bytes": 227156
+    },
+    {
+      "figure": "figure-4-anchor-comparison",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-4-anchor-comparison.png",
+      "bytes": 935161
+    },
+    {
+      "figure": "figure-4-anchor-comparison",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-4-anchor-comparison.svg",
+      "bytes": 429051
+    },
+    {
+      "figure": "figure-5-candidate-routes",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-5-candidate-routes.png",
+      "bytes": 1435828
+    },
+    {
+      "figure": "figure-5-candidate-routes",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/figure-5-candidate-routes.svg",
+      "bytes": 673816
+    },
+    {
+      "figure": "owner-side-by-side",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/owner-side-by-side.png",
+      "bytes": 1069512
+    },
+    {
+      "figure": "owner-side-by-side",
+      "path": "docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/figures/owner-side-by-side.svg",
+      "bytes": 425261
+    }
+  ],
+  "orientation": "Grid north up; scale/coordinate origin shown on each sheet"
+}

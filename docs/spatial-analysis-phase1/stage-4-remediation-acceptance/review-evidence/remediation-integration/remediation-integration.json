@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "name": "Analytical mode radios support native keyboard navigation",
+      "status": "passed"
+    },
+    {
+      "name": "New thematic layers follow F1/F3 in the existing two-floor route without changing route or camera",
+      "status": "passed",
+      "memberships": [
+        {
+          "floor": 1,
+          "themed_features": 355
+        },
+        {
+          "floor": 3,
+          "themed_features": 288
+        }
+      ],
+      "deck_count": 2
+    },
+    {
+      "name": "Native map picking through verification theme updates details/compact selection; closing restores map and preserves multi-floor route",
+      "status": "passed",
+      "pick": {
+        "x": 619,
+        "y": 465.25,
+        "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:239"
+      },
+      "summary": "Selected: Floor"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "case": "coverage and category selections highlight exact artifact membership without moving camera",
+      "category": "auditorium",
+      "count": 4
+    },
+    {
+      "case": "keyboard tabs, keyboard/pointer resizing and source provenance disclosure",
+      "status": "passed"
+    },
+    {
+      "case": "native map click updates analytical feature details",
+      "catalog_key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:239"
+    },
+    {
+      "case": "F0 measured coverage from Stage 2",
+      "value": 5630.92474451664
+    },
+    {
+      "case": "F1 measured coverage from Stage 2",
+      "value": 5569.212031039911
+    },
+    {
+      "case": "F2 measured coverage from Stage 2",
+      "value": 4335.906537076231
+    },
+    {
+      "case": "F3 measured coverage from Stage 2",
+      "value": 2883.862927776302
+    },
+    {
+      "case": "F4 measured coverage from Stage 2",
+      "value": 2384.5888022828735
+    },
+    {
+      "case": "F5 measured coverage from Stage 2",
+      "value": 5697.771013230615
+    },
+    {
+      "case": "F6 measured coverage from Stage 2",
+      "value": 4292.269770203395
+    },
+    {
+      "case": "F7 measured coverage from Stage 2",
+      "value": 4312.387576991141
+    },
+    {
+      "case": "source mismatch withholds measurements and highlights; retry recovers",
+      "status": "passed"
+    },
+    {
+      "case": "390px responsive layout, vertical keyboard resize, Escape and restored launcher focus",
+      "status": "passed"
+    },
+    {
+      "case": "existing dark theme applies to analytical panel and preserves verified metrics",
+      "status": "passed"
+    }
+  ],
+  "errors": []
+}

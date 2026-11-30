@@ -1,0 +1,67 @@
+{
+  "downloads": [
+    {
+      "directory": "stage4",
+      "records": 558,
+      "all_csv_json_fields_equal": true,
+      "values_match_independent_export": true
+    },
+    {
+      "directory": "stage4-settled",
+      "records": 558,
+      "all_csv_json_fields_equal": true,
+      "values_match_independent_export": true
+    }
+  ],
+  "formula_and_escaping": [
+    {
+      "input": "=1+1",
+      "parsed_cell": "'=1+1",
+      "apostrophe_prefixed": true,
+      "text_round_trip": false
+    },
+    {
+      "input": "+1+1",
+      "parsed_cell": "'+1+1",
+      "apostrophe_prefixed": true,
+      "text_round_trip": false
+    },
+    {
+      "input": "-1+1",
+      "parsed_cell": "'-1+1",
+      "apostrophe_prefixed": true,
+      "text_round_trip": false
+    },
+    {
+      "input": "@SUM(1,1)",
+      "parsed_cell": "'@SUM(1,1)",
+      "apostrophe_prefixed": true,
+      "text_round_trip": false
+    },
+    {
+      "input": "\t=1+1",
+      "parsed_cell": "'\t=1+1",
+      "apostrophe_prefixed": true,
+      "text_round_trip": false
+    },
+    {
+      "input": "\r=1+1",
+      "parsed_cell": "'\r=1+1",
+      "apostrophe_prefixed": true,
+      "text_round_trip": false
+    },
+    {
+      "input": "\n=1+1",
+      "parsed_cell": "\n=1+1",
+      "apostrophe_prefixed": false,
+      "text_round_trip": true
+    },
+    {
+      "input": "A, \"quoted\"\nnext",
+      "parsed_cell": "A, \"quoted\"\nnext",
+      "apostrophe_prefixed": false,
+      "text_round_trip": true
+    }
+  ],
+  "spreadsheet_runtime_execution": "Not tested; no claim about execution in any spreadsheet product."
+}

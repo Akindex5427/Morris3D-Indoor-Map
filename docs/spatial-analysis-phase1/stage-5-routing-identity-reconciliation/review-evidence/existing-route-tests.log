@@ -1,0 +1,166 @@
+
+> indoor-map-3d@0.1.0 test
+> vitest --run --cache=false src/utils/routeAnchors.test.js --reporter=verbose --reporter=json --outputFile=docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/existing-route-tests.json
+
+
+ RUN  v2.1.9 C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap
+
+ × src/utils/routeAnchors.test.js > room_level_1 routing anchors > uses the encoded centerline anchor for University honors
+   → Unable to find room "University honors" in the requested dataset.
+ × src/utils/routeAnchors.test.js > room_level_1 routing anchors > routes University honors to its centerline anchor without crossing obstacles
+   → Unable to find room "information desk" in the requested dataset.
+ × src/utils/routeAnchors.test.js > room_level_1 routing anchors > keeps Center for Teaching Excellence routes on the graph and stops at its anchor
+   → Unable to find room "information desk" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > room_basement routing anchors > routes national union catalog from the connected basement centerline component
+ ✓ src/utils/routeAnchors.test.js > room_level_3 routing anchors > uses the encoded centerline anchor for Lerner music studio
+ × src/utils/routeAnchors.test.js > room_level_3 routing anchors > routes SIU Press to Lerner music studio on the level-3 centerline graph
+   → Unable to find room "siu press" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > room_level_4 centerline routing > uses encoded centerline anchors for level-4 group study compartments
+ ✓ src/utils/routeAnchors.test.js > room_level_4 centerline routing > keeps level-4 routes on the dedicated centerline graph
+ × src/utils/routeAnchors.test.js > room_level_4 centerline routing > routes from level 1 to F4 geospatial resources through the matching elevator component
+   → Unable to find room "circulation desk" in the requested dataset.
+ × src/utils/routeAnchors.test.js > room_level_5 centerline routing > normalizes level-5 room name variants to explicit centerline anchors
+   → Unable to find room "study group 0580b" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > room_level_5 centerline routing > falls back to the level-5 centerline graph when walkable validation rejects the floor
+ ✓ src/utils/routeAnchors.test.js > room_level_6 centerline routing > uses encoded centerline anchors for level-6 rooms
+ ✓ src/utils/routeAnchors.test.js > room_level_6 centerline routing > returns a graph polyline for level-6 routes that stays on the centerline network
+ ✓ src/utils/routeAnchors.test.js > room_level_7 centerline routing > uses the classroom 0752-side anchor when classroom 0752 is selected
+ ✓ src/utils/routeAnchors.test.js > room_level_7 centerline routing > keeps Center for Learning Support Services routes attached to the full centerline
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > uses door_anchor array property and snaps it to the graph
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > uses access_point object property { lng, lat }
+ × src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > inline anchor takes precedence over an explicit centerline anchor
+   → Unable to find room "University honors" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > falls through to the next tier when inline anchor coordinate is invalid
+ × src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > never returns the old room_centroid source when no anchor index is provided
+   → Unable to find room "information desk" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > returns geometry_anchor for a centerline-only floor with no obstacle data
+ × src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > geometry-derived anchor routes without crossing obstacles
+   → Unable to find room "information desk" in the requested dataset.
+ ✓ src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > returns centroid fallback for start role when geometry snap finds nothing
+
+ Test Files  1 failed (1)
+      Tests  9 failed | 14 passed (23)
+   Start at  13:57:23
+   Duration  3.86s (transform 139ms, setup 0ms, collect 2.88s, tests 92ms, environment 0ms, prepare 457ms)
+
+JSON report written to C:/Users/ChristDNA/Downloads/Morris3D-IndoorMap/docs/spatial-analysis-phase1/stage-5-routing-identity-reconciliation/review-evidence/existing-route-tests.json
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 9 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_1 routing anchors > uses the encoded centerline anchor for University honors
+Error: Unable to find room "University honors" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:169:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_1 routing anchors > routes University honors to its centerline anchor without crossing obstacles
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:190:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_1 routing anchors > keeps Center for Teaching Excellence routes on the graph and stops at its anchor
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:220:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_3 routing anchors > routes SIU Press to Lerner music studio on the level-3 centerline graph
+Error: Unable to find room "siu press" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:308:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_4 centerline routing > routes from level 1 to F4 geospatial resources through the matching elevator component
+Error: Unable to find room "circulation desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:394:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > room_level_5 centerline routing > normalizes level-5 room name variants to explicit centerline anchors
+Error: Unable to find room "study group 0580b" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:441:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > inline door anchor on room polygon properties > inline anchor takes precedence over an explicit centerline anchor
+Error: Unable to find room "University honors" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:688:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > never returns the old room_centroid source when no anchor index is provided
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:735:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/9]⎯
+
+ FAIL  src/utils/routeAnchors.test.js > geometry-derived anchor as universal fallback > geometry-derived anchor routes without crossing obstacles
+Error: Unable to find room "information desk" in the requested dataset.
+ ❯ getRoom src/utils/routeAnchors.test.js:151:11
+    149| 
+    150|   if (!room) {
+    151|     throw new Error(`Unable to find room "${name}" in the requested da…
+       |           ^
+    152|   }
+    153| 
+ ❯ src/utils/routeAnchors.test.js:771:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/9]⎯
+

@@ -1,0 +1,1309 @@
+{
+  "verdict": "INCONCLUSIVE",
+  "counts": {
+    "PASS": 122,
+    "NOT VERIFIED": 8
+  },
+  "rows": [
+    {
+      "id": "SCOPE-01",
+      "source": "AUTHORIZATION.md §1/14",
+      "requirement": "Independent review; audit evidence only; no implementation fixes or final owner decision",
+      "evidence": "audit-baseline.json; source-integrity.json; ACCEPTANCE-REPORT.md",
+      "independent_method": "Separate network/model/identity/export/geometry probes and final hash comparison",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-01",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Branch and HEAD verified",
+      "evidence": "audit-baseline.json; review-evidence/resume-baseline.json",
+      "independent_method": "Read-only Git branch/revision inspection",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-02",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Full dirty tracked/untracked/ignored status preserved",
+      "evidence": "audit-baseline.json; source-integrity.json",
+      "independent_method": "git status with all untracked files and ignored inventory",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-03",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Runtime, dependency, OS and browser versions recorded",
+      "evidence": "audit-baseline.json; performance.json; independent-browser.json",
+      "independent_method": "Local executable/package versions and real browser.version observations",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-04",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Mandatory Stage5 authorization and reports inspected",
+      "evidence": "audit-baseline.json; REGRESSION-COMPARISON.md",
+      "independent_method": "Report reading and source snapshot/hash audit",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-05",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Latest Stage4 independent remediation acceptance inspected",
+      "evidence": "../stage-4-remediation-acceptance/ACCEPTANCE-REPORT.md; REGRESSION-COMPARISON.md",
+      "independent_method": "Latest PASS distinguished from preceding FAIL",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-06",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Production flags/deployment configuration recorded",
+      "evidence": "audit-baseline.json; build-results.json",
+      "independent_method": "Read flags and compare original configuration bytes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-07",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Protected checksums verified before tests",
+      "evidence": "scientific-integrity.json; audit-baseline.json",
+      "independent_method": "Canonical manifest and byte-hash authentication",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "BASE-08",
+      "source": "AUTHORIZATION.md §2",
+      "requirement": "Initial inventory/hash baseline and resumption inventory retained",
+      "evidence": "audit-baseline.json; review-evidence/resume-baseline.json; files-manifest.json",
+      "independent_method": "Original baseline not overwritten; resumption snapshots separated",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-01",
+      "source": "AUTHORIZATION.md §3.1",
+      "requirement": "Stage2 artifact SHA-256 matches required value",
+      "evidence": "scientific-integrity.json",
+      "independent_method": "Independent SHA-256 of actual artifact bytes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-02",
+      "source": "AUTHORIZATION.md §3.1",
+      "requirement": "Calculation version, implementation, EPSG32616/2D horizontal union unchanged",
+      "evidence": "scientific-integrity.json; focused-tests.json",
+      "independent_method": "Canonical manifest digest, pinned implementation hashes, focused geometry/area tests",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-03",
+      "source": "AUTHORIZATION.md §3.1",
+      "requirement": "All1610 feature identities, fingerprints and source/register associations preserved",
+      "evidence": "scientific-integrity.json; focused-tests.json",
+      "independent_method": "Per-source row/identity/geometry authentication, eight register checksums, reconciliation tests",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-04",
+      "source": "AUTHORIZATION.md §3.1/3.3",
+      "requirement": "F0 owner-source mismatch and owner authority limitations preserved",
+      "evidence": "SCIENTIFIC-INTEGRITY-AUDIT.md; export-security.json",
+      "independent_method": "Pinned association mismatch and every-record owner-authoritative check",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F0",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F0 mapped coverage 5630.92474451664 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F1",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F1 mapped coverage 5569.212031039911 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F2",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F2 mapped coverage 4335.906537076231 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F3",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F3 mapped coverage 2883.862927776302 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F4",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F4 mapped coverage 2384.5888022828735 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F5",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F5 mapped coverage 5697.771013230615 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F6",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F6 mapped coverage 4292.269770203395 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F7",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "F7 mapped coverage 4312.387576991141 m²",
+      "evidence": "scientific-integrity.json; review-evidence/ui/results.json",
+      "independent_method": "Compare authenticated artifact, displayed data attributes and native exports at1e-9 m² tolerance",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-TOTAL",
+      "source": "AUTHORIZATION.md §3.2",
+      "requirement": "Complete35106.92340311711 and F6-excluded30814.653632913716 totals",
+      "evidence": "export-security.json; s4-ar-01-regression.json",
+      "independent_method": "Independent math.fsum, actual deltas and controlled full/partial display/export comparison",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-A",
+      "source": "AUTHORIZATION.md §3.3",
+      "requirement": "MetricA remains UNAVAILABLE/null",
+      "evidence": "scientific-integrity.json; export-security.json; independent-tests.json",
+      "independent_method": "Artifact restrictions and every native record plus focused test assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-B",
+      "source": "AUTHORIZATION.md §3.3",
+      "requirement": "MetricB remains VERIFIED only for currently authenticated sources",
+      "evidence": "scientific-integrity.json; export-security.json; independent-tests.json",
+      "independent_method": "Artifact restrictions and every native record plus focused test assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-C",
+      "source": "AUTHORIZATION.md §3.3",
+      "requirement": "MetricC remains PROVISIONAL",
+      "evidence": "scientific-integrity.json; export-security.json; independent-tests.json",
+      "independent_method": "Artifact restrictions and every native record plus focused test assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-D",
+      "source": "AUTHORIZATION.md §3.3",
+      "requirement": "MetricD remains PROVISIONAL",
+      "evidence": "scientific-integrity.json; export-security.json; independent-tests.json",
+      "independent_method": "Artifact restrictions and every native record plus focused test assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-E",
+      "source": "AUTHORIZATION.md §3.3",
+      "requirement": "MetricE remains UNAVAILABLE/null",
+      "evidence": "scientific-integrity.json; export-security.json; independent-tests.json",
+      "independent_method": "Artifact restrictions and every native record plus focused test assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-F",
+      "source": "AUTHORIZATION.md §3.3",
+      "requirement": "MetricF remains UNAVAILABLE/null",
+      "evidence": "scientific-integrity.json; export-security.json; independent-tests.json",
+      "independent_method": "Artifact restrictions and every native record plus focused test assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "SCI-OVERLAP",
+      "source": "AUTHORIZATION.md §3.3",
+      "requirement": "Overlapping category unions not added as mutually exclusive; classifications not physical obstruction",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json; review-evidence/ui/results.json",
+      "independent_method": "Existing category/shared allocation replay and independent physical-unavailable UI check",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "HIST-REPRO",
+      "source": "AUTHORIZATION.md §4/4.1",
+      "requirement": "All18 unchanged failures reproduced with exact identities/messages/provenance",
+      "evidence": "historical-failures.json; independent-tests.json",
+      "independent_method": "Full suite identity comparison against Stage5 and Stage1 master reproduction",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "HIST-F01",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/spaceAnalytics/floorSynchronization.test.js :: targeted F6 geometry synchronization finds every removed/added feature and the separate height-only change",
+      "evidence": "review-evidence/f6-investigation.json; review-evidence/historical-f0-crosswalk.json; scientific-integrity.json; historical-failures.json",
+      "independent_method": "Raw ID-set calculation corroborates synchronizer; no current height-only change. Current authenticated F6 has 138 valid features.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F02",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/spaceAnalytics/floorSynchronization.test.js :: targeted F6 geometry synchronization assesses the owner replacement without mutating either export or any unrelated floor",
+      "evidence": "review-evidence/f6-investigation.json; review-evidence/historical-f0-crosswalk.json; scientific-integrity.json; historical-failures.json",
+      "independent_method": "Current combined-source delta retains unrelated floors and avoids source mutation.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F03",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/spaceAnalytics/floorSynchronization.test.js :: targeted F6 geometry synchronization confirms owner-export elevations and flags differing XY without duplicate footprints",
+      "evidence": "review-evidence/f6-investigation.json; review-evidence/historical-f0-crosswalk.json; scientific-integrity.json; historical-failures.json",
+      "independent_method": "Full overlap candidates and original properties retained in f6-investigation.json; approximate XY overlap remains distinct from exact identity.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F04",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/spaceAnalytics/floorSynchronization.test.js :: targeted F6 geometry synchronization validates all 138 F6 footprints, keeps partitions searchable, and leaves mismatched display links unresolved",
+      "evidence": "review-evidence/f6-investigation.json; review-evidence/historical-f0-crosswalk.json; scientific-integrity.json; historical-failures.json",
+      "independent_method": "The original test reaches its valid 138-feature/catalog checks first. Independent raw source and current artifact authentication confirm membership; no approximate overlap is promoted to identity.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F05",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/spaceAnalytics/floorSynchronization.test.js :: targeted F6 geometry synchronization preserves unrelated owner-approved classifications and all approval payloads during version migration",
+      "evidence": "review-evidence/f6-investigation.json; review-evidence/historical-f0-crosswalk.json; scientific-integrity.json; historical-failures.json",
+      "independent_method": "Separate current-context synthetic approval probe preserves complete approval payload and unrelated F4 approved row. No real owner approval is added.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F06",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/spaceAnalytics/floorSynchronization.test.js :: targeted F6 geometry synchronization keeps booth metadata provisional, records zero enclosed rooms, and blocks allocated area without a zone",
+      "evidence": "review-evidence/f6-investigation.json; review-evidence/historical-f0-crosswalk.json; scientific-integrity.json; historical-failures.json",
+      "independent_method": "Fresh in-memory current-context migration remains provisional with zero enclosed rooms and null allocated area; nonzero allocation and enclosed-room count mutations are rejected.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F07",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/spaceAnalytics/relationships.test.js :: real Morris Library cases retains the authoritative inventory and reconciles positive intersections with the reviewed F6 update",
+      "evidence": "review-evidence/relationship-investigation.json; review-evidence/historical-f0-crosswalk.json; historical-failures.json",
+      "independent_method": "Independent JSTS overlay found exactly all 791 current positive pairs, zero discrepancies/errors; max area difference 5.684341886080802e-14 m². Historical F0 source hash authenticated; 146 of 148 old footprints uniquely match, including old floor ID123 -> current121.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F08",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/featureColors.test.js :: featureColors restores missing level-6 room colors from the all-floor dataset",
+      "evidence": "review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Current source properties, reference scan and actual fallback output checked directly. Analytical thematic styling uses separate explicit categories and labels.",
+      "result": "PASS",
+      "severity": "LOW",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F09",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/featureColors.test.js :: featureColors restores missing level-2 display colors from the all-floor dataset",
+      "evidence": "review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Current source properties, reference scan and actual fallback output checked directly. Analytical thematic styling uses separate explicit categories and labels.",
+      "result": "PASS",
+      "severity": "LOW",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F10",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: room_level_1 routing anchors uses the encoded centerline anchor for University honors",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Current F1 17→98 and 17→164, F3 239→270, F5 138→121, F1→F4 elevator, inline precedence and geometry fallback probes pass with nonempty segment/obstacle assertions where configured.",
+      "result": "NOT VERIFIED",
+      "severity": "MEDIUM",
+      "acceptance_impact": "Prevents PASS until the historical destination/anchor contract is resolved; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F11",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: room_level_1 routing anchors routes University honors to its centerline anchor without crossing obstacles",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Current F1 17→98 and 17→164, F3 239→270, F5 138→121, F1→F4 elevator, inline precedence and geometry fallback probes pass with nonempty segment/obstacle assertions where configured.",
+      "result": "NOT VERIFIED",
+      "severity": "MEDIUM",
+      "acceptance_impact": "Prevents PASS until the historical destination/anchor contract is resolved; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F12",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: room_level_1 routing anchors keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Current F1 17→98 and 17→164, F3 239→270, F5 138→121, F1→F4 elevator, inline precedence and geometry fallback probes pass with nonempty segment/obstacle assertions where configured.",
+      "result": "NOT VERIFIED",
+      "severity": "MEDIUM",
+      "acceptance_impact": "Prevents PASS until the historical destination/anchor contract is resolved; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F13",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: room_level_3 routing anchors routes SIU Press to Lerner music studio on the level-3 centerline graph",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Legacy combined SIU Press 876 exactly matches current F3 OBJECTID239; Lerner 906 matches current270. route-F3-239-270 independently asserts success, nonempty obstacle-valid segments and final endpoint equality.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F14",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: room_level_4 centerline routing routes from level 1 to F4 geospatial resources through the matching elevator component",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Legacy Circulation Desk 355 exactly matches current F1 OBJECTID240. F1-F4-connector independently asserts elevator selection and connector-bound destination start; saved route also retains two F4 connector access options.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F15",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: room_level_5 centerline routing normalizes level-5 room name variants to explicit centerline anchors",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "Legacy Study Group 0580B 1327 exactly matches current F5 OBJECTID121 Faculty Research 0580B. Saved endpoint uses level5_centerline_anchor and has snappedTarget; route-F5-138-121 reaches it.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F16",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: inline door anchor on room polygon properties inline anchor takes precedence over an explicit centerline anchor",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "inline-precedence verifies the current authenticated Honors geometry resolves to an explicit centerline anchor, then a cloned inline door coordinate overrides that anchor.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F17",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: geometry-derived anchor as universal fallback never returns the old room_centroid source when no anchor index is provided",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "fallback-current-geometry resolves current information-desk OBJECTID17 without an anchor index and asserts a non-room_centroid target. The first old desk footprint uniquely maps to17; other desk subfeatures are recorded in the crosswalk.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F18",
+      "source": "AUTHORIZATION.md §4.1–4.6",
+      "requirement": "src/utils/routeAnchors.test.js :: geometry-derived anchor as universal fallback geometry-derived anchor routes without crossing obstacles",
+      "evidence": "review-evidence/route-investigation.json; review-evidence/identity-and-color-investigation.json; review-evidence/ui/results.json; historical-failures.json",
+      "independent_method": "fallback-current-geometry and fallback-alternate-identity test both current Honors98 and current CTE164 from desk17 with no anchor index, nonempty routes and obstacle-valid segments.",
+      "result": "PASS",
+      "severity": "MEDIUM",
+      "acceptance_impact": "No, for the documented development scope only; original automated test remains FAIL"
+    },
+    {
+      "id": "HIST-F6",
+      "source": "AUTHORIZATION.md §4.2",
+      "requirement": "F6 individual/combined ID delta, XY/elevation, F0 drift, approvals and booth constraints",
+      "evidence": "review-evidence/f6-investigation.json; review-evidence/historical-f0-crosswalk.json",
+      "independent_method": "Raw-ID sets, exact versus overlap matching and in-memory current-context approval/booth probes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "HIST-REL",
+      "source": "AUTHORIZATION.md §4.3",
+      "requirement": "790/791 positive relationships explained by exact changed identities and geometry",
+      "evidence": "review-evidence/relationship-investigation.json",
+      "independent_method": "Second overlay validates791 exact current positives;155current-only/154historical-only identities listed",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "HIST-COLOR",
+      "source": "AUTHORIZATION.md §4.4",
+      "requirement": "F2:266/F6:143/144 source colors, fallback and naming convention assessed",
+      "evidence": "review-evidence/identity-and-color-investigation.json; 18-FAILURE-ACCEPTANCE-MATRIX.md",
+      "independent_method": "Actual source/reference scan and default RGB output; no semantic color invented",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Bounded presentation convention unresolved; no demonstrated unsafe color meaning"
+    },
+    {
+      "id": "HIST-ROUTES",
+      "source": "AUTHORIZATION.md §4.5",
+      "requirement": "Current-source anchors, inline precedence, obstacle checks and connectors independently probed",
+      "evidence": "review-evidence/route-investigation.json",
+      "independent_method": "Eight exact-ID probes; nonempty route/segment assertions; F4 centerline-only limitation disclosed",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-01",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Eight authentic sources COMPLETE",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R01",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-02",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Pending F6 excludes old proof",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R02",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-03",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Checksum mismatch excludes F6",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R03",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-04",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Seven valid sources PARTIAL at reference sum",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R03",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-05",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Displayed membership matches included sources",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R03/R04/R05",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-06",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "JSON/CSV agree with display",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "ten native pairs",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-07",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Navigation away does not restore invalid contribution",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R04/R05",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-08",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Restored source revalidation COMPLETE",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R06",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-09",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Older success cannot replace newer failure",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R07 + independent model",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-10",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Older failure cannot replace newer success",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R08 + independent model",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-11",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "404/503/abort fail safely",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R09 variants",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-12",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "No valid sources unavailable/null",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R10",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-13",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "Source transition does not expose stale committed total",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R02/R03 transition trace",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR01-14",
+      "source": "AUTHORIZATION.md §5",
+      "requirement": "No stale proof exported as current",
+      "evidence": "s4-ar-01-regression.json; review-evidence/runtime-final/; export-security.json",
+      "independent_method": "R02 + ten native pairs",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR02-01",
+      "source": "AUTHORIZATION.md §6",
+      "requirement": "Only authorized two-harness correction",
+      "evidence": "review-evidence/stage5-source-diff-verified.diff; independent-browser.json; REGRESSION-COMPARISON.md",
+      "independent_method": "Recomputed genuine pre-Stage5 source.diff; original snapshot hashes match",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR02-02",
+      "source": "AUTHORIZATION.md §6",
+      "requirement": "Native voice discovery and rendered idle state awaited",
+      "evidence": "review-evidence/stage5-source-diff-verified.diff; independent-browser.json; REGRESSION-COMPARISON.md",
+      "independent_method": "Source read and four successful native-capable executions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR02-03",
+      "source": "AUTHORIZATION.md §6",
+      "requirement": "Existing full-panel snapshot assertions retained",
+      "evidence": "review-evidence/stage5-source-diff-verified.diff; independent-browser.json; REGRESSION-COMPARISON.md",
+      "independent_method": "Exact added-lines-only diff inspection",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR02-04",
+      "source": "AUTHORIZATION.md §6",
+      "requirement": "Enabled narration assertion exercised without audio mocking",
+      "evidence": "review-evidence/stage5-source-diff-verified.diff; independent-browser.json; REGRESSION-COMPARISON.md",
+      "independent_method": "Real local en-US voices, idle text and enabled=true captured in execution.json",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR02-05",
+      "source": "AUTHORIZATION.md §6",
+      "requirement": "Repeated runs challenge timing race",
+      "evidence": "review-evidence/stage5-source-diff-verified.diff; independent-browser.json; REGRESSION-COMPARISON.md",
+      "independent_method": "Two Stage4 plus two integration complete runs;56 scenario executions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "AR02-06",
+      "source": "AUTHORIZATION.md §6",
+      "requirement": "Unavailable environments not misreported as voice PASS",
+      "evidence": "review-evidence/stage5-source-diff-verified.diff; independent-browser.json; REGRESSION-COMPARISON.md",
+      "independent_method": "Firefox/WebKit empty-voice observations disclosed; no affected narration assertion skipped to manufacture success",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-1-01",
+      "source": "AUTHORIZATION.md §7.1",
+      "requirement": "F0–F7 and all-floor comparison",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "UI-floor-* and UI-modes, R05",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-1-02",
+      "source": "AUTHORIZATION.md §7.1",
+      "requirement": "Rapid changes and changes during pending/failed verification",
+      "evidence": "review-evidence/runtime-final/results.json",
+      "independent_method": "R07/R08 switch away while requests are held; R04 failure persistence",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-1-03",
+      "source": "AUTHORIZATION.md §7.1",
+      "requirement": "Different UI controls and returning to prior floors",
+      "evidence": "review-evidence/ui/results.json; review-evidence/replay-stage4-2/browser-validation.json",
+      "independent_method": "Alternating dashboard/comparison controls, stale-selection replay",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-1-04",
+      "source": "AUTHORIZATION.md §7.1",
+      "requirement": "Failure persistence and retry",
+      "evidence": "review-evidence/runtime-final/results.json",
+      "independent_method": "R03–R09 and each network-retry recovery",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-2-01",
+      "source": "AUTHORIZATION.md §7.2",
+      "requirement": "Four analytical modes and exact feature highlighting",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "UI-floor-* exact authenticated keys and UI-modes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-2-02",
+      "source": "AUTHORIZATION.md §7.2",
+      "requirement": "Functional/access classifications and physical unavailable",
+      "evidence": "review-evidence/ui/results.json; export-security.json",
+      "independent_method": "Mode labels and geometry absence plus per-record statuses",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-2-03",
+      "source": "AUTHORIZATION.md §7.2",
+      "requirement": "Verification provenance, building summary/comparison",
+      "evidence": "review-evidence/runtime-final/results.json; review-evidence/ui/results.json",
+      "independent_method": "Source labels, actual totals and exact floor membership",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-2-04",
+      "source": "AUTHORIZATION.md §7.2",
+      "requirement": "Category allocation/shared ambiguous contributions",
+      "evidence": "review-evidence/replay-stage4-2/browser-validation.json",
+      "independent_method": "Independent supporting category-allocation assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-2-05",
+      "source": "AUTHORIZATION.md §7.2",
+      "requirement": "Collapsed/expanded and keyboard/pointer/touch use",
+      "evidence": "review-evidence/ui/results.json; review-evidence/replay-remediation-1/remediation-browser.json",
+      "independent_method": "UI-keyboard/UI-camera-touch and actual pointer/touch resize replay",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-3-01",
+      "source": "AUTHORIZATION.md §7.3",
+      "requirement": "Same-floor and multi-floor routes",
+      "evidence": "review-evidence/ui/results.json; review-evidence/route-investigation.json",
+      "independent_method": "Three UI routes and exact-ID same/multi-floor probes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-3-02",
+      "source": "AUTHORIZATION.md §7.3",
+      "requirement": "Stairs and elevator connectors",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "UI-route-stairs_first and UI-route-elevator_first inspect transition text",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-3-03",
+      "source": "AUTHORIZATION.md §7.3",
+      "requirement": "Current endpoint identities and anchor placement",
+      "evidence": "review-evidence/route-investigation.json",
+      "independent_method": "Authenticated source IDs and final graph endpoint comparisons; legacy exceptions HIST-F10–F12",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-3-04",
+      "source": "AUTHORIZATION.md §7.3",
+      "requirement": "Recalculation and clearing",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "Replan identical current route then clear route status",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-3-05",
+      "source": "AUTHORIZATION.md §7.3",
+      "requirement": "Floor changes with active routes and dashboard overlays",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "Route status preserved across floor/mode changes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-3-06",
+      "source": "AUTHORIZATION.md §7.3",
+      "requirement": "Search-to-route behavior",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "Source-named keyboard search/selected route endpoints",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-4-01",
+      "source": "AUTHORIZATION.md §7.4",
+      "requirement": "Above/below reference and candidate selection",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "UI-selection-overlap",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-4-02",
+      "source": "AUTHORIZATION.md §7.4",
+      "requirement": "Positive and absent intersections",
+      "evidence": "review-evidence/overlap-reference-probes.json",
+      "independent_method": "Actual available adjacent-floor positive/absent results, not missing-data absence",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-4-03",
+      "source": "AUTHORIZATION.md §7.4",
+      "requirement": "Rendered overlap geometry and clearing",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "Inspect layer geometry, then clear selection",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-4-04",
+      "source": "AUTHORIZATION.md §7.4",
+      "requirement": "Floor/mode switching and no stale overlay/shared-state corruption",
+      "evidence": "review-evidence/ui/results.json; review-evidence/replay-remediation-integration-1/remediation-integration.json",
+      "independent_method": "Mode coexistence and floor-selection replay assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-5-01",
+      "source": "AUTHORIZATION.md §7.5",
+      "requirement": "Room search and feature selection",
+      "evidence": "review-evidence/ui/results.json; review-evidence/replay-dashboard-1/browser-validation.json",
+      "independent_method": "Authenticated search selection plus actual map pick replay",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-5-02",
+      "source": "AUTHORIZATION.md §7.5",
+      "requirement": "Camera/zoom/reset",
+      "evidence": "review-evidence/ui/results.json",
+      "independent_method": "UI-camera-touch zoom change and reset",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-5-03",
+      "source": "AUTHORIZATION.md §7.5",
+      "requirement": "Legends and both themes",
+      "evidence": "review-evidence/ui/results.json; review-evidence/replay-dashboard-1/browser-validation.json",
+      "independent_method": "Legend membership/counts and light/dark captures",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-5-04",
+      "source": "AUTHORIZATION.md §7.5",
+      "requirement": "Narrow layouts",
+      "evidence": "review-evidence/resume-engines.json; review-evidence/ui/results.json",
+      "independent_method": "390px independent checks and existing320–1440px replay",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "7-5-05",
+      "source": "AUTHORIZATION.md §7.5",
+      "requirement": "Refresh and repeated panel opening/closing",
+      "evidence": "performance.json",
+      "independent_method": "Reload to verified state and30 reopen cycles",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "8-01",
+      "source": "AUTHORIZATION.md §8",
+      "requirement": "Native CSV/JSON schema, included/excluded floors, fields/records",
+      "evidence": "export-security.json",
+      "independent_method": "10native pairs×558records×27fields checked individually",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "8-02",
+      "source": "AUTHORIZATION.md §8",
+      "requirement": "Provenance, precision, nulls, provisional authority",
+      "evidence": "export-security.json",
+      "independent_method": "Per-field native equality, full-precision independent deltas, null and authority assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "8-03",
+      "source": "AUTHORIZATION.md §8",
+      "requirement": "Quotes/newlines/formula-leading and malformed text",
+      "evidence": "export-security.json; review-evidence/spreadsheet/",
+      "independent_method": "15in-memory presentation mutations through actual serializer; byte-preserving CSV parse",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "8-04",
+      "source": "AUTHORIZATION.md §8",
+      "requirement": "Spaces/tabs/CRLF/quoting/boundaries/import normalization",
+      "evidence": "review-evidence/spreadsheet/excel-results.json",
+      "independent_method": "Two real Excel16.0 pathways and two successful unsafe controls",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "8-05",
+      "source": "AUTHORIZATION.md §8",
+      "requirement": "CSV threat-model disposition and exploit evidence if observed",
+      "evidence": "EXPORT-AND-SECURITY-AUDIT.md",
+      "independent_method": "Pinned controlled native data boundary; no formula exploit observed; untested import paths expressly excluded",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "9-01",
+      "source": "AUTHORIZATION.md §9",
+      "requirement": "Keyboard/focus/names/dismissal/restoration/tabs/radios",
+      "evidence": "accessibility.json",
+      "independent_method": "Independent real-control and computed-focus/label checks",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "9-02",
+      "source": "AUTHORIZATION.md §9",
+      "requirement": "Information not solely color and sampled text/contrast",
+      "evidence": "accessibility.json; review-evidence/replay-remediation-1/remediation-browser.json",
+      "independent_method": "Labels/unavailable/provisional statuses and composited selected-tab contrast replay",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "9-03",
+      "source": "AUTHORIZATION.md §9",
+      "requirement": "Responsive controls and reduced motion",
+      "evidence": "accessibility.json; performance.json",
+      "independent_method": "390px reachability, active preference and source inspection; exhaustive timing not claimed",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "9-04",
+      "source": "AUTHORIZATION.md §9",
+      "requirement": "Chromium/Firefox/WebKit representative independent samples",
+      "evidence": "independent-browser.json",
+      "independent_method": "32independent groups, Firefox/WebKit smoke only with versions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "9-05",
+      "source": "AUTHORIZATION.md §9",
+      "requirement": "390px WebKit wrapping and translucent light panel inspected",
+      "evidence": "review-evidence/resume-webkit-390.png; ACCESSIBILITY-PERFORMANCE-AUDIT.md",
+      "independent_method": "Manual screenshot review and measured tab width/height",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "9-06",
+      "source": "AUTHORIZATION.md §9",
+      "requirement": "Activation/floor/mode/aggregation/export/reopen timing",
+      "evidence": "performance.json",
+      "independent_method": "Absolute wall-clock automation observations in recorded environment",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "9-07",
+      "source": "AUTHORIZATION.md §9",
+      "requirement": "Memory/soak/baseline limitations accurately stated",
+      "evidence": "ACCESSIBILITY-PERFORMANCE-AUDIT.md",
+      "independent_method": "30cycles/twoGC samples; no leak-free or comparative improvement claim",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-01",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "Complete unchanged automated suite",
+      "evidence": "independent-tests.json; review-evidence/full-execution.json",
+      "independent_method": "474identities,456pass/18fail/0skip, exit1 retained",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-02",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "Scientific/dashboard/aggregation/export/state focused tests",
+      "evidence": "focused-tests.json; regression-comparison.json",
+      "independent_method": "156pass: all148prior focused tests plus8existing component assertions",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-03",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "Speech/harness/routing/relationship checks",
+      "evidence": "independent-tests.json; independent-browser.json; historical-failures.json",
+      "independent_method": "Full suite plus repeated native harness and independent route/overlay probes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-04",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "Independent browser checks",
+      "evidence": "independent-browser.json",
+      "independent_method": "Fresh controlled browser paths plus separate supporting replays",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-05",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "Production build/feature flags/artifact exclusion",
+      "evidence": "build-results.json",
+      "independent_method": "Exit0; JS marker checks, artifact-file absence, production_activation=false",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-06",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "Counts compared by exact identity/assertion mechanism",
+      "evidence": "regression-comparison.json; historical-failures.json",
+      "independent_method": "No missing/new/renamed/skipped full-suite assertions;18first errors identical",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-07",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "No test discovery manipulation; evidence backups remain snapshots",
+      "evidence": "source-integrity.json; audit-baseline.json",
+      "independent_method": "Original tests/config bytes unchanged; new audit script filenames not discoverable tests",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "10-08",
+      "source": "AUTHORIZATION.md §10",
+      "requirement": "Raw logs/exit codes/commands preserved",
+      "evidence": "review-evidence/full.log; review-evidence/focused.log; review-evidence/build.log; review-evidence/resume-executions.json",
+      "independent_method": "Execution metadata plus complete output and disclosed failed attempts",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "11-01",
+      "source": "AUTHORIZATION.md §11",
+      "requirement": "Genuine pre-Stage5 snapshot/source.diff/files-manifest boundary",
+      "evidence": "audit-baseline.json; review-evidence/stage5-source-diff-verified.diff",
+      "independent_method": "Independent hashes and exact unified-diff recomputation",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "11-02",
+      "source": "AUTHORIZATION.md §11",
+      "requirement": "Pre-existing changes separated from authorized Stage5 changes and audit additions",
+      "evidence": "source-integrity.json; files-manifest.json; FILES.md",
+      "independent_method": "1994 original repository hashes unchanged; audit-only file inventory",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "11-03",
+      "source": "AUTHORIZATION.md §11",
+      "requirement": "Unexpected metadata changes preserved and disclosed",
+      "evidence": "source-integrity.json; review-evidence/resume-git-metadata.json",
+      "independent_method": "Tool refs/gk config/newblob/tree inventory; branch/HEAD/index/ordinaryhistory unchanged",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "11-04",
+      "source": "AUTHORIZATION.md §11",
+      "requirement": "No reset/clean/stage/commit/push/merge/deploy",
+      "evidence": "ACCEPTANCE-REPORT.md; source-integrity.json",
+      "independent_method": "Action boundary and final history/source preservation inspection",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "12-01",
+      "source": "AUTHORIZATION.md §12",
+      "requirement": "Severity definitions and verdict rules applied",
+      "evidence": "findings.json; ACCEPTANCE-REPORT.md",
+      "independent_method": "INCONCLUSIVE for3owner-contract gaps; no NOT VERIFIED converted to PASS",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "12-02",
+      "source": "AUTHORIZATION.md §12",
+      "requirement": "Separate scientific acceptance, Stage5 verdict, final owner approval and production readiness",
+      "evidence": "FINAL-ACCEPTANCE-READINESS.md",
+      "independent_method": "Explicit distinct decisions and stop boundary",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "13-01",
+      "source": "AUTHORIZATION.md §13",
+      "requirement": "A–L reports and machine-readable evidence provided",
+      "evidence": "FILES.md; files-manifest.json",
+      "independent_method": "Final required-file inventory and validation",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "13-02",
+      "source": "AUTHORIZATION.md §13",
+      "requirement": "Raw scripts/logs/screenshots/exports confined to review-evidence",
+      "evidence": "FILES.md; files-manifest.json",
+      "independent_method": "Audit inventory and external source hashes",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "14-01",
+      "source": "AUTHORIZATION.md §14",
+      "requirement": "Final outcome covers16requested items and stops without remediation",
+      "evidence": "ACCEPTANCE-REPORT.md; FINAL-ACCEPTANCE-READINESS.md",
+      "independent_method": "Final response/report cross-reference; no subsequent development initiated",
+      "result": "PASS",
+      "severity": "—",
+      "acceptance_impact": "Satisfied within stated scope"
+    },
+    {
+      "id": "LIMIT-SR",
+      "source": "AUTHORIZATION.md §8/9",
+      "requirement": "Live screen reader and full WCAG conformance",
+      "evidence": "accessibility.json",
+      "independent_method": "Available-environment scope review",
+      "result": "NOT VERIFIED",
+      "severity": "INFORMATIONAL",
+      "acceptance_impact": "Explicitly unavailable coverage; no compliance certification; retained for final owner scope decision"
+    },
+    {
+      "id": "LIMIT-CONTRAST",
+      "source": "AUTHORIZATION.md §8/9",
+      "requirement": "All translucent-map-background contrast combinations",
+      "evidence": "accessibility.json",
+      "independent_method": "Available-environment scope review",
+      "result": "NOT VERIFIED",
+      "severity": "INFORMATIONAL",
+      "acceptance_impact": "Sampled controls only; complete contrast coverage unverified"
+    },
+    {
+      "id": "LIMIT-ENGINES",
+      "source": "AUTHORIZATION.md §8/9",
+      "requirement": "Complete Firefox/WebKit functional/narration parity and physical mobile hardware",
+      "evidence": "independent-browser.json",
+      "independent_method": "Available-environment scope review",
+      "result": "NOT VERIFIED",
+      "severity": "INFORMATIONAL",
+      "acceptance_impact": "Smoke-only acceptance; no broad compatibility certification"
+    },
+    {
+      "id": "LIMIT-SOAK",
+      "source": "AUTHORIZATION.md §8/9",
+      "requirement": "Multi-hour stability, absence of memory leaks and improvement against matched baseline",
+      "evidence": "performance.json",
+      "independent_method": "Available-environment scope review",
+      "result": "NOT VERIFIED",
+      "severity": "INFORMATIONAL",
+      "acceptance_impact": "Bounded absolute observations only; no such performance claims"
+    },
+    {
+      "id": "LIMIT-SHEETS",
+      "source": "AUTHORIZATION.md §8/9",
+      "requirement": "Every spreadsheet/import normalization pathway",
+      "evidence": "export-security.json",
+      "independent_method": "Available-environment scope review",
+      "result": "NOT VERIFIED",
+      "severity": "INFORMATIONAL",
+      "acceptance_impact": "Bounded current-data CSV disposition; universal safety not established"
+    }
+  ]
+}

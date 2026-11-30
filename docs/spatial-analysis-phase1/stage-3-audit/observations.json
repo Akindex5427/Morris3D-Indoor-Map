@@ -1,0 +1,208 @@
+{
+  "observations": [
+    {
+      "name": "camera_open",
+      "unchanged": true
+    },
+    {
+      "name": "category_colors",
+      "mismatches": [
+        {
+          "category": "Laboratory",
+          "bar": "rgb(99, 121, 138)",
+          "donut": "rgb(182, 93, 101)"
+        },
+        {
+          "category": "Office",
+          "bar": "rgb(139, 121, 77)",
+          "donut": "rgb(99, 121, 138)"
+        },
+        {
+          "category": "Restroom",
+          "bar": "rgb(69, 111, 146)",
+          "donut": "rgb(139, 121, 77)"
+        },
+        {
+          "category": "Service",
+          "bar": "rgb(149, 120, 108)",
+          "donut": "rgb(69, 111, 146)"
+        },
+        {
+          "category": "Staircase",
+          "bar": "rgb(101, 150, 149)",
+          "donut": "rgb(149, 120, 108)"
+        },
+        {
+          "category": "Structure",
+          "bar": "rgb(119, 115, 177)",
+          "donut": "rgb(101, 150, 149)"
+        },
+        {
+          "category": "Study",
+          "bar": "rgb(154, 89, 109)",
+          "donut": "rgb(119, 115, 177)"
+        }
+      ]
+    },
+    {
+      "name": "tab_control_targets",
+      "missing": [
+        {
+          "tab": "Access",
+          "target": "sa-content-access"
+        },
+        {
+          "tab": "Quality",
+          "target": "sa-content-quality"
+        },
+        {
+          "tab": "Source",
+          "target": "sa-content-source"
+        }
+      ]
+    },
+    {
+      "name": "collapsed_summary",
+      "text": "MORRIS LIBRARY · LOCAL PREVIEW\nSpatial Analysis\n+\n×",
+      "highlighted_count": 4
+    },
+    {
+      "name": "clear_search_sync",
+      "before": [
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:35"
+      ],
+      "after": [
+        "/rooms-level-01-WGS.geojson#F1:OBJECTID:35"
+      ],
+      "dashboard_detail_remains": 1,
+      "ordinary_room_detail_count": 0
+    },
+    {
+      "name": "camera_close",
+      "unchanged": true,
+      "remaining_highlights": 0
+    },
+    {
+      "name": "layout_768x1024",
+      "panel": {
+        "x": 21,
+        "y": 543,
+        "width": 656,
+        "height": 430,
+        "bottom": 973
+      },
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document_overflow": false,
+      "panel_content_overflow": false,
+      "scroll_client_width": 654,
+      "scroll_width": 654,
+      "scroll_height": 279,
+      "fit_reachable": true,
+      "resize_declared": "430",
+      "compact": true
+    },
+    {
+      "name": "layout_1024x768",
+      "panel": {
+        "x": 409,
+        "y": 107.65625,
+        "width": 390,
+        "height": 609.34375,
+        "bottom": 717
+      },
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "document_overflow": false,
+      "panel_content_overflow": false,
+      "scroll_client_width": 388,
+      "scroll_width": 388,
+      "scroll_height": 437,
+      "fit_reachable": true,
+      "resize_declared": "390",
+      "compact": false
+    },
+    {
+      "name": "layout_390x844",
+      "panel": {
+        "x": 21,
+        "y": 363,
+        "width": 278,
+        "height": 430,
+        "bottom": 793
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document_overflow": false,
+      "panel_content_overflow": false,
+      "scroll_client_width": 276,
+      "scroll_width": 276,
+      "scroll_height": 279,
+      "fit_reachable": true,
+      "resize_declared": "430",
+      "compact": true
+    },
+    {
+      "name": "layout_320x568",
+      "panel": {
+        "x": 21,
+        "y": 155.3125,
+        "width": 208,
+        "height": 361.6875,
+        "bottom": 517
+      },
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "document_overflow": false,
+      "panel_content_overflow": true,
+      "scroll_client_width": 206,
+      "scroll_width": 217,
+      "scroll_height": 150,
+      "fit_reachable": true,
+      "resize_declared": "430",
+      "compact": true
+    },
+    {
+      "name": "layout_844x390",
+      "panel": {
+        "x": 21,
+        "y": 61,
+        "width": 732,
+        "height": 278,
+        "bottom": 339
+      },
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "document_overflow": false,
+      "panel_content_overflow": false,
+      "scroll_client_width": 730,
+      "scroll_width": 730,
+      "scroll_height": 127,
+      "fit_reachable": true,
+      "resize_declared": "430",
+      "compact": true
+    },
+    {
+      "name": "multi_floor_route",
+      "deck_count": 2,
+      "route_unchanged": true,
+      "highlighted_count": 355
+    },
+    {
+      "name": "multi_floor_close",
+      "route_unchanged": true,
+      "remaining_highlights": 0
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,182 @@
+{
+  "verdict": "PASS for executed samples; broader coverage NOT VERIFIED",
+  "keyboard": {
+    "id": "UI-keyboard",
+    "assertion": "Native tabs/radios, visible focus, keyboard resize, Escape and focus restoration",
+    "result": "PASS",
+    "evidence": {
+      "focused": {
+        "id": "sa-tab-access",
+        "outline_style": "solid",
+        "outline_width": "3px",
+        "color": "rgb(46, 93, 135)"
+      },
+      "reduced_motion": true
+    }
+  },
+  "mobile": {
+    "id": "UI-camera-touch",
+    "assertion": "Zoom/reset, mobile tap collapse/expand and labeled controls in both themes",
+    "result": "PASS",
+    "evidence": {
+      "box": {
+        "x": 21,
+        "y": 363,
+        "width": 278,
+        "height": 430
+      },
+      "unnamed_controls": []
+    }
+  },
+  "engines": {
+    "results": [
+      {
+        "engine": "firefox",
+        "version": "140.0.2",
+        "width": 1440,
+        "result": "PASS",
+        "presentation": {
+          "width": 83.75,
+          "height": 37.5,
+          "text": "Function",
+          "style": "normal"
+        },
+        "voices": [],
+        "scope": "Activation, total, F6, keyboard tab and visual sample only."
+      },
+      {
+        "engine": "firefox",
+        "version": "140.0.2",
+        "width": 390,
+        "result": "PASS",
+        "presentation": {
+          "width": 58.75,
+          "height": 57,
+          "text": "Function",
+          "style": "normal"
+        },
+        "voices": [],
+        "scope": "Activation, total, F6, keyboard tab and visual sample only."
+      },
+      {
+        "engine": "webkit",
+        "version": "26.0",
+        "width": 1440,
+        "result": "PASS",
+        "presentation": {
+          "width": 83.75,
+          "height": 37,
+          "text": "Function",
+          "style": "normal"
+        },
+        "scope": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim."
+      },
+      {
+        "engine": "webkit",
+        "version": "26.0",
+        "width": 390,
+        "result": "PASS",
+        "presentation": {
+          "width": 58.75,
+          "height": 56,
+          "text": "Function",
+          "style": "normal"
+        },
+        "scope": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim."
+      }
+    ],
+    "initial_attempts": {
+      "results": [
+        {
+          "engine": "firefox",
+          "version": "140.0.2",
+          "width": 1440,
+          "result": "PASS",
+          "presentation": {
+            "width": 83.75,
+            "height": 37.5,
+            "text": "Function",
+            "style": "normal"
+          },
+          "voices": [],
+          "scope": "Activation, total, F6, keyboard tab and visual sample only."
+        },
+        {
+          "engine": "firefox",
+          "version": "140.0.2",
+          "width": 390,
+          "result": "PASS",
+          "presentation": {
+            "width": 58.75,
+            "height": 57,
+            "text": "Function",
+            "style": "normal"
+          },
+          "voices": [],
+          "scope": "Activation, total, F6, keyboard tab and visual sample only."
+        },
+        {
+          "engine": "webkit",
+          "width": 1440,
+          "result": "FAIL",
+          "error": "locator.waitFor: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('.sa-coverage') to be visible\u001b[22m\n\n    at C:\\Users\\ChristDNA\\Downloads\\Morris3D-IndoorMap\\docs\\spatial-analysis-phase1\\stage-5-independent-acceptance\\review-evidence\\ui-audit.cjs:44:364"
+        },
+        {
+          "engine": "webkit",
+          "version": "26.0",
+          "width": 390,
+          "result": "PASS",
+          "presentation": {
+            "width": 58.75,
+            "height": 56,
+            "text": "Function",
+            "style": "normal"
+          },
+          "voices": [],
+          "scope": "Activation, total, F6, keyboard tab and visual sample only."
+        }
+      ]
+    },
+    "retry": {
+      "started": "2026-11-15T22:40:31.613Z",
+      "ended": "2026-11-15T22:41:01.244Z",
+      "results": [
+        {
+          "engine": "webkit",
+          "version": "26.0",
+          "width": 1440,
+          "result": "PASS",
+          "presentation": {
+            "width": 83.75,
+            "height": 37,
+            "text": "Function",
+            "style": "normal"
+          },
+          "scope": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim."
+        },
+        {
+          "engine": "webkit",
+          "version": "26.0",
+          "width": 390,
+          "result": "PASS",
+          "presentation": {
+            "width": 58.75,
+            "height": 56,
+            "text": "Function",
+            "style": "normal"
+          },
+          "scope": "Activation, complete total, F6, keyboard tab and screenshot. Separate browser per sample. No full parity claim."
+        }
+      ]
+    }
+  },
+  "contrast": "Fresh supporting remediation D5 measures actual composited selected-tab contrast >4.5:1. Independent visible-focus/labels and screenshots do not certify every translucent background.",
+  "not_verified": [
+    "Live screen-reader operation",
+    "Full WCAG conformance",
+    "All map-background contrast combinations",
+    "Physical mobile hardware",
+    "Complete Firefox/WebKit parity"
+  ],
+  "reduced_motion": "Browser preference enabled; source inspection confirms loader animation disabled and relevant map-camera transitions set to zero. Not every animation independently timed."
+}

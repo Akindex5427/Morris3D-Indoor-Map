@@ -1,0 +1,394 @@
+{
+  "introduction": {
+    "revision": "12dcc27c78e28215a287d60346dcf737d17c3382",
+    "metadata": "12dcc27c78e28215a287d60346dcf737d17c3382\nc53036f311b41be2dfbe7d85656957cb0ab4d6a6\n2026-05-05T14:26:52-05:00\n2026-05-05T14:35:02-05:00\nSnapshot Morris 3D indoor map application progress\n\nSummarizes the current application state achieved so far: the app is a Vite/React 3D indoor map for the Morris building with Mapbox/deck.gl rendering, floor-aware room data, interactive route planning, directions display, search/filter controls, visual controls, room info popups, legends, floor switching, loading/help UI, and refreshed responsive styling.\n\nRouting and map-data progress: replaced older grid/pathfinding modules with graph-based routing modules, added route-anchor utilities, wall-geometry helpers, feature-color restoration logic, building/perimeter/stacked wall layer utilities, and focused tests for these core helpers. Added walkable, obstacle-buffered, centerline, room, and wall GeoJSON datasets across floors, plus @deck.gl/mesh-layers for wall mesh rendering.\n\nRepository cleanup: removed obsolete routing documentation/examples, deprecated routing files, diagnostic screenshots, and unused PNG assets; added .env, Vite logs, and all PNG files to .gitignore so local secrets, runtime logs, and unused image files do not get committed or pushed.\n\nCurrent status as of 2026-05-05: the local Vite dev server launches at http://127.0.0.1:3000/ and returned HTTP 200. Production build succeeds with Vite, with chunk-size and Vite CJS deprecation warnings. Vitest currently runs with 25 passing tests and 1 failing test in src/utils/featureColors.test.js because the level-2 dataset now reports 0 missing colors where the test expects 244 before restoration.\n\n",
+    "files": {
+      "src/utils/routeAnchors.js": {
+        "available": true,
+        "sha256": "6dc0060e33bed96a323fb758b4e5beb899affacbcfa5eb616c8085a33bad67d9",
+        "git_blob": "cf8069f0fbd770800456f03d1c31c5de8a2b76dd",
+        "snapshot": "review-evidence/contexts/introduction/src/utils/routeAnchors.js.snapshot"
+      },
+      "src/utils/routeAnchors.test.js": {
+        "available": true,
+        "sha256": "4384ff280b491d050c83f12debcf564df3dc2cd80d50b228dfcc26eeae607c99",
+        "git_blob": "9513318ce8e7829ec7561d870737c0d22f9507f8",
+        "snapshot": "review-evidence/contexts/introduction/src/utils/routeAnchors.test.js.snapshot"
+      },
+      "src/utils/roomCatalog.js": {
+        "available": false,
+        "error": "fatal: path 'src/utils/roomCatalog.js' exists on disk, but not in '12dcc27c78e28215a287d60346dcf737d17c3382'\n"
+      },
+      "src/App.jsx": {
+        "available": true,
+        "sha256": "be2e65342f9e8aa100e4be68b4194392618b5ced334c47dd41ec68db1daa722d",
+        "git_blob": "74b855cd14a38f154d53004f56b13aed30ef6649",
+        "snapshot": "review-evidence/contexts/introduction/src/App.jsx.snapshot"
+      },
+      "public/rooms-level-01-WGS.geojson": {
+        "available": true,
+        "sha256": "6c000b3ddb0827f29f058c583a46717a15d38ed1b719d57c488fd1c5021927dc",
+        "git_blob": "e67448192eb136a2568e1ab1eb4b315f148de5c2",
+        "snapshot": "review-evidence/contexts/introduction/public/rooms-level-01-WGS.geojson.snapshot"
+      },
+      "public/rooms-all-WGS-v6.geojson": {
+        "available": true,
+        "sha256": "f2fe6b7641bbae7db1bf413f560e6067cf5b13b82b50b404a517d9694a1e64b9",
+        "git_blob": "85eb583b8ccdeb8256d02838558c27d6b3d859f2",
+        "snapshot": "review-evidence/contexts/introduction/public/rooms-all-WGS-v6.geojson.snapshot"
+      },
+      "public/room_level_1_centerlines.geojson": {
+        "available": true,
+        "sha256": "890c964737bba4e7df3bfb1011e5b851d20b598be60d587f4790371cd6f73b7a",
+        "git_blob": "afb9e235c20a5cda9b9995d89c5ba47b348c9fe1",
+        "snapshot": "review-evidence/contexts/introduction/public/room_level_1_centerlines.geojson.snapshot"
+      },
+      "public/room_level_1_walkable.geojson": {
+        "available": true,
+        "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff",
+        "git_blob": "82d071e477d8f1b13f353be0760be9352b65c617",
+        "snapshot": "review-evidence/contexts/introduction/public/room_level_1_walkable.geojson.snapshot"
+      },
+      "public/room_level_1_obstacle_buffered.geojson": {
+        "available": true,
+        "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99",
+        "git_blob": "9389fa040072b7b149d1982980b2620b6e7e09c3",
+        "snapshot": "review-evidence/contexts/introduction/public/room_level_1_obstacle_buffered.geojson.snapshot"
+      },
+      "routing/astarGraph.ts": {
+        "available": true,
+        "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83",
+        "git_blob": "d31e1898f48414c26938dfbc67e3996104c92a8e",
+        "snapshot": "review-evidence/contexts/introduction/routing/astarGraph.ts.snapshot"
+      },
+      "routing/geometry.ts": {
+        "available": true,
+        "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b",
+        "git_blob": "0bacb2dac98a0996a816846362b538cd07417164",
+        "snapshot": "review-evidence/contexts/introduction/routing/geometry.ts.snapshot"
+      },
+      "routing/graph.ts": {
+        "available": true,
+        "sha256": "a7fb1bbdac32082434453534fd899e8143a1c78666eb1d8ae506d239274d35c7",
+        "git_blob": "0e2b3c65f20c1ed0f67a102356c756980274c14c",
+        "snapshot": "review-evidence/contexts/introduction/routing/graph.ts.snapshot"
+      },
+      "routing/index.ts": {
+        "available": true,
+        "sha256": "fa4ed1797d273d50d2cad4553fe79e72ea80e5a37c59814eef9b0c43a3824209",
+        "git_blob": "42eacd2982c553610eaca2ab89824f295be5aada",
+        "snapshot": "review-evidence/contexts/introduction/routing/index.ts.snapshot"
+      },
+      "routing/router.ts": {
+        "available": true,
+        "sha256": "0f98436be9deebf3ff1902b3f39631eafe9f59263640e856075a536a971be6f8",
+        "git_blob": "e429b6bf1c026f31a936704fca334eefcf4c10a6",
+        "snapshot": "review-evidence/contexts/introduction/routing/router.ts.snapshot"
+      }
+    }
+  },
+  "before_rename": {
+    "revision": "b2b12bde8983e85df07facc7de4b14d2250cf7a5",
+    "metadata": "b2b12bde8983e85df07facc7de4b14d2250cf7a5\n9cb6732e99ab4cd57d3a0196bab8a6acc012b4d1\n2026-07-21T14:37:13-05:00\n2026-07-21T14:37:13-05:00\nImprove floor navigation and preserve route context\n\n",
+    "files": {
+      "src/utils/routeAnchors.js": {
+        "available": true,
+        "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245",
+        "git_blob": "2740d267bd923cc83a1b4ab227e63527cd6dc8da",
+        "snapshot": "review-evidence/contexts/before_rename/src/utils/routeAnchors.js.snapshot"
+      },
+      "src/utils/routeAnchors.test.js": {
+        "available": true,
+        "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70",
+        "git_blob": "8ea1a6654d5c983c1879b9c28c157bc9824ea1d8",
+        "snapshot": "review-evidence/contexts/before_rename/src/utils/routeAnchors.test.js.snapshot"
+      },
+      "src/utils/roomCatalog.js": {
+        "available": false,
+        "error": "fatal: path 'src/utils/roomCatalog.js' exists on disk, but not in 'b2b12bde8983e85df07facc7de4b14d2250cf7a5'\n"
+      },
+      "src/App.jsx": {
+        "available": true,
+        "sha256": "c80ad285ba4ed2b81fd1f76ffbfc766eb29d7c8c6d0e3d2bbbd78e87a6c910d1",
+        "git_blob": "28e80e5ffc6de0a3c4589667237cf4fe6ff49bea",
+        "snapshot": "review-evidence/contexts/before_rename/src/App.jsx.snapshot"
+      },
+      "public/rooms-level-01-WGS.geojson": {
+        "available": true,
+        "sha256": "5b3e2fe2d2d5ff1435168ff2ba51e230c0e365be823096a56beba219de1c2046",
+        "git_blob": "1153336e63cbb5a10229b36618e209444c806947",
+        "snapshot": "review-evidence/contexts/before_rename/public/rooms-level-01-WGS.geojson.snapshot"
+      },
+      "public/rooms-all-WGS-v6.geojson": {
+        "available": true,
+        "sha256": "52a6c9767615f44ec937a28e45d3fc74f1a69d2d8151af0ef5a0400676aaac79",
+        "git_blob": "257ff8c5ae257d86820c13670a7e97201210557c",
+        "snapshot": "review-evidence/contexts/before_rename/public/rooms-all-WGS-v6.geojson.snapshot"
+      },
+      "public/room_level_1_centerlines.geojson": {
+        "available": true,
+        "sha256": "907ce12d26e6d8fc7fa89589eb99b4373afda6194eff0b9e0f9aef9d72a7a191",
+        "git_blob": "94820f983891a35e522cc643bb3aceeb0efc918d",
+        "snapshot": "review-evidence/contexts/before_rename/public/room_level_1_centerlines.geojson.snapshot"
+      },
+      "public/room_level_1_walkable.geojson": {
+        "available": true,
+        "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff",
+        "git_blob": "82d071e477d8f1b13f353be0760be9352b65c617",
+        "snapshot": "review-evidence/contexts/before_rename/public/room_level_1_walkable.geojson.snapshot"
+      },
+      "public/room_level_1_obstacle_buffered.geojson": {
+        "available": true,
+        "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99",
+        "git_blob": "9389fa040072b7b149d1982980b2620b6e7e09c3",
+        "snapshot": "review-evidence/contexts/before_rename/public/room_level_1_obstacle_buffered.geojson.snapshot"
+      },
+      "routing/astarGraph.ts": {
+        "available": true,
+        "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83",
+        "git_blob": "d31e1898f48414c26938dfbc67e3996104c92a8e",
+        "snapshot": "review-evidence/contexts/before_rename/routing/astarGraph.ts.snapshot"
+      },
+      "routing/geometry.ts": {
+        "available": true,
+        "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b",
+        "git_blob": "0bacb2dac98a0996a816846362b538cd07417164",
+        "snapshot": "review-evidence/contexts/before_rename/routing/geometry.ts.snapshot"
+      },
+      "routing/graph.ts": {
+        "available": true,
+        "sha256": "d28c634b8c78af1d72d09eef5f3fb9b013eeedb2d44d7ac00734b22d403104fd",
+        "git_blob": "85ddbc8c684432984dc638780cd29936d004ed44",
+        "snapshot": "review-evidence/contexts/before_rename/routing/graph.ts.snapshot"
+      },
+      "routing/index.ts": {
+        "available": true,
+        "sha256": "376ced15aa941eca7f66bc5d4346251487ef3aa51706bb6d792c1fbc26b2695b",
+        "git_blob": "0e76699694a49663bcf292ea4131a70cabf4339e",
+        "snapshot": "review-evidence/contexts/before_rename/routing/index.ts.snapshot"
+      },
+      "routing/multiFloorRouter.test.ts": {
+        "available": true,
+        "sha256": "14b3433aa70d4196977703c55760c24696f9bdebaec49be27d6f22c1313e3f69",
+        "git_blob": "78b618d1edf99c15ae8bfe59ece4cfac81de18e6",
+        "snapshot": "review-evidence/contexts/before_rename/routing/multiFloorRouter.test.ts.snapshot"
+      },
+      "routing/multiFloorRouter.ts": {
+        "available": true,
+        "sha256": "3057747f14a169be87ab8d7781499a08ea9a15a8c5686c985485ac2721064d24",
+        "git_blob": "949059f9fccde883d18f6d5ac61398f3fc208cb0",
+        "snapshot": "review-evidence/contexts/before_rename/routing/multiFloorRouter.ts.snapshot"
+      },
+      "routing/router.ts": {
+        "available": true,
+        "sha256": "ca23ff3cb46feb49fd05cc9639bbd3b5c99ee690dd0a1035da3ff68a025aaa05",
+        "git_blob": "6c7f233dc0c3575c38000508222fcb89e53c1f30",
+        "snapshot": "review-evidence/contexts/before_rename/routing/router.ts.snapshot"
+      }
+    }
+  },
+  "renamed": {
+    "revision": "25357b35b05ffb65603b43cfe7085901d9c70817",
+    "metadata": "25357b35b05ffb65603b43cfe7085901d9c70817\nb2b12bde8983e85df07facc7de4b14d2250cf7a5\n2026-10-26T11:58:05-05:00\n2026-10-26T11:58:05-05:00\nRelease v10-26-2026: improve navigation, route labels, and cinematic lighting\n\nNavigation and room discovery:\n- Add synchronized zoom buttons/slider and responsive Fit Building framing\n  for the default F1 view, individual floors, and the stacked building.\n- Index authoritative F0-F7 room datasets with normalized partial search,\n  floor-qualified feature identities, async loading, and precise selection.\n- Restore a compact name-only room details panel with overhead focus.\n- Add original/uniform room colors and a verified-function configuration\n  interface with an explicit unavailable state and contextual legend.\n- Add Rooms Above & Below with validated polygon intersections, projected\n  metric areas, overlap percentages, floor navigation, paired highlights,\n  cached spatial candidates, and worker-backed analysis.\n\nRoute labels and rendering performance:\n- Consolidate stable feature identity and interior label anchors for holes,\n  concave rooms, multipart geometry, and duplicate names.\n- Correct deck.gl perspective scaling to maintain fixed screen-pixel route\n  labels, icons, and glows; bound text and preserve full details names.\n- Add viewport-responsive label budgets, route proximity filtering,\n  collision exclusions, floor awareness, and preview visibility hysteresis.\n- Cache wall data/meshes and lighting resources, retain geometry during\n  camera/reveal updates, and bound procedural geometry caches.\n\nEnvironmental lighting and appearance:\n- Add shared reversible daylight, golden-hour, twilight, and night\n  keyframes with reduced-motion support and preserved camera/route state.\n- Interpolate basemap properties without destructive style reloads; bound\n  feature-dependent paint updates to reduce tile-atlas allocation churn.\n- Preserve Architectural Night and GIS Night presets, original daytime\n  appearance, room-color modes, and intentional surface transparency.\n- Integrate the combined GeoJSON fixture source, cached light atlases,\n  instanced glows, lazy preload/retry, and reversible full-night activation.\n- Preserve local/stacked light elevations and ambient-only F7 behavior.\n- Collapse day lighting adjustments to reduce sidebar clutter.\n- Replace fragment-hashed depth handoff with cached complete-scene blending\n  to eliminate dotted surfaces while preserving exact endpoint rendering.\n\nData, documentation, and verification:\n- Include the current revised F0-F7 room exports, updated route-centerline\n  attributes, and combined/original floor-specific interior-light assets.\n- Declare geometry-analysis dependencies and add focused unit tests,\n  browser fixtures, audits, screenshots, and measured performance reports.\n- Keep local environment files, temporary files, and server logs untracked.\n- Latest saved validation: production build passed; 238 unit tests passed\n  with 11 documented pre-existing failures; 133 rendering checks and 36\n  exact endpoint comparisons passed, plus route/label/lighting integration.\n- The stippling fix preserved all 51 GeoJSON hashes from its own baseline;\n  earlier dataset revisions are included in this release.\n\n",
+    "files": {
+      "src/utils/routeAnchors.js": {
+        "available": true,
+        "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245",
+        "git_blob": "2740d267bd923cc83a1b4ab227e63527cd6dc8da",
+        "snapshot": "review-evidence/contexts/renamed/src/utils/routeAnchors.js.snapshot"
+      },
+      "src/utils/routeAnchors.test.js": {
+        "available": true,
+        "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70",
+        "git_blob": "8ea1a6654d5c983c1879b9c28c157bc9824ea1d8",
+        "snapshot": "review-evidence/contexts/renamed/src/utils/routeAnchors.test.js.snapshot"
+      },
+      "src/utils/roomCatalog.js": {
+        "available": true,
+        "sha256": "605704bec3c7bfefaffbc0a3c760c7f649a8a53eadb4ac5ba25a3d252190361d",
+        "git_blob": "0671dba2c5e36b7623811e90afc47d62ee65cec6",
+        "snapshot": "review-evidence/contexts/renamed/src/utils/roomCatalog.js.snapshot"
+      },
+      "src/App.jsx": {
+        "available": true,
+        "sha256": "ead5a0c4bb86c8d473822462eafbc5e164161a9bee83b66bebe0516e82d38c22",
+        "git_blob": "c3f3b4e43a5967a028816cc777ce1f8a9289bef9",
+        "snapshot": "review-evidence/contexts/renamed/src/App.jsx.snapshot"
+      },
+      "public/rooms-level-01-WGS.geojson": {
+        "available": true,
+        "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+        "git_blob": "a345a7839a2a3b2eff1f47935bbed40f523a6003",
+        "snapshot": "review-evidence/contexts/renamed/public/rooms-level-01-WGS.geojson.snapshot"
+      },
+      "public/rooms-all-WGS-v6.geojson": {
+        "available": true,
+        "sha256": "52a6c9767615f44ec937a28e45d3fc74f1a69d2d8151af0ef5a0400676aaac79",
+        "git_blob": "257ff8c5ae257d86820c13670a7e97201210557c",
+        "snapshot": "review-evidence/contexts/renamed/public/rooms-all-WGS-v6.geojson.snapshot"
+      },
+      "public/room_level_1_centerlines.geojson": {
+        "available": true,
+        "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+        "git_blob": "6354f628777c61f6ee7dc5dabfcde194e47eefd6",
+        "snapshot": "review-evidence/contexts/renamed/public/room_level_1_centerlines.geojson.snapshot"
+      },
+      "public/room_level_1_walkable.geojson": {
+        "available": true,
+        "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff",
+        "git_blob": "82d071e477d8f1b13f353be0760be9352b65c617",
+        "snapshot": "review-evidence/contexts/renamed/public/room_level_1_walkable.geojson.snapshot"
+      },
+      "public/room_level_1_obstacle_buffered.geojson": {
+        "available": true,
+        "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99",
+        "git_blob": "9389fa040072b7b149d1982980b2620b6e7e09c3",
+        "snapshot": "review-evidence/contexts/renamed/public/room_level_1_obstacle_buffered.geojson.snapshot"
+      },
+      "routing/astarGraph.ts": {
+        "available": true,
+        "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83",
+        "git_blob": "d31e1898f48414c26938dfbc67e3996104c92a8e",
+        "snapshot": "review-evidence/contexts/renamed/routing/astarGraph.ts.snapshot"
+      },
+      "routing/geometry.ts": {
+        "available": true,
+        "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b",
+        "git_blob": "0bacb2dac98a0996a816846362b538cd07417164",
+        "snapshot": "review-evidence/contexts/renamed/routing/geometry.ts.snapshot"
+      },
+      "routing/graph.ts": {
+        "available": true,
+        "sha256": "d28c634b8c78af1d72d09eef5f3fb9b013eeedb2d44d7ac00734b22d403104fd",
+        "git_blob": "85ddbc8c684432984dc638780cd29936d004ed44",
+        "snapshot": "review-evidence/contexts/renamed/routing/graph.ts.snapshot"
+      },
+      "routing/index.ts": {
+        "available": true,
+        "sha256": "376ced15aa941eca7f66bc5d4346251487ef3aa51706bb6d792c1fbc26b2695b",
+        "git_blob": "0e76699694a49663bcf292ea4131a70cabf4339e",
+        "snapshot": "review-evidence/contexts/renamed/routing/index.ts.snapshot"
+      },
+      "routing/multiFloorRouter.test.ts": {
+        "available": true,
+        "sha256": "14b3433aa70d4196977703c55760c24696f9bdebaec49be27d6f22c1313e3f69",
+        "git_blob": "78b618d1edf99c15ae8bfe59ece4cfac81de18e6",
+        "snapshot": "review-evidence/contexts/renamed/routing/multiFloorRouter.test.ts.snapshot"
+      },
+      "routing/multiFloorRouter.ts": {
+        "available": true,
+        "sha256": "3057747f14a169be87ab8d7781499a08ea9a15a8c5686c985485ac2721064d24",
+        "git_blob": "949059f9fccde883d18f6d5ac61398f3fc208cb0",
+        "snapshot": "review-evidence/contexts/renamed/routing/multiFloorRouter.ts.snapshot"
+      },
+      "routing/router.ts": {
+        "available": true,
+        "sha256": "ca23ff3cb46feb49fd05cc9639bbd3b5c99ee690dd0a1035da3ff68a025aaa05",
+        "git_blob": "6c7f233dc0c3575c38000508222fcb89e53c1f30",
+        "snapshot": "review-evidence/contexts/renamed/routing/router.ts.snapshot"
+      }
+    }
+  },
+  "current": {
+    "revision": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+    "metadata": "6e68f42de4ec8f1ec02316af25d6478d68e309b6\nc7d3b5ca17266527eec266a3b4bb122568b2cc9e\n2026-11-06T16:33:03-06:00\n2026-11-06T16:33:03-06:00\nAdd F0-F7 owner verification registers for spatial analysis\n\n",
+    "files": {
+      "src/utils/routeAnchors.js": {
+        "available": true,
+        "sha256": "f9b5927e6e0e07966fafcaf7db0f8f77328910b2944ec468f537ae56d53b8245",
+        "git_blob": "2740d267bd923cc83a1b4ab227e63527cd6dc8da",
+        "snapshot": "review-evidence/contexts/current/src/utils/routeAnchors.js.snapshot"
+      },
+      "src/utils/routeAnchors.test.js": {
+        "available": true,
+        "sha256": "e89f2783171935175ed17c5d1da74975a8eef814429e9a8e0b70065c7f702b70",
+        "git_blob": "8ea1a6654d5c983c1879b9c28c157bc9824ea1d8",
+        "snapshot": "review-evidence/contexts/current/src/utils/routeAnchors.test.js.snapshot"
+      },
+      "src/utils/roomCatalog.js": {
+        "available": true,
+        "sha256": "410edfaabbc94d1b880baddb7b19c24c3918cf5175520091c32da24338c19187",
+        "git_blob": "5c1878cd36fec9cb9dc9cdad49bea1d0b676590f",
+        "snapshot": "review-evidence/contexts/current/src/utils/roomCatalog.js.snapshot"
+      },
+      "src/App.jsx": {
+        "available": true,
+        "sha256": "77846a00e84ebfdc2a2c65153606de85a2659991d84dc463dfc45498d55744a0",
+        "git_blob": "a2c23e30c299b7fe5711aca7fe457de3947e31ee",
+        "snapshot": "review-evidence/contexts/current/src/App.jsx.snapshot"
+      },
+      "public/rooms-level-01-WGS.geojson": {
+        "available": true,
+        "sha256": "cbb34f79d4f84711467517b77ad57ae9c2d23e5c199fc0ff5d8a6e11c7f66daf",
+        "git_blob": "a345a7839a2a3b2eff1f47935bbed40f523a6003",
+        "snapshot": "review-evidence/contexts/current/public/rooms-level-01-WGS.geojson.snapshot"
+      },
+      "public/rooms-all-WGS-v6.geojson": {
+        "available": true,
+        "sha256": "31309b325db7b8e378d909ae8facfbbe0005a290021f10cc262f08fc5d2945be",
+        "git_blob": "1b989ac089688b0ea42b42fc75e140d059d2e53b",
+        "snapshot": "review-evidence/contexts/current/public/rooms-all-WGS-v6.geojson.snapshot"
+      },
+      "public/room_level_1_centerlines.geojson": {
+        "available": true,
+        "sha256": "16eb48facae7dc9be464eecbe132e594d7a582181cef089e9a4e03fa1572d5bf",
+        "git_blob": "6354f628777c61f6ee7dc5dabfcde194e47eefd6",
+        "snapshot": "review-evidence/contexts/current/public/room_level_1_centerlines.geojson.snapshot"
+      },
+      "public/room_level_1_walkable.geojson": {
+        "available": true,
+        "sha256": "13ad945b7a5412b5edfcc176ed5caab3b23eb6f162a8eb75ea01c269e00a19ff",
+        "git_blob": "82d071e477d8f1b13f353be0760be9352b65c617",
+        "snapshot": "review-evidence/contexts/current/public/room_level_1_walkable.geojson.snapshot"
+      },
+      "public/room_level_1_obstacle_buffered.geojson": {
+        "available": true,
+        "sha256": "82c973ec10d335019cb661edeed3662d9dc4ae34aa97bf4fe6e7bb84ccdf1c99",
+        "git_blob": "9389fa040072b7b149d1982980b2620b6e7e09c3",
+        "snapshot": "review-evidence/contexts/current/public/room_level_1_obstacle_buffered.geojson.snapshot"
+      },
+      "routing/astarGraph.ts": {
+        "available": true,
+        "sha256": "e755abb6f961c903f466a55a1c93dedc9bea6d0e5d46eb8538662f1c84472c83",
+        "git_blob": "d31e1898f48414c26938dfbc67e3996104c92a8e",
+        "snapshot": "review-evidence/contexts/current/routing/astarGraph.ts.snapshot"
+      },
+      "routing/geometry.ts": {
+        "available": true,
+        "sha256": "3320d86bc809b80483c38c8d0b3db1e7391b3cdc8ff758c0eefc1fc4ca4fa52b",
+        "git_blob": "0bacb2dac98a0996a816846362b538cd07417164",
+        "snapshot": "review-evidence/contexts/current/routing/geometry.ts.snapshot"
+      },
+      "routing/graph.ts": {
+        "available": true,
+        "sha256": "d28c634b8c78af1d72d09eef5f3fb9b013eeedb2d44d7ac00734b22d403104fd",
+        "git_blob": "85ddbc8c684432984dc638780cd29936d004ed44",
+        "snapshot": "review-evidence/contexts/current/routing/graph.ts.snapshot"
+      },
+      "routing/index.ts": {
+        "available": true,
+        "sha256": "376ced15aa941eca7f66bc5d4346251487ef3aa51706bb6d792c1fbc26b2695b",
+        "git_blob": "0e76699694a49663bcf292ea4131a70cabf4339e",
+        "snapshot": "review-evidence/contexts/current/routing/index.ts.snapshot"
+      },
+      "routing/multiFloorRouter.test.ts": {
+        "available": true,
+        "sha256": "14b3433aa70d4196977703c55760c24696f9bdebaec49be27d6f22c1313e3f69",
+        "git_blob": "78b618d1edf99c15ae8bfe59ece4cfac81de18e6",
+        "snapshot": "review-evidence/contexts/current/routing/multiFloorRouter.test.ts.snapshot"
+      },
+      "routing/multiFloorRouter.ts": {
+        "available": true,
+        "sha256": "3057747f14a169be87ab8d7781499a08ea9a15a8c5686c985485ac2721064d24",
+        "git_blob": "949059f9fccde883d18f6d5ac61398f3fc208cb0",
+        "snapshot": "review-evidence/contexts/current/routing/multiFloorRouter.ts.snapshot"
+      },
+      "routing/router.ts": {
+        "available": true,
+        "sha256": "ca23ff3cb46feb49fd05cc9639bbd3b5c99ee690dd0a1035da3ff68a025aaa05",
+        "git_blob": "6c7f233dc0c3575c38000508222fcb89e53c1f30",
+        "snapshot": "review-evidence/contexts/current/routing/router.ts.snapshot"
+      }
+    }
+  }
+}

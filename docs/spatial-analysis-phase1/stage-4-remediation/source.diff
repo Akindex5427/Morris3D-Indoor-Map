@@ -1,0 +1,312 @@
+--- a/src/hooks/useSpatialAnalysis.js
++++ b/src/hooks/useSpatialAnalysis.js
+@@ -3,6 +3,7 @@
+ import { analyticalOverlayFeatures } from '../spaceAnalytics/dashboardModes';
+ import { verifyBuildingSource } from '../spaceAnalytics/buildingSource';
+ import { aggregateBuildingAnalysis } from '../spaceAnalytics/buildingAnalysis';
++import { createSourceVerificationState } from '../spaceAnalytics/sourceVerificationState';
+ 
+ let artifactPromise;
+ async function loadArtifact() {
+@@ -22,52 +23,85 @@
+   const [retry, setRetry] = useState(0);
+   const [mode, setMode] = useState('standard');
+   const [buildingInputs, setBuildingInputs] = useState({ artifact: null, checks: [] });
++  const verification = useRef(null);
++  if (!verification.current) verification.current = createSourceVerificationState(checks => {
++    setBuildingInputs(current => ({ ...current, checks }));
++  });
+   const pendingComparison = useRef(null);
+-  const comparison = buildingInputs.checks;
+-  const building = useMemo(() => buildingInputs.artifact ? aggregateBuildingAnalysis({
++  const current = !enabled ? { status: 'idle' } : !Number.isInteger(floor) ? { status: 'choose-floor' }
++    : !catalogData && catalogError ? { status: 'error', message: `${catalogError}. Analytical source verification cannot proceed.` }
++    : state.floor !== floor || state.catalogData !== catalogData || state.retry !== retry || state.status === 'idle' ? { status: 'loading' } : state;
++  // Withhold the selected floor immediately on a prop/retry transition, before
++  // effects start its next request. Display, comparisons and exports share this.
++  const comparison = useMemo(() => buildingInputs.checks.map(row => buildingInputs.retry !== retry
++    ? { floor: row.floor, state: 'loading', message: `F${row.floor} source verification is pending.` }
++    : enabled && row.floor === floor && current.status !== 'ready'
++    ? { floor, state: current.status === 'error' ? 'error' : 'loading', message: current.message || `F${floor} source verification is pending.` }
++    : row), [buildingInputs.checks, buildingInputs.retry, retry, enabled, floor, current.status, current.message]);
++  const building = useMemo(() => enabled && buildingInputs.artifact ? aggregateBuildingAnalysis({
+     floorResults: buildingInputs.artifact.floors, manifest: buildingInputs.artifact.manifest,
+-    checks: buildingInputs.checks, artifactSha256: DASHBOARD_CONTRACT.artifactSha256,
+-  }) : null, [buildingInputs]);
++    checks: comparison, artifactSha256: DASHBOARD_CONTRACT.artifactSha256,
++  }) : null, [enabled, buildingInputs.artifact, comparison]);
+   useEffect(() => {
+     if (!enabled) return;
+     let cancelled = false;
+     const controller = new AbortController();
+-    setBuildingInputs({ artifact: null, checks: Array.from({ length: 8 }, (_, floor) => ({ floor, state: 'loading' })) });
++    const proofs = verification.current;
++    const requests = proofs.reset(Array.from({ length: 8 }, (_, floor) => floor));
++    setBuildingInputs(current => ({ ...current, artifact: null }));
+     loadArtifact().then(artifact => {
+       if (cancelled) return;
+-      setBuildingInputs({ artifact, checks: artifact.floors.map(result => ({ floor: result.floor, state: 'loading' })) });
++      setBuildingInputs(current => ({ ...current, artifact, retry }));
+       return Promise.all(artifact.floors.map(async result => {
++      const request = requests.find(row => row.floor === result.floor);
++      if (!proofs.current(request)) return;
+       let row;
+       try {
+         const response = await fetch(result.provenance.source_dataset, { cache: 'no-store', signal: controller.signal });
+         if (!response.ok) throw new Error(`Unable to verify F${result.floor} source.`);
+         row = await verifyBuildingSource(result, await response.arrayBuffer());
+       } catch (error) { row = { floor: result.floor, state: 'error', message: error.message }; }
+-      if (!cancelled) setBuildingInputs(current => ({ ...current, checks: current.checks.map(item => item.floor === result.floor ? row : item) }));
++      if (!cancelled) proofs.settle(request, row);
+       }));
+     }).catch(error => {
+-      if (!cancelled) setBuildingInputs({ artifact: null, checks: Array.from({ length: 8 }, (_, floor) => ({ floor, state: 'error', message: error.message })) });
++      if (!cancelled) {
++        requests.forEach(request => proofs.settle(request, { state: 'error', message: error.message }));
++        setBuildingInputs(current => ({ ...current, artifact: null, retry }));
++      }
+     });
+-    return () => { cancelled = true; controller.abort(); };
++    return () => {
++      cancelled = true; controller.abort(); requests.forEach(request => proofs.cancel(request));
++      setBuildingInputs(current => ({ ...current, artifact: null }));
++    };
+   }, [enabled, retry]);
+   useEffect(() => {
+-    if (!enabled || !Number.isInteger(floor) || !catalogData) { setState({ status: 'idle' }); return; }
++    if (!enabled || !Number.isInteger(floor)) { setState({ status: 'idle' }); return; }
++    const proofs = verification.current;
++    const request = proofs.begin(floor);
++    if (!catalogData) {
++      setState({ status: 'idle' });
++      if (catalogError) proofs.settle(request, { state: 'error', message: `${catalogError}. Analytical source verification cannot proceed.` });
++      return () => proofs.cancel(request);
++    }
+     let cancelled = false;
+     const controller = new AbortController();
+-    setState({ status: 'loading', floor, catalogData });
++    setState({ status: 'loading', floor, catalogData, retry });
+     (async () => {
+       const analysis = await loadArtifact();
+       const source = analysis.floors[floor].provenance.source_dataset;
+       const response = await fetch(source, { cache: 'no-store', signal: controller.signal });
+       if (!response.ok) throw new Error(`Unable to verify the current F${floor} geometry.`);
+-      const bound = await bindDashboardFloor(analysis, floor, await response.arrayBuffer(), catalogData);
+-      if (!cancelled) setState({ status: 'ready', floor, catalogData, bound });
+-    })().catch(error => { if (!cancelled) setState({ status: 'error', floor, catalogData, message: error.message }); });
+-    return () => { cancelled = true; controller.abort(); };
+-  }, [enabled, floor, catalogData, retry]);
+-  const current = !enabled ? { status: 'idle' } : !Number.isInteger(floor) ? { status: 'choose-floor' }
+-    : !catalogData && catalogError ? { status: 'error', message: `${catalogError}. Analytical source verification cannot proceed.` }
+-    : state.floor !== floor || state.catalogData !== catalogData || state.status === 'idle' ? { status: 'loading' } : state;
++      const bytes = await response.arrayBuffer();
++      const row = await verifyBuildingSource(analysis.floors[floor], bytes);
++      const bound = await bindDashboardFloor(analysis, floor, bytes, catalogData);
++      if (!cancelled && proofs.settle(request, row)) setState({ status: 'ready', floor, catalogData, retry, bound });
++    })().catch(error => {
++      if (!cancelled && proofs.settle(request, { state: 'error', message: error.message })) {
++        setState({ status: 'error', floor, catalogData, retry, message: error.message });
++      }
++    });
++    return () => { cancelled = true; controller.abort(); proofs.cancel(request); };
++  }, [enabled, floor, catalogData, catalogError, retry]);
+   const bound = current.status === 'ready' ? current.bound : null;
+   const selectedMapId = useMemo(() => resolveDashboardFeature(bound, selectedFeature), [bound, selectedFeature]);
+   useEffect(() => {
+--- /dev/null
++++ b/review/spatial-analysis-stage4-remediation.cjs
+@@ -0,0 +1,58 @@
++const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
++const fs=require('node:fs'),assert=require('node:assert/strict');
++const out='docs/spatial-analysis-phase1/stage-4-remediation/evidence';
++const artifact=JSON.parse(fs.readFileSync('data/space-analytics/phase1/area-analysis.json','utf8'));
++const total=artifact.floors.reduce((n,f)=>n+f.metrics.B.value,0),partial=total-artifact.floors[6].metrics.B.value;
++const close=(a,b)=>assert(Math.abs(a-b)<1e-7,`${a} != ${b}`);
++(async()=>{
++ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
++ const page=await browser.newPage({viewport:{width:1440,height:1000}}),results=[],errors=[],messages=[];
++ page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(['error','warning'].includes(m.type()))messages.push({type:m.type(),text:m.text()});});
++ const record=(name,evidence={})=>{results.push({name,status:'passed',...evidence});console.log(name);};
++ const coverage=report=>report.records.find(row=>row.scope==='building'&&row.metric_id==='B');
++ const waitTotal=value=>page.waitForFunction(value=>Math.abs(Number(document.querySelector('.sa-building-total')?.dataset.value)-value)<1e-7,value,{timeout:60000});
++ const download=async(format,name)=>{const promise=page.waitForEvent('download');await page.getByRole('button',{name:`Download ${format.toUpperCase()}`,exact:true}).click();
++  const file=await promise;assert.equal(await file.failure(),null);const chunks=[];for await(const chunk of await file.createReadStream())chunks.push(chunk);
++  const bytes=Buffer.concat(chunks);fs.writeFileSync(`${out}/${name}.${format}`,bytes);return bytes.toString('utf8');};
++ const samples=async name=>{const json=JSON.parse(await download('json',name));await download('csv',name);return coverage(json);};
++ let release;
++ try{
++  await page.goto('http://127.0.0.1:3004');await page.locator('#spatial-analysis-launch').click();await page.locator('.sa-building > summary').click();await waitTotal(total);
++  const before=await samples('before');assert.equal(before.completeness,'COMPLETE');assert.deepEqual(before.included_floors,[0,1,2,3,4,5,6,7]);
++  record('Initial complete eight-floor display and native CSV/JSON downloads',{coverage:before});
++
++  let entered;const requested=new Promise(resolve=>{entered=resolve;}),gate=new Promise(resolve=>{release=resolve;});
++  await page.route('**/rooms-level-6-WGS.geojson',async route=>{const response=await route.fetch();entered();await gate;await route.fulfill({response,body:(await response.text())+' '});});
++  await page.locator('#sa-floor').selectOption('6');await requested;await waitTotal(partial);
++  assert(await page.getByRole('button',{name:'Download JSON',exact:true}).isDisabled());assert(await page.getByRole('button',{name:'Download CSV',exact:true}).isDisabled());
++  const pending=await page.locator('.sa-building-total').innerText();assert(pending.includes('7/8 floors'));assert(pending.includes('pending'));
++  record('Pending selected-floor revalidation immediately excludes its prior proof and disables downloads',{summary:pending});
++  release();await page.getByRole('alert').filter({hasText:'checksum mismatch'}).waitFor({timeout:60000});await waitTotal(partial);
++  const after=await samples('invalidated');close(after.value,partial);assert.equal(after.completeness,'PARTIAL');assert.deepEqual(after.included_floors,[0,1,2,3,4,5,7]);
++  assert.equal(after.excluded_floors[0].floor,6);assert(after.excluded_floors[0].reasons.join(' ').includes('checksum mismatch'));
++  await page.locator('.sa-building-total').scrollIntoViewIfNeeded();await page.screenshot({path:`${out}/invalidated.png`});
++  record('Audit late-F6 mismatch excludes F6 from the displayed aggregate and both native exports',{coverage:after});
++
++  await page.locator('#sa-floor').selectOption('7');await page.waitForFunction(()=>!!document.querySelector('.sa-coverage'));await waitTotal(partial);
++  const away=await samples('other-floor');assert(!away.included_floors.includes(6));
++  record('Leaving the invalid floor preserves its exclusion and the other seven valid contributions',{coverage:away});
++  await page.unroute('**/rooms-level-6-WGS.geojson');await page.locator('#sa-floor').selectOption('6');await waitTotal(total);
++  const recovered=await samples('recovered');assert.equal(recovered.completeness,'COMPLETE');assert.deepEqual(recovered.excluded_floors,[]);
++  await page.locator('.sa-building-total').scrollIntoViewIfNeeded();await page.screenshot({path:`${out}/recovered.png`});
++  record('Only successful fresh F6 source validation restores complete display and exports',{coverage:recovered});
++
++  await page.locator('#sa-floor').selectOption('7');await waitTotal(total);
++  let enteredLate;const requestedLate=new Promise(resolve=>{enteredLate=resolve;}),lateGate=new Promise(resolve=>{release=resolve;});
++  await page.route('**/rooms-level-6-WGS.geojson',async route=>{const response=await route.fetch();enteredLate();await lateGate;
++    try{await route.fulfill({response,body:await response.body()});}catch(error){if(!/closed|cancel|abort|invalid interception/i.test(error.message))throw error;}});
++  await page.locator('#sa-floor').selectOption('6');await requestedLate;await waitTotal(partial);
++  await page.locator('#sa-floor').selectOption('7');await page.waitForFunction(()=>!!document.querySelector('.sa-coverage'));release();await page.waitForTimeout(500);await waitTotal(partial);
++  const interrupted=await samples('interrupted');assert(interrupted.excluded_floors[0].reasons.join(' ').includes('interrupted'));
++  record('Rapid floor switch cancels pending evidence; a delayed successful response cannot restore F6',{coverage:interrupted});
++  await page.unroute('**/rooms-level-6-WGS.geojson');await page.locator('#sa-floor').selectOption('6');await waitTotal(total);
++  await page.getByRole('button',{name:'F-All',exact:true}).click();await page.getByText('Choose a floor to analyze',{exact:true}).waitFor();await waitTotal(total);
++  record('Fresh validation recovers after cancellation and F-All keeps the shared building result');
++  assert.deepEqual(errors,[]);
++ }catch(error){results.push({name:'Remediation browser execution',status:'failed',message:error.stack});await page.screenshot({path:`${out}/failure.png`});process.exitCode=1;}
++ finally{release?.();fs.writeFileSync(`${out}/browser-results.json`,JSON.stringify({results,errors,console:messages},null,2)+'\n');await browser.close();}
++})();
+--- /dev/null
++++ b/src/spaceAnalytics/sourceVerificationState.js
+@@ -0,0 +1,42 @@
++// One current proof per floor. Starting a request replaces its previous proof;
++// only that request may publish a result, even when abort is ignored downstream.
++export function createSourceVerificationState(publish) {
++  const versions = new Map();
++  let checks = [];
++  const token = floor => {
++    const version = (versions.get(floor) || 0) + 1;
++    versions.set(floor, version);
++    return { floor, version };
++  };
++  const replace = row => {
++    checks = [...checks.filter(check => check.floor !== row.floor), row].sort((a, b) => a.floor - b.floor);
++    publish(checks);
++  };
++  const current = request => versions.get(request.floor) === request.version;
++  return {
++    reset(floors) {
++      const requests = floors.map(token);
++      checks = floors.map(floor => ({ floor, state: 'loading', message: `F${floor} source verification is pending.` }));
++      publish(checks);
++      return requests;
++    },
++    begin(floor) {
++      const request = token(floor);
++      replace({ floor, state: 'loading', message: `F${floor} source verification is pending.` });
++      return request;
++    },
++    current,
++    settle(request, row) {
++      if (!current(request)) return false;
++      replace({ ...row, floor: request.floor });
++      return true;
++    },
++    cancel(request) {
++      if (!current(request)) return;
++      token(request.floor);
++      if (checks.find(row => row.floor === request.floor)?.state === 'loading') {
++        replace({ floor: request.floor, state: 'error', message: `F${request.floor} verification was interrupted. Revalidation required.` });
++      }
++    },
++  };
++}
+--- /dev/null
++++ b/src/spaceAnalytics/sourceVerificationState.test.js
+@@ -0,0 +1,88 @@
++import fs from 'node:fs';
++import { beforeAll, expect, it } from 'vitest';
++import { createSourceVerificationState } from './sourceVerificationState';
++import { verifyBuildingSource } from './buildingSource';
++import { aggregateBuildingAnalysis, buildingRecord } from './buildingAnalysis';
++import { serializeAnalysisCSV, serializeAnalysisJSON } from './analysisExports';
++
++const artifact = JSON.parse(fs.readFileSync('data/space-analytics/phase1/area-analysis.json', 'utf8'));
++const floors = artifact.floors.map(row => row.floor);
++const bytes = floor => fs.readFileSync('public' + artifact.floors[floor].provenance.source_dataset);
++let verified;
++beforeAll(async () => { verified = await Promise.all(artifact.floors.map(row => verifyBuildingSource(row, bytes(row.floor)))); });
++function setup() {
++  let checks = [];
++  const store = createSourceVerificationState(next => { checks = next; });
++  const initial = store.reset(floors);
++  initial.forEach(request => store.settle(request, verified[request.floor]));
++  const report = () => aggregateBuildingAnalysis({ floorResults: artifact.floors, manifest: artifact.manifest, checks, artifactSha256: 'authenticated-by-dashboard' });
++  return { store, initial, report, coverage: () => buildingRecord(report(), 'B') };
++}
++function partial(h) {
++  const b = h.coverage();
++  expect(b.completeness).toBe('PARTIAL');
++  expect(b.value).toBeCloseTo(30814.653632913716, 8);
++  expect(b.included_floors).toEqual([0,1,2,3,4,5,7]);
++  expect(b.excluded_floors.map(row => row.floor)).toEqual([6]);
++  expect(h.report().records.filter(row => row.scope === 'floor' && row.metric_id === 'B' && row.floor !== 6).map(row => row.value))
++    .toEqual(artifact.floors.filter(row => row.floor !== 6).map(row => row.metrics.B.value));
++}
++it('initial authenticated F0-F7 proofs yield complete coverage', () => {
++  const h = setup(); expect(h.coverage().value).toBeCloseTo(35106.92340311711,8);
++  expect(h.coverage().completeness).toBe('COMPLETE'); expect(h.coverage().included_floors).toEqual(floors);
++});
++it('pending F6 verification immediately excludes its earlier successful contribution', () => {
++  const h=setup();h.store.begin(6);partial(h);
++  expect(h.coverage().excluded_floors[0].reasons.join(' ')).toContain('pending');
++});
++it('late actual F6 checksum failure invalidates totals and both serializers', async () => {
++  const h=setup(),request=h.store.begin(6);
++  const error=await verifyBuildingSource(artifact.floors[6],Buffer.concat([bytes(6),Buffer.from(' ')])).catch(error=>error);
++  expect(error.message).toMatch(/checksum mismatch/);
++  h.store.settle(request,{state:'error',message:error.message});partial(h);
++  const json=JSON.parse(serializeAnalysisJSON(h.report()));
++  const b=json.records.find(row=>row.scope==='building'&&row.metric_id==='B');
++  expect(b.included_floors).not.toContain(6);expect(b.excluded_floors[0].reasons.join(' ')).toContain(error.message);
++  const csv=serializeAnalysisCSV(h.report());
++  expect(csv).toContain('"30814.653632913716"');expect(csv).toContain('"PARTIAL"');expect(csv).toContain(error.message);
++  expect(json.records.filter(row=>['A','E','F','F0_model'].includes(row.metric_id)).every(row=>row.value===null)).toBe(true);
++  expect(json.records.filter(row=>['C','D'].includes(row.metric_id) && row.value!==null).every(row=>row.verification_status==='PROVISIONAL')).toBe(true);
++  expect(json.records.filter(row=>row.scope==='floor' && row.floor===6 && ['C','D'].includes(row.metric_id)).every(row=>row.value===null && row.verification_status==='UNAVAILABLE')).toBe(true);
++});
++it('failed source remains excluded after leaving it and recovers only after a fresh successful proof', async () => {
++  const h=setup(),bad=h.store.begin(6);h.store.settle(bad,{state:'error',message:'F6 checksum mismatch'});h.store.cancel(bad);partial(h);
++  const other=h.store.begin(7);h.store.settle(other,verified[7]);partial(h);
++  const recovery=h.store.begin(6);partial(h);
++  h.store.settle(recovery,await verifyBuildingSource(artifact.floors[6],bytes(6)));
++  expect(h.coverage().completeness).toBe('COMPLETE');expect(h.coverage().value).toBeCloseTo(35106.92340311711,8);
++});
++it('all pending or unavailable proofs yield explicit null, never fabricated zero', () => {
++  const h=setup(),requests=h.store.reset(floors);
++  expect(h.coverage().value).toBeNull();expect(h.coverage().completeness).toBe('UNAVAILABLE');
++  requests.forEach(request=>h.store.settle(request,{state:'error',message:'Source unavailable'}));
++  expect(h.coverage().value).toBeNull();expect(h.coverage().excluded_floors).toHaveLength(8);
++});
++it('a delayed initial building verification cannot overwrite a newer selected-floor failure', () => {
++  const h=setup(),request=h.store.begin(6);h.store.settle(request,{state:'error',message:'new mismatch'});
++  expect(h.store.settle(h.initial[6],verified[6])).toBe(false);partial(h);
++});
++it('superseded success and failure responses cannot replace a newer proof', () => {
++  const h=setup(),old=h.store.begin(6),latest=h.store.begin(6);
++  expect(h.store.settle(old,verified[6])).toBe(false);partial(h);
++  h.store.settle(latest,verified[6]);
++  expect(h.store.settle(old,{state:'error',message:'old failure'})).toBe(false);
++  expect(h.coverage().completeness).toBe('COMPLETE');
++});
++it('rapid floor changes cancel a pending proof without restoring its old success or accepting late completion', async () => {
++  const h=setup(),pending=h.store.begin(6);let release;
++  const delayed=new Promise(resolve=>{release=resolve;}).then(row=>h.store.settle(pending,row));
++  h.store.cancel(pending);const next=h.store.begin(7);h.store.settle(next,verified[7]);
++  release(verified[6]);expect(await delayed).toBe(false);partial(h);
++  expect(h.coverage().excluded_floors[0].reasons.join(' ')).toContain('interrupted');
++});
++it('retry invalidates all old request generations; completed unrelated proofs survive ordinary cleanup', () => {
++  const h=setup();h.initial.forEach(request=>h.store.cancel(request));expect(h.coverage().completeness).toBe('COMPLETE');
++  const old=h.store.begin(6),fresh=h.store.reset(floors);
++  expect(h.store.settle(old,verified[6])).toBe(false);expect(h.coverage().value).toBeNull();
++  fresh.forEach(request=>h.store.settle(request,verified[request.floor]));expect(h.coverage().completeness).toBe('COMPLETE');
++});

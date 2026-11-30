@@ -1,0 +1,105 @@
+{
+  "passed": 15,
+  "failed": 0,
+  "results": [
+    {
+      "suite": "integration",
+      "name": "keyboard room search and repeated selection replace chart highlight with verified source feature",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "integration",
+      "name": "existing Floor Above and Below Analysis remains functional and unchanged by dashboard selections",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "integration",
+      "name": "keyboard donut allocation, shared contributors, unknown/mixed access, empty search and combined-floor state",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "integration",
+      "name": "live route calculation, floor switching, dashboard selection and close preserve routing state",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "integration",
+      "name": "loading state and cancelled stale floor response cannot overwrite current analysis",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "integration",
+      "name": "corrupt analytical artifact withholds all results and retry recovers",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "integration",
+      "name": "initial catalog network failure has an actionable error and successful retry",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "integration",
+      "name": "touch collapse, expand, coverage selection and drag resize; essential camera control stays reachable",
+      "status": "PASS",
+      "evidence": "review-evidence/final-integration/integration-validation.json"
+    },
+    {
+      "suite": "remediation-integration",
+      "name": "Analytical mode radios support native keyboard navigation",
+      "status": "PASS",
+      "evidence": "review-evidence/final-remediation-integration/remediation-integration.json"
+    },
+    {
+      "suite": "remediation-integration",
+      "name": "New thematic layers follow F1/F3 in the existing two-floor route without changing route or camera",
+      "status": "PASS",
+      "evidence": "review-evidence/final-remediation-integration/remediation-integration.json"
+    },
+    {
+      "suite": "remediation-integration",
+      "name": "Native map picking through verification theme updates details/compact selection; closing restores map and preserves multi-floor route",
+      "status": "PASS",
+      "evidence": "review-evidence/final-remediation-integration/remediation-integration.json"
+    },
+    {
+      "suite": "5C-final-qa",
+      "id": "C-stairs_first",
+      "name": "Live cross-floor route, selected connector, recalculate and clear",
+      "status": "PASS",
+      "duration_ms": 43055,
+      "evidence": "review-evidence/5C-final-qa/results.json"
+    },
+    {
+      "suite": "5C-final-qa",
+      "id": "C-elevator_first",
+      "name": "Live cross-floor route, selected connector, recalculate and clear",
+      "status": "PASS",
+      "duration_ms": 35086,
+      "evidence": "review-evidence/5C-final-qa/results.json"
+    },
+    {
+      "suite": "5C-final-qa",
+      "id": "C-overlap",
+      "name": "Reference/candidate, rendered intersection, clear and switch analytical modes",
+      "status": "PASS",
+      "duration_ms": 14569,
+      "evidence": "review-evidence/5C-final-qa/results.json"
+    },
+    {
+      "suite": "5C-final-qa",
+      "id": "C-camera",
+      "name": "Zoom controls, reset and analytical layer clearing",
+      "status": "PASS",
+      "duration_ms": 10470,
+      "evidence": "review-evidence/5C-final-qa/results.json"
+    }
+  ],
+  "subset_of_browser_total": true
+}

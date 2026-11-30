@@ -1,0 +1,47 @@
+{
+  "authorization": "Option C",
+  "source_revision": "6e68f42de4ec8f1ec02316af25d6478d68e309b6",
+  "historical_revision": "12dcc27c78e28215a287d60346dcf737d17c3382",
+  "crosswalk": [
+    {
+      "finding": "S5-H10",
+      "original_assertion_identity": "encoded centerline anchor for University honors",
+      "historical_identity": "FID 147 western historical Honors",
+      "current_source_identity": "OBJECTID 164 CTE (0110)",
+      "physical_contract": true,
+      "route_result": "PASS",
+      "name_contract_disposition": "Preserved separately in current-name tests"
+    },
+    {
+      "finding": "S5-H11",
+      "original_assertion_identity": "routes University honors to its centerline anchor without crossing obstacles",
+      "historical_identity": "FID 15 first desk component to FID 147 western Honors",
+      "current_source_identity": "OBJECTID 17 to 164",
+      "physical_contract": true,
+      "route_result": "PASS",
+      "name_contract_disposition": "Preserved separately in current-name tests"
+    },
+    {
+      "finding": "S5-H12",
+      "original_assertion_identity": "keeps Center for Teaching Excellence routes on the graph and stops at its anchor",
+      "historical_identity": "FID 15 first desk component to FID 87 eastern historical CTE",
+      "current_source_identity": "OBJECTID 17 to 98",
+      "physical_contract": true,
+      "route_result": "PASS",
+      "name_contract_disposition": "Preserved separately in current-name tests"
+    }
+  ],
+  "current_names": [
+    {
+      "objectId": 98,
+      "name": "University Honors (0181)",
+      "physicalKey": "east"
+    },
+    {
+      "objectId": 164,
+      "name": "Center for Teaching Excellence (0110)",
+      "physicalKey": "west"
+    }
+  ],
+  "technical_fixtures_not_real_world_occupancy_certification": true
+}

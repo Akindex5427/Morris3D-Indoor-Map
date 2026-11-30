@@ -1,0 +1,288 @@
+{
+  "positive": {
+    "schemaVersion": 2,
+    "intersectionCrs": "EPSG:4326",
+    "scope": "immediate-floors",
+    "status": "ready",
+    "reference": {
+      "key": "/rooms-basement-WGS.geojson#F0:FID:0",
+      "floor": 0,
+      "label": "structure",
+      "name": "structure",
+      "classification": null,
+      "area": 2.623087910817948
+    },
+    "adjacentFloors": {
+      "above": 1,
+      "below": null
+    },
+    "groups": [
+      {
+        "floor": 1,
+        "direction": "above",
+        "matches": [
+          {
+            "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:239",
+            "floor": 1,
+            "label": "Floor",
+            "name": "Floor",
+            "classification": null,
+            "area": 1929.2134611029758,
+            "referenceKey": "/rooms-basement-WGS.geojson#F0:FID:0",
+            "referenceFloor": 0,
+            "intersectionGeometry": {
+              "type": "MultiPolygon",
+              "coordinates": [
+                [
+                  [
+                    [
+                      -89.22022906702098,
+                      37.71550441154062
+                    ],
+                    [
+                      -89.22022416311783,
+                      37.71550763348943
+                    ],
+                    [
+                      -89.22021517727005,
+                      37.715502404751064
+                    ],
+                    [
+                      -89.22020706099147,
+                      37.715498293816985
+                    ],
+                    [
+                      -89.22020010892946,
+                      37.71549530637224
+                    ],
+                    [
+                      -89.22018968847217,
+                      37.715492919400965
+                    ],
+                    [
+                      -89.22019139527121,
+                      37.71548611450715
+                    ],
+                    [
+                      -89.22020065959676,
+                      37.715488480870675
+                    ],
+                    [
+                      -89.22021166934887,
+                      37.715493523427654
+                    ],
+                    [
+                      -89.22022007129173,
+                      37.715496978460116
+                    ],
+                    [
+                      -89.22022499855105,
+                      37.71549971079239
+                    ],
+                    [
+                      -89.22022906702098,
+                      37.71550441154062
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "intersectionArea": 2.623087910817948,
+            "referencePercent": 100,
+            "candidatePercent": 0.1359667016483634
+          },
+          {
+            "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:263",
+            "floor": 1,
+            "label": "Structure",
+            "name": "Structure",
+            "classification": null,
+            "area": 2.3425220405848197,
+            "referenceKey": "/rooms-basement-WGS.geojson#F0:FID:0",
+            "referenceFloor": 0,
+            "intersectionGeometry": {
+              "type": "MultiPolygon",
+              "coordinates": [
+                [
+                  [
+                    [
+                      -89.22022906702098,
+                      37.71550441154062
+                    ],
+                    [
+                      -89.22022514035238,
+                      37.71550699142954
+                    ],
+                    [
+                      -89.22021350909857,
+                      37.715499866418064
+                    ],
+                    [
+                      -89.22020629023694,
+                      37.71549614916706
+                    ],
+                    [
+                      -89.22019181298784,
+                      37.715492204517645
+                    ],
+                    [
+                      -89.22019324648234,
+                      37.715486587357454
+                    ],
+                    [
+                      -89.22019909575076,
+                      37.715488081421455
+                    ],
+                    [
+                      -89.22020143665218,
+                      37.71548883676849
+                    ],
+                    [
+                      -89.22021166934887,
+                      37.715493523427654
+                    ],
+                    [
+                      -89.22022007129173,
+                      37.715496978460116
+                    ],
+                    [
+                      -89.22022499855105,
+                      37.71549971079239
+                    ],
+                    [
+                      -89.22022906702098,
+                      37.71550441154062
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "intersectionArea": 2.05214024420414,
+            "referencePercent": 78.23375784474675,
+            "candidatePercent": 87.60388199770429
+          },
+          {
+            "key": "/rooms-level-01-WGS.geojson#F1:OBJECTID:264",
+            "floor": 1,
+            "label": "Structure",
+            "name": "Structure",
+            "classification": null,
+            "area": 0.9878038825589016,
+            "referenceKey": "/rooms-basement-WGS.geojson#F0:FID:0",
+            "referenceFloor": 0,
+            "intersectionGeometry": {
+              "type": "MultiPolygon",
+              "coordinates": [
+                [
+                  [
+                    [
+                      -89.22022820643494,
+                      37.715503676049416
+                    ],
+                    [
+                      -89.22022570283023,
+                      37.71550556913981
+                    ],
+                    [
+                      -89.2202164555727,
+                      37.71549927944633
+                    ],
+                    [
+                      -89.22020795840842,
+                      37.715495166380194
+                    ],
+                    [
+                      -89.220193745264,
+                      37.715491119401406
+                    ],
+                    [
+                      -89.2201946624439,
+                      37.71548789389883
+                    ],
+                    [
+                      -89.22021055004801,
+                      37.715493608702005
+                    ],
+                    [
+                      -89.22021785784288,
+                      37.715496923031814
+                    ],
+                    [
+                      -89.22022820643494,
+                      37.715503676049416
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "intersectionArea": 0.9878038825589011,
+            "referencePercent": 37.65805478669137,
+            "candidatePercent": 99.99999999999994
+          }
+        ],
+        "available": true,
+        "skipped": 0,
+        "failures": 0
+      }
+    ],
+    "errors": [],
+    "issues": [],
+    "units": {
+      "area": "m2",
+      "percentDenominator": "reference-footprint"
+    },
+    "areaTolerance": 0.000001,
+    "candidatesTested": 3,
+    "analysisMs": 145.22990000000027,
+    "preparationMs": 589.8685999999998,
+    "origin": [
+      -89.22046717581765,
+      37.71529136028342
+    ],
+    "cacheHit": false
+  },
+  "absent": {
+    "schemaVersion": 2,
+    "intersectionCrs": "EPSG:4326",
+    "scope": "immediate-floors",
+    "status": "ready",
+    "reference": {
+      "key": "/rooms-basement-WGS.geojson#F0:FID:5",
+      "floor": 0,
+      "label": "structure",
+      "name": "structure",
+      "classification": null,
+      "area": 29.849423543369785
+    },
+    "adjacentFloors": {
+      "above": 1,
+      "below": null
+    },
+    "groups": [
+      {
+        "floor": 1,
+        "direction": "above",
+        "matches": [],
+        "available": true,
+        "skipped": 0,
+        "failures": 0
+      }
+    ],
+    "errors": [],
+    "issues": [],
+    "units": {
+      "area": "m2",
+      "percentDenominator": "reference-footprint"
+    },
+    "areaTolerance": 0.000001,
+    "candidatesTested": 0,
+    "analysisMs": 0.2719999999999345,
+    "preparationMs": 589.8685999999998,
+    "origin": [
+      -89.22046717581765,
+      37.71529136028342
+    ],
+    "cacheHit": false
+  },
+  "scope": "Actual authenticated reference footprints; absence means an available immediately adjacent floor has no positive intersection, not missing source data."
+}

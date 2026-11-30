@@ -1,0 +1,26 @@
+{
+  "source": "review/spatial-analysis-stage4-browser.cjs",
+  "iteration": "3",
+  "exit": 0,
+  "change": "Output directory only; native readiness observations wrap existing wait without altering its result or any assertion.",
+  "native_voice_observations": [
+    {
+      "native_voices": [
+        {
+          "lang": "en-US",
+          "local": true
+        },
+        {
+          "lang": "en-US",
+          "local": true
+        },
+        {
+          "lang": "en-US",
+          "local": true
+        }
+      ],
+      "idle": "Audio starts only when requested; uses a voice on this device.",
+      "enabled": true
+    }
+  ]
+}

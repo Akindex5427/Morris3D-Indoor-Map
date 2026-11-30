@@ -7,6 +7,8 @@ import FloorSwitcher from "./components/FloorSwitcher";
 import SearchBar from "./components/SearchBar";
 import RoomInfoPopup from "./components/RoomInfoPopup";
 import RoomCorrespondencePanel from "./components/RoomCorrespondencePanel";
+import SpatialAnalysisDashboard from "./components/SpatialAnalysisDashboard";
+import { useSpatialAnalysis } from "./hooks/useSpatialAnalysis";
 import { useRoomCorrespondence } from "./hooks/useRoomCorrespondence";
 import { exactAuthoritativeMatches } from "./utils/roomCorrespondenceIdentity";
 import { routeFeatureKey, linkRouteFeatureIdentities } from "./utils/routeLabelIdentity";
@@ -205,6 +207,14 @@ function App() {
   ]).classified > 0, [roomCatalog.entries, allRooms]);
   const [filteredRooms, setFilteredRooms] = useState([]);
   const [selectedFloors, setSelectedFloors] = useState([]);
+  // Stage 3 authorizes local dashboard use only; the production pointer stays false.
+  const [spatialOpen, setSpatialOpen] = useState(false);
+  const spatialFloor = selectedFloors.length > 1 ? null : selectedFloors.length === 1 ? Number(selectedFloors[0])
+    : selectedFloor === "all" ? null : Number(selectedFloor) === -1 ? 0 : Number(selectedFloor);
+  const spatialAnalysis = useSpatialAnalysis({ enabled: import.meta.env.DEV && spatialOpen,
+    floor: spatialFloor, catalogData: roomCatalog.datasets[spatialFloor], selectedFeature: selectedFeatureDetails,
+    catalogError: roomCatalog.errors.find(error => error.floor === spatialFloor)?.message,
+    retryCatalog: () => { roomCatalogStore.loadFloor(spatialFloor).catch(() => {}); } });
   const [highlightedRoomId, setHighlightedRoomId] = useState(null);
   const selectedRoom = useMemo(() => (
     selectedFeatureDetails || roomCatalog.entries.find(entry => entry.key === highlightedRoomId)?.feature ||
@@ -939,6 +949,7 @@ function App() {
       else correspondence.close();
     }
     setSelectedFeatureDetails(selectedFeature || null);
+    if (spatialOpen) spatialAnalysis.selectMappedFeature(selectedFeature);
     const roomProperties =
       selectedFeature?.properties || roomOrProperties || {};
     const resolvedRoomId =
@@ -1018,6 +1029,7 @@ function App() {
 
   const handleClearSearch = () => {
     correspondence.close();
+    if (spatialOpen) spatialAnalysis.select(null);
     setFilteredRooms([]);
     setHighlightedRoomId(null);
     setSelectedFeatureDetails(null);
@@ -2315,6 +2327,11 @@ function App() {
               <p>Interactive 3D building floor navigation and room explorer</p>
             </div>
             <div className="app-header-meta">
+              {import.meta.env.DEV && <button id="spatial-analysis-launch" type="button" className="sa-launch"
+                aria-controls={spatialOpen ? 'spatial-analysis-panel' : undefined} aria-expanded={spatialOpen}
+                onClick={() => { setSpatialOpen(value => !value); if (spatialOpen) spatialAnalysis.select(null); }}>
+                <span className="sa-launch-icon" aria-hidden="true">▥</span>Spatial Analysis
+              </button>}
               <div className="header-chip">
                 <span className="header-chip-label">Current floor</span>
                 <strong>{currentFloorLabel}</strong>
@@ -2683,6 +2700,13 @@ function App() {
             </button>
             {isMultiFloorTimelineActive ? (
               <MultiFloorRouteTimeline
+                spatialAnalysisFeatures={spatialAnalysis.features}
+                onSpatialFeatureSelect={spatialOpen ? feature => {
+                  const floor = getRoomFloor(feature);
+                  if (floor !== null) { setSelectedFloor(floor); setSelectedFloors([]); }
+                  setSelectedFeatureDetails(feature);
+                  spatialAnalysis.selectMappedFeature(feature);
+                } : undefined}
                 correspondenceFeatures={correspondenceFeatures} correspondenceMatch={correspondenceMatch} overlapFocusRequest={overlapFocusRequest}
                 authoritativeFeatures={authoritativeFeatures}
                 roomColorMode={roomColorMode}
@@ -2704,6 +2728,7 @@ function App() {
               />
             ) : (
               <Map3D
+                spatialAnalysisFeatures={spatialAnalysis.features}
                 correspondenceFeatures={correspondenceFeatures}
                 correspondenceMatch={correspondenceMatch} overlapFocusRequest={overlapFocusRequest}
                 authoritativeFeatures={authoritativeFeatures}
@@ -2752,11 +2777,15 @@ function App() {
               />
             )}
 
+            {import.meta.env.DEV && spatialOpen && <SpatialAnalysisDashboard analysis={spatialAnalysis} floor={spatialFloor}
+              compact={layoutMode !== "desktop"} onFloorChange={handleFloorChange}
+              onClose={() => { setSpatialOpen(false); spatialAnalysis.select(null); }} />}
+
             {(isLoading || displayLoadError) && <div className="room-load-status" role="status">
               {displayLoadError ? <>Unable to load this floor. <button onClick={() => setDisplayRetry(value => value + 1)}>Retry</button></>
                 : "Loading floor geometry…"}
             </div>}
-            {selectedRoom && (layoutMode !== "desktop" || sidebarCollapsed) && (
+            {selectedRoom && !spatialOpen && (layoutMode !== "desktop" || sidebarCollapsed) && (
               <RoomInfoPopup room={selectedRoom} onClose={handleClearSearch} onCorrespondence={() => openCorrespondence()} />
             )}
             {/* Directions badge when sidebar is collapsed */}

@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "numTotalTests": 474,
+    "numPassedTests": 456,
+    "numFailedTests": 18,
+    "numPendingTests": 0
+  },
+  "S5_H10_H11_H12": {
+    "numTotalTests": 26,
+    "numPassedTests": 3,
+    "numFailedTests": 0,
+    "numPendingTests": 23
+  },
+  "current_name_and_identity": {
+    "numTotalTests": 26,
+    "numPassedTests": 6,
+    "numFailedTests": 0,
+    "numPendingTests": 20
+  },
+  "focused": {
+    "numTotalTests": 156,
+    "numPassedTests": 156,
+    "numFailedTests": 0,
+    "numPendingTests": 0
+  },
+  "complete_suite": {
+    "numTotalTests": 477,
+    "numPassedTests": 462,
+    "numFailedTests": 15,
+    "numPendingTests": 0
+  },
+  "routing_anchor_suite": {
+    "exit": 1,
+    "failures": 6,
+    "note": "Existing route-anchor fixture failures remain visible."
+  },
+  "stage2_integrity": "PASS",
+  "S4_AR_01_browser": "PASS (10 scenarios)",
+  "build": 0
+}

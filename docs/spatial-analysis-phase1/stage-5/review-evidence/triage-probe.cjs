@@ -1,0 +1,20 @@
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const out='docs/spatial-analysis-phase1/stage-5/review-evidence';
+const code=require('esbuild').buildSync({stdin:{contents:`export {routeFootprintSignature} from './src/utils/routeLabelIdentity'; export {enrichMissingFeatureColors} from './src/utils/featureColors'; export {compareFloorExports,assessCombinedExport} from './src/spaceAnalytics/floorSynchronization';`,resolveDir:process.cwd()},bundle:true,write:false,platform:'node',format:'cjs'}).outputFiles[0].text;
+const m=new(require('node:module'))(__filename,module);m.paths=module.paths;m._compile(code,__filename);
+const {routeFootprintSignature:signature,enrichMissingFeatureColors,compareFloorExports,assessCombinedExport}=m.exports;
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8').replace(/^\uFEFF/,''));
+const combined=read('public/rooms-all-WGS-v6.geojson');
+const legacy=[[1,'University honors'],[1,'information desk'],[1,'circulation desk'],[3,'siu press'],[5,'study group 0580b']];
+const paths={1:'01',2:'02',3:'03',5:'5',6:'6'};
+const aliases=legacy.map(([floor,name])=>{
+ const rows=read(`public/rooms-level-${paths[floor]}-WGS.geojson`).features;
+ const original=combined.features.filter(f=>f.properties.level===floor&&f.properties.name.toLowerCase()===name.toLowerCase());
+ const first=original[0];const matches=first?rows.filter(f=>signature(f.geometry)===signature(first.geometry)):[];
+ return {floor,name,combined_names:original.map(f=>f.properties),first_display_id:first?.properties.OBJECTID,matches:matches.map(f=>f.properties),unique:matches.length===1};
+});
+const colors=[2,6].map(floor=>{const rows=read(`public/rooms-level-${paths[floor]}-WGS.geojson`).features;const enriched=enrichMissingFeatureColors(rows,combined.features,{floor});return {floor,missing:enriched.filter(f=>!f.properties.color).map(f=>f.properties),reference_exit_colors:combined.features.filter(f=>/emergency exit/i.test(f.properties.name)).map(f=>({name:f.properties.name,color:f.properties.color,floor:f.properties.level}))};});
+const before=read('docs/f6-geometry-sync/f6-before.geojson'),current=read('public/rooms-level-6-WGS.geojson');
+const delta=compareFloorExports(before,current,6);
+fs.writeFileSync(out+'/triage-probe.json',JSON.stringify({aliases,colors,f6:{removed:delta.removed.map(r=>r.feature.properties.OBJECTID),added:delta.added.map(r=>r.feature.properties.OBJECTID),unchanged:delta.unchanged.length,modified:delta.modified.map(r=>({id:r.feature_id,changed_properties:r.changed_properties,geometry_changed:r.geometry_changed}))}},null,2));
+console.log(JSON.stringify({aliases:aliases.map(({floor,name,matches,unique})=>({floor,name,matches,unique})),colors}));

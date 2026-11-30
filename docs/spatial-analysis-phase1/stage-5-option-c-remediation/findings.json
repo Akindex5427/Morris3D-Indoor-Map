@@ -1,0 +1,11 @@
+{
+  "stage5_acceptance": "INCONCLUSIVE_PENDING_INDEPENDENT_REVERIFICATION",
+  "physical_authority": "PENDING_EXTERNAL_CONFIRMATION",
+  "S5-H10": "PASS",
+  "S5-H11": "PASS",
+  "S5-H12": "PASS",
+  "remaining_historical_failures": 15,
+  "combined_export_name_consistency": "SEPARATE_OBSERVATION_REQUIRES_FUTURE_AUTHORIZATION",
+  "facilities_confirmation": "PENDING",
+  "production_deployment": "NOT_AUTHORIZED"
+}
