@@ -1,5 +1,7 @@
 // Individual floor exports are authoritative for search and single-floor display.
 // The combined export remains the F-ALL rendering source.
+import { runtimeAssetUrl } from './runtimeAssetUrl';
+
 export const FLOOR_POLYGON_MAP = Object.freeze({
   '-1': '/rooms-basement-WGS.geojson',
   0: '/rooms-basement-WGS.geojson',
@@ -114,7 +116,16 @@ export function searchRooms(entries, query) {
 
 // One published snapshot per completed source. Display, search and routing share
 // these promises; a late response cannot overwrite a newer explicit reload.
-export function createRoomCatalogStore(fetcher = (...args) => fetch(...args)) {
+const fetchRoomAsset = async (path, ...args) => {
+  const url = runtimeAssetUrl(path);
+  try { return await fetch(url, ...args); }
+  catch (cause) {
+    const error = new Error(`Unable to load floor source from ${url}: ${cause.message || cause}`);
+    error.cause = cause;
+    throw error;
+  }
+};
+export function createRoomCatalogStore(fetcher = fetchRoomAsset) {
   const floors = new Map(), pending = new Map(), errors = new Map(), versions = new Map(), listeners = new Set();
   let snapshot;
   const publish = () => {
@@ -136,7 +147,7 @@ export function createRoomCatalogStore(fetcher = (...args) => fetch(...args)) {
     errors.delete(floor);
     const promise = Promise.resolve().then(async () => {
       const response = await fetcher(FLOOR_POLYGON_MAP[floor]);
-      if (!response.ok) throw new Error(`Unable to load F${floor} rooms`);
+      if (!response.ok) throw new Error(`Unable to load F${floor} rooms from ${runtimeAssetUrl(FLOOR_POLYGON_MAP[floor])} (HTTP ${response.status})`);
       const result = buildFloorCatalog(await response.json(), floor);
       if (versions.get(floor) === version) floors.set(floor, result);
       return result.data;

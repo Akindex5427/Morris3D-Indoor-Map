@@ -3,6 +3,9 @@ import react from "@vitejs/plugin-react";
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  // Relative URLs let local previews and static builds resolve runtime data
+  // under the same mount path as the application.
+  base: "./",
   plugins: [
     react({
       include: "**/*.{jsx,js,ts,tsx}",

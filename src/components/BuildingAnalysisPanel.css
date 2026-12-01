@@ -1,5 +1,5 @@
 .sa-building { margin-bottom:14px; }
-.sa-building-total { padding:14px; border:1px solid rgba(20,133,140,.4); border-radius:13px; background:linear-gradient(135deg,rgba(20,133,140,.12),transparent); }
+.sa-building-total { padding:14px; border:1px solid rgba(20,133,140,.4); border-radius:13px; background:transparent; }
 .sa-building-total > strong { display:block; font-size:27px; font-variant-numeric:tabular-nums; margin:10px 0; line-height:1.2; }
 .sa-building-total p, .sa-building-total li { font-size:11px; color:var(--text-muted); margin-top:8px; }
 .sa-building ul { padding-left:17px; }

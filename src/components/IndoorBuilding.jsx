@@ -1,6 +1,7 @@
 import { resolveRoomColor, summarizeRoomFunctions } from "../utils/roomColors";
 import { ROOM_FUNCTION_CONFIG } from "../utils/roomColorConfig";
 import { isHighlightedRoom } from "../utils/roomCatalog";
+import { runtimeAssetUrl } from "../utils/runtimeAssetUrl";
 /**
  * IndoorBuilding.jsx - ArcGIS Indoors-Style 3D Dollhouse Visualization
  *
@@ -387,7 +388,7 @@ const IndoorBuilding = ({
   useEffect(() => {
     const loadData = async () => {
       try {
-        const response = await fetch(dataUrl);
+        const response = await fetch(runtimeAssetUrl(dataUrl));
         const data = await response.json();
         setGeojsonData(data);
 

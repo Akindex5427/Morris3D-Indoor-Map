@@ -66,14 +66,14 @@ export function FloorComparison({ rows, floor, onFloorChange, onRetry }) {
     <p className="sa-explanation">Stage 2 metric B · technically VERIFIED. Compare dissolved mapped polygons, not gross floor area. Bar lengths share one scale; no combined total or percentage is implied.</p>
     {rows.map(row => <div key={row.floor} className="sa-comparison-row" data-floor={row.floor} data-value={row.state === 'ready' ? row.value : undefined}>
       <button type="button" aria-pressed={floor === row.floor} onClick={() => onFloorChange(row.floor)} aria-label={`Analyze F${row.floor}`}>
-        <strong>F{row.floor}</strong><span>{row.state === 'ready' ? `${formatArea(row.value)} m²` : row.state === 'loading' ? 'Verifying…' : 'Unavailable'}</span>
-        <StatusBadge status={row.state === 'ready' ? row.status : row.state === 'loading' ? 'PENDING' : 'UNAVAILABLE'} />
+        <strong>F{row.floor}</strong><span>{row.state === 'ready' ? `${formatArea(row.value)} m²` : row.state === 'loading' ? 'Loading data…' : row.state === 'error' ? 'Load failed' : 'Unavailable'}</span>
+        <StatusBadge status={row.state === 'ready' ? row.status : row.state === 'loading' ? 'PENDING' : row.state === 'error' ? 'ERROR' : 'UNAVAILABLE'} />
         <span className="sa-bar-track" aria-hidden="true"><span style={{ width: `${row.state === 'ready' && max > 0 ? row.value / max * 100 : 0}%`, background: colorFor('@coverage') }} /></span>
       </button>
-      {row.message && <p className="sa-explanation" role="status">{row.message}</p>}
+      {row.message && <p className="sa-explanation" role={row.state === 'error' ? 'alert' : 'status'}>{row.message}</p>}
     </div>)}
-    {rows.some(row => row.state === 'error') && <button type="button" className="sa-action" onClick={onRetry}>Retry comparison verification</button>}
-    <p className="sa-caption">Every displayed value is checked against its current source SHA-256. Function and access classifications remain PROVISIONAL.</p>
+    {rows.some(row => row.state === 'error') && <button type="button" className="sa-action" onClick={onRetry}>Retry loading data</button>}
+    <p className="sa-caption">Source bytes are checked against their current SHA-256 before a value is shown. Function and access classifications remain PROVISIONAL.</p>
   </section>;
 }
 
@@ -113,7 +113,7 @@ export function CompactSummary({ analysis, floor }) {
       <p>Gross floor area, physical obstruction and net usable area: UNAVAILABLE.</p>
       <p>Owner source link: {result.provenance.owner_source_status}{result.quality.geometry_invalid_count ? ` · ${result.quality.geometry_invalid_count} invalid geometries` : ''} · {result.quality.unresolved_stage1_records} unresolved records.</p>
       {(analysis.selection || analysis.mode !== 'standard') && <button type="button" className="sa-action" onClick={() => analysis.select(null)}>Clear analytical view</button>}
-    </> : <p>{analysis.message || (analysis.status === 'loading' ? 'Verifying floor analysis…' : 'Select one floor for verified metrics.')}</p>}
+    </> : <p>{analysis.message || (analysis.status === 'loading' ? 'Loading analysis data…' : 'Select one floor for analysis.')}</p>}
   </section>;
 }
 
@@ -181,12 +181,13 @@ export default function SpatialAnalysisDashboard({ analysis, floor, onFloorChang
       <div className="sa-floor-row"><label htmlFor="sa-floor">Analyzing</label><select id="sa-floor" value={Number.isInteger(floor) ? floor : ''} onChange={event => onFloorChange(Number(event.target.value))}>
         <option value="" disabled>Select one floor</option>{Array.from({ length: 8 }, (_, index) => <option key={index} value={index}>F{index}{index === 0 ? ' · Basement' : ''}</option>)}</select><span>Current source</span></div>
       <div className="sa-scroll" aria-busy={analysis.status === 'loading'}>
-        {analysis.status === 'loading' && <div className="sa-empty" role="status"><span className="sa-loader" aria-hidden="true" /><h3>Verifying floor analysis</h3><p>Checking the analytical artifact, source version and map geometry.</p></div>}
+        {analysis.status === 'loading' && <div className="sa-empty" role="status"><span className="sa-loader" aria-hidden="true" /><h3>Loading analysis data</h3><p>Loading the existing analytical artifact and floor source, then checking source identity and map geometry.</p></div>}
         {analysis.status === 'choose-floor' && <div className="sa-empty"><h3>Choose a floor to analyze</h3><p>Select F0–F7 for floor details and map highlighting.</p><p>{analysis.building ? 'Review verified mapped coverage and provisional classifications in the building-wide comparisons below.' : 'Combined-floor totals are not established until the analytical artifact and floor sources are verified.'}</p></div>}
-        {analysis.status === 'error' && <div className="sa-empty" role="alert"><h3>Analysis unavailable</h3><p>{analysis.message}</p><button type="button" className="sa-action" onClick={analysis.retry}>Retry verification</button></div>}
+        {analysis.status === 'error' && <div className="sa-empty" role="alert"><h3>{analysis.errorKind === 'loading' ? 'Analysis data could not be loaded' : 'Source integrity check failed'}</h3><p>{analysis.message}</p><button type="button" className="sa-action" onClick={analysis.retry}>Retry loading data</button></div>}
         {analysis.comparison?.length > 0 && <details className="sa-comparison-details"><summary>Compare F0–F7</summary><FloorComparison rows={analysis.comparison} floor={floor} onFloorChange={onFloorChange} onRetry={analysis.retry} /></details>}
         <BuildingAnalysisPanel analysis={analysis} floor={floor} onFloorChange={onFloorChange} />
         {ready && <>
+          <p className="sa-data-state" role="status">Data loaded; floor analysis calculated.</p>
           <button type="button" className="sa-coverage" aria-pressed={analysis.selection?.kind === 'coverage'} onClick={() => analysis.select({ kind: 'coverage' })}>
             <span className="sa-coverage-top"><span>Mapped Polygon Coverage</span><StatusBadge status={result.metrics.B.status}>Technically {result.metrics.B.status.toLowerCase()}</StatusBadge></span>
             <strong>{formatArea(result.metrics.B.value)} <small>m²</small></strong><span className="sa-coverage-note">Dissolved source polygons · select to highlight</span>

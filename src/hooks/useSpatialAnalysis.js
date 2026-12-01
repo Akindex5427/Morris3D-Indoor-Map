@@ -4,16 +4,39 @@ import { analyticalOverlayFeatures } from '../spaceAnalytics/dashboardModes';
 import { verifyBuildingSource } from '../spaceAnalytics/buildingSource';
 import { aggregateBuildingAnalysis } from '../spaceAnalytics/buildingAnalysis';
 import { createSourceVerificationState } from '../spaceAnalytics/sourceVerificationState';
+import { runtimeAssetUrl } from '../utils/runtimeAssetUrl';
 
 let artifactPromise;
+function loadingError(resource, path, cause) {
+  const error = new Error(`Unable to load ${resource} from ${path}: ${cause.message || cause}`);
+  error.kind = 'loading';
+  error.cause = cause;
+  return error;
+}
+async function loadBytes(path, resource, options = {}) {
+  const url = runtimeAssetUrl(path);
+  let response;
+  try {
+    response = await fetch(url, options);
+  } catch (cause) {
+    if (cause?.name === 'AbortError') throw cause;
+    throw loadingError(resource, url, cause);
+  }
+  if (!response.ok) throw loadingError(resource, url, new Error(`HTTP ${response.status}`));
+  try {
+    return await response.arrayBuffer();
+  } catch (cause) {
+    if (cause?.name === 'AbortError') throw cause;
+    throw loadingError(resource, url, cause);
+  }
+}
 async function loadArtifact() {
   // Read the original artifact through Vite's local file server. Keeping it
   // out of the asset import graph avoids copying this audit file into dist.
   if (!import.meta.env.DEV) throw new Error('Spatial Analysis is available in local development only.');
-  if (!artifactPromise) artifactPromise = fetch('/data/space-analytics/phase1/area-analysis.json', { cache: 'no-store' }).then(async response => {
-    if (!response.ok) throw new Error('Unable to load the Stage 2 analytical artifact.');
-    return validateDashboardArtifact(await response.arrayBuffer());
-  }).catch(error => { artifactPromise = null; throw error; });
+  if (!artifactPromise) artifactPromise = loadBytes('/data/space-analytics/phase1/area-analysis.json', 'the Stage 2 analytical artifact', { cache: 'no-store' })
+    .then(validateDashboardArtifact)
+    .catch(error => { artifactPromise = null; throw error; });
   return artifactPromise;
 }
 
@@ -29,7 +52,7 @@ export function useSpatialAnalysis({ enabled, floor, catalogData, catalogError, 
   });
   const pendingComparison = useRef(null);
   const current = !enabled ? { status: 'idle' } : !Number.isInteger(floor) ? { status: 'choose-floor' }
-    : !catalogData && catalogError ? { status: 'error', message: `${catalogError}. Analytical source verification cannot proceed.` }
+    : !catalogData && catalogError ? { status: 'error', errorKind: 'loading', message: `${catalogError}. Floor data could not be loaded for analysis.` }
     : state.floor !== floor || state.catalogData !== catalogData || state.retry !== retry || state.status === 'idle' ? { status: 'loading' } : state;
   // Withhold the selected floor immediately on a prop/retry transition, before
   // effects start its next request. Display, comparisons and exports share this.
@@ -57,15 +80,14 @@ export function useSpatialAnalysis({ enabled, floor, catalogData, catalogError, 
       if (!proofs.current(request)) return;
       let row;
       try {
-        const response = await fetch(result.provenance.source_dataset, { cache: 'no-store', signal: controller.signal });
-        if (!response.ok) throw new Error(`Unable to verify F${result.floor} source.`);
-        row = await verifyBuildingSource(result, await response.arrayBuffer());
-      } catch (error) { row = { floor: result.floor, state: 'error', message: error.message }; }
+        const bytes = await loadBytes(result.provenance.source_dataset, `F${result.floor} source data`, { cache: 'no-store', signal: controller.signal });
+        row = await verifyBuildingSource(result, bytes);
+      } catch (error) { row = { floor: result.floor, state: 'error', errorKind: error.kind || 'integrity', message: error.message }; }
       if (!cancelled) proofs.settle(request, row);
       }));
     }).catch(error => {
       if (!cancelled) {
-        requests.forEach(request => proofs.settle(request, { state: 'error', message: error.message }));
+        requests.forEach(request => proofs.settle(request, { state: 'error', errorKind: error.kind || 'integrity', message: error.message }));
         setBuildingInputs(current => ({ ...current, artifact: null, retry }));
       }
     });
@@ -89,15 +111,13 @@ export function useSpatialAnalysis({ enabled, floor, catalogData, catalogError, 
     (async () => {
       const analysis = await loadArtifact();
       const source = analysis.floors[floor].provenance.source_dataset;
-      const response = await fetch(source, { cache: 'no-store', signal: controller.signal });
-      if (!response.ok) throw new Error(`Unable to verify the current F${floor} geometry.`);
-      const bytes = await response.arrayBuffer();
+      const bytes = await loadBytes(source, `F${floor} source data`, { cache: 'no-store', signal: controller.signal });
       const row = await verifyBuildingSource(analysis.floors[floor], bytes);
       const bound = await bindDashboardFloor(analysis, floor, bytes, catalogData);
       if (!cancelled && proofs.settle(request, row)) setState({ status: 'ready', floor, catalogData, retry, bound });
     })().catch(error => {
       if (!cancelled && proofs.settle(request, { state: 'error', message: error.message })) {
-        setState({ status: 'error', floor, catalogData, retry, message: error.message });
+        setState({ status: 'error', floor, catalogData, retry, errorKind: error.kind || 'integrity', message: error.message });
       }
     });
     return () => { cancelled = true; controller.abort(); proofs.cancel(request); };

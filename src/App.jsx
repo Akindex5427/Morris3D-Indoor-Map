@@ -14,6 +14,7 @@ import { exactAuthoritativeMatches } from "./utils/roomCorrespondenceIdentity";
 import { routeFeatureKey, linkRouteFeatureIdentities } from "./utils/routeLabelIdentity";
 import { useRoomCatalog } from "./hooks/useRoomCatalog";
 import { FLOOR_POLYGON_MAP, roomCatalogStore, isHighlightedRoom } from "./utils/roomCatalog";
+import { runtimeAssetUrl } from "./utils/runtimeAssetUrl";
 import FilterPanel from "./components/FilterPanel";
 import VisualControls from "./components/VisualControls";
 import { summarizeRoomFunctions } from "./utils/roomColors";
@@ -282,7 +283,7 @@ function App() {
             return null;
           }
 
-          const response = await fetch(path);
+          const response = await fetch(runtimeAssetUrl(path));
           if (!response.ok) {
             if (required) {
               throw new Error(`Unable to load required routing data from ${path}.`);
@@ -531,8 +532,8 @@ function App() {
   };
 
   const fetchGeoJson = async (url) => {
-    const response = await fetch(url);
-    if (!response.ok) throw new Error(`Failed to load ${url}`);
+    const response = await fetch(runtimeAssetUrl(url));
+    if (!response.ok) throw new Error(`Failed to load ${runtimeAssetUrl(url)} (HTTP ${response.status})`);
     return response.json();
   };
 
